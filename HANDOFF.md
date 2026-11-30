@@ -11,7 +11,7 @@
 
 ## ติดตั้งครั้งแรก
 1. ติดตั้ง Python 3.12 และ Git
-2. `pip install markdown edge-tts pillow numpy`
+2. `pip install -r requirements.txt`
 3. Clone repo นี้ แล้ว clone เว็บไว้ในโฟลเดอร์ `site/`:
    ```
    git clone https://github.com/marchnoppadon-dev/ezpz-english-source.git ezpz-english
@@ -57,5 +57,6 @@ python -X utf8 tools/build_site.py      (สร้างเว็บเฟส 1 
 - IELTS Mock ข้อดูแผนที่/แผนผัง · คอร์สพูด · เกม Club
 
 ## เอกสารอื่น
+- **`REQUIREMENTS.md` ความต้องการและการตัดสินใจทั้งหมดของเจ้าของ (อ่านก่อนเปลี่ยนอะไรก็ตาม)**
 - `README.md` ภาพรวมเดิมของโปรเจกต์ · `DEPLOY-PHASE1.md` วิธีขึ้นเว็บ · `SUMMARY-2026-11-28.md` บันทึกงาน
 - `course/<คอร์ส>/README.md` รายละเอียดแต่ละคอร์ส

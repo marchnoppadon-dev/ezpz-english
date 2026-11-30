@@ -12,6 +12,8 @@ Learners are Thai adults and students. All explanations are in Thai; exam conten
 Live site (phase 1 = free tests only): https://ezpzenglish.xyz, deployed from the separate repo
 `marchnoppadon-dev/ezpz-english` (the `site/` folder). This source repo holds everything that builds it.
 
+Product requirements and every owner decision (phases, pricing model, test rules, design, Google Form ids): `REQUIREMENTS.md`.
+
 ## Hard rules (read first)
 
 1. **Never commit or publish personal data.** Tester contacts arrive in a Google Form; exports (`*.csv`) and

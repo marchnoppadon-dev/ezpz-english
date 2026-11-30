@@ -1,0 +1,5 @@
+# Python 3.12 · install: pip install -r requirements.txt
+markdown>=3.5      # lesson sheets -> HTML (tools/export_lesson_player.py)
+edge-tts>=6.1      # neural TTS for listening audio (tools/build_audio_*.py)
+pillow>=10.0       # photos and logo processing (tools/logo_cutout.py)
+numpy>=1.26        # logo cutout
