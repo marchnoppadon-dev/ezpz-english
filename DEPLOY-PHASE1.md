@@ -5,7 +5,7 @@
 python -X utf8 tools/export_lesson_player.py
 python -X utf8 tools/build_site.py
 ```
-ได้โฟลเดอร์ `site/` (ประมาณ 72 ไฟล์ 36 MB) อัปโหลดทั้งโฟลเดอร์ขึ้นโฮสต์แบบ static ได้เลย เช่น Netlify, Cloudflare Pages, GitHub Pages หรือ public_html ของ cPanel
+ได้โฟลเดอร์ `docs/` (ประมาณ 83 ไฟล์ 36 MB) แล้ว commit + push ใน repo เดียวกัน GitHub Pages ขึ้นเว็บจาก `main:/docs` ให้เอง (ถ้าย้ายโฮสต์ ก็อัปโหลดโฟลเดอร์นี้ขึ้นโฮสต์ static ที่ไหนก็ได้)
 
 | ที่อยู่ | คืออะไร |
 |---|---|
@@ -22,13 +22,13 @@ python -X utf8 tools/build_site.py
 ## ที่อยู่ปัจจุบัน (GitHub Pages + โดเมนของเรา)
 - เว็บ: https://ezpzenglish.xyz/ (ที่อยู่เดิม https://marchnoppadon-dev.github.io/ezpz-english/ จะพาไปที่โดเมนนี้เอง)
 - DNS ที่ Namecheap (Advanced DNS): A @ → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 · CNAME www → marchnoppadon-dev.github.io.
-- ไฟล์ `site/CNAME` (สร้างโดย build_site.py) บอก GitHub ว่าใช้โดเมนนี้ ห้ามลบ
-- repo (สาธารณะ): https://github.com/marchnoppadon-dev/ezpz-english · โฟลเดอร์ `site/` คือ repo นี้ (มี `.git` ข้างใน)
+- ไฟล์ `docs/CNAME` (สร้างโดย build_site.py) บอก GitHub ว่าใช้โดเมนนี้ ห้ามลบ
+- repo (สาธารณะ): https://github.com/marchnoppadon-dev/ezpz-english · ต้นฉบับอยู่ที่ root เว็บอยู่ใน `docs/`
 - อัปเดตเว็บ:
 ```
 python -X utf8 tools/export_lesson_player.py
 python -X utf8 tools/build_site.py
-cd site
+git pull --rebase
 git add -A
 git commit -m "Update tests"
 git push
@@ -45,7 +45,7 @@ GitHub สร้างเว็บใหม่ให้เองภายใน 
 - ความคืบหน้าและคำตอบที่ทำค้างเก็บในเบราว์เซอร์ของผู้สอบเท่านั้น ย้ายโดเมนแล้วข้อมูลที่เคยทำบนลิงก์ claude.ai จะไม่ตามมา
 
 ## ก่อนอัปโหลดทุกครั้ง
-- ถ้าแก้ข้อสอบหรือหน้าแรก ให้รัน 2 คำสั่งด้านบนใหม่ แล้วอัปโหลด `site/` ทั้งโฟลเดอร์ทับของเดิม
+- ถ้าแก้ข้อสอบหรือหน้าแรก ให้รัน 2 คำสั่งด้านบนใหม่ แล้ว commit + push
 - ห้ามคัดลอกไฟล์จาก `player/` ขึ้นโดเมนตรงๆ เพราะในนั้นมีข้อมูลคอร์สทั้งหมด
 
 ## ตอนเปิดคอร์ส (เฟส 2)

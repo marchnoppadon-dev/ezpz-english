@@ -2,7 +2,7 @@
 
 Usage: python -X utf8 tools/build_site.py   (run after export_lesson_player.py)
 
-site/
+docs/
   index.html             homepage (mockup/home.html), test links point to test/ instead of claude.ai
   placement-items.json   + audio/   the built-in 15-item placement test
   test/index.html        the lesson player in TEST_ONLY mode (routes: #short #mock200 #kp #tgat #alevel #krutest #abroadtest;
@@ -10,7 +10,7 @@ site/
   test/*.json            only the 7 free-test files; mock.json ships without explanations (they belong to the course)
   test/audio/, photos/   only the files those tests use
 Pages are wrapped in a full HTML document (the claude.ai artifact skeleton adds this when publishing there).
-Upload the whole site/ folder to any static host (Netlify, Cloudflare Pages, GitHub Pages, cPanel public_html).
+Commit and push docs/ (GitHub Pages serves main:/docs). Any static host can serve the folder as-is.
 """
 import json
 import re
@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from export_lesson_player import strip_explanations  # noqa: E402
 
-PLAYER, MOCKUP, SITE = ROOT / "player", ROOT / "mockup", ROOT / "site"
+PLAYER, MOCKUP, SITE = ROOT / "player", ROOT / "mockup", ROOT / "docs"  # GitHub Pages serves main:/docs
 MAIN = "https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX"
 ABROAD = "https://claude.ai/artifact/8xWY5PSyAdnRrey2e3QnTt"
 HOME = "https://claude.ai/artifact/CcJkBpkrXueDrTZxhXxVNb"
@@ -50,7 +50,7 @@ def sub(text, old, new, count=None):
 
 
 def main():
-    # Clear the old build but keep site/.git (the folder is the GitHub Pages repo marchnoppadon-dev/ezpz-english)
+    # Clear the old build (docs/ is the GitHub Pages folder of this same repo, marchnoppadon-dev/ezpz-english)
     SITE.mkdir(exist_ok=True)
     for p in SITE.iterdir():
         if p.name != ".git":
@@ -121,7 +121,7 @@ def main():
     assert not leaked, leaked
     size = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())
     n = sum(1 for f in SITE.rglob("*") if f.is_file())
-    print(f"site/: {n} files, {size / 1e6:.1f} MB · test assets {len(used)} · placement audio {sum(1 for i in items if i.get('audio'))}")
+    print(f"docs/: {n} files, {size / 1e6:.1f} MB · test assets {len(used)} · placement audio {sum(1 for i in items if i.get('audio'))}")
 
 
 if __name__ == "__main__":

@@ -100,9 +100,9 @@
 | ส่วน | รายละเอียด |
 |---|---|
 | โดเมน | ezpzenglish.xyz (จดที่ Namecheap): A record 4 อันชี้ GitHub, CNAME `www`, TXT ของ Google |
-| โฮสต์ | GitHub Pages (repo สาธารณะ `marchnoppadon-dev/ezpz-english`) HTTPS บังคับ |
+| โฮสต์ | GitHub Pages จากโฟลเดอร์ `docs/` ของ repo `marchnoppadon-dev/ezpz-english` HTTPS บังคับ |
 | Search Console | ยืนยันเจ้าของแล้วทั้งแบบโดเมนและแบบ URL ส่ง sitemap แล้ว **ห้ามลบไฟล์ยืนยันหรือระเบียน TXT** |
-| ต้นฉบับ | repo ส่วนตัว `marchnoppadon-dev/ezpz-english-source` (repo นี้) |
+| ต้นฉบับ | อยู่ใน repo เดียวกัน (สาธารณะ) ตามที่เจ้าของเลือกเมื่อ 1 ธ.ค. 2569: รวมทุกอย่างไว้ที่เดียว ยอมให้คอร์สและเฉลยเปิดอ่านได้บน GitHub |
 | ก่อนเริ่มขาย | ย้ายไป Cloudflare Pages เพราะเงื่อนไขของ GitHub Pages ไม่ให้ใช้ทำเว็บขายของ |
 
 ## 11. สิ่งที่เจ้าของยังต้องตัดสินใจ / งานค้าง

@@ -9,8 +9,8 @@ EZPZ English is a Thai-language English learning product: free placement / exam-
 courses (TOEIC, civil service ก.พ., TCAS TGAT/A-Level, ครูผู้ช่วย, study abroad / IELTS-style, job English, grammar from zero).
 Learners are Thai adults and students. All explanations are in Thai; exam content is in English.
 
-Live site (phase 1 = free tests only): https://ezpzenglish.xyz, deployed from the separate repo
-`marchnoppadon-dev/ezpz-english` (the `site/` folder). This source repo holds everything that builds it.
+Live site (phase 1 = free tests only): https://ezpzenglish.xyz. One public repo `marchnoppadon-dev/ezpz-english` holds
+everything: the source at the root and the built website in `docs/` (GitHub Pages serves `main:/docs`).
 
 Product requirements and every owner decision (phases, pricing model, test rules, design, Google Form ids): `REQUIREMENTS.md`.
 
@@ -21,7 +21,7 @@ Product requirements and every owner decision (phases, pricing model, test rules
 2. **Every item is original EZPZ content.** Never copy real ETS / IELTS / ก.พ. / ทปอ. questions. Style-alike only.
 3. **Phase 1 ships tests only.** `tools/build_site.py` builds a test-only site (`window.EZPZ_TEST_ONLY`) and must not
    copy course bundles (course.json, gov.json, grammar.json ...). Its assert enforces this; do not weaken it.
-4. **Keep the verification files**: `site/CNAME` and `site/googlea17995944ffddcd5.html` are written by build_site.py.
+4. **Keep the verification files**: `docs/CNAME` and `docs/googlea17995944ffddcd5.html` are written by build_site.py.
    Removing them breaks the custom domain / Google Search Console ownership.
 5. After editing items, always run the pipeline + QC below before publishing. QC should report 0 in every category.
 
@@ -45,8 +45,9 @@ Product requirements and every owner decision (phases, pricing model, test rules
 | `club/` | Club game prototype (not in phase 1) |
 | `DEPLOY-PHASE1.md` | How the live site is built and pushed |
 
-Generated, not in git: `player/*.json`, `player/audio`, `player/photos`, `booster-page/`, `abroad-page/`,
-`grammar-page/`, `review/review-items.json`, `site/` (its own repo).
+Generated but committed too (so the repo is complete without running anything): `player/*.json`, `player/audio`,
+`player/photos`, `booster-page/`, `abroad-page/`, `grammar-page/`, `review/review-items.json`, `docs/` (the live site).
+Rebuild them with the pipeline instead of hand-editing them.
 
 ## Course IDs
 
@@ -79,7 +80,7 @@ Audio: `pip install edge-tts`, then e.g. `python tools/build_audio_part2.py item
 (`--force` to rebuild). Clips are cached; edge-tts sometimes returns empty files - the scripts delete them and you rerun.
 
 Preview locally: `python -m http.server 8765 --directory player` (lesson page), `--directory mockup` (homepage),
-`--directory site` (the deploy build).
+`--directory docs` (the deploy build).
 
 ## Item conventions
 
@@ -102,11 +103,12 @@ Preview locally: `python -m http.server 8765 --directory player` (lesson page), 
 ## Deploying the live site (phase 1)
 
 ```
-python -X utf8 tools/build_site.py
-cd site && git pull --rebase && git add -A && git commit -m "..." && git push
+python -X utf8 tools/build_site.py          # writes docs/
+git pull --rebase && git add -A && git commit -m "..." && git push
 ```
 GitHub Pages rebuilds in 1-2 minutes. DNS is at Namecheap (4 GitHub A records on `@`, CNAME `www`, Google TXT).
-`site/` is a clone of `marchnoppadon-dev/ezpz-english`; GitHub sometimes commits to it (CNAME), so always pull first.
+GitHub may commit to `main` itself (e.g. the CNAME file when the custom domain is changed), so always pull first.
+The repo is public: everything in it (courses, answer keys) is readable by anyone. Never commit tester data.
 
 ## Images (Google Flow)
 

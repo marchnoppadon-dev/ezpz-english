@@ -1,0 +1,1630 @@
+<meta charset="utf-8">
+<title>EZPZ TOEIC Booster</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Kanit:wght@500;600;700&display=swap">
+<style>
+/* Layout: the same calm, light system as the EZPZ homepage. Course map as a clean 8-week grid;
+   inside a lesson, one step at a time on a white sheet. Skill colors stay as small accents. */
+:root {
+  --bg: #f6f8fb; --surface: #ffffff; --tint: #eef3fb; --line: #e1e7f0;
+  --ink: #0f1b33; --muted: #55627a; --brand: #1d3a8a; --brand-2: #2f55c4;
+  --pink: #e5487f; --mint: #109a78; --sun: #e8a300; --sky: #3b7bf6; --coral: #e26a3d;
+  --ok: #109a78; --bad: #d23c5a;
+  --f-head: "Kanit", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", "Kanit", system-ui, sans-serif;
+  --f-marker: var(--f-head); --f-hand: var(--f-head);
+  --shadow: 0 1px 2px rgb(15 27 51 / .05), 0 8px 24px rgb(15 27 51 / .06);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.7 var(--f-body); overflow-x: hidden; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+a { color: var(--brand-2); }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 3px solid #ffc53d; outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-family: var(--f-head); font-weight: 600; line-height: 1.3; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.marker { font-family: var(--f-head); font-weight: 600; }
+.hand { font-family: var(--f-head); font-weight: 600; }
+.muted { color: var(--muted); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+/* Buttons */
+.btn { --c: var(--brand); --t: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--c); background: var(--c); color: var(--t);
+  font-weight: 600; padding: 10px 18px; border-radius: 12px; text-decoration: none; transition: background .15s, box-shadow .15s, transform .15s; }
+.btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 16px rgb(29 58 138 / .18); }
+.btn:disabled { opacity: .45; }
+.btn.mint { --c: var(--mint); }
+.btn.sun { --c: #fff4d6; --t: #6f4c00; border-color: #ffd977; }
+.btn.ghost { --c: var(--surface); --t: var(--brand); border-color: var(--line); }
+.btn.small { padding: 6px 12px; font-size: .9rem; border-radius: 10px; }
+
+/* Top bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgb(255 255 255 / .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; }
+.logo { font-family: var(--f-head); font-weight: 700; font-size: 1.4rem; display: flex; gap: 1px; align-items: baseline; text-decoration: none; color: var(--ink); letter-spacing: .02em; }
+.logo span:nth-child(1) { color: var(--pink); } .logo span:nth-child(2) { color: var(--mint); }
+.logo span:nth-child(3) { color: var(--sun); } .logo span:nth-child(4) { color: var(--sky); }
+.logo small { font-family: var(--f-body); font-weight: 500; font-size: .9rem; color: var(--ink); margin-left: 10px; letter-spacing: 0; }
+
+main { padding-block: 28px 64px; }
+
+/* Map: profile panel */
+.hero h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.hero h1 .marker { color: var(--brand); }
+.hero p { color: var(--muted); max-width: 62ch; margin: 8px 0 0; }
+.profile { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 22px; box-shadow: var(--shadow); }
+.profile > * { min-width: 0; }
+.profile .big { font-family: var(--f-head); font-weight: 700; font-size: 2.6rem; line-height: 1; color: var(--brand); }
+.profile .k { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.stats { display: flex; flex-wrap: wrap; gap: 22px; margin-block: 6px 12px; }
+.stats b { font-family: var(--f-head); font-size: 1.4rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.example-tag { display: inline-block; font-size: .75rem; font-weight: 600; background: #fff4d6; color: #6f4c00; border-radius: 999px; padding: 1px 8px; margin-left: 6px; letter-spacing: 0; text-transform: none; }
+.bars { display: grid; gap: 8px; }
+.bar { display: grid; grid-template-columns: 7.5em 1fr 2.6em; gap: 10px; align-items: center; font-size: .92rem; }
+.bar .tr { height: 8px; border-radius: 999px; background: var(--tint); overflow: hidden; }
+.bar .tr i { display: block; height: 100%; border-radius: 999px; }
+.bar b { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.advice { background: var(--tint); border-radius: 12px; padding: 10px 14px; margin: 12px 0 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 26px 0 12px; font-size: .86rem; color: var(--muted); align-items: center; }
+
+/* Map: weeks */
+.weeks { display: grid; gap: 12px; }
+.week { display: grid; grid-template-columns: 5.5em repeat(3, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+.week.w4 { grid-template-columns: 5.5em repeat(4, minmax(0, 1fr)); } /* Grammar Zero: 4 lessons a week */
+.md pre { background: var(--tint); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+.md pre code { white-space: pre; font-family: ui-monospace, Consolas, "Courier New", monospace; }
+.week .wk { color: var(--muted); padding-top: 12px; font-size: .85rem; }
+.week .wk b { display: block; font-family: var(--f-head); font-weight: 600; color: var(--ink); font-size: 1.05rem; }
+.card { --c: var(--sky); position: relative; display: flex; flex-direction: column; gap: 6px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 14px; padding: 12px 14px; min-width: 0; color: var(--ink); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.card .id { font-family: var(--f-head); font-weight: 600; color: var(--c); font-size: .9rem; }
+.card h3 { font-family: var(--f-body); font-size: .96rem; line-height: 1.45; font-weight: 600; }
+.card .foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .8rem; }
+a.card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.card.locked { background: transparent; border-style: dashed; border-top-style: solid; opacity: .7; }
+.pill { font-size: .74rem; border-radius: 999px; padding: 1px 9px; border: 1px solid currentColor; white-space: nowrap; font-weight: 600; }
+.pill.focus { color: #fff; background: var(--pink); border-color: var(--pink); }
+.pill.out { color: var(--mint); }
+.pill.free { color: #6f4c00; background: #fff4d6; border-color: #ffd977; }
+.pill.soon { color: var(--muted); font-weight: 500; }
+.dots { display: inline-flex; gap: 3px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+.dots i.on { background: var(--mint); }
+.sk-vocabulary { --c: var(--sun); } .sk-writing { --c: var(--mint); } .sk-linguistics { --c: var(--sky); } .sk-teaching { --c: var(--coral); }
+.sk-interview { --c: var(--sky); } .sk-email { --c: var(--mint); } .sk-cv { --c: var(--sun); } .sk-workplace { --c: var(--pink); } .sk-speaking { --c: var(--coral); }
+.sk-listening, .sk-conversation { --c: var(--sky); } .sk-grammar { --c: var(--pink); } .sk-vocab { --c: var(--sun); } .sk-reading { --c: var(--mint); } .sk-strategy { --c: var(--coral); }
+
+/* Lesson */
+.back { color: var(--muted); text-decoration: none; font-size: .95rem; }
+.back:hover { color: var(--ink); }
+.lhead { margin: 10px 0 18px; display: grid; gap: 8px; }
+.lhead h1 { font-size: clamp(1.4rem, 3.4vw, 2rem); }
+.lhead .id { font-family: var(--f-head); font-weight: 600; color: var(--c); }
+.focus-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.focus-list li { font-size: .84rem; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; color: var(--muted); }
+.steps { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 16px; }
+.step { flex: none; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; color: var(--muted); font-weight: 500; }
+.step[aria-current="step"] { border-color: var(--brand); color: var(--brand); box-shadow: 0 0 0 3px rgb(47 85 196 / .12); }
+.step .n { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .78rem; background: var(--tint); color: var(--brand); }
+.step.done .n { background: var(--mint); color: #fff; }
+.sheet { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-top: 3px solid var(--c, var(--brand)); border-radius: 18px; padding: clamp(18px, 3vw, 30px); box-shadow: var(--shadow); min-width: 0; }
+.panel-foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-top: 18px; }
+
+/* Markdown sheet */
+.md { max-width: 74ch; }
+.md h1 { font-size: 1.45rem; margin-bottom: 4px; }
+.md h2 { font-size: 1.12rem; margin: 22px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.md p, .md li { line-height: 1.75; }
+.md blockquote { margin: 12px 0; padding: 10px 14px; background: #fff8e3; border-radius: 12px; border-left: 4px solid #ffc53d; }
+.md blockquote p { margin: 4px 0; }
+.md code { background: var(--tint); border-radius: 6px; padding: 0 5px; font-size: .92em; }
+.md .tw { overflow-x: auto; margin: 10px 0; }
+.md table { border-collapse: collapse; font-size: .93rem; min-width: 480px; }
+.md th, .md td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.md th { background: var(--tint); font-weight: 600; }
+.md ul { padding-left: 1.3em; }
+
+/* Video storyboard */
+.vid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; }
+.screen { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: 16px; background: linear-gradient(135deg, #18306f, #0f1b33); color: #fff; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding: 18px 22px 64px; box-shadow: var(--shadow); }
+.screen .tag { position: absolute; top: 10px; left: 12px; font-size: .75rem; font-weight: 600; background: #ffc53d; color: var(--ink); border-radius: 999px; padding: 1px 9px; }
+.screen .tc { position: absolute; top: 10px; right: 12px; font-size: .8rem; color: #c9d4f2; font-variant-numeric: tabular-nums; }
+.screen .on { font-family: var(--f-head); font-weight: 600; font-size: clamp(1rem, 2.4vw, 1.45rem); line-height: 1.4; }
+.screen .sub { position: absolute; left: 12px; right: 12px; bottom: 10px; background: rgb(0 0 0 / .55); border-radius: 10px; padding: 6px 10px; font-size: .86rem; line-height: 1.5; max-height: 48%; overflow: auto; }
+.chap { display: grid; gap: 6px; align-content: start; max-height: 420px; overflow: auto; padding-right: 4px; }
+.chap button { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 7px 10px; display: grid; grid-template-columns: 3.4em 1fr; gap: 6px; font-size: .9rem; }
+.chap button[aria-current="true"] { border-color: var(--brand); background: var(--tint); }
+.chap button .t { color: var(--muted); font-variant-numeric: tabular-nums; }
+details.demo { margin-top: 14px; }
+details.demo summary { cursor: pointer; color: var(--brand-2); font-weight: 500; }
+
+/* Quiz */
+.quiz { display: grid; gap: 14px; }
+.qmeta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); }
+.qmeta b { color: var(--ink); }
+.stem { font-size: 1.15rem; line-height: 1.65; font-weight: 400; white-space: pre-line; } /* ก.พ. dialogue items: A: / B: lines */
+.blank { display: inline-block; min-width: 5.5em; border-bottom: 2.5px solid var(--brand-2); text-align: center; }
+.opts { display: grid; gap: 8px; }
+.opts.letters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.opt { text-align: left; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 12px; padding: 10px 14px; display: flex; gap: 10px; align-items: baseline; transition: border-color .12s, background .12s; }
+.opts.letters .opt { justify-content: center; font-weight: 600; font-size: 1.1rem; }
+.opt:hover:not(:disabled) { border-color: var(--brand-2); background: #f7faff; }
+.opt .L { font-weight: 600; color: var(--muted); }
+.opt.right { background: #e7f7f1; border-color: var(--mint); }
+.opt.wrong { background: #fdecef; border-color: var(--bad); }
+.opt.picked { background: var(--tint); border-color: var(--brand-2); }
+.cq { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.cq .qq { margin: 0 0 8px; font-weight: 500; }
+.cq .opts { grid-template-columns: 1fr; }
+.graphic { margin: 14px 0 4px; }
+.graphic figcaption { font-weight: 600; margin-bottom: 4px; }
+.graphic table { min-width: 0; width: 100%; max-width: 420px; }
+.script p { margin: 6px 0; }
+.passage { background: var(--tint); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 12px 0 4px; line-height: 1.7; }
+.passage .phead { white-space: pre-line; font-weight: 600; color: var(--muted); font-size: .92rem; margin-bottom: 8px; }
+.passage p { margin: 0 0 10px; white-space: pre-line; }
+.passage + .passage { margin-top: 10px; }
+.passage .pnum { font-size: .82rem; font-weight: 600; color: var(--brand-2); margin-bottom: 4px; }
+.cq .qq { white-space: pre-line; }
+.arow { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.arow .photo { width: min(320px, 100%); margin: 0; }
+.arow-in { display: flex; align-items: center; gap: 10px; }
+.arow .opts { display: flex; gap: 8px; margin: 0; }
+.arow .opt { min-width: 52px; justify-content: center; }
+.quiz > * { min-width: 0; } /* grid items: let wide tables scroll instead of stretching the page */
+.mockgrp { margin-top: 14px; padding-top: 6px; border-top: 2px solid var(--line); }
+.mockbar { position: sticky; top: 0; background: var(--surface); z-index: 2; padding: 8px 0; }
+/* IELTS-style tasks (A12 Full Mock): "Questions x–y" + English instruction, typed gaps, shared matching boxes */
+.itask { margin-top: 16px; padding-top: 12px; border-top: 2px solid var(--line); }
+.mockgrp > .itask:first-child { border-top: 0; margin-top: 4px; padding-top: 4px; }
+.itask .ihead { font-family: var(--f-head); font-weight: 700; }
+.itask .instr { margin: 4px 0 2px; line-height: 1.6; }
+.itask .instr-th { margin: 0 0 10px; font-size: .88rem; color: #4a537a; }
+.inotes { border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 16px; background: var(--surface); }
+.inotes h5 { margin: 0 0 6px; font-size: 1rem; text-align: center; }
+.inotes .nh { font-weight: 600; margin: 10px 0 2px; color: var(--brand); }
+.gline { margin: 6px 0; line-height: 2.2; }
+.gline.ex { color: var(--muted); font-style: italic; }
+.gap { display: inline-flex; align-items: center; gap: 4px; margin: 0 2px; }
+.gap b { font-size: .8rem; background: var(--brand); color: #fff; border-radius: 6px; padding: 0 6px; }
+.gap input { font: inherit; width: 9.5em; max-width: 52vw; border: 1.5px solid var(--line); border-radius: 8px; padding: 1px 8px; background: var(--tint); color: var(--ink); }
+.gap input:focus { border-color: var(--brand-2); outline: none; box-shadow: 0 0 0 3px rgb(47 85 196 / .15); }
+.ibox { border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 14px; background: var(--tint); margin-bottom: 6px; }
+.ibox .brow { display: flex; gap: 10px; padding: 2px 0; } .ibox .brow b { min-width: 2.2em; }
+.mrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.mrow .mq { flex: 1 1 15em; } .mrow .mbtns { display: flex; flex-wrap: wrap; gap: 6px; }
+.mrow .opt { min-width: 42px; padding: 6px 8px; justify-content: center; font-weight: 600; }
+.pblank { display: inline-block; min-width: 3.2em; text-align: center; border-bottom: 2px solid var(--brand-2); color: var(--brand); font-weight: 600; margin: 0 2px; }
+.photo { width: 100%; max-width: 640px; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.play { display: inline-flex; align-items: center; gap: 8px; }
+.fb { border-radius: 12px; padding: 12px 14px; background: var(--tint); line-height: 1.7; }
+.fb.ok { background: #e7f7f1; } .fb.no { background: #fdecef; }
+.fb h4 { margin: 0 0 4px; font-size: 1rem; font-family: var(--f-head); font-weight: 600; }
+.fb ul { margin: 6px 0 0; padding-left: 1.2em; }
+.trick { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: #fff; border: 1.5px dashed var(--line); }
+.trick b { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 99px; font-size: .82rem; background: #fff6d6; color: #6b4e00; }
+.trick.solve b { background: #e7f7f1; color: #0f6b4c; }
+.fb.lockbox { background: #fffaf0; border: 1.5px dashed #e6c46a; }
+.fb li.opt-key { color: #0f6b4c; font-weight: 600; }
+.fb li.opt-pick { color: #a3311f; }
+.timer { font-family: var(--f-head); font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; color: var(--brand); }
+.timer.low { color: var(--bad); }
+.prog { height: 6px; background: var(--tint); border-radius: 999px; overflow: hidden; }
+.prog i { display: block; height: 100%; background: var(--brand-2); transition: width .3s; }
+.score { font-family: var(--f-head); font-weight: 700; font-size: 2.6rem; line-height: 1; color: var(--brand); }
+.verdict { display: inline-block; font-weight: 600; border-radius: 999px; padding: 2px 12px; font-size: .95rem; }
+.verdict.pass { background: var(--mint); color: #fff; } .verdict.fail { background: var(--bad); color: #fff; }
+.review { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; }
+.review .x { color: var(--bad); font-weight: 600; } .review .v { color: var(--mint); font-weight: 600; }
+.dict { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dict input, .goal-form input { font: inherit; border: 1.5px solid var(--line); border-radius: 12px; padding: 9px 12px; min-width: 0; flex: 1 1 12em; background: var(--surface); color: var(--ink); }
+.dict input:focus, .goal-form input:focus { border-color: var(--brand-2); outline: none; box-shadow: 0 0 0 3px rgb(47 85 196 / .15); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: transparent; color: var(--muted); padding: 4px 12px; font-size: .88rem; }
+.seg button[aria-pressed="true"] { background: var(--brand); color: #fff; }
+.tabs2 { display: flex; flex-wrap: wrap; gap: 8px; }
+.goal-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(12em, 1fr)); gap: 12px; margin-top: 10px; }
+.goal-form label { display: grid; gap: 4px; font-size: .9rem; color: var(--muted); }
+
+footer { border-top: 1px solid var(--line); background: var(--surface); padding-block: 20px 32px; font-size: .84rem; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .profile, .vid { grid-template-columns: 1fr; }
+  .week, .week.w4 { grid-template-columns: 1fr; }
+  .week .wk { padding-top: 0; display: flex; gap: 8px; align-items: baseline; }
+  .week .wk b { display: inline; }
+  .opts.letters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bar { grid-template-columns: 6.5em 1fr 2.6em; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#booster" aria-label="EZPZ TOEIC Booster"><span>E</span><span>Z</span><span>P</span><span>Z</span><small>TOEIC Booster</small></a>
+    <a class="btn small ghost" href="https://claude.ai/artifact/CcJkBpkrXueDrTZxhXxVNb#test" target="_blank" rel="noopener">วัดระดับ 15 ข้อ</a>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite">
+  <p class="muted">กำลังโหลดบทเรียน…</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    TOEIC is a registered trademark of ETS. EZPZ is not affiliated with ETS. ข้อสอบทุกข้อในหน้านี้เขียนขึ้นใหม่โดย EZPZ (TOEIC-style) · เสียงเป็นเสียงสังเคราะห์สำหรับต้นแบบ · หน้านี้เป็นต้นแบบ ความคืบหน้าเก็บไว้ในเบราว์เซอร์นี้เท่านั้น
+  </div>
+</footer>
+
+<script>
+(() => {
+  "use strict";
+  const $app = document.getElementById("app");
+  // Views pass optional parts as `cond ? node : null`; skip those instead of rendering the text "null" (seen under Mini Test).
+  for (const m of ["replaceChildren", "append"]) {
+    const orig = Element.prototype[m];
+    Element.prototype[m] = function (...kids) { return orig.apply(this, kids.flat(Infinity).filter((k) => k != null && k !== false)); };
+  }
+  const SKILL_TH = { listening: "ฟัง", grammar: "ไวยากรณ์", vocab: "คำศัพท์", vocabulary: "คำศัพท์", reading: "อ่าน", strategy: "กลยุทธ์", conversation: "บทสนทนา", writing: "การเขียน", linguistics: "ภาษาศาสตร์", teaching: "วิธีสอน", interview: "สัมภาษณ์", email: "อีเมล", cv: "CV", workplace: "ที่ทำงาน", speaking: "การพูด" };
+  const SKILL_COLOR = { listening: "var(--sky)", grammar: "var(--pink)", vocab: "var(--sun)", vocabulary: "var(--sun)", reading: "var(--mint)", strategy: "var(--coral)", conversation: "var(--sky)", writing: "var(--mint)", linguistics: "var(--sky)", teaching: "var(--coral)", interview: "var(--sky)", email: "var(--mint)", cv: "var(--sun)", workplace: "var(--pink)", speaking: "var(--coral)" };
+  const SKILL_SRC = { listening: "listening", grammar: "grammar", vocab: "vocab", reading: "grammar" };
+  const EXAMPLE = { o: 3.8, g: 4.6, v: 3.9, l: 3.1, example: true };
+  // Trial feedback goes to a prefilled Google Form (outside visitors cannot write artifact data).
+  // Data code: ezpz1;src=<lesson-step>;[o;g;v;l];<extra>  (read by tools/summarize_responses.py)
+  const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSebVSOb8dE3ahSPj7ffkpCIl2IEiVMejlE0Z2oaQruIVCdehQ/viewform";
+  function formLink(src, extra = [], label = "ส่งผล + ความเห็นของคุณ", fields = {}) {
+    const p = profile ? [`o=${profile.o}`, `g=${profile.g}`, `v=${profile.v}`, `l=${profile.l}`] : [];
+    const q = new URLSearchParams({ usp: "pp_url", "entry.1686644908": ["ezpz1", `src=${src}`, ...p, ...extra].join(";") });
+    Object.entries(fields).forEach(([k, v]) => { if (v) q.set(k, v); });
+    return el("a", { class: "btn small sun", href: FORM + "?" + q, target: "_blank", rel: "noopener" }, label + " ↗");
+  }
+  const TOEIC = [[1, 100], [2, 200], [3, 300], [4, 450], [5, 550], [6, 650], [7, 785], [8, 900], [9, 970]];
+  const toeicOf = (L) => { L = Math.max(1, Math.min(9, L)); for (let i = 1; i < TOEIC.length; i++) { const [l1, s1] = TOEIC[i - 1], [l2, s2] = TOEIC[i]; if (L <= l2) return Math.round((s1 + (s2 - s1) * (L - l1)) / 5) * 5; } return 970; };
+  const cefrOf = (L) => L < 1.5 ? "A1" : L < 3.5 ? "A2" : L < 5.5 ? "B1" : L < 7.5 ? "B2" : "C1";
+
+  // ---------- storage (per-viewer convenience only) ----------
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage unavailable: progress lasts for this visit */ } }
+  };
+  let progress = store.get("ezpz-fnd-progress", {});
+  const saveProgress = () => store.set("ezpz-fnd-progress", progress);
+  const markDone = (lid, step, extra) => { progress[lid] = progress[lid] || {}; progress[lid][step] = extra ?? true; saveProgress(); };
+  // Part 5 items answered wrong anywhere in the course (id -> lesson); L23's review set starts with these.
+  const REVIEW_LESSON = "L23";
+  let wrongBank = store.get("ezpz-fnd-wrong", {});
+  function noteResult(lid, it, ok) {
+    if (it.kind !== "sentence" || !/^L/.test(lid)) return; // TOEIC lessons only (not the ก.พ. course)
+    const from = it.from || lid;
+    if (from === REVIEW_LESSON) return;
+    if (ok) delete wrongBank[it.id]; else wrongBank[it.id] = from;
+    store.set("ezpz-fnd-wrong", wrongBank);
+  }
+  function reviewItems() {
+    const out = [];
+    for (const [id, lid] of Object.entries(wrongBank)) {
+      const c = DATA.content[lid]; if (!c) continue;
+      const it = [...(c.practice?.items || []), ...(c.minitest?.items || [])].find((x) => x.id === id && x.kind === "sentence");
+      if (it) out.push({ ...it, from: lid, ruleText: c.rules?.[it.rule] });
+    }
+    return out;
+  }
+
+  // ---------- helpers ----------
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "html") n.innerHTML = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of kids.flat()) if (c != null && c !== false) n.append(c.nodeType ? c : document.createTextNode(c));
+    return n;
+  };
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const audio = new Audio();
+  let audioToken = 0;
+  function playClip(src, rate = 1) {
+    const token = ++audioToken;
+    audio.pause(); audio.src = src; audio.playbackRate = rate;
+    return new Promise((resolve) => {
+      const done = () => { audio.onended = audio.onerror = null; resolve(token === audioToken); };
+      audio.onended = done; audio.onerror = done;
+      audio.play().catch(done);
+    });
+  }
+  const stopAudio = () => { audioToken++; audio.pause(); };
+  let timers = [];
+  const clearTimers = () => { timers.forEach(clearInterval); timers.forEach(clearTimeout); timers = []; };
+
+  // ---------- profile + path rules (same as tools/course_path.py) ----------
+  function readHashProfile() {
+    const m = location.hash.match(/^#p-(\d{2})-(\d{2})-(\d{2})-(\d{2})$/);
+    if (!m) return null;
+    const [o, g, v, l] = m.slice(1).map((x) => +x / 10);
+    return { o, g, v, l };
+  }
+  let profile = readHashProfile() || store.get("ezpz-fnd-profile", null);
+  if (readHashProfile()) { store.set("ezpz-fnd-profile", profile); history.replaceState(null, "", "#map"); }
+  const shown = () => profile || EXAMPLE;
+  function weakest(p) {
+    const r = [["grammar", p.g], ["vocab", p.v], ["listening", p.l]].sort((a, b) => a[1] - b[1]);
+    return r[1][1] - r[0][1] >= 0.5 ? r[0][0] : null;
+  }
+  function statusOf(les, p) {
+    const src = SKILL_SRC[les.skill];
+    if (!p || !src || les.level_out == null) return "core"; // ก.พ. lessons have no placement levels
+    const lvl = { grammar: p.g, vocab: p.v, listening: p.l }[src];
+    if (lvl >= les.level_out + 0.5) return "test_out";
+    if (src === weakest(p)) return "focus";
+    return "core";
+  }
+  function coursePick(o) {
+    if (o < 2.5) return "แนะนำให้เริ่มที่คอร์ส EZPZ Starter 4 สัปดาห์ (ปูพื้นภาษาอังกฤษทั่วไป) แล้วค่อยต่อ TOEIC Foundation ถ้าเรียน Foundation เลย บางบทอาจยาก";
+    if (o < 5.5) return "TOEIC Foundation เหมาะกับระดับของคุณ";
+    return "คุณเกินระดับ Foundation แล้ว แนะนำคอร์ส TOEIC Booster (550 → 750+) และเรียนบท Foundation เฉพาะที่ขึ้นป้าย \"เน้น\"";
+  }
+
+  // ---------- data ----------
+  // FND = TOEIC Foundation (course.json, #map, #l01-#l24); GOV = ก.พ. course (gov.json, #gov, #g01-#g12).
+  // DATA points at the course being shown; lesson ids (L.., G..) never clash, so progress shares one store.
+  // UNI = TCAS course (uni.json, #uni, #u01-#u16).
+  // STR = EZPZ Starter (starter.json, #starter, #s01-#s12).
+  // BST = TOEIC Booster (booster.json, #booster, #b01-#b16). Booster ships as its own artifact (same page code, no course.json).
+  // KRU = ครูผู้ช่วย วิชาเอกอังกฤษ (kru-course.json, #kru, #k01-#k10); its free diagnostic is #krutest (kru.json).
+  // JOB = Job Ready English (job.json, #job, #j01-#j08), exit test JR-001 in J08.
+  // ABR = Study Abroad (abroad.json, #abroad, #a01-#a12, diagnostic #abroadtest): own artifact (abroad-page/), like Booster.
+  let DATA = null, FND = null, GOV = null, UNI = null, STR = null, BST = null, KRU = null, JOB = null, ABR = null, GRM = null;  const MAIN_URL = "https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX", BOOST_URL = "https://claude.ai/artifact/VX2jemmTfvgYBxTba9C3hL";
+  // Phase 1 domain build (tools/build_site.py sets window.EZPZ_TEST_ONLY): free tests only, no course data shipped,
+  // every other route lands on the test list.
+  const TEST_ONLY = !!window.EZPZ_TEST_ONLY;
+  const homeHash = () => TEST_ONLY ? "#tests" : DATA === GOV ? "#gov" : DATA === UNI ? "#uni" : DATA === STR ? "#starter" : DATA === BST ? "#booster" : DATA === KRU ? "#kru" : DATA === JOB ? "#job" : DATA === ABR ? "#abroad" : DATA === GRM ? "#grammar" : "#map";
+  const built = (id) => !!DATA.content[id];
+  const stepsOf = (id) => {
+    const c = DATA.content[id]; const s = [["video", "วิดีโอ"], ["sheet", "เอกสารสรุป"]];
+    if (id === "L01") s.push(["goal", "ตั้งเป้าคะแนน"]);
+    if (c.drill) s.push(["drill", "ฝึกหู"]);
+    if (c.practice) s.push(["practice", "แบบฝึก"]);
+    if (c.minitest) s.push(["mini", "Mini Test"]);
+    if (c.mock) s.push(["mock", "Full Mock"]);
+    if (c.kptest) s.push(["kptest", c.kptest.label]); // G01 / U01: the free pre-test (same data and saved result as #kp / #tgat)
+    (c.kpmock || []).forEach((m, i) => s.push([`kpmock${i + 1}`, (m.meta && m.meta.title) || `Mock ชุด ${i + 1}`])); // G12: two ก.พ. mocks · U16: TGAT1 mock
+    return s;
+  };
+  const isStepDone = (id, k) => { const p = progress[id] || {}; return k === "mini" ? !!(p.mini && p.mini.pass) : !!p[k]; };
+
+  // ---------- views ----------
+  function route() {
+    stopAudio(); clearTimers();
+    const h = location.hash.replace("#", "");
+    if (TEST_ONLY) {
+      const r = { short: renderShort, kp: renderKP, tgat: renderTGAT, alevel: renderALevel, krutest: renderKru, abroadtest: renderAbroadTest, mock200: renderMock200 }[h];
+      return r ? r() : renderTestHub();
+    }
+    if (/^p-/.test(h)) { profile = readHashProfile() || profile; if (profile) store.set("ezpz-fnd-profile", profile); history.replaceState(null, "", "#map"); return renderMap(); }
+    if (h === "short") return renderShort();
+    if (h === "kp") return renderKP();
+    if (h === "tgat") return renderTGAT();
+    if (h === "alevel") return renderALevel();
+    if (h === "krutest" || (h === "kru" && !KRU)) return renderKru();
+    const k = h.match(/^k(\d\d)$/);
+    if (KRU && (h === "kru" || k)) {
+      DATA = KRU;
+      if (k && built("K" + k[1])) return renderLesson("K" + k[1]);
+      renderKruMap(); window.scrollTo(0, 0); return;
+    }
+    if (h === "abroadtest" && ABR) return renderAbroadTest();
+    const ab = h.match(/^a(\d\d)$/);
+    if (ABR && (h === "abroad" || ab || (!FND && !BST))) {
+      DATA = ABR;
+      if (ab && built("A" + ab[1])) return renderLesson("A" + ab[1]);
+      renderAbroadMap(); window.scrollTo(0, 0); return;
+    }
+    const zm = h.match(/^z(\d\d)$/);
+    if (GRM && (h === "grammar" || zm || (!FND && !BST && !ABR))) {
+      DATA = GRM;
+      if (zm && built("Z" + zm[1])) return renderLesson("Z" + zm[1]);
+      renderGrammarMap(); window.scrollTo(0, 0); return;
+    }
+    const jb = h.match(/^j(\d\d)$/);
+    if (JOB && (h === "job" || jb)) {
+      DATA = JOB;
+      if (jb && built("J" + jb[1])) return renderLesson("J" + jb[1]);
+      renderJobMap(); window.scrollTo(0, 0); return;
+    }
+    const g = h.match(/^g(\d\d)$/);
+    if (GOV && (h === "gov" || g)) {
+      DATA = GOV;
+      if (g && built("G" + g[1])) return renderLesson("G" + g[1]);
+      renderGovMap(); window.scrollTo(0, 0); return;
+    }
+    const u = h.match(/^u(\d\d)$/);
+    if (UNI && (h === "uni" || u)) {
+      DATA = UNI;
+      if (u && built("U" + u[1])) return renderLesson("U" + u[1]);
+      renderUniMap(); window.scrollTo(0, 0); return;
+    }
+    const s = h.match(/^s(\d\d)$/);
+    if (STR && (h === "starter" || s)) {
+      DATA = STR;
+      if (s && built("S" + s[1])) return renderLesson("S" + s[1]);
+      renderStarterMap(); window.scrollTo(0, 0); return;
+    }
+    const b = h.match(/^b(\d\d)$/);
+    if (BST && (h === "booster" || b || !FND)) {
+      DATA = BST;
+      if (b && built("B" + b[1])) return renderLesson("B" + b[1]);
+      renderBoosterMap(); window.scrollTo(0, 0); return;
+    }
+    DATA = FND;
+    const m = h.match(/^l(\d\d)$/);
+    if (m && DATA && built("L" + m[1])) return renderLesson("L" + m[1]);
+    renderMap();
+    window.scrollTo(0, 0);
+  }
+
+  function renderMap() {
+    const p = shown(); const weak = weakest(p);
+    const totalMin = DATA.lessons.reduce((s, l) => s + (statusOf(l, p) === "test_out" ? 10 : 45 + (statusOf(l, p) === "focus" ? 15 : 0)), 0);
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const bars = el("div", { class: "bars" }, [["grammar", "ไวยากรณ์", p.g], ["vocab", "คำศัพท์", p.v], ["listening", "การฟัง", p.l]].map(([k, name, v]) =>
+      el("div", { class: "bar" }, el("span", null, name + (k === weak ? " ★" : "")),
+        el("div", { class: "tr" }, el("i", { style: `width:${Math.round((v - 1) / 8 * 100)}%;background:${SKILL_COLOR[k]}` })),
+        el("b", null, cefrOf(v)))));
+    const profileBox = el("section", { class: "profile", "aria-label": "ผลวัดระดับ" },
+      el("div", null,
+        el("div", { class: "k" }, "ผลวัดระดับของคุณ", p.example ? el("span", { class: "example-tag" }, "ตัวอย่าง") : null),
+        el("div", { class: "stats" },
+          el("div", null, el("div", { class: "big" }, cefrOf(p.o)), el("span", { class: "muted" }, "ระดับรวม")),
+          el("div", null, el("b", null, "~" + toeicOf(p.o)), el("br"), el("span", { class: "muted" }, "TOEIC โดยประมาณ")),
+          el("div", null, el("b", null, (totalMin / 60).toFixed(1) + " ชม."), el("br"), el("span", { class: "muted" }, "เวลาเรียนของคุณ"))),
+        el("p", { class: "advice" }, coursePick(p.o) + (weak ? ` ทักษะที่ควรเน้นคือ${SKILL_TH[weak] === "ฟัง" ? "การฟัง" : SKILL_TH[weak]} บทที่ขึ้นป้าย "เน้น" จะได้แบบฝึกเพิ่ม 50%` : " ทุกทักษะใกล้กัน เรียนตามลำดับได้เลย")),
+        p.example ? el("p", { class: "muted", style: "font-size:.9rem" }, "นี่คือเส้นทางตัวอย่าง ทำแบบทดสอบวัดระดับ 15 ข้อในหน้าแรก แล้วกด \"ดูเส้นทางเรียนของฉัน\" เพื่อเห็นเส้นทางของคุณเอง ",
+          el("a", { href: "https://claude.ai/artifact/CcJkBpkrXueDrTZxhXxVNb#test", target: "_blank", rel: "noopener" }, "ไปวัดระดับ"))
+          : el("button", { class: "btn small ghost", type: "button", onclick: () => { profile = null; store.set("ezpz-fnd-profile", null); renderMap(); } }, "ล้างผลวัดระดับ")),
+      el("div", null, el("div", { class: "k", style: "margin-bottom:10px" }, "ระดับรายทักษะ"), bars,
+        el("p", { class: "muted", style: "font-size:.85rem;margin:12px 0 0" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท · บทอ่านใช้ระดับไวยากรณ์แทน เพราะแบบทดสอบวัดระดับยังไม่มีข้ออ่าน`)));
+
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "TOEIC Foundation ", el("span", { class: "marker" }, "8 สัปดาห์")),
+        el("p", null, "24 บท บทละประมาณ 45 นาที จาก A2 ไปถึง B1 (TOEIC 550+) เรียงฟังสลับอ่านทุกสัปดาห์ เปิดครบทั้ง 24 บทแล้ว ปิดท้ายด้วย Full Mock 200 ข้อใน L24: L01–L03 เป็นบทเรียนฟรี ส่วน L04–L24 เปิดให้ผู้ทดสอบลองก่อน"),
+        el("div", { class: "row", style: "margin-top:12px" }, formLink("map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้"),
+          STR ? el("a", { class: p.o < 2.5 ? "btn small mint" : "btn small ghost", href: "#starter" }, "EZPZ Starter: ปูพื้นก่อน TOEIC ›") : null,
+          el("a", { class: p.o >= 5.5 ? "btn small mint" : "btn small ghost", href: BOOST_URL, target: "_blank", rel: "noopener" }, "TOEIC Booster: 550 → 750+ ›"),
+          GOV ? el("a", { class: "btn small ghost", href: "#gov" }, "คอร์สภาษาอังกฤษสอบราชการ ก.พ. ›") : null)),
+      profileBox,
+      el("div", { class: "legend" }, el("span", null, el("span", { class: "pill free" }, "ฟรี"), " บทเรียนฟรี"),
+        el("span", null, el("span", { class: "pill focus" }, "เน้น"), " ทักษะที่อ่อนที่สุด ได้แบบฝึกเพิ่ม"),
+        el("span", null, el("span", { class: "pill out" }, "ข้ามได้"), " สอบ Mini Test ได้ 8/10 แล้วข้ามบทได้"),
+        el("span", null, el("span", { class: "dots" }, el("i", { class: "on" }), el("i")), " ขั้นที่ทำแล้ว")),
+      weekGrid(p));
+  }
+
+  // Week rows of lesson cards (both courses). Unbuilt lessons show as "กำลังทำ" and are not links.
+  function weekGrid(p) {
+    const weeks = el("div", { class: "weeks" });
+    for (let w = 1; w <= DATA.course.length.weeks; w++) {
+      const n = DATA.lessons.filter((l) => l.week === w).length;
+      const row = el("div", { class: n > 3 ? "week w4" : "week" }, el("div", { class: "wk" }, el("b", null, "W" + w), "สัปดาห์ " + w));
+      DATA.lessons.filter((l) => l.week === w).forEach((l) => {
+        const st = statusOf(l, p); const ok = built(l.id);
+        const pills = [];
+        if (l.free_preview) pills.push(el("span", { class: "pill free" }, "ฟรี"));
+        if (st === "focus") pills.push(el("span", { class: "pill focus" }, "เน้น"));
+        if (st === "test_out") pills.push(el("span", { class: "pill out" }, "ข้ามได้"));
+        if (!ok) pills.push(el("span", { class: "pill soon" }, "กำลังทำ"));
+        let dots = null;
+        if (ok) { const s = stepsOf(l.id); dots = el("span", { class: "dots", title: "ความคืบหน้า" }, s.map(([k]) => el("i", { class: isStepDone(l.id, k) ? "on" : "" }))); }
+        const inner = [el("span", { class: "id" }, l.id), el("h3", null, l.title_th),
+          el("div", { class: "foot" }, el("span", { class: "muted" }, SKILL_TH[l.skill]), ...pills, dots)];
+        row.append(ok ? el("a", { class: `card sk-${l.skill}`, href: "#" + l.id.toLowerCase() }, inner)
+          : el("div", { class: `card sk-${l.skill} locked`, "aria-disabled": "true" }, inner));
+      });
+      weeks.append(row);
+    }
+    return weeks;
+  }
+
+  // TCAS course map: the free TGAT1 short test (#tgat) is the entry point; lessons are added as they are built.
+  function renderUniMap() {
+    const last = store.get("ezpz-tgat-last", null);
+    const ready = DATA.lessons.filter((l) => built(l.id)).map((l) => l.id);
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "ภาษาอังกฤษสอบเข้ามหาวิทยาลัย ", el("span", { class: "marker" }, "TGAT1 + A-Level")),
+        el("p", null, `16 บท 8 สัปดาห์ บทละประมาณ 45 นาที เป้าหมาย TGAT1 60+ จาก 100 (ค่าเฉลี่ยประเทศปี 2569 = 40.17) ${ready.length === DATA.lessons.length ? `เปิดครบทั้ง ${ready.length} บทแล้ว: U01–U02 เป็นบทเรียนฟรี เส้นทาง TGAT1 เร่ง U01–U08 + U15–U16 และส่วน A-Level U09–U14` : `ตอนนี้เปิดให้ลอง ${ready.length} บท: ${ready.join(", ")} บทอื่นกำลังทำ`}`),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: "#tgat" }, last ? `ทำแบบทดสอบ TGAT1 แบบสั้นอีกครั้ง (ครั้งล่าสุด ประมาณ ${Math.round(last.right / last.total * 100)} คะแนน)` : "เริ่มจากแบบทดสอบ TGAT1 แบบสั้น 30 ข้อ"),
+          el("a", { class: "btn small mint", href: "#alevel" }, "แบบทดสอบ A-Level แบบสั้น 30 ข้อ"),
+          formLink("uni-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้", { "entry.1778048767": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)" }),
+          el("a", { class: "btn small ghost", href: "#map" }, "คอร์ส TOEIC Foundation ›"))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${ready.length} บทที่เปิด · เส้นทาง TGAT1 เร่ง: U01–U08 แล้วต่อ U15–U16 · ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ ไม่ใช่ข้อสอบจริงของ ทปอ.`),
+      weekGrid(EXAMPLE));
+  }
+
+  // Starter course map (placement level < 2.5): 12 lessons, exit test in S12, then TOEIC Foundation.
+  function renderStarterMap() {
+    const ready = DATA.lessons.filter((l) => built(l.id)).map((l) => l.id);
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const exit = store.get("ezpz-s12-mock1-last", null);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "EZPZ Starter ", el("span", { class: "marker" }, "4 สัปดาห์")),
+        el("p", null, `12 บท บทละประมาณ 30 นาที สำหรับคนที่ผลวัดระดับต่ำกว่า A2 ปูพื้น to be, tense พื้นฐาน, คำนาม, ตัวเลข, คำถามสั้น และศัพท์ที่ทำงาน ${ready.length === DATA.lessons.length ? "เปิดครบทั้ง 12 บทแล้ว: S01–S02 เป็นบทเรียนฟรี ปิดท้ายด้วยแบบทดสอบจบคอร์ส 30 ข้อใน S12 (ผ่าน 21 ข้อ = พร้อมเรียน TOEIC Foundation)" : `ตอนนี้เปิดให้ลอง ${ready.length} บท: ${ready.join(", ")}`}`),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: "#s01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก S01 (ฟรี)"),
+          formLink("starter-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้"),
+          el("a", { class: "btn small ghost", href: "#map" }, "คอร์ส TOEIC Foundation ›"))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${exit ? ` · แบบทดสอบจบคอร์สครั้งล่าสุด ${exit.right}/${exit.total} ข้อ` : ""} · บทฟังใช้เสียงช้ากว่าปกติเล็กน้อย`),
+      weekGrid(EXAMPLE));
+  }
+
+  // TOEIC Booster map (placement level >= 5.5 or Foundation graduates): 16 lessons, Reading exit test in B16.
+  function renderBoosterMap() {
+    const ready = DATA.lessons.filter((l) => built(l.id)).map((l) => l.id);
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const exit = store.get("ezpz-b16-mock1-last", null);
+    const fnd = (hash, text) => FND ? el("a", { class: "btn small ghost", href: hash }, text)
+      : el("a", { class: "btn small ghost", href: MAIN_URL + hash, target: "_blank", rel: "noopener" }, text);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "TOEIC Booster ", el("span", { class: "marker" }, "550 → 750+")),
+        el("p", null, `16 บท 8 สัปดาห์ บทละประมาณ 45 นาที สำหรับคนที่ได้ประมาณ 550–700 แล้วติดอยู่ แก้คะแนนรั่วทีละจุด: Part 2 ตอบอ้อม ข้ออนุมาน Part 3–4 ข้อกราฟิก ไวยากรณ์ระดับ B2 และ Part 7 ให้ทันเวลา ${ready.length === DATA.lessons.length ? "เปิดครบทั้ง 16 บทแล้ว: B01–B02 เป็นบทเรียนฟรี ปิดท้ายด้วยแบบทดสอบ Reading 40 ข้อใน B16" : `ตอนนี้เปิดให้ลอง ${ready.length} บท: ${ready.join(", ")}`}`),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: "#b01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก B01 (ฟรี)"),
+          formLink("booster-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้"),
+          fnd("#map", "คอร์ส TOEIC Foundation ›"), fnd("#short", "ลอง TOEIC แบบสั้น 40 ข้อ"))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${exit ? ` · แบบทดสอบท้ายคอร์สครั้งล่าสุด ${exit.right}/${exit.total} ข้อ` : ""} · ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ ไม่ใช่ข้อสอบจริงของ ETS`),
+      weekGrid(EXAMPLE));
+  }
+
+  // ครูผู้ช่วย วิชาเอกอังกฤษ map: 10 lessons / 5 weeks, diagnostic KR-001 in K01 (#krutest), mock KR-002 in K10.
+  function renderKruMap() {
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const diag = store.get("ezpz-kru-last", null), mock = store.get("ezpz-k10-mock1-last", null);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "ครูผู้ช่วย วิชาเอกภาษาอังกฤษ ", el("span", { class: "marker" }, "ภาค ข 60%+")),
+        el("p", null, "10 บท 5 สัปดาห์ บทละประมาณ 45 นาที สำหรับผู้สมัครครูผู้ช่วยสาขาภาษาอังกฤษ ครบ 6 หมวดของวิชาเอก: ไวยากรณ์ขั้นสูง คำศัพท์และ pragmatics สัทศาสตร์ วิธีสอน การวัดผลและหลักสูตร การอ่านเชิงวิชาการ K01–K02 เป็นบทเรียนฟรี ปิดท้ายด้วย Mock 50 ข้อ 60 นาทีใน K10"),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: doneCount ? "#k02" : "#k01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก K01 (ฟรี)"),
+          el("a", { class: "btn small mint", href: "#krutest" }, diag ? `ทำแบบวัดพื้นฐานอีกครั้ง (ครั้งล่าสุด ${diag.right}/${diag.total})` : "แบบวัดพื้นฐาน 30 ข้อ (ฟรี)"),
+          formLink("kru-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้", { "entry.1778048767": "สอบครูผู้ช่วย" }))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${mock ? ` · Mock ครั้งล่าสุด ${mock.right}/${mock.total} ข้อ` : ""} · ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ ไม่ใช่ข้อสอบจริง ขอบเขตจริงตรวจจากประกาศรับสมัครของเขตที่สมัคร`),
+      weekGrid(EXAMPLE));
+  }
+
+  // Study Abroad map: 12 lessons / 6 weeks, diagnostic AB-001 (A01, #abroadtest), mock AB-002 in A12.
+  function renderAbroadMap() {
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const diag = store.get("ezpz-abroad-last", null), mock = store.get("ezpz-a12-mock1-last", null);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "ไปเรียนต่อ ", el("span", { class: "marker" }, "แนว IELTS Academic")),
+        el("p", null, "12 บท 6 สัปดาห์ บทละประมาณ 45 นาที สำหรับคนที่จะเรียนต่อต่างประเทศหรือหลักสูตรนานาชาติ: อ่านบทความวิชาการ (headings, True/False/Not Given, summary) คำศัพท์วิชาการ ฟังเลกเชอร์และการอภิปรายด้วยสำเนียงอังกฤษ ออสเตรเลีย อเมริกัน และภาษาสำหรับเขียนและพูด A01–A02 เป็นบทเรียนฟรี ปิดท้ายด้วย Mock ใน A12"),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: doneCount ? "#a02" : "#a01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก A01 (ฟรี)"),
+          el("a", { class: "btn small mint", href: "#abroadtest" }, diag ? `ทำแบบวัดพื้นฐานอีกครั้ง (ครั้งล่าสุด ${diag.right}/${diag.total})` : "แบบวัดพื้นฐาน 24 ข้อ (ฟรี)"),
+          formLink("abroad-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้", { "entry.1778048767": "เรียนต่อต่างประเทศ" }))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${mock ? ` · Mock ครั้งล่าสุด ${mock.right}/${mock.total} ข้อ` : ""} · ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ เป็นแนว IELTS ไม่ใช่ข้อสอบจริง และยังไม่มีการตรวจการเขียนและการพูด`),
+      weekGrid(EXAMPLE));
+  }
+  // Grammar Zero map: 20 lessons / 5 weeks from zero (tenses, passive, modals, questions, if, gerund, comparison, relative, reported), exit test GZ-001 in Z20.
+  function renderGrammarMap() {
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const exit = store.get("ezpz-z20-mock1-last", null);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "ปูพื้นไวยากรณ์ ", el("span", { class: "marker" }, "จากศูนย์")),
+        el("p", null, "20 บท 5 สัปดาห์ บทละประมาณ 30 นาที สำหรับคนที่เริ่มใหม่หมด: โครงสร้างประโยค กริยา 3 ช่อง 12 Tense ด้วยตาราง 3 × 4 และสูตรต่อบล็อก Active / Passive (ทริค by zombies) modal ประโยคคำถาม If 4 แบบ V-ing / to V1 การเปรียบเทียบ who / which / whose และการเล่าคำพูด (reported speech) ทุกบทมีเอกสารสรุปพร้อมทริคช่วยจำ แบบฝึก 14 ข้อ และ Mini Test Z01–Z04 เป็นบทเรียนฟรี ปิดท้ายด้วยแบบทดสอบจบคอร์ส 35 ข้อใน Z20"),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: doneCount ? `#z${String(Math.min(20, doneCount + 1)).padStart(2, "0")}` : "#z01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก Z01 (ฟรี)"),
+          el("a", { class: "btn small mint", href: "#z04" }, "ดูตาราง 12 Tense (Z04)"),
+          formLink("grammar-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้"))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${exit ? ` · แบบทดสอบจบคอร์สครั้งล่าสุด ${exit.right}/${exit.total} ข้อ` : ""} · ข้อฝึกทุกข้อ EZPZ แต่งขึ้นใหม่ เฉลยทุกตัวเลือกพร้อมทริค`),
+      weekGrid(null)); // from zero: every lesson is core, no placement-based "skip" tags
+  }
+  function renderAbroadTest() {
+    DATA = ABR;
+    const body = el("section", { class: "sk-reading" });
+    $app.replaceChildren(
+      el("div", { class: "lhead sk-reading" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี · ไปเรียนต่อ"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "แบบวัดพื้นฐานไปเรียนต่อ 24 ข้อ"),
+        el("ul", { class: "focus-list" }, ["อ่านบทความวิชาการแนว IELTS คำศัพท์วิชาการ และภาษาสำหรับเขียน", "จับเวลา 30 นาที พร้อมเริ่มคอร์สที่ 17 ข้อ", "รู้ว่าหมวดไหนอ่อนที่สุด"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewKP(body, { file: "abroad-test.json", key: "ezpz-abroad" });
+  }
+
+  // Job Ready English map: 8 lessons / 4 weeks, exit test JR-001 in J08.
+  function renderJobMap() {
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    const exit = store.get("ezpz-j08-mock1-last", null);
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "Job Ready English ", el("span", { class: "marker" }, "4 สัปดาห์")),
+        el("p", null, "8 บท บทละประมาณ 40 นาที สำหรับคนหางานหรือย้ายงานที่ต้องใช้ภาษาอังกฤษ: แนะนำตัว ตอบคำถามสัมภาษณ์ด้วย STAR ถามกลับและคุยเงินเดือน เขียนอีเมลงานและ cover letter ภาษาใน CV และภาษาโทรศัพท์/ประชุม J01–J02 เป็นบทเรียนฟรี ปิดท้ายด้วยแบบทดสอบ 30 ข้อใน J08"),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: doneCount ? "#j02" : "#j01" }, doneCount ? "เรียนต่อ" : "เริ่มบทแรก J01 (ฟรี)"),
+          formLink("job-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้", { "entry.1778048767": "สมัครงาน" }))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท${exit ? ` · แบบทดสอบท้ายคอร์สครั้งล่าสุด ${exit.right}/${exit.total} ข้อ` : ""} · ชื่อคนและบริษัทในข้อสอบเป็นชื่อสมมติ`),
+      weekGrid(EXAMPLE));
+  }
+
+  // ก.พ. course map: no placement profile, so every lesson is "core"; the 25-item test (#kp) is the entry point.
+  function renderGovMap() {
+    const last = store.get("ezpz-kp-last", null);
+    const ready = DATA.lessons.filter((l) => built(l.id)).map((l) => l.id);
+    const doneCount = DATA.lessons.filter((l) => built(l.id) && stepsOf(l.id).every(([k]) => isStepDone(l.id, k))).length;
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "ภาษาอังกฤษสอบราชการ ", el("span", { class: "marker" }, "4 สัปดาห์")),
+        el("p", null, `12 บท บทละประมาณ 40 นาที สำหรับภาค ก ของ ก.พ. ท้องถิ่น และครูผู้ช่วย เป้าหมายคือถูก 16 จาก 25 ข้อ (เกณฑ์ผ่าน 13 ข้อ) ${ready.length === DATA.lessons.length ? `เปิดครบทั้ง ${ready.length} บทแล้ว: G01–G02 เป็นบทเรียนฟรี ปิดท้ายด้วย Mock 2 ชุดใน G12` : `ตอนนี้เปิดให้ลองแล้ว ${ready.length} บท: ${ready.join(", ")} บทอื่นกำลังทำ`}`),
+        el("div", { class: "row", style: "margin-top:12px" },
+          el("a", { class: "btn", href: "#kp" }, last ? `ทำแบบทดสอบ 25 ข้ออีกครั้ง (ครั้งล่าสุด ${last.right}/${last.total})` : "เริ่มจากแบบทดสอบก่อนเรียน 25 ข้อ"),
+          formLink("gov-map", [`done=${doneCount}`], "ส่งความเห็นเกี่ยวกับคอร์สนี้", { "entry.1778048767": "สอบราชการ / ก.พ." }),
+          el("a", { class: "btn small ghost", href: "#map" }, "คอร์ส TOEIC Foundation ›"))),
+      el("p", { class: "muted", style: "color:#4a537a" }, `เรียนครบแล้ว ${doneCount} จาก ${DATA.lessons.length} บท · ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ตามขอบเขตเนื้อหา ไม่ใช่ข้อสอบจริงของสำนักงาน ก.พ.`),
+      weekGrid(EXAMPLE));
+  }
+
+  // ---------- lesson ----------
+  let curStep = null;
+  let curRules = {};
+  function renderLesson(id) {
+    const les = DATA.lessons.find((l) => l.id === id); const c = DATA.content[id];
+    curRules = c.rules || {};
+    const steps = stepsOf(id);
+    if (!curStep || !steps.some(([k]) => k === curStep[1]) || curStep[0] !== id) curStep = [id, steps[0][0]];
+    const st = statusOf(les, shown());
+    const stepNav = el("nav", { class: "steps", "aria-label": "ขั้นตอนในบท" }, steps.map(([k, name], i) =>
+      el("button", { type: "button", class: "step" + (isStepDone(id, k) ? " done" : ""), "aria-current": curStep[1] === k ? "step" : null,
+        onclick: () => { curStep = [id, k]; renderLesson(id); } }, el("span", { class: "n" }, isStepDone(id, k) ? "✓" : String(i + 1)), name)));
+    const body = el("section", { class: `sk-${les.skill}` });
+    $app.replaceChildren(
+      el("a", { class: "back", href: homeHash() }, "← แผนที่คอร์ส"),
+      el("div", { class: `lhead sk-${les.skill}` },
+        el("div", { class: "row" }, el("span", { class: "id" }, `${les.id} · สัปดาห์ ${les.week}`), el("span", { class: "muted" }, SKILL_TH[les.skill]),
+          les.free_preview ? el("span", { class: "pill free" }, "ฟรี") : null,
+          st === "focus" ? el("span", { class: "pill focus" }, "เน้นสำหรับคุณ") : st === "test_out" ? el("span", { class: "pill out" }, "ข้ามได้ถ้าผ่าน Mini Test 8/10") : null),
+        el("h1", null, les.title_th),
+        el("ul", { class: "focus-list" }, les.focus.map((f) => el("li", null, f)))),
+      stepNav, body);
+    stopAudio(); clearTimers();
+    const next = () => { const i = steps.findIndex(([k]) => k === curStep[1]); if (i < steps.length - 1) { curStep = [id, steps[i + 1][0]]; renderLesson(id); window.scrollTo({ top: 0 }); } else location.hash = homeHash(); };
+    const ctx = { id, les, c, body, next, focus: st === "focus" };
+    if (curStep[1] === "kptest") { const t = ctx.c.kptest;
+      return viewKP(body, { file: t.file, key: t.key, onDone: () => markDone(id, "kptest"), next: [`ไปบทถัดไป ${t.next} →`, () => { location.hash = "#" + t.next.toLowerCase(); }] }); }
+    const km = curStep[1].match(/^kpmock(\d)$/);
+    if (km) { const i = +km[1] - 1; const n = ctx.c.kpmock.length;
+      return viewKP(body, { data: ctx.c.kpmock[i], key: `ezpz-${id.toLowerCase()}-mock${i + 1}`, src: `${id}-mock${i + 1}`,
+        title: (ctx.c.kpmock[i].meta && ctx.c.kpmock[i].meta.title) || `Mock ชุด ${i + 1}`, onDone: () => markDone(id, curStep[1]),
+        next: i < n - 1 ? [`ไป ${(ctx.c.kpmock[i + 1].meta && ctx.c.kpmock[i + 1].meta.title) || "Mock ชุดถัดไป"} →`, ctx.next] : ["กลับแผนที่คอร์ส →", () => { location.hash = homeHash(); }] }); }
+    ({ video: viewVideo, sheet: viewSheet, goal: viewGoal, drill: viewDrill, practice: viewPractice, mini: viewMini, mock: viewMock })[curStep[1]](ctx);
+  }
+  // Phase 1 (TEST_ONLY): list of the free tests; course links land here too
+  const HUB = [["short", "TOEIC แบบสั้น 40 ข้อ", "Listening 20 + Reading 20 · 30 นาที"], ["mock200", "TOEIC Full Mock 200 ข้อ", "ครบ 7 Part · 2 ชั่วโมง"],
+    ["kp", "ภาษาอังกฤษแนวสอบ ก.พ. 25 ข้อ", "4 หมวดเหมือนภาค ก · 30 นาที"], ["tgat", "TGAT1 ภาษาอังกฤษ แบบสั้น 30 ข้อ", "เทียบค่าเฉลี่ยประเทศ · 30 นาที"],
+    ["alevel", "A-Level ภาษาอังกฤษ แบบสั้น 30 ข้อ", "ฟัง-พูด อ่าน เขียน · 35 นาที"], ["krutest", "ครูผู้ช่วย วิชาเอกอังกฤษ 30 ข้อ", "แนวภาค ข · 40 นาที"],
+    ["abroadtest", "อ่านวิชาการแนว IELTS 24 ข้อ", "ไปเรียนต่อ · 30 นาที"]];
+  function renderTestHub() {
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "แบบทดสอบฟรี ", el("span", { class: "marker" }, "ไม่ต้องสมัคร")),
+        el("p", null, "เลือกแบบทดสอบที่ตรงกับเป้าหมาย ทำจบแล้วได้คะแนนโดยประมาณและหมวดที่ควรทวนทันที คอร์สเรียนจะเปิดในเฟสถัดไป ส่งผลไว้แล้วเราจะแจ้งคุณก่อนใคร"),
+        el("div", { class: "row", style: "margin-top:12px" }, el("a", { class: "btn", href: "../#test" }, "วัดระดับ 15 ข้อ (8 นาที)"), el("a", { class: "btn small ghost", href: "../" }, "← หน้าแรก"))),
+      el("div", { class: "weeks" }, el("div", { class: "week w4", style: "grid-template-columns:repeat(auto-fill,minmax(220px,1fr))" },
+        HUB.map(([h, t, s]) => el("a", { class: "card sk-reading", href: "#" + h }, el("span", { class: "id" }, "ฟรี"), el("h3", null, t),
+          el("div", { class: "foot" }, el("span", { class: "muted" }, s)))))));
+    window.scrollTo(0, 0);
+  }
+  function renderMock200() {
+    const body = el("section", { class: "sk-listening" });
+    $app.replaceChildren(
+      el("a", { class: "back", href: "#tests" }, "← แบบทดสอบทั้งหมด"),
+      el("div", { class: "lhead sk-listening" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "TOEIC Full Mock 200 ข้อ"),
+        el("ul", { class: "focus-list" }, ["Listening 100 ข้อ ฟังได้ครั้งเดียว + Reading 100 ข้อ 75 นาที รวมประมาณ 2 ชั่วโมง", "ได้คะแนน Listening / Reading โดยประมาณ และ Part ที่ควรทวน", "ทำค้างไว้ได้ ปิดหน้าแล้วกลับมาทำต่อได้ภายใน 12 ชั่วโมง"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewMock({ id: "MOCK200", body }, { file: "mock.json", draftKey: "ezpz-mock200-draft", lastKey: "ezpz-mock200-last", src: "mock200", title: "TOEIC Full Mock 200 ข้อ", lessonId: null, full: true });
+  }
+  function renderShort() {
+    const body = el("section", { class: "sk-listening" });
+    $app.replaceChildren(
+      TEST_ONLY ? el("a", { class: "back", href: "#tests" }, "← แบบทดสอบทั้งหมด") : el("a", { class: "back", href: "#map" }, "← แผนที่คอร์ส TOEIC Foundation"),
+      el("div", { class: "lhead sk-listening" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "TOEIC แบบสั้น 40 ข้อ ครบ 7 Part"),
+        el("ul", { class: "focus-list" }, ["Listening 20 ข้อ + Reading 20 ข้อ ประมาณ 30 นาที", "ได้คะแนน TOEIC โดยประมาณ พร้อมช่วงคะแนนและ Part ที่ควรทวน", "รู้ว่าผิดข้อไหน (เฉลยละเอียดพร้อมเหตุผลอยู่ในคอร์ส)"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewMock({ id: "SHORT", body }, SHORT_CFG);
+  }
+  // ---------- Free ก.พ.-style English diagnostic (25 items, pass 13; own screens, no audio) ----------
+  const KP_LESSONS = { conversation: "G02, G07", grammar: "G03, G04, G08", vocabulary: "G05, G09", reading: "G06, G10" };
+  function renderKP() {
+    const body = el("section", { class: "sk-reading" });
+    $app.replaceChildren(
+      el("div", { class: "lhead sk-reading" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "ภาษาอังกฤษแนวสอบ ก.พ. 25 ข้อ"),
+        el("ul", { class: "focus-list" }, ["4 หมวดเหมือนภาค ก: บทสนทนา ไวยากรณ์ คำศัพท์ การอ่าน", "จับเวลา 30 นาที เกณฑ์ผ่าน 13 จาก 25 ข้อ (50%)", "รู้ว่าตอนนี้ห่างเกณฑ์กี่ข้อ หมวดไหนควรทวน และผิดข้อไหน"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewKP(body);
+  }
+  // ---------- Free TGAT1-style short test (30 items, scored out of 100 vs the national mean; no pass mark) ----------
+  function renderTGAT() {
+    const body = el("section", { class: "sk-reading" });
+    $app.replaceChildren(
+      el("div", { class: "lhead sk-reading" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "TGAT1 ภาษาอังกฤษ แบบสั้น 30 ข้อ"),
+        el("ul", { class: "focus-list" }, ["ครบ 4 แบบข้อของ TGAT1: ถาม-ตอบ บทสนทนา เติมข้อความ อ่านจับใจความ (ครึ่งหนึ่งของข้อสอบจริง)",
+          "จับเวลา 30 นาที ได้คะแนนโดยประมาณจาก 100 เทียบกับค่าเฉลี่ยประเทศ", "รู้ว่าส่วนไหนอ่อนที่สุด และผิดข้อไหน"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewKP(body, { file: "tgat.json", key: "ezpz-tgat" });
+  }
+  // ---------- Free A-Level English short test (30 items, 35 min, scored out of 100 vs the national mean) ----------
+  function renderALevel() {
+    const body = el("section", { class: "sk-reading" });
+    $app.replaceChildren(
+      el("div", { class: "lhead sk-reading" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "A-Level ภาษาอังกฤษ แบบสั้น 30 ข้อ"),
+        el("ul", { class: "focus-list" }, ["ครบ 3 ส่วนของ A-Level: ฟัง-พูด (บทสนทนาแบบอ่าน) อ่าน (โฆษณา รีวิว ตาราง บทความยาว) เขียน (เติมข้อความ เรียงประโยค)",
+          "จับเวลา 35 นาที ได้คะแนนโดยประมาณจาก 100 เทียบกับค่าเฉลี่ยประเทศ", "รู้ว่าส่วนไหนอ่อนที่สุด และผิดข้อไหน"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewKP(body, { file: "alevel.json", key: "ezpz-alevel" });
+  }
+  // ---------- Draft: ครูผู้ช่วย ภาค ข วิชาเอกภาษาอังกฤษ diagnostic (30 items, 40 min, pass mode 18/30) ----------
+  function renderKru() {
+    const body = el("section", { class: "sk-reading" });
+    $app.replaceChildren(
+      el("div", { class: "lhead sk-reading" },
+        el("div", { class: "row" }, el("span", { class: "id" }, "แบบทดสอบฟรี · ครูผู้ช่วย"), el("span", { class: "pill free" }, "ไม่ต้องสมัคร")),
+        el("h1", null, "ครูผู้ช่วย วิชาเอกภาษาอังกฤษ · แบบวัดพื้นฐาน 30 ข้อ"),
+        el("ul", { class: "focus-list" }, ["แนวภาค ข วิชาเอก: ไวยากรณ์ขั้นสูง คำศัพท์ สัทศาสตร์ วิธีสอนและการวัดผล บทสนทนา การอ่านเชิงวิชาการ",
+          "จับเวลา 40 นาที เป้าหมาย 60% (18 ข้อ) ตามเกณฑ์ผ่านภาค ข", "รู้ว่าหมวดไหนอ่อนที่สุด และผิดข้อไหน"].map((f) => el("li", null, f)))),
+      body);
+    window.scrollTo(0, 0);
+    viewKP(body, { file: "kru.json", key: "ezpz-kru" });
+  }
+  // Sectioned test (tabs per section, one timer). Free tests load a file without explanations: #kp (kp.json, default)
+  // and #tgat (cfg.file). G01's step passes onDone/next. G12 course mocks pass cfg = { data, key, src, title, onDone,
+  // next: [label, fn] } and keep the full explanations. A set with "meta" (TGAT1) is scored out of meta.scale and
+  // compared with meta.national_mean instead of a pass mark.
+  function viewKP(host, cfg = {}) {
+    const course = !!cfg.data, FILE = cfg.file || "kp.json";
+    const DRAFT = `${cfg.key || "ezpz-kp"}-draft`, LAST = `${cfg.key || "ezpz-kp"}-last`;
+    const box = el("div", { class: "sheet quiz" }); host.append(box);
+    const put = (...xs) => box.replaceChildren(...xs.filter(Boolean));
+    const answers = {}; let KP = null; let left = null;
+    const qsOf = (sec) => sec.convs ? sec.convs.flatMap((g) => g.qs) : sec.items;
+    const saveDraft = () => store.set(DRAFT, { answers, left, at: Date.now() });
+    const clearDraft = () => { try { localStorage.removeItem(DRAFT); } catch { /* storage unavailable */ } };
+    const readDraft = () => { const d = store.get(DRAFT, null); return d && Date.now() - d.at < 12 * 3600e3 ? d : null; };
+    const fresh = () => { clearDraft(); Object.keys(answers).forEach((k) => delete answers[k]); left = null; };
+    const pickInto = (btns, id, j) => { answers[id] = j; btns.forEach((b, k) => b.classList.toggle("picked", k === j)); saveDraft(); };
+    const sentenceView = (it) => {
+      const v = itemView(it, { onPick: (j, btns) => pickInto(btns, it.id, j) });
+      v.parts[0].style.whiteSpace = "pre-line"; // dialogue lines (A: / B:) and "closest in meaning" prompts
+      if (answers[it.id] != null) v.btns[answers[it.id]].classList.add("picked");
+      return el("div", { class: "mockgrp" }, el("b", null, `${it.n}.`), ...v.parts);
+    };
+    const groupView = (cv) => {
+      const v = convView(cv, (picks) => { cv.qs.forEach((q, k) => { if (picks[k] != null) answers[q.id] = picks[k]; }); saveDraft(); });
+      v.groups.forEach(({ q, btns }, k) => { const a = answers[q.id]; if (a != null) { v.picks[k] = a; btns[a].classList.add("picked"); } });
+      return el("div", { class: "mockgrp" }, ...v.parts);
+    };
+    function intro() {
+      const d = readDraft(), last = store.get(LAST, null);
+      put(el("h2", null, cfg.title ? `${cfg.title}: ก่อนเริ่ม` : "ก่อนเริ่ม"),
+        el("p", null, `${KP.total} ข้อ ${Math.round(KP.seconds / 60)} นาที เลือกทำหมวดไหนก่อนก็ได้ กดแท็บด้านบนเพื่อสลับหมวด ข้อผิดไม่หักคะแนน จึงไม่ควรเว้นว่าง คำตอบถูกบันทึกในเบราว์เซอร์ ถ้าหน้าปิดกลับมาทำต่อได้`),
+        el("p", { class: "muted", style: "color:#4a537a" }, KP.meta ? KP.meta.note : "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามขอบเขตเนื้อหาของวิชาภาษาอังกฤษ ภาค ก ไม่ใช่ข้อสอบจริงและไม่ได้มาจากสำนักงาน ก.พ. ผลใช้ประเมินความพร้อมเท่านั้น"),
+        last ? el("p", { class: "muted", style: "color:#4a537a" }, `ครั้งล่าสุด: ถูก ${last.right}/${last.total} ข้อ${KP.meta && KP.meta.scale ? ` (ประมาณ ${Math.round(last.right / last.total * KP.meta.scale)} คะแนน)` : ""}`) : null,
+        d ? el("p", { class: "fb" }, `มีข้อสอบที่ทำค้างไว้: ตอบแล้ว ${Object.keys(d.answers || {}).length} ข้อ เหลือเวลา ${mmss(d.left ?? KP.seconds)}`) : null,
+        el("div", { class: "row" },
+          d ? el("button", { class: "btn mint", type: "button", onclick: () => { Object.assign(answers, d.answers || {}); test(d.left); } }, "ทำต่อจากที่ค้างไว้") : null,
+          el("button", { class: d ? "btn small ghost" : "btn", type: "button", onclick: () => { fresh(); test(); } }, d ? "เริ่มใหม่" : "เริ่มทำข้อสอบ")));
+    }
+    function test(resumeLeft) {
+      clearTimers();
+      left = resumeLeft > 0 ? resumeLeft : KP.seconds; let done = false;
+      const tmr = el("span", { class: "timer" });
+      const tick = () => { tmr.textContent = `เหลือ ${mmss(left)}`; tmr.classList.toggle("low", left <= 300); };
+      const end = () => { if (!done) { done = true; results(); } };
+      const area = el("div"), tabs = el("div", { class: "tabs2" });
+      const show = (k) => {
+        const sec = KP.sections[k];
+        tabs.replaceChildren(...KP.sections.map((s, j) => { const q = qsOf(s);
+          return el("button", { type: "button", class: "btn small " + (j === k ? "sun" : "ghost"), onclick: () => { show(j); window.scrollTo({ top: 0 }); } }, `${s.title} (${q[0].n}–${q[q.length - 1].n})`); }));
+        area.replaceChildren(...(sec.items ? sec.items.map(sentenceView) : sec.convs.map(groupView)),
+          el("div", { class: "row", style: "margin-top:14px" }, k < KP.sections.length - 1
+            ? el("button", { class: "btn small sun", type: "button", onclick: () => { show(k + 1); window.scrollTo({ top: 0 }); } }, `ไปหมวด${KP.sections[k + 1].title} ›`)
+            : el("button", { class: "btn mint", type: "button", onclick: (e) => {
+                // First click with blanks left only warns; a second click sends (no confirm(): modals may be blocked in the frame)
+                const miss = KP.total - Object.keys(answers).length;
+                if (miss > 0 && !e.currentTarget.dataset.warned) { e.currentTarget.dataset.warned = "1"; e.currentTarget.textContent = `ยังว่าง ${miss} ข้อ กดอีกครั้งเพื่อส่ง`; return; }
+                end(); } }, "ส่งคำตอบและดูผล")));
+      };
+      box.replaceChildren(el("div", { class: "qmeta mockbar" }, KP.meta ? el("span", null, KP.meta.bar)
+          : el("span", null, el("b", null, "ภาษาอังกฤษแนว ก.พ."), " · แนะนำ: บทสนทนา + ไวยากรณ์ + คำศัพท์ 12 นาที การอ่าน 18 นาที"), tmr),
+        tabs, el("div", { style: "height:8px" }), area);
+      timers.push(setInterval(() => { if (done) return; left--; tick(); if (left % 5 === 0) saveDraft(); if (left <= 0) end(); }, 1000));
+      saveDraft(); tick(); show(0); window.scrollTo({ top: 0 });
+    }
+    function results() {
+      clearTimers();
+      const rows = KP.sections.map((s) => { const q = qsOf(s); return { s, n: q.length, r: q.filter((x) => answers[x.id] === x.key).length }; });
+      const right = rows.reduce((t, x) => t + x.r, 0), need = KP.pass;
+      store.set(LAST, { right, total: KP.total, at: Date.now() }); clearDraft();
+      if (cfg.onDone) cfg.onDone(right);
+      const weak = rows.slice().sort((a, b) => a.r / a.n - b.r / b.n)[0];
+      const P = KP.meta && KP.meta.mode === "pass" ? KP.meta : null; // pass-mark test with its own wording (Starter exit test)
+      const M = P ? null : KP.meta, lessonsOf = P ? P.lessons : M ? M.lessons : KP_LESSONS;
+      const pts = M ? Math.round(right / KP.total * M.scale) : null;
+      // meta.top_advice / quick_win / low_advice let each exam (TGAT1 default, A-Level mock) word its own advice
+      const [head, advice] = P ? (right >= need ? [P.pass_head, P.pass_advice] : right >= P.near_from ? [P.near_head, `ขาดอีก ${need - right} ข้อ ${P.near_advice}`] : [P.low_head, P.low_advice])
+        : M ? (pts >= 80 ? ["อยู่ในกลุ่มบนของประเทศ", M.top_advice || "คะแนนระดับนี้แข่งคณะที่ใช้ภาษาอังกฤษสูงได้ ฝึกข้อสอบเต็ม 60 ข้อให้ทันเวลา และถ้าคณะเป้าหมายใช้ A-Level อังกฤษ ให้เตรียมบทความยาวและข้อเรียงประโยคเพิ่ม"]
+          : pts >= 60 ? ["สูงกว่าค่าเฉลี่ยประเทศชัดเจน", `อีก ${80 - pts} คะแนนจะถึงกลุ่มบน ส่วนที่ควรเก็บเพิ่มคือ${weak.s.title}ที่คุณได้น้อยที่สุด`]
+          : pts >= 40 ? ["ใกล้ค่าเฉลี่ยประเทศ", `ค่าเฉลี่ยประเทศปี ${M.mean_year} อยู่ที่ ${M.national_mean} คะแนน ส่วนที่เพิ่มคะแนนได้เร็วที่สุดคือ${M.quick_win || "ถาม-ตอบและบทสนทนา (สำนวนตายตัว)"} แล้วตามด้วย${weak.s.title}ที่คุณได้น้อยที่สุด`]
+          : ["ต่ำกว่าค่าเฉลี่ยประเทศ", M.low_advice || "เริ่มจากพื้นฐาน: สำนวนตอบโต้ tense และคำเชื่อม ก่อนฝึกอ่านบทความ ครึ่งหนึ่งของ TGAT1 ตอบได้ด้วยสำนวนและโครงสร้างประโยค ไม่ต้องแปลทั้งข้อ"])
+        : right >= 19 ?["ผ่านสบาย", "ภาษาอังกฤษไม่น่าเป็นปัญหาแล้ว เก็บเวลาไปเตรียมวิชาคิดวิเคราะห์และวิชาข้าราชการที่ดี ทำข้อสอบแนวนี้อีกครั้งก่อนสอบจริง"]
+        : right >= 16 ? ["ผ่านเกณฑ์ และมีระยะเผื่อ", `ได้เกินเกณฑ์ ${right - need} ข้อ ทวนหมวด${weak.s.title}ที่ได้น้อยที่สุดอีกนิดเพื่อความชัวร์`]
+        : right >= need ? ["ผ่านเกณฑ์แบบเฉียด", `เกินเกณฑ์แค่ ${right - need} ข้อ วันสอบจริงพลาด 1–2 ข้อก็อาจตก ควรเพิ่มอีก ${16 - right} ข้อให้ถึง 16 โดยเริ่มที่หมวด${weak.s.title}`]
+        : right >= 10 ? ["ใกล้เกณฑ์", `ขาดอีก ${need - right} ข้อ ถึงจะผ่าน หมวดที่เก็บคะแนนได้เร็วที่สุดคือบทสนทนา (จำสำนวนตายตัว) และหมวด${weak.s.title}ที่คุณได้น้อยที่สุด`]
+        : ["ยังห่างเกณฑ์", `ขาดอีก ${need - right} ข้อ ควรเริ่มจากพื้นฐาน: สำนวนบทสนทนา tense และศัพท์ราชการ ก่อนฝึกข้อสอบเต็มชุด`];
+      put(
+        M ? el("div", { class: "row" }, el("div", { class: "score" }, `~${pts}`), el("span", { class: "muted", style: "color:#4a537a" },
+              `คะแนนโดยประมาณจาก ${M.scale} (ถูก ${right}/${KP.total} ข้อ) · ค่าเฉลี่ยประเทศปี ${M.mean_year}: ${M.national_mean} · ${pts >= M.national_mean ? "✓ สูงกว่าค่าเฉลี่ย" : "ต่ำกว่าค่าเฉลี่ย"}`))
+          : el("div", { class: "row" }, el("div", { class: "score" }, `${right}/${KP.total}`), el("span", { class: "muted", style: "color:#4a537a" }, `เกณฑ์ผ่าน ${need} ข้อ (${Math.round(need / KP.total * 100)}%) · ${right >= need ? "✓ ถึงเกณฑ์" : "ยังไม่ถึงเกณฑ์"}`)),
+        el("h2", null, head),
+        el("p", { class: "fb" }, advice),
+        el("p", { class: "muted", style: "color:#4a537a" }, P ? P.error_note : M ? (M.error_note || `ข้อสอบ ${KP.total} ข้อคลาดเคลื่อนได้ประมาณ ±8 คะแนน และข้อสอบจริงมี 60 ข้อ ใช้ดูระดับคร่าว ๆ ไม่ใช่การทำนายคะแนนจริง`)
+          : "ข้อสอบ 25 ข้อคลาดเคลื่อนได้ประมาณ ±2–3 ข้อ ใช้ดูความพร้อมคร่าว ๆ ไม่ใช่การรับรองผลสอบ"),
+        el("div", { class: "md" }, el("div", { class: "tw" }, el("table", null, el("thead", null, el("tr", null, ["หมวด", "ถูก", "%", "บทในคอร์ส"].map((h) => el("th", null, h)))),
+          el("tbody", null, rows.map((x) => el("tr", { style: x === weak ? "background:#fdecef" : null },
+            el("td", null, `${x.s.title}${x === weak ? " (อ่อนที่สุด)" : ""}`), el("td", null, `${x.r}/${x.n}`),
+            el("td", null, `${Math.round(x.r / x.n * 100)}%`),
+            el("td", null, lessonsOf[x.s.id].split(", ").map((id) => (GOV && GOV.content[id]) || (UNI && UNI.content[id]) || (STR && STR.content[id]) || (BST && BST.content[id]) || (KRU && KRU.content[id]) || (JOB && JOB.content[id]) || (ABR && ABR.content[id]) || (GRM && GRM.content[id])
+              ? el("a", { href: "#" + id.toLowerCase(), style: "margin-right:8px" }, id)
+              : el("span", { class: "muted", style: "margin-right:8px" }, `${id} (${TEST_ONLY ? "คอร์สเปิดเร็วๆ นี้" : "กำลังทำ"})`))))))))),
+        reviewBlock(KP.sections.map((sec) => [sec.title, qsOf(sec).filter((q) => answers[q.id] !== q.key)]),
+          (q) => [answerLine(q).replace(/\n/g, " "), explain(q, answers[q.id] ?? null)]),
+        el("div", { class: "panel-foot" }, el("div", { class: "row" },
+          el("button", { class: "btn small ghost", type: "button", onclick: () => { fresh(); intro(); } }, "ทำใหม่"),
+          formLink(cfg.src || ((P || M) && (P || M).src) || "kp", [`score=${right}/${KP.total}`, ...(M ? [`pts=${pts}`] : []), "secs=" + rows.map((x) => `${x.s.id}:${x.r}/${x.n}`).join("|"),
+            "ans=" + KP.sections.flatMap(qsOf).map((q) => `${q.id}:${answers[q.id] == null ? "s" : answers[q.id] === q.key ? "r" : "w"}`).join(",")],
+            course ? "ส่งผล + ความเห็นของคุณ" : "รับแจ้งเมื่อคอร์สเปิด + ส่งผล (ฟรี)", { "entry.1778048767": (P || M) ? (P || M).goal : "สอบราชการ / ก.พ." })),
+          P && P.src === "st-exit" && right >= need ? el("a", { class: "btn mint", href: "#map" }, "ไปคอร์ส TOEIC Foundation →") : null,
+          cfg.next ? el("button", { class: "btn mint", type: "button", onclick: cfg.next[1] }, cfg.next[0])
+            : M ? [UNI ? el("a", { class: "btn small mint", href: "#uni" }, "ดูคอร์สสอบเข้ามหาวิทยาลัย →") : null,
+              el("a", { class: "btn small ghost", href: "#short" }, "ลอง TOEIC แบบสั้น 40 ข้อ")]
+            : P && P.src === "kru" ? [KRU ? el("a", { class: "btn small mint", href: "#kru" }, "ดูคอร์สครูผู้ช่วย วิชาเอกอังกฤษ →") : null]
+            : P && P.src === "abroad-test" ? [ABR ? el("a", { class: "btn small mint", href: "#abroad" }, "ดูคอร์สไปเรียนต่อ →") : null]
+            : [GOV ? el("a", { class: "btn small mint", href: "#gov" }, "ดูคอร์สสอบราชการ →") : null,
+              el("a", { class: "btn small ghost", href: "#short" }, "ลอง TOEIC แบบสั้น 40 ข้อ")]));
+      window.scrollTo({ top: 0 });
+    }
+    if (course) { KP = cfg.data; intro(); return; }
+    box.replaceChildren(el("p", null, "กำลังโหลดข้อสอบ..."));
+    (TESTS[FILE] ? Promise.resolve(TESTS[FILE]) : fetch(FILE).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
+      .then((m) => { KP = TESTS[FILE] = m; intro(); })
+      .catch(() => box.replaceChildren(el("p", null, "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง")));
+  }
+  const footer = (ctx, doneKey, label = "ทำเสร็จแล้ว ไปขั้นต่อไป") => el("div", { class: "panel-foot" },
+    el("span", { class: "muted" }, isStepDone(ctx.id, doneKey) ? "✓ ขั้นนี้ทำแล้ว" : ""),
+    el("button", { class: "btn mint", type: "button", onclick: () => { markDone(ctx.id, doneKey); ctx.next(); } }, label + " →"));
+
+  function viewVideo(ctx) {
+    const v = ctx.c.video; let i = 0;
+    const scr = el("div", { class: "screen" }); const list = el("div", { class: "chap", role: "list" });
+    const paint = () => {
+      const ch = v.chapters[i];
+      scr.replaceChildren(el("span", { class: "tag" }, "สตอรีบอร์ด · วิดีโอจริงกำลังผลิต"), el("span", { class: "tc" }, `${ch.start}–${ch.end} / ${v.minutes} นาที`),
+        el("div", { class: "on" }, ch.screen), el("div", { class: "sub", html: "<b>" + ch.title + ":</b> " + ch.say }));
+      [...list.children].forEach((b, j) => b.setAttribute("aria-current", j === i ? "true" : "false"));
+      prev.disabled = i === 0; nxt.textContent = i === v.chapters.length - 1 ? "จบแล้ว ✓" : "ช่วงถัดไป ›";
+    };
+    v.chapters.forEach((ch, j) => list.append(el("button", { type: "button", role: "listitem", onclick: () => { i = j; paint(); } }, el("span", { class: "t" }, ch.start), el("span", null, ch.title))));
+    const prev = el("button", { class: "btn small ghost", type: "button", onclick: () => { if (i > 0) { i--; paint(); } } }, "‹ ก่อนหน้า");
+    const nxt = el("button", { class: "btn small sun", type: "button", onclick: () => { if (i < v.chapters.length - 1) { i++; paint(); } else markDone(ctx.id, "video"); } }, "");
+    ctx.body.append(el("div", { class: "vid" }, el("div", null, scr, el("div", { class: "row", style: "margin-top:10px" }, prev, nxt)), list),
+      v.demo_html ? el("details", { class: "demo" }, el("summary", null, "อ่านสคริปต์ช่วงสาธิตทำข้อสอบ"), el("div", { class: "sheet md", style: "margin-top:10px", html: v.demo_html })) : null,
+      footer(ctx, "video", "ดูครบแล้ว"));
+    paint();
+  }
+
+  function viewSheet(ctx) {
+    const box = el("article", { class: "sheet md", html: ctx.c.sheet_html });
+    box.querySelectorAll("table").forEach((t) => { const w = el("div", { class: "tw" }); t.replaceWith(w); w.append(t); });
+    ctx.body.append(box, footer(ctx, "sheet", "อ่านแล้ว"));
+  }
+
+  function viewGoal(ctx) {
+    const g = store.get("ezpz-fnd-goal", { score: "", date: "" }); const p = shown();
+    const out = el("p", { class: "fb" });
+    const paint = () => {
+      const s = +score.value;
+      if (!s) { out.textContent = "ใส่คะแนนที่ต้องใช้ แล้วระบบจะบอกระยะทางจากระดับปัจจุบันของคุณ"; return; }
+      const gap = s - toeicOf(p.o);
+      const weeks = date.value ? Math.max(0, Math.round((new Date(date.value) - new Date()) / 6048e5)) : null;
+      out.textContent = (p.example ? "(ใช้ผลวัดระดับตัวอย่าง) " : "") + `ตอนนี้ประมาณ ${toeicOf(p.o)} คะแนน เป้าหมาย ${s} คะแนน ` +
+        (gap <= 0 ? "คุณถึงเป้าแล้วตามผลวัดระดับ ใช้คอร์สนี้ทบทวนจุดอ่อนและฝึกทำข้อสอบให้ทันเวลา" :
+          `ห่างอีก ${gap} คะแนน ` + (gap > 200 ? "ซึ่งมากกว่า 1 คอร์ส ควรวางแผนเรียนต่อเนื่อง Foundation แล้วต่อคอร์สถัดไป" : "เรียน Foundation ครบ 8 สัปดาห์แล้ววัดผลด้วย Full Mock ใน L24")) +
+        (weeks != null ? ` · เหลือเวลาประมาณ ${weeks} สัปดาห์${weeks < 8 ? " ซึ่งน้อยกว่าคอร์ส 8 สัปดาห์ ให้เรียนวันละบทและเริ่มจากบทที่ขึ้นป้าย \"เน้น\"" : ""}` : "");
+      store.set("ezpz-fnd-goal", { score: score.value, date: date.value });
+    };
+    const goalLink = formLink("L01-goal", [], "ส่งเป้าหมาย + รับแผนเรียน");
+    const score = el("input", { id: "goal-score", type: "number", min: "10", max: "990", step: "5", value: g.score, placeholder: "เช่น 600", oninput: paint });
+    const date = el("input", { id: "goal-date", type: "date", value: g.date, oninput: paint });
+    ctx.body.append(el("div", { class: "sheet" }, el("h2", null, "ตั้งเป้าคะแนนของคุณ"),
+      el("p", null, "ขั้นที่ 3 ในเอกสารสรุป: รู้จุดเริ่ม รู้ปลายทาง แล้วคำนวณระยะทาง"),
+      el("div", { class: "goal-form" }, el("label", { for: "goal-score" }, "คะแนน TOEIC ที่ต้องใช้", score), el("label", { for: "goal-date" }, "วันที่ต้องใช้คะแนน", date)), out,
+      el("div", { class: "row", style: "margin-top:12px" }, el("span", { style: "color:#4a537a;font-size:.92rem" }, "อยากได้แผนเรียนรายสัปดาห์ตามเป้านี้? ส่งเป้าหมายให้เรา"), goalLink)),
+      footer(ctx, "goal", "ตั้งเป้าแล้ว"));
+    function refreshGoalLink() {
+      const fresh = formLink("L01-goal", [`target=${score.value || "-"}`, `by=${date.value || "-"}`], "ส่งเป้าหมาย + รับแผนเรียน", { "entry.1535847097": score.value ? `${score.value}${date.value ? " ภายใน " + date.value : ""}` : "", "entry.1778048767": "สอบ TOEIC" });
+      goalLink.href = fresh.href;
+    }
+    score.addEventListener("input", refreshGoalLink); date.addEventListener("input", refreshGoalLink); refreshGoalLink();
+    paint();
+  }
+
+  // Drill: pairs (pick the verb you hear) + dictation
+  function viewDrill(ctx) {
+    let sec = 0; let rate = 1;
+    const wrap = el("div"); ctx.body.append(wrap);
+    const results = {};
+    const paintSec = () => {
+      stopAudio();
+      const s = ctx.c.drill[sec]; let i = 0; let right = 0;
+      const tabs = el("div", { class: "tabs2" }, ctx.c.drill.map((d, j) => el("button", { type: "button", class: "btn small " + (j === sec ? "sun" : "ghost"), onclick: () => { sec = j; paintSec(); } }, d.title)));
+      const box = el("div", { class: "sheet quiz" });
+      const speed = el("div", { class: "seg", role: "group", "aria-label": "ความเร็วเสียง" },
+        [[1, "1.0x"], [0.8, "0.8x"]].map(([r, t]) => el("button", { type: "button", "aria-pressed": String(rate === r), onclick: (e) => { rate = r; speed.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.currentTarget))); } }, t)));
+      const paintItem = () => {
+        if (i >= s.items.length) {
+          results[s.id] = right;
+          const all = ctx.c.drill.every((d) => results[d.id] != null);
+          if (all) markDone(ctx.id, "drill");
+          box.replaceChildren(el("div", { class: "score" }, `${right}/${s.items.length}`),
+            el("p", null, right >= s.items.length - 2 ? "หูดีมาก ไปส่วนถัดไปได้เลย" : "ลองฟังซ้ำที่ความเร็ว 0.8x แล้วทำส่วนนี้อีกรอบ"),
+            el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: paintSec }, "ทำส่วนนี้ใหม่"),
+              sec < ctx.c.drill.length - 1 ? el("button", { class: "btn small sun", type: "button", onclick: () => { sec++; paintSec(); } }, "ส่วนถัดไป ›")
+                : el("button", { class: "btn small mint", type: "button", onclick: ctx.next }, "ไปขั้นต่อไป ›")));
+          return;
+        }
+        const it = s.items[i];
+        const src = () => it.audio; // 0.8x = same file at playbackRate 0.8 (pitch is kept by the browser)
+        const play = el("button", { class: "btn small play", type: "button", onclick: () => playClip(src(), rate) }, "▶ ฟัง");
+        const fb = el("div");
+        const head = el("div", { class: "qmeta" }, el("span", null, el("b", null, `ข้อ ${i + 1}/${s.items.length}`), " · ", s.title), speed);
+        let body;
+        if (s.id === "pairs") {
+          const ch = shuffle([it.answer, it.other]);
+          const btns = ch.map((w) => el("button", { type: "button", class: "opt", onclick: () => {
+            btns.forEach((b) => { b.disabled = true; if (b.textContent === it.answer) b.classList.add("right"); });
+            const ok = w === it.answer; if (ok) right++; else btns.find((b) => b.textContent === w).classList.add("wrong");
+            fb.replaceChildren(el("div", { class: "fb " + (ok ? "ok" : "no") }, el("h4", null, ok ? "ถูกต้อง" : `คำตอบคือ ${it.answer} (ไม่ใช่ ${it.other})`), `"${it.text}"`),
+              el("div", { class: "panel-foot" }, el("button", { class: "btn small ghost", type: "button", onclick: () => playClip(src(), rate) }, "ฟังอีกครั้ง"), el("button", { class: "btn small mint", type: "button", onclick: () => { i++; paintItem(); } }, "ข้อต่อไป ›")));
+          } }, w));
+          body = [el("p", null, s.prompt || "ได้ยินคำไหน"), el("div", { class: "opts", style: "grid-template-columns:1fr 1fr" }, btns)];
+        } else {
+          const inp = el("input", { id: "dict-" + it.id, type: "text", autocomplete: "off", spellcheck: "false", "aria-label": "พิมพ์คำที่หายไป" });
+          const norm = (t) => t.toLowerCase().replace(/[^a-z' ]/g, " ").replace(/\s+/g, " ").trim();
+          const check = el("button", { class: "btn small sun", type: "button", onclick: () => {
+            const ok = norm(inp.value) === norm(it.answer); if (ok) right++;
+            inp.disabled = true; check.disabled = true;
+            fb.replaceChildren(el("div", { class: "fb " + (ok ? "ok" : "no") }, el("h4", null, ok ? "ถูกต้อง" : `คำตอบคือ "${it.answer}"`), `"${it.text}" `, el("br"), it.note_th),
+              el("div", { class: "panel-foot" }, el("button", { class: "btn small ghost", type: "button", onclick: () => playClip(src(), rate) }, "ฟังอีกครั้ง"), el("button", { class: "btn small mint", type: "button", onclick: () => { i++; paintItem(); } }, "ข้อต่อไป ›")));
+          } }, "ตรวจ");
+          inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && !check.disabled) check.click(); });
+          body = [el("p", { class: "stem" }, it.gap.split("______")[0], el("span", { class: "blank" }, "?"), it.gap.split("______")[1]), el("div", { class: "dict" }, inp, check)];
+        }
+        box.replaceChildren(head, el("p", { class: "muted", style: "color:#4a537a;margin:0" }, s.instructions), el("div", null, play), ...body, fb);
+      };
+      wrap.replaceChildren(tabs, el("div", { style: "height:12px" }), box);
+      paintItem();
+    };
+    paintSec();
+  }
+
+  // Item card shared by practice and mini test
+  function itemView(it, opts) {
+    const parts = [];
+    let unlock = null;
+    const listen = it.kind !== "sentence";
+    if (listen) {
+      if (it.kind === "photo") parts.push(el("img", { class: "photo", src: it.photo, alt: "ภาพข้อสอบ Part 1 ฟังประโยค 4 ประโยคแล้วเลือกประโยคที่ตรงกับภาพ" }));
+      else parts.push(el("p", { class: "muted", style: "color:#4a537a;margin:0" }, "Part 2: ฟังคำถามหรือประโยค 1 ประโยค ตามด้วยคำตอบ 3 ตัวเลือก เลือกคำตอบที่เหมาะที่สุด (ไม่มีตัวหนังสือให้ดู)"));
+      if (opts.playButton) {
+        let plays = 0;
+        const btn = el("button", { class: "btn small play", type: "button", onclick: async () => {
+          plays++; btn.disabled = true; await playClip(it.audio); unlock && unlock();
+          btn.disabled = plays >= opts.maxPlays; btn.textContent = plays >= opts.maxPlays ? "ฟังครบแล้ว" : `▶ ฟังอีกครั้ง (${opts.maxPlays - plays})`;
+        } }, "▶ ฟังเสียง");
+        parts.push(el("div", null, btn));
+      }
+    } else {
+      const [a, b] = it.stem.split("______");
+      parts.push(el("p", { class: "stem" }, a, el("span", { class: "blank" }, " "), b));
+    }
+    const optBox = el("div", { class: "opts" + (listen ? " letters" : ""), style: it.kind === "response" ? "grid-template-columns:repeat(3,minmax(0,1fr))" : null });
+    const btns = it.options.map((o, j) => el("button", { type: "button", class: "opt", disabled: listen && opts.lockUntilPlayed ? true : null, onclick: () => opts.onPick(j, btns) },
+      el("span", { class: "L" }, `(${it.letters[j]})`), listen ? null : el("span", null, o)));
+    optBox.append(...btns);
+    unlock = () => btns.forEach((b) => { if (!b.classList.contains("right") && !b.classList.contains("wrong") && !b.dataset.lock) b.disabled = false; });
+    parts.push(optBox);
+    return { parts, btns, unlock };
+  }
+  // Results-screen review of wrong answers. groups: [[title, wrongQs]]. Free tests ship without explanations
+  // (tools/export_lesson_player.py strips them), so those show only the wrong item numbers and point to the course.
+  function reviewBlock(groups, body) {
+    const all = groups.flatMap(([, w]) => w);
+    if (!all.length) return el("p", { class: "fb ok" }, "ตอบถูกทุกข้อ");
+    if (!all.some((q) => q.why)) return el("div", { class: "fb lockbox" },
+      el("h4", null, `ข้อที่ตอบผิดหรือเว้นว่าง ${all.length} ข้อ`),
+      el("ul", null, groups.filter(([, w]) => w.length).map(([t, w]) => el("li", null, el("b", null, `${t}: `), w.map((q) => q.n).join(", ")))),
+      el("p", null, "🔒 เฉลยละเอียดอยู่ในคอร์ส: เหตุผลว่าทำไมข้อที่ถูกถึงถูก ทำไมแต่ละตัวเลือกที่เหลือถึงผิด และทริคทำข้อสอบเร็วของทุกข้อ"));
+    return el("details", null, el("summary", null, "ดูเฉลยข้อที่ผิด"), ...groups.map(([t, w]) => w.length ? el("div", null,
+      el("h4", null, `${t}: ผิด ${w.length} ข้อ`),
+      el("ol", { class: "review" }, w.map((q) => el("li", null, el("b", null, `${q.n}. `), ...body(q))))) : null));
+  }
+  function explain(it, pick) {
+    if (it.fmt === "gap") {
+      const ok = isRight(it, pick), said = typeof pick === "string" && pick.trim() ? pick.trim() : null;
+      const box = el("div", { class: "fb " + (ok ? "ok" : "no") }, el("h4", null, ok ? "ถูกต้อง" : `${said ? "ยังไม่ใช่ " : ""}คำตอบคือ ${it.answers.join(" / ")}`), it.why);
+      const ul = el("ul", null, said ? el("li", { class: ok ? "opt-key" : "opt-pick" }, `คุณพิมพ์: ${said}`) : el("li", null, "เว้นว่างไว้"),
+        it.trap ? el("li", null, `กับดัก: ${it.trap}`) : null);
+      box.append(ul);
+      if (it.trick) box.append(el("div", { class: "trick " + it.trick.level }, el("b", null, "ทริค: จุดที่ต้องดู"), it.trick.text));
+      return box;
+    }
+    const ok = pick === it.key;
+    const box = el("div", { class: "fb " + (ok ? "ok" : "no") }, el("h4", null, ok ? "ถูกต้อง" : pick == null ? `คำตอบคือ (${it.letters[it.key]})` : `ยังไม่ใช่ คำตอบคือ (${it.letters[it.key]})`), it.why);
+    const ul = el("ul");
+    if (it.kind === "response") ul.append(el("li", null, el("b", null, "คำถาม: "), it.prompt));
+    // Every choice with why it is right or wrong; the learner's own pick is marked
+    it.options.forEach((o, j) => ul.append(el("li", { class: j === it.key ? "opt-key" : j === pick ? "opt-pick" : null },
+      el("b", null, `(${it.letters[j]}) `), o, j === it.key ? " ✓ ถูก" : (j === pick ? " ✗ ตัวที่คุณเลือก" : "") + (it.notes[it.letters[j]] ? ` · ${it.notes[it.letters[j]]}` : ""))));
+    if (it.rule) ul.append(el("li", null, `กฎที่ใช้: ${it.rule} ${it.ruleText || curRules[it.rule] || ""}${it.from ? ` (ทวนได้ที่บท ${it.from})` : ""}`));
+    if (ul.children.length) box.append(ul);
+    // Exam shortcut (tools/tricks.py): "solve" = answerable from structure alone, without translating
+    if (it.trick) box.append(el("div", { class: "trick " + it.trick.level },
+      el("b", null, { solve: "ทริค: ไม่ต้องแปลก็ตอบได้", narrow: "ทริค: ตัดตัวเลือก", meaning: "ทริค: จุดที่ต้องดู", strategy: "กลยุทธ์" }[it.trick.level] || "ทริค"), it.trick.text));
+    return box;
+  }
+
+  // ---------- Part 3 conversation sets ----------
+  // IELTS gap items: typed answer is right if it matches any accepted form (case, £, hyphens, end full stop ignored)
+  const normA = (s) => String(s ?? "").toLowerCase().replace(/[£$€]/g, "").replace(/[-‐–]/g, " ").replace(/[.,;:!?]+$/, "").replace(/\s+/g, " ").trim();
+  const isRight = (q, a) => q.fmt === "gap" ? typeof a === "string" && a.trim() !== "" && q.answers.some((x) => normA(x) === normA(a)) : a === q.key;
+  const answerLine = (it) => it.fmt === "gap" ? it.question.replace("______", `[${it.answers[0]}]`)
+    : it.fmt === "match" ? `${it.question} → ${it.letters[it.key]} (${it.options[it.key]})`
+    : it.kind === "photo" ? it.options[it.key] : it.kind === "response" ? `${it.prompt} → ${it.options[it.key]}`
+    : it.kind === "conv" ? `${it.question || `ช่องว่าง [${it.blank}]`} → ${it.options[it.key]}` : it.stem.replace("______", `[${it.options[it.key]}]`);
+  // Part 6/7 passage: title + paragraphs (single line breaks kept), [n] markers shown as numbered boxes
+  const DOC_TH = { email: "อีเมล", letter: "จดหมาย", advertisement: "โฆษณา", notice: "ประกาศ", memo: "บันทึก", article: "บทความ",
+    press_release: "ข่าวประชาสัมพันธ์", text_message_chain: "ข้อความแชต", online_chat: "แชตกลุ่ม", schedule: "ตาราง",
+    invoice: "ใบแจ้งหนี้", web_page: "หน้าเว็บ", review: "รีวิว", table: "ตาราง" };
+  function passageView(p, i, n) {
+    const paras = p.body.split(/\n\n+/).map((para) => el("p", null, para.split(/(\[\d{1,2}\])/).map((bit) =>
+      /^\[\d{1,2}\]$/.test(bit) ? el("span", { class: "pblank" }, bit) : bit)));
+    return el("article", { class: "passage" },
+      n > 1 ? el("div", { class: "pnum" }, `เอกสารที่ ${i + 1}/${n}${DOC_TH[p.type] ? " · " + DOC_TH[p.type] : ""}`) : null,
+      p.title ? el("div", { class: "phead" }, p.title.replace(/ \| /g, "\n")) : null, ...paras);
+  }
+  const isPart6 = (cv) => cv.qs.some((q) => q.blank);
+  function graphicView(g) {
+    if (!g) return null;
+    return el("figure", { class: "graphic md" }, el("figcaption", null, g.title),
+      el("div", { class: "tw" }, el("table", null, el("thead", null, el("tr", null, g.columns.map((h) => el("th", null, h)))),
+        el("tbody", null, g.rows.map((r) => el("tr", null, r.map((x) => el("td", null, x))))))));
+  }
+  const scriptView = (cv) => el("details", { class: "demo" }, el("summary", null, "อ่านบทสนทนา (transcript)"),
+    el("div", { class: "script" }, cv.script.map(([s, t]) => el("p", null, el("b", null, s.replace(/\d$/, "") + (/\d$/.test(s) ? " " + s.slice(-1) : "") + ": "), t))));
+  // Group card: graphic + 3 printed questions, each with A-D buttons
+  function convView(cv, onPick) {
+    const picks = cv.qs.map(() => null);
+    const groups = cv.qs.map((q, qi) => {
+      const btns = q.options.map((o, j) => el("button", { type: "button", class: "opt", onclick: () => {
+        picks[qi] = j; btns.forEach((b, k) => b.classList.toggle("picked", k === j)); onPick && onPick(picks);
+      } }, el("span", { class: "L" }, `(${q.letters[j]})`), el("span", null, o)));
+      return { q, btns, box: el("div", { class: "cq" }, el("p", { class: "qq" }, q.question ? [el("b", null, `${q.n || qi + 1}. `), q.question] : el("b", null, `ช่องว่าง [${q.blank}]`)), el("div", { class: "opts" }, btns)) };
+    });
+    const docs = (cv.passages || []).map((p, i) => passageView(p, i, cv.passages.length));
+    return { picks, groups, parts: [...docs, graphicView(cv.graphic), ...groups.map((g) => g.box)].filter(Boolean) };
+  }
+  const TALK_TH = { telephone_message: "ข้อความโทรศัพท์", announcement: "ประกาศ", advertisement: "โฆษณา", tour_guide: "นำเที่ยว",
+    broadcast_news: "ข่าว", meeting_excerpt: "ประชุม", speaker_introduction: "แนะนำผู้บรรยาย" };
+  const convIntro = (cv) => el("p", { class: "muted", style: "color:#4a537a;margin:0" },
+    cv.passages && isPart6(cv) ? (/^(UT|UNI)-/.test(cv.id)
+        ? `เลือกคำหรือประโยคที่เหมาะกับช่องว่าง [${cv.qs[0].blank}]–[${cv.qs[cv.qs.length - 1].blank}] ดูประโยคก่อนและหลังช่องว่างด้วย`
+        : "Part 6: อ่านบทความ แล้วเลือกคำหรือประโยคที่เหมาะกับช่องว่าง [1]–[4] ดูประโยคก่อนและหลังช่องว่างด้วย")
+      : cv.passages ? `${/^(KP|GOV|UT|UNI|STR|ST|KRU|KR|ABR|AB)-/.test(cv.id) ? "การอ่าน" : "Part 7"}: ${cv.passages.length > 1 ? `เอกสาร ${cv.passages.length} ชิ้น ` : ""}คำถาม ${cv.qs.length} ข้อ (อยู่ใต้เอกสาร) อ่านคำถามก่อน แล้ว skim หาเรื่อง scan หาคำตอบ`
+      : /^ABR-/.test(cv.id) ? `${cv.speakers === 1 ? "ฟังเลกเชอร์ / ประกาศ" : `ฟังบทสนทนา ${cv.speakers} คน`} ตามด้วยคำถาม ${cv.qs.length} ข้อ อ่านคำถามก่อนกดฟัง แล้วฟังป้ายบอกทาง (signposts)`
+      : cv.speakers === 1 ? `Part 4: ทอล์กของผู้พูดคนเดียว${cv.talk_type && TALK_TH[cv.talk_type] ? ` (${TALK_TH[cv.talk_type]})` : ""} ตามด้วยคำถาม 3 ข้อ อ่านคำถาม${cv.graphic ? "และดูตาราง" : ""}ก่อนกดฟัง`
+      : `Part 3: บทสนทนา ${cv.speakers} คน ตามด้วยคำถาม 3 ข้อ อ่านคำถาม${cv.graphic ? "และดูตาราง" : ""}ก่อนกดฟัง`);
+
+  // Practice (conversation): go through each set; up to 2 plays; check all 3, then see the transcript
+  function viewConvPractice(ctx) {
+    const P = ctx.c.practice; const total = P.items.length; const log = [];
+    const box = el("div", { class: "sheet quiz" }); ctx.body.append(box);
+    let ci = 0;
+    const paint = () => {
+      stopAudio();
+      if (ci >= P.convs.length) {
+        markDone(ctx.id, "practice");
+        const right = log.filter((r) => r.ok).length;
+        box.replaceChildren(el("div", { class: "qmeta" }, el("b", null, "สรุปแบบฝึก")), el("div", { class: "score" }, `${right}/${log.length}`),
+          el("p", null, right / log.length >= 0.7 ? "พร้อมสอบ Mini Test แล้ว" : "ลองอ่านเอกสารสรุปอีกรอบ แล้วทำแบบฝึกใหม่ก่อนสอบ"),
+          el("ol", { class: "review" }, log.map((r) => el("li", null, el("span", { class: r.ok ? "v" : "x" }, r.ok ? "✓ " : "✗ "), answerLine(r.it)))),
+          el("div", { class: "panel-foot" }, el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: () => { ctx.body.replaceChildren(); viewConvPractice(ctx); } }, "ทำใหม่"),
+            formLink(`${ctx.id}-practice`, [`score=${right}/${log.length}`, "ans=" + log.map((r) => `${r.it.id}:${r.ok ? "r" : "w"}`).join(",")])),
+            el("button", { class: "btn mint", type: "button", onclick: ctx.next }, "ไป Mini Test →")));
+        return;
+      }
+      const cv = P.convs[ci]; let plays = 0; const MAX = 2;
+      const fb = el("div");
+      const check = el("button", { class: "btn small sun", type: "button", disabled: true, onclick: () => {
+        stopAudio(); check.disabled = true; if (play) play.disabled = true;
+        v.groups.forEach(({ q, btns }, qi) => {
+          const j = v.picks[qi]; const ok = j === q.key; log.push({ it: q, ok });
+          btns.forEach((b, k) => { b.disabled = true; b.classList.remove("picked"); if (k === q.key) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
+          v.groups[qi].box.append(explain(q, j));
+        });
+        fb.replaceChildren(cv.script ? scriptView(cv) : "", el("div", { class: "panel-foot" },
+          cv.audio ? el("button", { class: "btn small ghost", type: "button", onclick: () => playClip(cv.audio) }, "ฟังอีกครั้ง") : el("span"),
+          el("button", { class: "btn small mint", type: "button", onclick: () => { ci++; paint(); window.scrollTo({ top: 0 }); } }, ci < P.convs.length - 1 ? "ชุดต่อไป ›" : "ดูสรุป ›")));
+      } }, "ตรวจคำตอบ");
+      const v = convView(cv, (picks) => { check.disabled = picks.some((p) => p == null); });
+      const play = cv.audio ? el("button", { class: "btn small play", type: "button", onclick: async () => {
+        plays++; play.disabled = true; await playClip(cv.audio);
+        play.disabled = plays >= MAX || fb.children.length > 0; // no replays here after checking (use "ฟังอีกครั้ง")
+        play.textContent = plays >= MAX ? "ฟังครบแล้ว" : `▶ ฟังอีกครั้ง (${MAX - plays})`;
+      } }, cv.speakers === 1 ? "▶ ฟังทอล์ก" : "▶ ฟังบทสนทนา") : null;
+      const first = P.convs.slice(0, ci).reduce((n, g) => n + g.qs.length, 0);
+      box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `ชุด ${ci + 1}/${P.convs.length}`), ` · ข้อ ${first + 1}–${first + cv.qs.length} จาก ${total}`), el("span", null, cv.audio ? "ไม่จับเวลา · ฟังได้ 2 รอบ" : "ไม่จับเวลา · เฉลยหลังกดตรวจ")),
+        el("div", { class: "prog" }, el("i", { style: `width:${ci / P.convs.length * 100}%` })), convIntro(cv), el("div", null, play), ...v.parts,
+        el("div", { class: "row", style: "margin-top:12px" }, check, el("span", { class: "muted", style: "font-size:.9rem" }, `ตอบครบ ${cv.qs.length} ข้อแล้วกดตรวจ`)), fb);
+    };
+    paint();
+  }
+
+  // Mini test (conversation): read 3 questions, the conversation plays once, then 8 s per question (12 s graphic)
+  async function runConvMini(m, box, answers, finish) {
+    if (!m.convs[0].audio) return runPassageMini(m, box, answers, finish);
+    let off = 0;
+    for (let ci = 0; ci < m.convs.length; ci++) {
+      const cv = m.convs[ci]; const base = off; off += cv.qs.length;
+      const status = el("span", { class: "timer" }, "อ่านคำถาม");
+      const v = convView(cv, (picks) => picks.forEach((p, k) => { answers[base + k] = p; }));
+      const skip = el("button", { class: "btn small ghost", type: "button", disabled: true }, "ตอบครบแล้ว ไปชุดถัดไป ›");
+      box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `ชุด ${ci + 1}/${m.convs.length}`), " · ฟังได้ครั้งเดียว · ไม่มีเฉลยระหว่างสอบ"), status),
+        el("div", { class: "prog" }, el("i", { style: `width:${base / m.items.length * 100}%` })), convIntro(cv), ...v.parts, el("div", { class: "row", style: "margin-top:12px" }, skip));
+      const wait = (s) => new Promise((r) => timers.push(setTimeout(r, s * 1000)));
+      for (let s = 8; s > 0; s--) { status.textContent = `อ่านคำถาม ${s} วิ`; await wait(1); if (!box.isConnected) return; }
+      status.textContent = "🔊 กำลังเล่นเสียง";
+      const finished = await playClip(cv.audio);
+      if (!finished || !box.isConnected) return;
+      let left = cv.qs.reduce((t, q) => t + (q.graphic ? m.gaps[1] : m.gaps[0]), 0); let go = false;
+      skip.disabled = false; skip.onclick = () => { go = true; };
+      while (left > 0 && !go) { status.textContent = `ตอบภายใน ${left} วินาที`; status.classList.toggle("low", left <= 5); await wait(1); if (!box.isConnected) return; left--; }
+    }
+    finish();
+  }
+
+  // Mini test (Part 6 passages): one total countdown; move between passages freely
+  function runPassageMini(m, box, answers, finish) {
+    let left = m.seconds, ci = 0, done = false;
+    const tmr = el("span", { class: "timer" });
+    const tick = () => { tmr.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`; tmr.classList.toggle("low", left <= 30); };
+    const end = () => { if (!done) { done = true; finish(); } };
+    const show = () => {
+      const cv = m.convs[ci]; const base = m.convs.slice(0, ci).reduce((n, g) => n + g.qs.length, 0);
+      const v = convView(cv, (picks) => picks.forEach((p, k) => { answers[base + k] = p; }));
+      v.groups.forEach(({ btns }, k) => { const a = answers[base + k]; if (a != null) { v.picks[k] = a; btns[a].classList.add("picked"); } });
+      const nav = el("div", { class: "row", style: "margin-top:12px" },
+        ci > 0 ? el("button", { class: "btn small ghost", type: "button", onclick: () => { ci--; show(); window.scrollTo({ top: 0 }); } }, "‹ บทความก่อนหน้า") : null,
+        ci < m.convs.length - 1 ? el("button", { class: "btn small sun", type: "button", onclick: () => { ci++; show(); window.scrollTo({ top: 0 }); } }, "บทความถัดไป ›")
+          : el("button", { class: "btn small mint", type: "button", onclick: end }, "ส่งคำตอบ"));
+      box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `${m.part === 7 ? "ชุด" : "บทความ"} ${ci + 1}/${m.convs.length}`), " · ไม่มีเฉลยระหว่างสอบ"), tmr),
+        el("div", { class: "prog" }, el("i", { style: `width:${base / m.items.length * 100}%` })), convIntro(cv), ...v.parts, nav);
+      tick();
+    };
+    timers.push(setInterval(() => { if (done) return; left--; tick(); if (left <= 0) end(); }, 1000));
+    show();
+  }
+
+  // ---------- L24 Full Mock (200 items; listening = one continuous track per Part) ----------
+  const TESTS = {}; // loaded test files (mock.json, short.json)
+  // The 40-item short test (free, linked from the homepage) runs on the same screens as the Full Mock.
+  const SHORT_CFG = { file: "short.json", draftKey: "ezpz-short-draft", lastKey: "ezpz-short-last", src: "short",
+    title: "TOEIC แบบสั้น 40 ข้อ", lessonId: null };
+  const PART_LESSONS = { 1: ["L02", "L04"], 2: ["L07", "L09", "L10"], 3: ["L13", "L15"], 4: ["L16", "L18"],
+    5: ["L03", "L05", "L08", "L11", "L14", "L22"], 6: ["L17"], 7: ["L19", "L20", "L21"] };
+  const PART_TIP = { 1: "ดูภาพแล้วเลือก (A)–(D) ตามประโยคที่ได้ยิน", 2: "ฟังคำถามและคำตอบ 3 ตัวเลือก แล้วเลือก (A)–(C)",
+    3: "อ่านคำถามชุดถัดไประหว่างที่เสียงอ่านคำถาม เลื่อนลงเองตามเสียง", 4: "เหมือน Part 3 แต่ผู้พูดคนเดียว" };
+  // Rough raw -> scaled conversion (estimate only, not an official ETS table)
+  const LTAB = [[0, 5], [20, 60], [40, 175], [60, 300], [75, 385], [90, 460], [100, 495]];
+  const RTAB = [[0, 5], [20, 50], [40, 150], [60, 270], [75, 355], [90, 440], [100, 495]];
+  const scaleOf = (raw, tab) => { for (let i = 1; i < tab.length; i++) { const [r1, s1] = tab[i - 1], [r2, s2] = tab[i]; if (raw <= r2) return Math.round((s1 + (s2 - s1) * (raw - r1) / (r2 - r1)) / 5) * 5; } return 495; };
+  const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  function viewMock(ctx, cfg) {
+    const C = cfg || (ctx.id === "L24" ? { file: ctx.c.mock.file, draftKey: "ezpz-fnd-mock2-draft", src: "L24-mock", title: "Full Mock Test 200 ข้อ", lessonId: ctx.id }
+      : { file: ctx.c.mock.file, draftKey: `ezpz-${ctx.id.toLowerCase()}-fullmock-draft`, src: `${ctx.id}-fullmock`, title: ctx.c.mock.title || "Full Mock Test 200 ข้อ",
+          lessonId: ctx.id, partLessons: ctx.c.mock.part_lessons, booster: DATA === BST, ielts: ctx.c.mock.style === "ielts" });
+    const lbl = (sec) => sec.label || `Part ${sec.part}`;
+    const box = el("div", { class: "sheet quiz" }); ctx.body.append(box);
+    const put = (...xs) => box.replaceChildren(...xs.filter(Boolean)); // optional lines are passed as null
+    const last = C.lessonId ? (progress[C.lessonId] || {}).mock : store.get(C.lastKey, null);
+    const answers = {}; let didL = false; let MOCK = null;
+    // Draft: answers + where the person is, so a refresh or closed tab can carry on (kept for 12 hours).
+    const DRAFT = C.draftKey; let draft = { stage: null, li: 0, pos: 0, left: null };
+    const saveDraft = () => store.set(DRAFT, { answers, didL, ...draft, at: Date.now() });
+    const clearDraft = () => { try { localStorage.removeItem(DRAFT); } catch { /* storage unavailable */ } };
+    const readDraft = () => { const d = store.get(DRAFT, null); return d && d.stage && Date.now() - d.at < 12 * 3600e3 ? d : null; };
+    const qsOf = (sec) => sec.convs ? sec.convs.flatMap((g) => g.qs) : sec.items;
+    const range = (sec) => { const q = qsOf(sec); return `${q[0].n}–${q[q.length - 1].n}`; };
+    const pickInto = (btns, id, j) => { answers[id] = j; btns.forEach((b, k) => b.classList.toggle("picked", k === j)); saveDraft(); };
+    const answerRow = (it) => {
+      const btns = it.letters.map((L, j) => el("button", { type: "button", class: "opt", onclick: () => pickInto(btns, it.id, j) }, `(${L})`));
+      if (answers[it.id] != null) btns[answers[it.id]].classList.add("picked");
+      return el("div", { class: "arow" }, it.photo ? el("img", { class: "photo", src: it.photo, alt: `ภาพข้อ ${it.n}` }) : null,
+        el("div", { class: "arow-in" }, el("b", null, `${it.n}.`), el("div", { class: "opts letters" }, btns)));
+    };
+    // IELTS layout: each task is "Questions x–y", the real English instruction, a Thai hint, then a form / notes
+    // with typed gaps, a shared box with letter buttons per question, or A–C / TRUE–FALSE choices.
+    const TASK_TH = { gap: "พิมพ์คำตอบลงในช่อง สะกดให้ถูก ตัวพิมพ์เล็กหรือใหญ่ก็ได้ ถ้าเกินจำนวนคำที่กำหนดถือว่าผิด",
+      match: "เลือกตัวอักษรให้แต่ละข้อ ในกล่องมีตัวเลือกมากกว่าจำนวนข้อ บางตัวไม่ได้ใช้", mc: "เลือกคำตอบที่ถูกที่สุด 1 ข้อ",
+      tfng: "TRUE = ตรงกับบทความ · FALSE = ขัดกับบทความ · NOT GIVEN = บทความไม่ได้บอก", ynng: "YES = ตรงกับความเห็นผู้เขียน · NO = ขัดกับความเห็นผู้เขียน · NOT GIVEN = ไม่รู้ว่าผู้เขียนคิดอย่างไร" };
+    const choiceBtns = (q, label) => {
+      const btns = q.letters.map((L, j) => el("button", { type: "button", class: "opt" + (answers[q.id] === j ? " picked" : ""), onclick: () => pickInto(btns, q.id, j) }, ...label(L, j)));
+      return btns;
+    };
+    const ieltsGroupView = (cv) => {
+      const docs = (cv.passages || []).map((p, i) => passageView(p, i, cv.passages.length));
+      const tasks = cv.tasks.map((t) => {
+        const qs = cv.qs.filter((q) => q.n >= t.from && q.n <= t.to);
+        let body;
+        if (t.type === "gap") {
+          body = el("div", { class: "inotes" }, t.title ? el("h5", null, t.title) : null, t.example ? el("p", { class: "gline ex" }, `Example – ${t.example}`) : null,
+            qs.flatMap((q) => { const [a, b] = q.question.split("______");
+              const inp = el("input", { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": `คำตอบข้อ ${q.n}`,
+                value: typeof answers[q.id] === "string" ? answers[q.id] : null, oninput: (e) => { answers[q.id] = e.target.value; saveDraft(); } });
+              return [q.head ? el("div", { class: "nh" }, q.head) : null, el("p", { class: "gline" }, a, el("span", { class: "gap" }, el("b", null, q.n), inp), b)]; }));
+        } else if (t.type === "match") {
+          const q0 = qs[0];
+          body = el("div", null, t.letters_only ? null : el("div", { class: "ibox" }, t.title ? el("b", null, t.title) : null,
+              q0.letters.map((L, j) => el("div", { class: "brow" }, el("b", null, L), el("span", null, q0.options[j])))),
+            t.example ? el("p", { class: "gline ex" }, `Example – ${t.example}`) : null,
+            qs.map((q) => el("div", { class: "mrow" }, el("span", { class: "mq" }, el("b", null, `${q.n}. `), q.question),
+              el("div", { class: "mbtns" }, choiceBtns(q, (L) => [L])))));
+        } else {
+          body = el("div", null, qs.map((q) => el("div", { class: "cq" }, el("p", { class: "qq" }, el("b", null, `${q.n}. `), q.question),
+            el("div", { class: "opts" }, choiceBtns(q, (L, j) => t.type === "mc" ? [el("span", { class: "L" }, `(${L})`), el("span", null, q.options[j])] : [el("span", null, q.options[j].toUpperCase())])))));
+        }
+        return el("div", { class: "itask" }, el("div", { class: "ihead" }, `Questions ${t.from}–${t.to}`), el("p", { class: "instr" }, t.instruction),
+          el("p", { class: "instr-th" }, TASK_TH[t.type]), body);
+      });
+      return el("div", { class: "mockgrp" }, ...docs, ...tasks);
+    };
+    const groupView = (cv) => {
+      if (cv.tasks) return ieltsGroupView(cv);
+      const v = convView(cv, (picks) => { cv.qs.forEach((q, k) => { if (picks[k] != null) answers[q.id] = picks[k]; }); saveDraft(); });
+      v.groups.forEach(({ q, btns }, k) => { const a = answers[q.id]; if (a != null) { v.picks[k] = a; btns[a].classList.add("picked"); } });
+      return el("div", { class: "mockgrp" }, ...v.parts);
+    };
+    const sentenceView = (it) => {
+      const v = itemView(it, { onPick: (j, btns) => pickInto(btns, it.id, j) });
+      if (answers[it.id] != null) v.btns[answers[it.id]].classList.add("picked");
+      return el("div", { class: "mockgrp" }, el("b", null, `${it.n}.`), ...v.parts);
+    };
+    const fresh = () => { clearDraft(); Object.keys(answers).forEach((k) => delete answers[k]); draft = { stage: null, li: 0, pos: 0, left: null }; };
+    function resume(d) {
+      Object.assign(answers, d.answers || {}); didL = !!d.didL;
+      draft = { stage: d.stage, li: d.li || 0, pos: d.pos || 0, left: d.left };
+      if (d.stage === "L") listening(draft.li, Math.max(0, draft.pos - 5)); else reading(draft.left);
+    }
+    function intro() {
+      const d = readDraft();
+      const done = d ? Object.keys(d.answers || {}).length : 0;
+      const where = !d ? "" : d.stage === "L" ? `Listening ${lbl(MOCK.listening[d.li || 0])}` : `Reading (เหลือเวลา ${mmss(d.left ?? MOCK.reading_seconds)})`;
+      const nL = MOCK.listening.reduce((s, x) => s + qsOf(x).length, 0), nR = MOCK.reading.reduce((s, x) => s + qsOf(x).length, 0);
+      const lMin = Math.round(MOCK.listening.reduce((s, x) => s + x.duration, 0) / 60), rMin = Math.round(MOCK.reading_seconds / 60);
+      const totalMin = lMin + rMin;
+      put(el("h2", null, C.title),
+        C.ielts ? el("p", null, `Listening ${nL} ข้อ ${MOCK.listening.length} Section ประมาณ ${lMin} นาที (เสียงเล่นต่อเนื่องทีละ Section ฟังได้ครั้งเดียว มีเวลาอ่านคำถามก่อนฟังแต่ละช่วง ไม่มีการอ่านคำถามให้ฟัง) แล้วต่อด้วย Reading ${nR} ข้อ ${MOCK.reading.length} บทความ ${rMin} นาที ใส่หูฟัง คำตอบถูกบันทึกในเบราว์เซอร์ระหว่างสอบ ถ้าหน้าปิดหรือรีเฟรช กลับมาทำต่อได้`)
+          : el("p", null, `Listening ${nL} ข้อ ประมาณ ${lMin} นาที (เสียงเล่นต่อเนื่องทีละ Part ฟังได้ครั้งเดียว) แล้วต่อด้วย Reading ${nR} ข้อ ${rMin} นาที รวม${totalMin >= 90 ? "ประมาณ 2 ชั่วโมง" : `ประมาณ ${totalMin} นาที`} ครบทั้ง 7 Part ใส่หูฟัง คำตอบถูกบันทึกในเบราว์เซอร์ระหว่างสอบ ถ้าหน้าปิดหรือรีเฟรช กลับมาทำต่อได้`),
+        C.ielts ? el("p", { class: "muted", style: "color:#4a537a" }, "แนว IELTS Academic ที่ EZPZ เขียนขึ้นใหม่ ไม่ใช่ข้อสอบจริง ใช้รูปแบบคำถามเหมือนข้อสอบจริง: เติมแบบฟอร์มและโน้ต (พิมพ์คำตอบเอง สะกดผิดถือว่าผิด) จับคู่ เลือกหัวข้อย่อหน้า TRUE / FALSE / NOT GIVEN และเลือกตอบ ผลเป็น Band ประมาณการของการฟังและอ่านเท่านั้น") : null,
+        C.lessonId || C.full ? null : el("p", { class: "muted", style: "color:#4a537a" }, "ฟรี ไม่ต้องสมัคร ข้อสอบชุดนี้ EZPZ เขียนขึ้นใหม่ ไม่ซ้ำกับแบบทดสอบวัดระดับและ Full Mock ผลเป็นคะแนนประมาณการพร้อมช่วงความคลาดเคลื่อน"),
+        last ? el("p", { class: "muted", style: "color:#4a537a" }, C.ielts ? `ครั้งล่าสุด: ${last.L != null ? `Band ประมาณ ${last.total} (Listening ${last.L} / Reading ${last.R})` : `Reading Band ประมาณ ${last.R}`}`
+          : `ครั้งล่าสุด: ประมาณ ${last.total} คะแนน${last.L != null ? ` (Listening ${last.L} / Reading ${last.R})` : ` (Reading ${last.R})`}`) : null,
+        d ? el("p", { class: "fb" }, `มีข้อสอบที่ทำค้างไว้: ตอบแล้ว ${done} ข้อ ค้างอยู่ที่ ${where}`) : null,
+        el("div", { class: "row" },
+          d ? el("button", { class: "btn mint", type: "button", onclick: () => resume(d) }, "ทำต่อจากที่ค้างไว้") : null,
+          el("button", { class: d ? "btn small ghost" : "btn", type: "button", onclick: () => { fresh(); didL = true; listening(0); } }, d ? "เริ่มใหม่ (Listening)" : "เริ่ม Listening"),
+          el("button", { class: "btn small ghost", type: "button", onclick: () => { fresh(); reading(); } }, "ทำเฉพาะ Reading")));
+    }
+    async function listening(i, from = 0) {
+      clearTimers();
+      if (i >= MOCK.listening.length) return reading();
+      draft.stage = "L"; draft.li = i; draft.pos = from; saveDraft();
+      const sec = MOCK.listening[i]; let moved = false;
+      const go = () => { if (moved) return; moved = true; stopAudio(); listening(i + 1); };
+      const status = el("span", { class: "timer" }, "🔊 กำลังเล่น"); const bar = el("i", { style: "width:0%" });
+      const body = sec.items ? sec.items.map(answerRow) : sec.convs.map(groupView);
+      box.replaceChildren(el("div", { class: "qmeta mockbar" }, el("span", null, el("b", null, `Listening ${lbl(sec)}`), ` · ข้อ ${range(sec)}`), status),
+        el("div", { class: "prog" }, bar), el("p", { class: "muted", style: "color:#4a537a" }, sec.tip || PART_TIP[sec.part]), ...body,
+        el("div", { class: "row", style: "margin-top:14px" }, el("button", { class: "btn small ghost", type: "button", onclick: go }, `ข้ามเสียงที่เหลือของ ${C.ielts ? "Section" : "Part"} นี้`)));
+      window.scrollTo({ top: 0 });
+      timers.push(setInterval(() => {
+        bar.style.width = `${Math.min(100, audio.currentTime / sec.duration * 100)}%`; status.textContent = `🔊 ${mmss(audio.currentTime)} / ${mmss(sec.duration)}`;
+        if (Math.floor(audio.currentTime) % 5 === 0) { draft.pos = audio.currentTime; saveDraft(); }
+      }, 1000));
+      if (from > 0) audio.addEventListener("loadedmetadata", () => { if (audio.src.endsWith(sec.audio)) audio.currentTime = from; }, { once: true });
+      const finished = await playClip(sec.audio);
+      if (finished && box.isConnected) go();
+    }
+    function reading(resumeLeft) {
+      stopAudio(); clearTimers();
+      let left = resumeLeft > 0 ? resumeLeft : MOCK.reading_seconds, done = false, cur = 0;
+      draft.stage = "R"; draft.left = left; saveDraft();
+      const tmr = el("span", { class: "timer" });
+      const tick = () => { tmr.textContent = `เหลือ ${mmss(left)}`; tmr.classList.toggle("low", left <= 300); };
+      const end = () => { if (!done) { done = true; results(); } };
+      const area = el("div");
+      const tabs = el("div", { class: "tabs2" });
+      const show = (k) => {
+        cur = k; const sec = MOCK.reading[k];
+        tabs.replaceChildren(...MOCK.reading.map((s, j) => el("button", { type: "button", class: "btn small " + (j === k ? "sun" : "ghost"), onclick: () => { show(j); window.scrollTo({ top: 0 }); } }, `${lbl(s)} (${range(s)})`)));
+        area.replaceChildren(...(sec.items ? sec.items.map(sentenceView) : sec.convs.map(groupView)),
+          el("div", { class: "row", style: "margin-top:14px" }, k < MOCK.reading.length - 1
+            ? el("button", { class: "btn small sun", type: "button", onclick: () => { show(k + 1); window.scrollTo({ top: 0 }); } }, `ไป ${lbl(MOCK.reading[k + 1])} ›`)
+            : el("button", { class: "btn mint", type: "button", onclick: end }, "ส่งคำตอบและดูผล")));
+      };
+      box.replaceChildren(el("div", { class: "qmeta mockbar" }, el("span", null, el("b", null, "Reading"), " · " + (MOCK.reading_tip || "งบเวลา Part 5 10 นาที, Part 6 8 นาที, Part 7 54 นาที")), tmr),
+        tabs, el("div", { style: "height:8px" }), area);
+      timers.push(setInterval(() => { if (done) return; left--; tick(); if (left % 5 === 0) { draft.left = left; saveDraft(); } if (left <= 0) end(); }, 1000));
+      tick(); show(0); window.scrollTo({ top: 0 });
+    }
+    function results() {
+      stopAudio(); clearTimers();
+      const parts = {}; let Lr = 0, Rr = 0;
+      for (const sec of [...MOCK.listening, ...MOCK.reading]) for (const q of qsOf(sec)) {
+        const ok = isRight(q, answers[q.id]); parts[sec.part] = parts[sec.part] || [0, 0]; parts[sec.part][1]++;
+        if (ok) { parts[sec.part][0]++; if (sec.part <= 4) Lr++; else Rr++; }
+      }
+      // Raw counts become percents so the same rough table serves the 200-item mock and the 40-item short test.
+      const nL = Object.keys(parts).filter((p) => p <= 4).reduce((s, p) => s + parts[p][1], 0);
+      const nR = Object.keys(parts).filter((p) => p >= 5).reduce((s, p) => s + parts[p][1], 0);
+      if (C.ielts) return ieltsResults(parts, Lr, Rr, nL, nR);
+      const pct = (r, n) => r / n * 100;
+      const L = didL ? scaleOf(pct(Lr, nL), LTAB) : null; const R = scaleOf(pct(Rr, nR), RTAB); const total = (L || 0) + R;
+      // Score band from the binomial standard error of each section's percent (wide on 20 items, narrow on 100)
+      const band = (r, n, tab) => { const p = Math.min(0.95, Math.max(0.05, r / n)); const se = Math.sqrt(p * (1 - p) / n) * 100;
+        return [scaleOf(Math.max(0, pct(r, n) - se), tab), scaleOf(Math.min(100, pct(r, n) + se), tab)]; };
+      const [rLo, rHi] = band(Rr, nR, RTAB); const [lLo, lHi] = didL ? band(Lr, nL, LTAB) : [0, 0];
+      const lo = lLo + rLo, hi = lHi + rHi;
+      const counted = Object.keys(parts).map(Number).filter((p) => didL || p >= 5);
+      const weakP = counted.sort((a, b) => parts[a][0] / parts[a][1] - parts[b][0] / parts[b][1])[0];
+      if (C.lessonId) markDone(C.lessonId, "mock", { total, L, R, parts, at: Date.now() }); else store.set(C.lastKey, { total, L, R, at: Date.now() });
+      clearDraft();
+      const short = !C.lessonId && !C.full;
+      const before = profile && !short && !TEST_ONLY ? toeicOf(profile.o) : null;
+      const advice = !didL ? "ผลนี้มีแค่ Reading ทำ Listening ด้วยเพื่อดูคะแนนรวม"
+        : TEST_ONLY ? (total < 450 ? "เริ่มจาก Part ที่ได้ % ต่ำสุดในตาราง ฝึกรูปแบบข้อสอบให้คุ้นก่อน คอร์ส EZPZ จะเปิดในเฟสถัดไป ส่งผลไว้แล้วเราจะแจ้งก่อนใคร"
+          : total < 650 ? "ใกล้ระดับที่บริษัทส่วนใหญ่ขอแล้ว เก็บ Part ที่ได้ % ต่ำสุดอีกรอบ แล้วทำ Full Mock ใหม่" : "พร้อมสอบจริงแล้ว รักษาความเร็ว Part 7 ด้วยการทำ Mock ซ้ำแบบจับเวลา")
+        : short ? (total < 300 ? "เริ่มจากบทฟรี L01–L03 เพื่อปูพื้นรูปแบบข้อสอบก่อน แล้วค่อยเรียนต่อทีละสัปดาห์"
+          : total < 650 ? "คอร์ส TOEIC Foundation (เป้าหมาย 500–650) เหมาะกับคุณ เริ่มที่บทฟรีได้เลย แล้วเน้นบทของ Part ที่ได้น้อยที่สุด"
+          : "พื้นฐานแน่นแล้ว ลอง Full Mock 200 ข้อเพื่อดูคะแนนที่แม่นขึ้น คอร์ส Booster (650+) กำลังจะเปิด")
+        : C.booster ? (total < 600 ? "ทวนบท Booster ของ Part ที่ได้น้อยที่สุดในตาราง แล้วสอบ Mock อีกครั้งใน 1–2 สัปดาห์"
+          : total < 750 ? "ใกล้เป้าหมาย 750 แล้ว เก็บ Part ที่ได้ % ต่ำสุดอีกรอบ แล้วจองสอบจริงได้เลย" : "ถึงระดับ 750+ แล้ว พร้อมสอบจริง รักษาความเร็ว Part 7 ด้วยการทำ Mock ซ้ำแบบจับเวลา")
+        : total < 450 ? "ทวนบทที่ขึ้นป้าย \"เน้น\" และบทของ Part ที่ได้น้อยที่สุด แล้วสอบ Mock อีกครั้ง"
+        : total < 650 ? "พร้อมสอบจริงแล้ว หรือเรียนต่อคอร์ส Booster เพื่อไป 650+" : "ไปคอร์ส Booster (650+) ได้เลย";
+      const lessonLinks = (p) => TEST_ONLY ? el("span", { class: "muted" }, "คอร์สเปิดเร็วๆ นี้")
+        : ((C.partLessons || PART_LESSONS)[p] || []).map((id) => el("a", { href: "#" + id.toLowerCase(), style: "margin-right:8px" }, id));
+      put(
+        el("div", { class: "row" }, el("div", { class: "score" }, didL ? `~${total}` : `R ~${R}`), el("span", { class: "muted", style: "color:#4a537a" }, didL ? `Listening ~${L} · Reading ~${R} (ประมาณการจากข้อที่ถูก ${Lr + Rr}/${nL + nR})` : `Reading ถูก ${Rr}/${nR}`)),
+        el("p", { class: "muted", style: "color:#4a537a" }, `ช่วงที่น่าจะเป็น: ${didL ? `${lo}–${hi}` : `Reading ${rLo}–${rHi}`} คะแนน${short ? " (ข้อสอบ 40 ข้อจึงคลาดได้มากกว่า Full Mock)" : ""} · เป็นการประมาณของ EZPZ ไม่ใช่ตารางคะแนนทางการของ ETS`),
+        before != null && didL ? el("p", null, `ก่อนเรียน (แบบทดสอบวัดระดับ): ประมาณ ${before} คะแนน → ตอนนี้ประมาณ ${total} คะแนน (${total - before >= 0 ? "+" : ""}${total - before})`) : null,
+        el("p", { class: "fb" }, advice),
+        el("div", { class: "md" }, el("div", { class: "tw" }, el("table", null, el("thead", null, el("tr", null, ["Part", "ถูก", "%", "ทวนบท"].map((h) => el("th", null, h)))),
+          el("tbody", null, Object.keys(parts).map(Number).map((p) => el("tr", { style: p === weakP ? "background:#fdecef" : null },
+            el("td", null, `Part ${p}${p === weakP ? " (อ่อนที่สุด)" : ""}`), el("td", null, `${parts[p][0]}/${parts[p][1]}`),
+            el("td", null, `${Math.round(parts[p][0] / parts[p][1] * 100)}%`), el("td", null, lessonLinks(p)))))))),
+        reviewBlock([...MOCK.listening, ...MOCK.reading].map((sec) => [`Part ${sec.part}`, qsOf(sec).filter((q) => answers[q.id] !== q.key)]),
+          (q) => [q.kind === "photo" ? el("img", { src: q.photo, alt: "", style: "width:120px;border-radius:8px;vertical-align:middle" }) : answerLine(q), explain(q, answers[q.id] ?? null)]),
+        el("div", { class: "panel-foot" }, el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: () => { fresh(); intro(); } }, "สอบใหม่"),
+          formLink(C.src, [`total=${total}`, `L=${L ?? "-"}`, `R=${R}`, "parts=" + Object.keys(parts).map((p) => `${p}:${parts[p][0]}/${parts[p][1]}`).join("|"),
+            ...(short ? ["ans=" + [...MOCK.listening, ...MOCK.reading].flatMap(qsOf).map((q) => `${q.id}:${answers[q.id] == null ? "s" : answers[q.id] === q.key ? "r" : "w"}`).join(",")] : [])],
+            short ? "รับผลละเอียด + แผนเรียน (ฟรี)" : "ส่งผล Mock + รับแผนต่อไป")),
+          short ? el("div", { class: "row" }, el("a", { class: "btn small ghost", href: TEST_ONLY ? "#mock200" : "#l24" }, "Full Mock 200 ข้อ"),
+              TEST_ONLY ? el("a", { class: "btn mint", href: "#tests" }, "ลองแบบทดสอบอื่น →") : el("a", { class: "btn mint", href: "#l01" }, "เริ่มบทเรียนฟรี →"))
+            : el("button", { class: "btn mint", type: "button", onclick: () => { location.hash = homeHash(); } }, TEST_ONLY ? "ลองแบบทดสอบอื่น →" : "กลับแผนที่คอร์ส →")));
+      window.scrollTo({ top: 0 });
+    }
+    // IELTS-style mock (A12): raw out of 40 -> rough band (common published conversion, not official). Gap-fill items
+    // cannot be guessed; the low end of the range removes the expected guessing gain on choice items (1 / (options - 1) per wrong one).
+    function ieltsResults(parts, Lr, Rr, nL, nR) {
+      const bandOf = (raw, n, tab) => { const r = Math.round(Math.max(0, raw) * 40 / n); return (tab.find(([m]) => r >= m) || [0, 1])[1]; };
+      const LT = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [2, 2], [0, 1]];
+      const RT = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [2, 2], [0, 1]];
+      const guess = (secs) => secs.flatMap(qsOf).filter((q) => q.fmt !== "gap" && answers[q.id] != null && !isRight(q, answers[q.id])).reduce((s, q) => s + 1 / Math.max(1, q.letters.length - 1), 0);
+      const avg = (a, b) => Math.round((a + b)) / 2;
+      const L = didL ? bandOf(Lr, nL, LT) : null, R = bandOf(Rr, nR, RT);
+      const total = didL ? avg(L, R) : R;
+      const loR = bandOf(Rr - guess(MOCK.reading), nR, RT);
+      const lo = didL ? avg(bandOf(Lr - guess(MOCK.listening), nL, LT), loR) : loR;
+      const counted = Object.keys(parts).map(Number).filter((p) => didL || p >= 5);
+      const weakP = counted.sort((a, b) => parts[a][0] / parts[a][1] - parts[b][0] / parts[b][1])[0];
+      const LBL = Object.fromEntries([...MOCK.listening, ...MOCK.reading].map((s) => [s.part, lbl(s)]));
+      markDone(C.lessonId, "mock", { total, L, R, parts, at: Date.now() });
+      clearDraft();
+      const f1 = (b) => Number(b).toFixed(1);
+      const advice = !didL ? "ผลนี้มีแค่ Reading ทำ Listening ด้วยเพื่อดู Band รวมของการฟังและอ่าน"
+        : lo < 5.5 ? "ทวนบทของ Section / Passage ที่ได้ % ต่ำสุดในตาราง (ลิงก์ไปที่บท) แล้วทำ Mock ใหม่ใน 2 สัปดาห์ ยังไม่ควรจองสอบจริง"
+        : lo < 6.5 ? "ใกล้ระดับที่มหาวิทยาลัยส่วนใหญ่ขอ (6.0–6.5) แล้ว เก็บส่วนที่ได้น้อยที่สุดอีกรอบ และเริ่มฝึก Writing / Speaking กับติวเตอร์"
+        : "การฟังและอ่านอยู่ในระดับที่มหาวิทยาลัยส่วนใหญ่ขอแล้ว ใช้เวลาที่เหลือฝึก Writing / Speaking แล้วจองสอบจริงได้";
+      const lessonLinks = (p) => ((C.partLessons || {})[p] || []).map((id) => el("a", { href: "#" + id.toLowerCase(), style: "margin-right:8px" }, id));
+      put(
+        el("div", { class: "row" }, el("div", { class: "score" }, didL ? `Band ~${f1(total)}` : `R ~${f1(R)}`),
+          el("span", { class: "muted", style: "color:#4a537a" }, didL ? `Listening ~${f1(L)} (ถูก ${Lr}/${nL}) · Reading ~${f1(R)} (ถูก ${Rr}/${nR})` : `Reading ถูก ${Rr}/${nR}`)),
+        el("p", { class: "muted", style: "color:#4a537a" }, `ช่วงที่น่าจะเป็น: Band ${f1(Math.min(lo, total))}–${f1(total)} · ค่าต่ำของช่วงหักส่วนที่อาจเดาถูกในข้อเลือกตอบออกแล้ว · คิดจากการฟังและอ่านเท่านั้น (ไม่รวม Writing / Speaking) · เป็นการประมาณของ EZPZ ไม่ใช่คะแนนทางการของ IELTS`),
+        el("p", { class: "fb" }, advice),
+        el("div", { class: "md" }, el("div", { class: "tw" }, el("table", null, el("thead", null, el("tr", null, ["ส่วน", "ถูก", "%", "ทวนบท"].map((h) => el("th", null, h)))),
+          el("tbody", null, Object.keys(parts).map(Number).map((p) => el("tr", { style: p === weakP ? "background:#fdecef" : null },
+            el("td", null, `${p <= 4 ? "Listening" : "Reading"} ${LBL[p]}${p === weakP ? " (อ่อนที่สุด)" : ""}`), el("td", null, `${parts[p][0]}/${parts[p][1]}`),
+            el("td", null, `${Math.round(parts[p][0] / parts[p][1] * 100)}%`), el("td", null, lessonLinks(p)))))))),
+        reviewBlock([...MOCK.listening, ...MOCK.reading].map((sec) => [`${sec.part <= 4 ? "Listening" : "Reading"} ${lbl(sec)}`, qsOf(sec).filter((q) => !isRight(q, answers[q.id]))]),
+          (q) => [answerLine(q), explain(q, answers[q.id] ?? null)]),
+        el("div", { class: "panel-foot" }, el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: () => { fresh(); intro(); } }, "สอบใหม่"),
+          formLink(C.src, [`band=${total}`, `L=${L ?? "-"}`, `R=${R}`, "parts=" + Object.keys(parts).map((p) => `${p}:${parts[p][0]}/${parts[p][1]}`).join("|")], "ส่งผล Mock + รับแผนต่อไป")),
+          el("button", { class: "btn mint", type: "button", onclick: () => { location.hash = homeHash(); } }, "กลับแผนที่คอร์ส →")));
+      window.scrollTo({ top: 0 });
+    }
+    box.replaceChildren(el("p", null, "กำลังโหลดข้อสอบ..."));
+    (TESTS[C.file] ? Promise.resolve(TESTS[C.file]) : fetch(C.file).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
+      .then((m) => { MOCK = TESTS[C.file] = m; intro(); })
+      .catch(() => box.replaceChildren(el("p", null, "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง")));
+  }
+
+  // Practice: untimed, adaptive (start level 3; 2 right in a row -> +1, a wrong -> -1)
+  function viewPractice(ctx) {
+    if (ctx.c.practice.convs) return viewConvPractice(ctx);
+    const review = ctx.id === REVIEW_LESSON;
+    const mine = review ? reviewItems() : [];
+    const pool = review ? [...mine, ...ctx.c.practice.items] : ctx.c.practice.items; const used = new Set(); const log = [];
+    let lvl = 3, streak = 0;
+    const box = el("div", { class: "sheet quiz" }); ctx.body.append(box);
+    if (review) ctx.body.prepend(el("p", { class: "fb" }, mine.length
+      ? `ชุดนี้เริ่มด้วยข้อ Part 5 ที่คุณเคยตอบผิด ${mine.length} ข้อ แล้วต่อด้วยชุดรวม ${ctx.c.practice.items.length} ข้อ ข้อที่ตอบถูกรอบนี้จะออกจากรายการข้อที่ผิด`
+      : `ยังไม่มีข้อ Part 5 ที่คุณเคยตอบผิดในเบราว์เซอร์นี้ จึงเริ่มที่ชุดรวม ${ctx.c.practice.items.length} ข้อ (กฎ M1–M6)`));
+    const pick = () => {
+      const left = pool.filter((x) => !used.has(x.id)); if (!left.length) return null;
+      if (review) return left[0]; // review keeps its order: your past mistakes first
+      const d = Math.min(...left.map((x) => Math.abs(x.level - lvl)));
+      const near = left.filter((x) => Math.abs(x.level - lvl) === d);
+      return near[Math.floor(Math.random() * near.length)];
+    };
+    const paint = () => {
+      stopAudio();
+      const it = pick();
+      if (!it) {
+        markDone(ctx.id, "practice");
+        const right = log.filter((r) => r.ok).length;
+        box.replaceChildren(el("div", { class: "qmeta" }, el("b", null, "สรุปแบบฝึก")), el("div", { class: "score" }, `${right}/${log.length}`),
+          el("p", null, right / log.length >= 0.7 ? "พร้อมสอบ Mini Test แล้ว" : "ลองอ่านเอกสารสรุปอีกรอบ แล้วทำแบบฝึกใหม่ก่อนสอบ"),
+          el("ol", { class: "review" }, log.map((r) => el("li", null, el("span", { class: r.ok ? "v" : "x" }, r.ok ? "✓ " : "✗ "), answerLine(r.it)))),
+          el("div", { class: "panel-foot" }, el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: () => viewPracticeRestart(ctx) }, "ทำใหม่"),
+            formLink(`${ctx.id}-practice`, [`score=${right}/${log.length}`, "ans=" + log.map((r) => `${r.it.id}:${r.ok ? "r" : "w"}`).join(",")])),
+            el("button", { class: "btn mint", type: "button", onclick: ctx.next }, ctx.c.minitest ? "ไป Mini Test →" : "จบบทนี้ →")));
+        return;
+      }
+      used.add(it.id);
+      const fb = el("div");
+      const v = itemView(it, { playButton: true, maxPlays: 3, lockUntilPlayed: true, onPick: (j, btns) => {
+        stopAudio();
+        btns.forEach((b, k) => { b.disabled = true; b.dataset.lock = "1"; if (k === it.key) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
+        const ok = j === it.key; log.push({ it, ok }); noteResult(ctx.id, it, ok);
+        if (ok) { streak++; if (streak >= 2) { lvl = Math.min(9, lvl + 1); streak = 0; } } else { lvl = Math.max(1, lvl - 1); streak = 0; }
+        fb.replaceChildren(explain(it, j), el("div", { class: "panel-foot" }, el("span", { class: "muted", style: "color:#4a537a" }, ok ? "ตอบถูก ข้อต่อไปจะยากเท่าเดิมหรือยากขึ้น" : "ตอบผิด ข้อต่อไปจะง่ายลง"),
+          el("button", { class: "btn small mint", type: "button", onclick: paint }, "ข้อต่อไป ›")));
+      } });
+      box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `ข้อ ${log.length + 1}/${pool.length}`), ` · ระดับข้อ ${it.level} (${cefrOf(it.level)})`), el("span", null, "ไม่จับเวลา · เฉลยทันที")),
+        el("div", { class: "prog" }, el("i", { style: `width:${log.length / pool.length * 100}%` })), ...v.parts, fb);
+    };
+    paint();
+  }
+  const viewPracticeRestart = (ctx) => { ctx.body.replaceChildren(); viewPractice(ctx); };
+
+  // Mini test: Part 5 = total countdown; Part 1 = each clip plays once, then 5 s to answer
+  function viewMini(ctx) {
+    const m = ctx.c.minitest; const items = m.items; const photo = items[0].kind !== "sentence"; // listening mini test: each clip plays once
+    // TCAS course: pace text from the lesson's exam (TGAT1 = 60 items / 60 min; A-Level = 80 items / 90 min) and the real per-item time
+    const per = Math.round(m.seconds / items.length), aLevel = (DATA.lessons.find((l) => l.id === ctx.id) || {}).exam === "a_level";
+    const uniPace = aLevel ? `ข้อละประมาณ ${per} วินาที A-Level จริงข้อละประมาณ 68 วินาที`
+      : per >= 60 ? "ข้อละ 1 นาที เท่าความเร็ว TGAT1" : `ข้อละ ${per} วินาที เร็วกว่า TGAT1 จริง`;
+    const box = el("div", { class: "sheet quiz" }); ctx.body.append(box);
+    const best = (progress[ctx.id] || {}).mini;
+    const intro = () => box.replaceChildren(el("h2", null, "Mini Test"),
+      el("p", null, m.convs && !m.gaps ? `${m.convs.length} ${m.part === 7 ? "ชุด" : "บทความ"} ${items.length} ข้อ จับเวลารวม ${Math.floor(m.seconds / 60)} นาที ${m.seconds % 60} วินาที (${DATA === GOV ? "ประมาณ 1 นาทีต่อข้อ เท่าข้ออ่าน ก.พ." : DATA === UNI ? uniPace : DATA === STR ? "ข้อละ 1 นาที" : DATA === KRU ? "ข้อละ 75 วินาที รวมเวลาอ่านบทความ" : DATA === ABR ? "ข้อละ 90 วินาที เท่าความเร็ว IELTS Reading" : `เท่าความเร็ว Part ${m.part} จริง`}) ย้อนกลับไปแก้บทความก่อนหน้าได้ · เฉลยตอนจบ · ผ่านที่ ${m.pass}/${items.length}`
+        : m.convs ? `${m.convs.length} ชุด ${items.length} ข้อ ${DATA === ABR ? "แบบ IELTS Listening" : `เหมือน Part ${m.part} จริง`}: มีเวลาอ่านคำถาม 8 วินาที ${DATA === ABR ? (m.part === 4 ? "เลกเชอร์/ประกาศ" : "บทสนทนา") : m.part === 4 ? "ทอล์ก" : "บทสนทนา"}เล่นครั้งเดียว แล้วมีเวลาตอบข้อละ ${m.gaps[0]} วินาที (ข้อกราฟิก ${m.gaps[1]} วินาที) · ผ่านที่ ${m.pass}/${items.length}`
+        : photo ? `${items.length} ข้อ เหมือน Part ${items[0].kind === "photo" ? 1 : 2} จริง: ฟังได้ครั้งเดียว เสียงจบแล้วมีเวลา 5 วินาทีก่อนไปข้อถัดไป · ผ่านที่ ${m.pass}/${items.length}`
+        : `${items.length} ข้อ จับเวลารวม ${Math.floor(m.seconds / 60)} นาที ${m.seconds % 60} วินาที (${DATA === GOV ? "ข้อละ 45 วินาที เท่าความเร็วสอบ ก.พ. จริง"
+          : DATA === UNI ? uniPace
+          : DATA === STR ? "ข้อละ 45 วินาที ช้ากว่า TOEIC จริง เพื่อให้คิดทัน"
+          : DATA === KRU ? "ข้อละ 1 นาที ใกล้เคียงความเร็วภาค ข วิชาเอก"
+          : DATA === JOB || DATA === ABR ? "ข้อละ 1 นาที"
+          : "เท่าความเร็ว Part 5 จริง"}) · เฉลยตอนจบ · ผ่านที่ ${m.pass}/${items.length}`),
+      ctx.focus ? el("p", { class: "fb" }, "บทนี้เป็นทักษะที่คุณควรเน้น ถ้ายังไม่ได้ทำแบบฝึก แนะนำให้ทำก่อน") : null,
+      best ? el("p", { class: "muted", style: "color:#4a537a" }, `ครั้งล่าสุด: ${best.score}/${items.length} ${best.pass ? "(ผ่าน)" : "(ยังไม่ผ่าน)"}`) : null,
+      el("button", { class: "btn", type: "button", onclick: run }, "เริ่มสอบ"));
+    const answers = new Array(items.length).fill(null);
+    function finish() {
+      stopAudio(); clearTimers();
+      const score = answers.filter((a, i) => a === items[i].key).length; const pass = score >= m.pass;
+      markDone(ctx.id, "mini", { score, pass: pass || !!(best && best.pass) });
+      items.forEach((it, i) => noteResult(ctx.id, it, answers[i] === it.key));
+      const wrongRules = {};
+      items.forEach((it, i) => { if (answers[i] !== it.key && it.rule) wrongRules[it.rule] = (wrongRules[it.rule] || 0) + 1; });
+      const ruleTips = Object.entries(wrongRules).sort((a, b) => b[1] - a[1]);
+      box.replaceChildren(el("div", { class: "row" }, el("div", { class: "score" }, `${score}/${items.length}`), el("span", { class: "verdict " + (pass ? "pass" : "fail") }, pass ? "ผ่าน" : "ยังไม่ผ่าน")),
+        el("p", null, pass ? "ผ่านบทนี้แล้ว ไปบทต่อไปได้เลย" : `ต้องได้ ${m.pass} ข้อ ทบทวนจุดที่ผิดด้านล่าง แล้วสอบใหม่ได้ทันที`),
+        ruleTips.length ? el("div", { class: "fb no" }, el("h4", null, "กฎที่ควรทบทวน"), el("ul", null, ruleTips.map(([r, n]) => el("li", null, `${r} ${curRules[r] || ""}: ผิด ${n} ข้อ`)))) : null,
+        el("details", { open: !pass }, el("summary", null, "ดูเฉลยทุกข้อ"),
+          el("ol", { class: "review" }, items.map((it, i) => el("li", null,
+            el("span", { class: answers[i] === it.key ? "v" : "x" }, answers[i] === it.key ? "✓ " : "✗ "),
+            it.kind === "photo" ? el("span", null, el("img", { src: it.photo, alt: "", style: "width:120px;border-radius:8px;vertical-align:middle;margin-right:8px" }), it.options[it.key]) : answerLine(it),
+            el("div", { style: "margin-top:4px" }, explain(it, answers[i])))))),
+        el("div", { class: "panel-foot" }, el("div", { class: "row" }, el("button", { class: "btn small ghost", type: "button", onclick: () => { answers.fill(null); run(); } }, "สอบใหม่"),
+          formLink(`${ctx.id}-mini`, [`score=${score}/${items.length}`, "ans=" + items.map((it, i) => `${it.id}:${answers[i] == null ? "s" : answers[i] === it.key ? "r" : "w"}${answers[i] == null ? "" : it.letters[answers[i]]}`).join(",")])),
+          el("button", { class: "btn mint", type: "button", onclick: () => { location.hash = homeHash(); } }, "กลับแผนที่คอร์ส →")));
+    }
+    async function run() {
+      answers.fill(null);
+      if (m.convs) return runConvMini(m, box, answers, finish);
+      if (!photo) {
+        let left = m.seconds, i = 0;
+        const tmr = el("span", { class: "timer" });
+        const tick = () => { tmr.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`; tmr.classList.toggle("low", left <= 30); };
+        const show = () => {
+          if (i >= items.length) return finish();
+          const it = items[i];
+          const v = itemView(it, { onPick: (j) => { answers[i] = j; i++; show(); } });
+          box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `ข้อ ${i + 1}/${items.length}`), " · ไม่มีเฉลยระหว่างสอบ"), tmr),
+            el("div", { class: "prog" }, el("i", { style: `width:${i / items.length * 100}%` })), ...v.parts);
+          tick();
+        };
+        timers.push(setInterval(() => { left--; tick(); if (left <= 0) finish(); }, 1000));
+        show();
+        return;
+      }
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i];
+        const status = el("span", { class: "timer" }, "🔊 กำลังเล่นเสียง");
+        const v = itemView(it, { onPick: (j, btns) => { answers[i] = j; btns.forEach((b, k) => b.classList.toggle("picked", k === j)); } });
+        box.replaceChildren(el("div", { class: "qmeta" }, el("span", null, el("b", null, `ข้อ ${i + 1}/${items.length}`), " · ฟังได้ครั้งเดียว"), status),
+          el("div", { class: "prog" }, el("i", { style: `width:${i / items.length * 100}%` })), ...v.parts);
+        const finished = await playClip(it.audio);
+        if (!finished || !box.isConnected) return;
+        for (let s = 5; s > 0; s--) { status.textContent = `ตอบภายใน ${s} วินาที`; await new Promise((r) => timers.push(setTimeout(r, 1000))); if (!box.isConnected) return; }
+      }
+      finish();
+    }
+    intro();
+  }
+
+  // ---------- boot ----------
+  const getJSON = (f) => fetch(f).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  if (TEST_ONLY) { window.addEventListener("hashchange", route); route(); return; }
+  Promise.all([getJSON("course.json").catch(() => null), getJSON("gov.json").catch(() => null), getJSON("uni.json").catch(() => null),
+    getJSON("starter.json").catch(() => null), getJSON("booster.json").catch(() => null), getJSON("kru-course.json").catch(() => null), getJSON("job.json").catch(() => null), getJSON("abroad.json").catch(() => null), getJSON("grammar.json").catch(() => null)]).then(([d, g, u, st, bs, kr, jo, ab, gr]) => {
+    if (!d && !bs && !ab && !gr) throw new Error("no course data");
+    FND = d; GOV = g; UNI = u; STR = st; BST = bs; KRU = kr; JOB = jo; ABR = ab; GRM = gr; DATA = FND || BST || ABR || GRM; window.addEventListener("hashchange", route); route();
+  }).catch(() => {
+    $app.replaceChildren(el("p", null, "โหลดข้อมูลบทเรียนไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง"));
+  });
+})();
+</script>

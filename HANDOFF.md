@@ -6,17 +6,15 @@
 เว็บแบบทดสอบและคอร์สภาษาอังกฤษสำหรับคนไทย แบ่งตามเป้าหมาย (TOEIC, สอบราชการ ก.พ., TGAT/A-Level, ครูผู้ช่วย, ไปเรียนต่อแนว IELTS, สมัครงาน, ปูพื้นไวยากรณ์)
 
 - **เว็บที่เปิดแล้ว (เฟส 1):** https://ezpzenglish.xyz เปิดเฉพาะแบบทดสอบฟรี 8 แบบ ยังไม่เปิดคอร์ส
-- **repo นี้ (`ezpz-english-source`, ส่วนตัว):** ต้นฉบับทั้งหมด ข้อสอบ บทเรียน เสียง รูป และสคริปต์สร้างเว็บ
-- **repo `ezpz-english` (สาธารณะ):** เฉพาะไฟล์เว็บที่สร้างแล้ว GitHub Pages ใช้ repo นี้ อย่าแก้ไฟล์ในนั้นตรงๆ ให้แก้ที่ต้นฉบับแล้วสร้างใหม่
+- **repo เดียว `ezpz-english` (สาธารณะ):** ต้นฉบับทั้งหมด (ข้อสอบ บทเรียน เสียง รูป สคริปต์) อยู่ที่ root และเว็บที่สร้างแล้วอยู่ในโฟลเดอร์ `docs/` ซึ่ง GitHub Pages ใช้ขึ้นเว็บ ห้ามแก้ไฟล์ใน `docs/` ตรงๆ ให้แก้ที่ต้นฉบับแล้วรัน `build_site.py`
 
 ## ติดตั้งครั้งแรก
 1. ติดตั้ง Python 3.12 และ Git
 2. `pip install -r requirements.txt`
-3. Clone repo นี้ แล้ว clone เว็บไว้ในโฟลเดอร์ `site/`:
+3. Clone repo:
    ```
-   git clone https://github.com/marchnoppadon-dev/ezpz-english-source.git ezpz-english
+   git clone https://github.com/marchnoppadon-dev/ezpz-english.git
    cd ezpz-english
-   git clone https://github.com/marchnoppadon-dev/ezpz-english.git site
    ```
 4. สร้างไฟล์ทั้งหมดครั้งแรก (ดูหัวข้อถัดไป)
 
@@ -27,17 +25,17 @@ python -X utf8 tools/export_lesson_player.py
 python -X utf8 tools/sync_pages.py
 python -X utf8 tools/export_review_data.py
 python -X utf8 tools/qc_items.py        (ทุกหมวดต้องได้ 0)
-python -X utf8 tools/build_site.py      (สร้างเว็บเฟส 1 ลงใน site/)
+python -X utf8 tools/build_site.py      (สร้างเว็บเฟส 1 ลงใน docs/)
 ```
-อัปเว็บจริง: `cd site` แล้ว `git pull --rebase`, `git add -A`, `git commit -m "..."`, `git push` เว็บจะอัปเดตใน 1–2 นาที
+อัปเว็บจริง: `git pull --rebase`, `git add -A`, `git commit -m "..."`, `git push` (repo เดียวกัน) เว็บจะอัปเดตใน 1–2 นาที
 
-ดูเว็บในเครื่อง: `python -m http.server 8772 --directory site` แล้วเปิด http://localhost:8772
+ดูเว็บในเครื่อง: `python -m http.server 8772 --directory docs` แล้วเปิด http://localhost:8772
 
 ## กฎที่ห้ามพลาด
 1. **ห้ามอัปข้อมูลส่วนตัวของผู้ทดสอบ** (ไฟล์ CSV จาก Google Form และ `pilot/replies-*.md`) ขึ้น git หรือที่ไหนก็ตาม ไฟล์ `.gitignore` กันไว้แล้ว
 2. **ข้อสอบทุกข้อต้องแต่งใหม่** ห้ามคัดลอกข้อสอบจริงของ ETS, IELTS, สำนักงาน ก.พ. หรือ ทปอ.
 3. **เฟส 1 ห้ามมีข้อมูลคอร์สบนเว็บ** สคริปต์ `build_site.py` จะหยุดทำงานถ้ามีไฟล์คอร์สหลุดเข้าไป
-4. **ห้ามลบ** `site/CNAME` (ผูกโดเมน) และ `site/googlea17995944ffddcd5.html` (ยืนยันเจ้าของกับ Google Search Console) สคริปต์สร้างให้เองอยู่แล้ว
+4. **ห้ามลบ** `docs/CNAME` (ผูกโดเมน) และ `docs/googlea17995944ffddcd5.html` (ยืนยันเจ้าของกับ Google Search Console) สคริปต์สร้างให้เองอยู่แล้ว
 5. แก้ข้อสอบแล้วต้องรันคำสั่งชุดด้านบนจนถึง `qc_items.py` ทุกครั้ง
 
 ## งานที่เหลือ (30 พ.ย. 2569)
