@@ -82,7 +82,7 @@
       "rationale_th": "write-wrote-written V2 = wrote",
       "distractor_notes_th": {
         "B": "ไม่มีรูปนี้",
-        "C": "ผิดรูป",
+        "C": "write ตามด้วยกรรม (a letter) ได้เลย ไม่มี at",
         "D": "written เป็น V3 ต้องมี have"
       },
       "trick_th": "ไม่มี have → V2",
@@ -110,7 +110,7 @@
       "rationale_th": "cost-cost-cost",
       "distractor_notes_th": {
         "A": "cost เป็นกลุ่ม AAA",
-        "B": "ผิดรูป",
+        "B": "last year เป็นอดีต และ cost ตามด้วยราคาได้เลย ไม่มี at",
         "D": "ขาด was"
       },
       "trick_th": "AAA: cost ไม่เปลี่ยน",
@@ -166,7 +166,7 @@
       "rationale_th": "come-came-come",
       "distractor_notes_th": {
         "A": "ไม่มีรูปนี้",
-        "B": "ผิดรูป",
+        "B": "หลัง has ต้องใช้ V3 *come* และไม่มี at หน้า late",
         "C": "หลัง has ใช้ V3"
       },
       "trick_th": "ABA: V3 = V1",
@@ -195,7 +195,7 @@
       "distractor_notes_th": {
         "A": "ate เป็น V2",
         "C": "หลัง have ใช้ V3",
-        "D": "ผิดรูป"
+        "D": "หลัง have ต้องใช้ V3 *eaten* ไม่ใช่ V-ing"
       },
       "trick_th": "have + V3",
       "trick_level": "solve",

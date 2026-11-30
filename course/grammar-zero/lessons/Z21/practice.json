@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z21-P",
+  "lesson": "Z21",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z21-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I have ______ apple in my bag.",
+      "options": {
+        "A": "the",
+        "B": "an",
+        "C": "a",
+        "D": "(no article)"
+      },
+      "key": "B",
+      "rationale_th": "apple นับได้ เอกพจน์ ขึ้นต้นเสียงสระ → an",
+      "distractor_notes_th": {
+        "A": "พูดถึงครั้งแรก คนฟังยังไม่รู้ว่าลูกไหน",
+        "C": "apple ขึ้นต้นด้วยเสียงสระ แอ- ต้องใช้ an",
+        "D": "apple นับได้และเป็นเอกพจน์ ต้องมี a / an / the นำหน้า"
+      },
+      "trick_th": "ฟังเสียงแรก: สระ → an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My mother is ______ teacher.",
+      "options": {
+        "A": "an",
+        "B": "(no article)",
+        "C": "the",
+        "D": "a"
+      },
+      "key": "D",
+      "rationale_th": "บอกอาชีพ + เสียงพยัญชนะ → a",
+      "distractor_notes_th": {
+        "A": "teacher ขึ้นต้นด้วยเสียง ท ซึ่งเป็นพยัญชนะ",
+        "B": "อาชีพของคนคนเดียวต้องมี a / an นำหน้า",
+        "C": "แค่บอกอาชีพ ไม่ได้ชี้ครูคนที่รู้กันอยู่แล้ว"
+      },
+      "trick_th": "บอกอาชีพ → a / an เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "______ sun rises in the east.",
+      "options": {
+        "A": "The",
+        "B": "(no article)",
+        "C": "A",
+        "D": "An"
+      },
+      "key": "A",
+      "rationale_th": "สิ่งที่มีหนึ่งเดียวในโลก → the",
+      "distractor_notes_th": {
+        "B": "sun เป็นนามเอกพจน์ ต้องมี article นำหน้า",
+        "C": "ดวงอาทิตย์มีดวงเดียว ต้องใช้ the",
+        "D": "sun ขึ้นต้นเสียงพยัญชนะ และมีดวงเดียวจึงใช้ the"
+      },
+      "trick_th": "มีหนึ่งเดียว → the",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We waited for ______ hour.",
+      "options": {
+        "A": "a",
+        "B": "the",
+        "C": "an",
+        "D": "(no article)"
+      },
+      "key": "C",
+      "rationale_th": "hour ออกเสียง อาว (สระ) → an",
+      "distractor_notes_th": {
+        "A": "hour ไม่ออกเสียง h เสียงแรกคือสระ อาว",
+        "B": "แค่ 1 ชั่วโมง ไม่ได้ชี้ชั่วโมงที่รู้กัน",
+        "D": "hour นับได้และเป็นเอกพจน์ ต้องมี article"
+      },
+      "trick_th": "ดูเสียง ไม่ใช่ตัวอักษร: h ไม่ออกเสียง → an",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I usually go to work by ______ bus.",
+      "options": {
+        "A": "an",
+        "B": "(no article)",
+        "C": "a",
+        "D": "the"
+      },
+      "key": "B",
+      "rationale_th": "by bus / by car / by train ไม่มี article",
+      "distractor_notes_th": {
+        "A": "bus ขึ้นต้นเสียงพยัญชนะ และ by + ยานพาหนะไม่ใส่ article",
+        "C": "by + ยานพาหนะ เป็นสำนวน ไม่ใส่ article",
+        "D": "by + ยานพาหนะ ไม่ใส่ the"
+      },
+      "trick_th": "by + ยานพาหนะ → ไม่ใส่อะไรเลย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I saw a dog in the park. ______ dog was very big.",
+      "options": {
+        "A": "The",
+        "B": "An",
+        "C": "(no article)",
+        "D": "A"
+      },
+      "key": "A",
+      "rationale_th": "พูดถึงครั้งที่สอง → the",
+      "distractor_notes_th": {
+        "B": "dog ขึ้นต้นเสียงพยัญชนะ และเป็นตัวที่พูดถึงแล้ว",
+        "C": "dog เป็นนามเอกพจน์ ต้องมี article",
+        "D": "dog ถูกพูดถึงไปแล้วในประโยคแรก ครั้งที่สองใช้ the"
+      },
+      "trick_th": "ครั้งแรก a · ครั้งที่สอง the",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My brother plays ______ football every evening.",
+      "options": {
+        "A": "the",
+        "B": "an",
+        "C": "a",
+        "D": "(no article)"
+      },
+      "key": "D",
+      "rationale_th": "play + กีฬา → ไม่ใส่ article",
+      "distractor_notes_th": {
+        "A": "play + กีฬาไม่ใส่ the (the ใช้กับเครื่องดนตรี)",
+        "B": "football ขึ้นต้นเสียงพยัญชนะ และชื่อกีฬาไม่ใส่ article",
+        "C": "ชื่อกีฬาไม่ใส่ article"
+      },
+      "trick_th": "play + กีฬา → ไม่ใส่ · play + ดนตรี → the",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She can play ______ piano very well.",
+      "options": {
+        "A": "an",
+        "B": "the",
+        "C": "a",
+        "D": "(no article)"
+      },
+      "key": "B",
+      "rationale_th": "play + เครื่องดนตรี → the",
+      "distractor_notes_th": {
+        "A": "piano ขึ้นต้นเสียงพยัญชนะ และต้องใช้ the",
+        "C": "play + เครื่องดนตรี ต้องใช้ the",
+        "D": "เครื่องดนตรีหลัง play ต้องมี the"
+      },
+      "trick_th": "play the piano / the guitar",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "He is studying at ______ university in Chiang Mai.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "(no article)",
+        "D": "the"
+      },
+      "key": "A",
+      "rationale_th": "university ขึ้นต้นเสียง ยู (พยัญชนะ) → a",
+      "distractor_notes_th": {
+        "B": "university ออกเสียง ยู ซึ่งเป็นพยัญชนะ จึงใช้ a",
+        "C": "university นับได้และเป็นเอกพจน์ ต้องมี article",
+        "D": "เชียงใหม่มีหลายมหาวิทยาลัย ยังไม่ได้บอกว่าแห่งไหน"
+      },
+      "trick_th": "u ที่อ่านว่า ยู → a",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My sister is afraid of ______ snakes.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "(no article)",
+        "D": "the"
+      },
+      "key": "C",
+      "rationale_th": "พหูพจน์ที่พูดแบบทั่วไป → ไม่ใส่ article",
+      "distractor_notes_th": {
+        "A": "snakes เป็นพหูพจน์ ใช้ a ไม่ได้",
+        "B": "snakes เป็นพหูพจน์ และขึ้นต้นเสียงพยัญชนะ",
+        "D": "กลัวงูทุกตัวแบบทั่วไป ไม่ได้ชี้กลุ่มที่รู้กัน"
+      },
+      "trick_th": "พูดทั่วไป + พหูพจน์ → ไม่ใส่",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This is ______ best restaurant in town.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "(no article)",
+        "D": "the"
+      },
+      "key": "D",
+      "rationale_th": "ขั้นสูงสุด → the",
+      "distractor_notes_th": {
+        "A": "best ขึ้นต้นเสียงพยัญชนะ และขั้นสูงสุดใช้ the",
+        "B": "best เป็นขั้นสูงสุด ต้องใช้ the",
+        "C": "ขั้นสูงสุดต้องมี the นำหน้าเสมอ"
+      },
+      "trick_th": "the + best / -est",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "We have ______ lunch at noon.",
+      "options": {
+        "A": "the",
+        "B": "(no article)",
+        "C": "a",
+        "D": "an"
+      },
+      "key": "B",
+      "rationale_th": "have + มื้ออาหาร → ไม่ใส่ article",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ชี้มื้อพิเศษที่รู้กัน แค่กินมื้อกลางวันตามปกติ",
+        "C": "มื้ออาหารทั่วไปไม่ใส่ a (ใส่ได้เมื่อมีคำขยาย เช่น a big lunch)",
+        "D": "lunch ขึ้นต้นเสียงพยัญชนะ และมื้ออาหารไม่ใส่ article"
+      },
+      "trick_th": "have breakfast / lunch / dinner",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Could you turn off ______ light? I want to sleep.",
+      "options": {
+        "A": "a",
+        "B": "(no article)",
+        "C": "the",
+        "D": "an"
+      },
+      "key": "C",
+      "rationale_th": "รู้กันว่าไฟดวงไหน → the",
+      "distractor_notes_th": {
+        "A": "ทั้งสองคนรู้ว่าไฟดวงไหน (ไฟในห้องนี้) ต้องใช้ the",
+        "B": "light ในที่นี้คือหลอดไฟ นับได้เอกพจน์ ต้องมี article",
+        "D": "light ขึ้นต้นเสียงพยัญชนะ และเป็นไฟดวงที่รู้กัน"
+      },
+      "trick_th": "เห็นตรงหน้า รู้กันทั้งคู่ → the",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He wants to be ______ engineer.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "the",
+        "D": "(no article)"
+      },
+      "key": "A",
+      "rationale_th": "บอกอาชีพ + เสียงสระ → an",
+      "distractor_notes_th": {
+        "B": "engineer ขึ้นต้นด้วยเสียงสระ เอ็น ต้องใช้ an",
+        "C": "บอกอาชีพ ไม่ได้ชี้วิศวกรคนที่รู้กัน",
+        "D": "อาชีพของคนคนเดียวต้องมี a / an"
+      },
+      "trick_th": "อาชีพ → a / an ดูเสียงแรก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

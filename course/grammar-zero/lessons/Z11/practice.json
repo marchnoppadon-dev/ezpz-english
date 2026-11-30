@@ -194,7 +194,7 @@
       "rationale_th": "happen เป็นกริยาไม่มีกรรม → active เท่านั้น",
       "distractor_notes_th": {
         "B": "happen ไม่มีกรรม",
-        "C": "ผิดรูป",
+        "C": "was + V1 ไม่ได้ และ happen ทำเป็น passive ไม่ได้เลย",
         "D": "happen ไม่มีกรรม ทำเป็น passive ไม่ได้"
       },
       "trick_th": "happen / arrive / die → ห้าม passive",
@@ -277,7 +277,7 @@
       "key": "B",
       "rationale_th": "มี by + ผู้ทำ → passive",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "passive ต้องใช้ V3 ไม่ใช่ V1 และเป็นอดีต: was sent",
         "C": "the letter ส่งตัวเองไม่ได้",
         "D": "ความหมายคือจดหมายกำลังส่ง"
       },
@@ -363,7 +363,7 @@
       "distractor_notes_th": {
         "B": "ความหมายผิด",
         "C": "การประชุมเลื่อนตัวเองไม่ได้",
-        "D": "ผิดรูป"
+        "D": "ใส่ at หน้า until ไม่ได้ และขาด has been: การประชุมถูกเลื่อน"
       },
       "trick_th": "ประธานเป็นสิ่งของ + ถูกทำ → passive",
       "trick_level": "narrow",
@@ -389,7 +389,7 @@
       "key": "D",
       "rationale_th": "อาหารถูกเสิร์ฟเป็นประจำ → is + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "มี at อยู่แล้ว และขาด is: อาหารถูกเสิร์ฟต้องเป็น is served",
         "B": "ความหมายคืออาหารกำลังเสิร์ฟ",
         "C": "อาหารเสิร์ฟตัวเองไม่ได้"
       },

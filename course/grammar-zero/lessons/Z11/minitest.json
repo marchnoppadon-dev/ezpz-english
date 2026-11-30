@@ -25,7 +25,7 @@
       "key": "C",
       "rationale_th": "is + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "ใส่ at หน้า every day ไม่ได้ และขาด is: ต้องเป็น is cleaned",
         "B": "ความหมายผิด",
         "D": "ห้องทำความสะอาดตัวเองไม่ได้"
       },
@@ -55,7 +55,7 @@
       "distractor_notes_th": {
         "B": "หน้าต่างแตกเองไม่ใช่ความหมายนี้ ต้องเป็นถูกทำแตก",
         "C": "หลัง was ใช้ V3",
-        "D": "ผิดรูปและผิด tense"
+        "D": "by ต้องมีผู้ทำตามหลัง และ broke เป็นอดีต ต้องใช้ was"
       },
       "trick_th": "อดีต → was + V3",
       "trick_level": "solve",
@@ -82,7 +82,7 @@
       "rationale_th": "by + คน → passive",
       "distractor_notes_th": {
         "A": "ภาพวาดตัวเองไม่ได้",
-        "B": "ผิดรูป",
+        "B": "passive ต้องใช้ V3 ไม่ใช่ V1 และเป็นอดีต: was painted",
         "C": "ความหมายผิด"
       },
       "trick_th": "by + คน → be + V3",
@@ -137,7 +137,7 @@
       "key": "B",
       "rationale_th": "arrive ทำ passive ไม่ได้",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "was + V1 ไม่ได้ และ arrive ทำเป็น passive ไม่ได้เลย",
         "C": "arrive ไม่มีกรรม",
         "D": "arrive ไม่มีกรรม"
       },
@@ -195,7 +195,7 @@
       "distractor_notes_th": {
         "A": "เป็นอดีต",
         "B": "ผิดความหมาย",
-        "D": "ผิดรูป"
+        "D": "มี in อยู่แล้ว ใส่ at ไม่ได้ และกาแฟถูกปลูก ต้องใช้ is grown"
       },
       "trick_th": "ไม่สนใจผู้ทำ → passive",
       "trick_level": "solve",
@@ -221,7 +221,7 @@
       "key": "B",
       "rationale_th": "has hired → have been + V3 (ประธานใหม่พหูพจน์)",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "passive ต้องใช้ V3 hired และ has hired ต้องเป็น have been hired",
         "C": "ten new staff พหูพจน์",
         "D": "พนักงานไม่ได้เป็นผู้จ้าง"
       },

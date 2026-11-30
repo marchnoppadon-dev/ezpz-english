@@ -26,7 +26,7 @@
       "rationale_th": "เรียนต่อเนื่องมา 2 ปี",
       "distractor_notes_th": {
         "A": "she ใช้ has",
-        "B": "ผิดรูป",
+        "B": "for ซ้ำสองครั้ง และ for + ช่วงเวลาต้องใช้ has been + ing",
         "C": "for + ช่วงเวลา ต้องเป็น Perfect"
       },
       "trick_th": "for → has been + ing",
@@ -54,7 +54,7 @@
       "rationale_th": "ลืมไว้ก่อนที่จะรู้ตัว → had + V3",
       "distractor_notes_th": {
         "B": "เป็นปัจจุบัน",
-        "C": "ผิดรูป",
+        "C": "was + V1 ผิด ลืมไว้ก่อนรู้ตัวต้องใช้ had + V3",
         "D": "realised เป็นอดีต"
       },
       "trick_th": "เกิดก่อน → had V3",
@@ -83,7 +83,7 @@
       "distractor_notes_th": {
         "A": "บอกจำนวนที่อ่านจบแล้ว",
         "C": "บอกจำนวน (two books)",
-        "D": "ผิดรูป"
+        "D": "read ตามด้วยกรรม (two books) ได้เลย ไม่มี at"
       },
       "trick_th": "มีจำนวน → have V3",
       "trick_level": "narrow",
@@ -110,7 +110,7 @@
       "rationale_th": "อยู่ขอนแก่นก่อนย้าย → had + V3",
       "distractor_notes_th": {
         "B": "moved เป็นอดีต",
-        "C": "ผิดรูป",
+        "C": "was + V1 ผิด อยู่ก่อนย้ายต้องใช้ had + V3",
         "D": "เป็นปัจจุบัน"
       },
       "trick_th": "before + V2 → had V3",
@@ -165,8 +165,8 @@
       "key": "D",
       "rationale_th": "have + been + V-ing",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
-        "B": "ผิดรูป",
+        "A": "*at here* ผิด: here ไม่ต้องมีบุพบทนำหน้า",
+        "B": "หลัง have ต้องใช้ been + V-ing ไม่ใช่ V1",
         "C": "ขาด been"
       },
       "trick_th": "have you + been ing",
@@ -195,7 +195,7 @@
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
         "C": "got เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "was + V1 ผิด รถไฟออกไปก่อนต้องใช้ had + V3"
       },
       "trick_th": "By the time → had V3",
       "trick_level": "narrow",
@@ -222,7 +222,7 @@
       "rationale_th": "เล่าประสบการณ์ที่เกิดก่อน → had been",
       "distractor_notes_th": {
         "A": "said เป็นอดีต",
-        "B": "ผิดรูป",
+        "B": "was + V1 ผิด เล่าประสบการณ์ก่อนหน้าต้องใช้ had been",
         "D": "เป็นปัจจุบัน"
       },
       "trick_th": "said + เรื่องก่อนหน้า → had V3",

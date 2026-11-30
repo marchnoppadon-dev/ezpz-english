@@ -209,7 +209,7 @@
       "key": "D",
       "rationale_th": "right now → is + V-ing",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*cooked at dinner* ใช้ at ผิดที่ และ right now ต้องใช้ is cooking",
         "B": "right now = กำลัง",
         "C": "เป็นอดีต"
       },
@@ -239,7 +239,7 @@
       "distractor_notes_th": {
         "A": "ago ใช้ V2",
         "B": "ago เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "were ไม่ตามด้วย V1 และ ago ต้องใช้ V2 *moved*"
       },
       "trick_th": "ago → V2",
       "trick_level": "solve",
@@ -294,7 +294,7 @@
       "rationale_th": "since → have + V3",
       "distractor_notes_th": {
         "A": "ยังทำอยู่ถึงตอนนี้",
-        "C": "ผิดรูป",
+        "C": "since ซ้ำกับ since 2021 และ since ต้องใช้ have + V3",
         "D": "since → Perfect"
       },
       "trick_th": "since → have V3",
@@ -349,9 +349,9 @@
       "key": "C",
       "rationale_th": "เห็นหลักฐาน → going to",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
-        "B": "ผิดรูป",
-        "D": "ผิดรูป"
+        "A": "will ไม่มี to ตามหลัง: *will to snow* ไม่มีในภาษาอังกฤษ",
+        "B": "be going to ต้องมี be: *goes to snow* ไม่ใช่รูปอนาคต",
+        "D": "*is snowing to snow* กริยาซ้ำ ต้องเป็น is going to"
       },
       "trick_th": "หลักฐาน → going to",
       "trick_level": "narrow",
@@ -379,7 +379,7 @@
       "distractor_notes_th": {
         "B": "หลัง as soon as ห้าม will",
         "C": "เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "am ไม่ตามด้วย V1 หลัง as soon as ใช้ V1 เลย (land)"
       },
       "trick_th": "as soon as / when → V1",
       "trick_level": "narrow",
@@ -407,7 +407,7 @@
       "distractor_notes_th": {
         "A": "this soup เอกพจน์",
         "B": "taste (รสชาติ) ไม่ใช้ ing",
-        "C": "ผิดรูป"
+        "C": "*tasted at delicious* at เกินมา และรสตอนนี้ใช้ tastes"
       },
       "trick_th": "stative → ไม่ใช้ ing",
       "trick_level": "narrow",
@@ -461,7 +461,7 @@
       "key": "A",
       "rationale_th": "ทำต่อเนื่องมาถึงตอนนี้ → has been + V-ing",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "*ran at for an hour* at เกินมา และผลยังเห็นอยู่ต้องใช้ has been running",
         "C": "she's เป็นปัจจุบัน",
         "D": "ไม่ใช่ประจำ"
       },
@@ -489,7 +489,7 @@
       "key": "D",
       "rationale_th": "By + อนาคต → will have + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*learn at 500 words* at เกินมา และ By + อนาคต ต้องใช้ will have V3",
         "B": "อนาคต ต้องมี will",
         "C": "เป็นอดีต"
       },
@@ -517,7 +517,7 @@
       "key": "A",
       "rationale_th": "จุดเวลาในอนาคต + กำลัง → will be + V-ing",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "*have at dinner* at เกินมา และกำลังทำในอนาคตใช้ will be having",
         "C": "เป็นอดีต",
         "D": "เป็นปัจจุบัน"
       },
@@ -574,7 +574,7 @@
       "rationale_th": "ถูกรัก → is + V3",
       "distractor_notes_th": {
         "A": "ความหมายผิด",
-        "C": "ผิดรูป",
+        "C": "at เกินมาและขาด is: ถูกรักต้องเป็น is loved",
         "D": "อาหารรักเองไม่ได้"
       },
       "trick_th": "ทำเองไม่ได้ → be + V3",
@@ -686,7 +686,7 @@
       "rationale_th": "happen → active",
       "distractor_notes_th": {
         "B": "happen ทำ passive ไม่ได้",
-        "C": "ผิดรูป",
+        "C": "has ต้องตามด้วย V3 ไม่ใช่ V1 และ last night ต้องใช้ V2 happened",
         "D": "happen ไม่มีกรรม"
       },
       "trick_th": "happen ห้าม passive",
@@ -770,7 +770,7 @@
       "rationale_th": "Who เป็นประธาน → Who + V2",
       "distractor_notes_th": {
         "A": "ถามหาผู้ทำ ไม่ยืม did",
-        "B": "ผิดรูป",
+        "B": "หลัง did ต้องใช้ V1 ไม่ใช่ V2 *drove* และถามหาผู้ทำไม่ยืม did",
         "D": "ขาดกริยาแท้"
       },
       "trick_th": "ถามหาผู้ทำ → ไม่ยืม did",
@@ -1021,7 +1021,7 @@
       "key": "A",
       "rationale_th": "will → would",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "*is be* ผิด: มี be อยู่แล้ว ต้องถอย will → would",
         "C": "said → ถอย will → would",
         "D": "ผิดความหมาย"
       },

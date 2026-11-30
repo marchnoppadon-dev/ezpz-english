@@ -111,7 +111,7 @@
       "distractor_notes_th": {
         "A": "ไม่ได้ถามประสบการณ์",
         "B": "since ต้องตามด้วยจุดเวลา",
-        "D": "ผิดรูป"
+        "D": "at ลอยท้ายคำถามไม่ได้ และถามว่ามาหรือยังต้องใช้ yet"
       },
       "trick_th": "...yet? = มาหรือยัง",
       "trick_level": "solve",
@@ -139,7 +139,7 @@
       "distractor_notes_th": {
         "A": "ความหมายไม่เข้ากับ twice",
         "B": "gone = ยังไม่กลับ แต่ผู้พูดกลับมาแล้ว",
-        "C": "ผิดรูป"
+        "C": "was กับ been ใช้ซ้อนกันไม่ได้ ประสบการณ์ต้องใช้ have been"
       },
       "trick_th": "ประสบการณ์ไปที่ไหน → been to",
       "trick_level": "narrow",
@@ -193,7 +193,7 @@
       "key": "C",
       "rationale_th": "ago → V2",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง have ต้องใช้ V3 และ ago ต้องใช้ Past Simple",
         "B": "ago เป็นอดีต",
         "D": "ago ใช้ Past Simple"
       },
@@ -221,7 +221,7 @@
       "key": "B",
       "rationale_th": "เพิ่งเกิดและผลยังอยู่ (เลือดยังออก)",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "cut ตามด้วยกรรม (my finger) ได้เลย ไม่มี at",
         "C": "ไม่ใช่กำลังทำ",
         "D": "I ใช้ have"
       },

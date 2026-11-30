@@ -1,0 +1,1863 @@
+{
+  "set_id": "UT-003",
+  "exam": "tcas_tgat1_english_style",
+  "version": 1,
+  "created": "2026-12-01",
+  "note": "EZPZ original full-length mock 2 in the TGAT1 format (mytcas blueprint 91: 60 items, 60 minutes), calibrated to the real national mean (about 40%; target mix A2 6 / B1 30 / B2 21 / C1 3). Used in UNI-ENG U16. Not an official TCAS paper.",
+  "minutes": 60,
+  "pass_items": null,
+  "sections": [
+    [
+      "qr",
+      "ถาม-ตอบ"
+    ],
+    [
+      "sconv",
+      "บทสนทนาสั้น"
+    ],
+    [
+      "lconv",
+      "บทสนทนายาว"
+    ],
+    [
+      "tc",
+      "เติมข้อความ"
+    ],
+    [
+      "rc",
+      "อ่านจับใจความ"
+    ]
+  ],
+  "meta": {
+    "title": "Mock TGAT1 ชุด 2 · ระดับข้อสอบจริง",
+    "bar": "Mock TGAT1 60 ข้อ 60 นาที · แนะนำ: ถาม-ตอบ 7 · บทสนทนา 18 · เติมข้อความ 15 · อ่าน 20 นาที",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ จำนวนข้อ เวลา และรูปแบบเท่ากับ TGAT1 การสื่อสารภาษาอังกฤษ ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. ชุดนี้ปรับความยากให้ใกล้ข้อสอบจริง (ค่าเฉลี่ยระดับประเทศราว 40%) คะแนนจึงมักต่ำกว่าชุด 1 ไม่ต้องตกใจ",
+    "error_note": "จำนวนข้อและเวลาเท่าข้อสอบจริง แต่ข้อสอบจริงแต่ละปียากไม่เท่ากัน ใช้ดูระดับและส่วนที่ต้องทวน ไม่ใช่การทำนายคะแนนจริง",
+    "scale": 100,
+    "national_mean": 40.17,
+    "mean_year": "2569",
+    "lessons": {
+      "qr": "U02",
+      "sconv": "U03",
+      "lconv": "U03",
+      "tc": "U04, U05",
+      "rc": "U07, U08"
+    },
+    "goal": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)",
+    "src": "u16-mock2"
+  },
+  "items": [
+    {
+      "item_id": "UT-003-01",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Twice a week, usually.",
+        "B": "For about two hours.",
+        "C": "In the sports hall.",
+        "D": "Yes, it meets."
+      },
+      "key": "A",
+      "rationale_th": "How often ถามความถี่ ตอบจำนวนครั้ง",
+      "distractor_notes_th": {
+        "B": "ตอบระยะเวลา (How long)",
+        "C": "ตอบสถานที่ (Where)",
+        "D": "ตอบ Yes กับคำถาม Wh- ไม่ได้"
+      },
+      "trick_th": "How often → กี่ครั้ง (twice a week)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How often does your badminton club meet?\nB: ______",
+      "n": 1
+    },
+    {
+      "item_id": "UT-003-02",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I mind. Go ahead.",
+        "B": "Not at all. Go ahead.",
+        "C": "No, my eyes are tired.",
+        "D": "It's a very heavy bag."
+      },
+      "key": "B",
+      "rationale_th": "Would you mind = รังเกียจไหม ถ้ายอมช่วยต้องตอบปฏิเสธ (Not at all)",
+      "distractor_notes_th": {
+        "A": "Yes, I mind = ไม่ยอม แต่ต่อด้วย Go ahead ขัดกันเอง",
+        "C": "แปล keep an eye ตรงตัว (ช่วยดูแล ไม่ใช่ดวงตา)",
+        "D": "ไม่ได้ตอบว่าจะช่วยหรือไม่"
+      },
+      "trick_th": "Would you mind...? ยอม = Not at all / No problem",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Would you mind keeping an eye on my bag for a minute?\nB: ______",
+      "n": 2
+    },
+    {
+      "item_id": "UT-003-03",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "No, I have.",
+        "B": "Yes, I haven't.",
+        "C": "Yes, I have.",
+        "D": "No, I didn't see it."
+      },
+      "key": "C",
+      "rationale_th": "B เห็นเครื่องคิดเลข (อยู่ข้างเครื่องพิมพ์) จึงตอบ Yes, I have",
+      "distractor_notes_th": {
+        "A": "No ต้องคู่กับ haven't",
+        "B": "Yes ต้องคู่กับ have",
+        "D": "ขัดกับประโยคหลังที่บอกว่าเห็น"
+      },
+      "trick_th": "คำถามท้ายประโยค ตอบตามความจริง: เห็น = Yes, I have / ไม่เห็น = No, I haven't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: You haven't seen my calculator anywhere, have you?\nB: ______ It was next to the printer a minute ago.",
+      "n": 3
+    },
+    {
+      "item_id": "UT-003-04",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, you can get anything.",
+        "B": "The canteen closes at three.",
+        "C": "Sure, I'll get you something.",
+        "D": "An iced tea would be great, thanks."
+      },
+      "key": "D",
+      "rationale_th": "A เสนอจะซื้อของมาให้ B บอกสิ่งที่อยากได้และขอบคุณ",
+      "distractor_notes_th": {
+        "A": "แปล Can I ตรงตัว ไม่ได้บอกว่าอยากได้อะไร",
+        "B": "ไม่ได้ตอบข้อเสนอ",
+        "C": "เป็นประโยคของคนเสนอ (A) ไม่ใช่คนรับ"
+      },
+      "trick_th": "Can I get you anything? = เสนอ → บอกของที่อยากได้ + thanks / No, thanks",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I'm heading to the canteen. Can I get you anything?\nB: ______",
+      "n": 4
+    },
+    {
+      "item_id": "UT-003-05",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Oh no, that's a real shame.",
+        "B": "Well done! You deserve it.",
+        "C": "Never mind, it's my fault.",
+        "D": "Lucky you! When do you start?"
+      },
+      "key": "A",
+      "rationale_th": "ไม่ได้ทุน = ข่าวร้าย ต้องแสดงความเสียใจ และประโยคหลังเห็นใจที่ทำงานหนัก",
+      "distractor_notes_th": {
+        "B": "ใช้กับข่าวดี",
+        "C": "B ไม่ได้ทำผิดอะไร",
+        "D": "ใช้กับข่าวดี (ได้ทุน)"
+      },
+      "trick_th": "after all = สุดท้ายก็... + didn't → ข่าวร้าย → What a shame / I'm sorry to hear that",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I didn't get the scholarship after all.\nB: ______ You put so much work into that application.",
+      "n": 5
+    },
+    {
+      "item_id": "UT-003-06",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Neither am I.",
+        "B": "I'm with you on that.",
+        "C": "I couldn't disagree more.",
+        "D": "So do I."
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังบอกว่าเรียนที่บ้านไม่มีสมาธิ = เห็นด้วยกับ A · I'm with you on that = เห็นด้วย",
+      "distractor_notes_th": {
+        "A": "A ใช้ don't think ต้องเป็น Neither do I ไม่ใช่ am",
+        "C": "= ไม่เห็นด้วยอย่างยิ่ง ขัดกับประโยคหลัง",
+        "D": "So do I ใช้กับประโยคบอกเล่า แต่ A พูดปฏิเสธ"
+      },
+      "trick_th": "ประโยคหลังช่องบอกท่าที (เห็นด้วย) แล้วตัดตัวที่กริยาช่วยไม่ตรง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I don't think online classes are as effective as face-to-face ones.\nB: ______ I find it much harder to concentrate at home.",
+      "n": 6
+    },
+    {
+      "item_id": "UT-003-07",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "I1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "I'm afraid it was a disaster.",
+        "B": "It went on for hours.",
+        "C": "Better than I expected, actually.",
+        "D": "It's going to be fine, don't worry."
+      },
+      "key": "C",
+      "rationale_th": "ครูขอสไลด์ไปด้วย = ผลออกมาดี ดีกว่าที่คิดไว้",
+      "distractor_notes_th": {
+        "A": "ขัดกับที่ครูขอสไลด์ (even = ถึงขั้น ในทางดี)",
+        "B": "go on = ยืดเยื้อ ไม่ได้ตอบว่าผลเป็นอย่างไร",
+        "D": "พูดถึงอนาคต แต่การนำเสนอจบไปแล้ว"
+      },
+      "trick_th": "How did it go? = ผลเป็นยังไง → ดูประโยคหลังว่าดีหรือแย่",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How did your presentation go? You were so nervous yesterday.\nB: ______ The teacher even asked for a copy of my slides.",
+      "n": 7
+    },
+    {
+      "item_id": "UT-003-08",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I happen to know.",
+        "B": "It takes about ten minutes.",
+        "C": "No, I don't have any cash.",
+        "D": "There's one inside the mall."
+      },
+      "key": "D",
+      "rationale_th": "Do you happen to know where...? = ถามสถานที่แบบสุภาพ ตอบสถานที่",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes แต่ไม่บอกที่ ไม่ได้ช่วยอะไร",
+        "B": "ตอบเวลาเดินทาง ไม่ใช่ที่",
+        "C": "A ไม่ได้ขอยืมเงิน"
+      },
+      "trick_th": "คำถามซ้อน (Do you know where...?) → คำตอบจริงคือ where = สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Do you happen to know where the nearest ATM is?\nB: ______",
+      "n": 8
+    },
+    {
+      "item_id": "UT-003-09",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "I1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "The sooner, the better.",
+        "B": "There's no rush at all.",
+        "C": "Better late than never.",
+        "D": "Let's sleep on it."
+      },
+      "key": "A",
+      "rationale_th": "B ไม่อยากทิ้งงานไว้ถึงนาทีสุดท้าย จึงเห็นว่าเริ่มเร็วยิ่งดี",
+      "distractor_notes_th": {
+        "B": "= ไม่ต้องรีบ ขัดกับประโยคหลัง",
+        "C": "= ช้าดีกว่าไม่ทำ ใช้เมื่อทำช้าไปแล้ว",
+        "D": "= ขอคิดถึงพรุ่งนี้ ขัดกับที่อยากเริ่มเลย"
+      },
+      "trick_th": "ประโยคหลัง (don't leave it until the last minute) = รีบทำ → เลือกสำนวนที่แปลว่ายิ่งเร็วยิ่งดี",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Should we start the group report tonight?\nB: ______ We have three other deadlines this week, so let's not leave it until the last minute.",
+      "n": 9
+    },
+    {
+      "item_id": "UT-003-10",
+      "section": "qr",
+      "question_type": "question_response",
+      "rule": "I1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "No, she turned me down flat.",
+        "B": "It didn't take any persuading.",
+        "C": "I'm still working on her.",
+        "D": "She wouldn't hear of it."
+      },
+      "key": "B",
+      "rationale_th": "พลอยสมัครเองก่อนจะถูกชวน จึงไม่ต้องเกลี้ยกล่อมเลย",
+      "distractor_notes_th": {
+        "A": "turn down flat = ปฏิเสธทันที ขัดกับที่เธอสมัครแล้ว",
+        "C": "= ยังเกลี้ยกล่อมอยู่ แต่เธอสมัครไปแล้ว",
+        "D": "wouldn't hear of it = ไม่ยอมเด็ดขาด ขัดกับที่สมัคร"
+      },
+      "trick_th": "talk someone into = เกลี้ยกล่อม · ประโยคหลังบอกว่าสมัครเองแล้ว → ตัดทุกตัวที่แปลว่าปฏิเสธ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Did you manage to talk Ploy into joining the volunteer trip?\nB: ______ She'd signed up before I even asked.",
+      "n": 10
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "UT-003-SC1",
+      "section": "sconv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Officer: Good morning. [11]\nStudent: Hi. I'd like to change my dorm room. My roommate and I have very different schedules.\nOfficer: I see. [12] Most rooms are full until the end of the semester.\nStudent: Oh. Is there a waiting list I could join?\nOfficer: Yes. [13] We'll email you if something comes up.\nStudent: That's fine. Thanks for your help."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-11",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'd like to change my room.",
+            "B": "Where is the dorm office?",
+            "C": "What can I do for you?",
+            "D": "Thanks for your help."
+          },
+          "key": "C",
+          "rationale_th": "เจ้าหน้าที่ทักแล้วถามว่าให้ช่วยอะไร นักศึกษาจึงบอกธุระ",
+          "distractor_notes_th": {
+            "A": "เป็นประโยคของนักศึกษา ไม่ใช่เจ้าหน้าที่",
+            "B": "เจ้าหน้าที่อยู่ในสำนักงานแล้ว",
+            "D": "ใช้ตอนจบการสนทนา"
+          },
+          "trick_th": "บทบาท: เจ้าหน้าที่ → What can I do for you?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 11,
+          "n": 11
+        },
+        {
+          "item_id": "UT-003-12",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Sure, you can move today.",
+            "B": "Your roommate seems nice.",
+            "C": "That's a great schedule.",
+            "D": "I'm afraid that might take a while."
+          },
+          "key": "D",
+          "rationale_th": "ประโยคหลังบอกว่าห้องเต็มถึงปลายเทอม แปลว่าต้องรอนาน",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Most rooms are full",
+            "B": "ไม่เกี่ยวกับเรื่องย้ายห้อง",
+            "C": "ไม่ได้ตอบคำขอ"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ (rooms are full → ข่าวไม่ดี → I'm afraid...)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 12,
+          "n": 12
+        },
+        {
+          "item_id": "UT-003-13",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Just fill in this form with your details.",
+            "B": "No, there isn't one.",
+            "C": "Your new room is ready.",
+            "D": "You'll have to move out today."
+          },
+          "key": "A",
+          "rationale_th": "เจ้าหน้าที่ตอบ Yes ว่ามีรายชื่อรอ แล้วจะอีเมลไปหา จึงต้องให้กรอกข้อมูลติดต่อ",
+          "distractor_notes_th": {
+            "B": "ขัดกับ Yes ที่เพิ่งตอบ",
+            "C": "ขัดกับที่ห้องยังเต็มและต้องรอ",
+            "D": "ไม่มีเหตุให้ต้องย้ายออก"
+          },
+          "trick_th": "Yes + We'll email you → ต้องมีข้อมูลติดต่อ (fill in a form)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 13,
+          "n": 13
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-SC2",
+      "section": "sconv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Nok: I heard you're thinking of quitting the basketball team.\nTon: [14] My grades have dropped since I joined, and my parents aren't happy.\nNok: That's a pity. You're one of our best players. [15]\nTon: I've thought about that, but the coach says everyone must attend all four practices a week.\nNok: [16] Maybe you could talk to him about it after the exams.\nTon: Maybe. I'll see how it goes."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-14",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "No way, I love it too much.",
+            "B": "I'm seriously considering it.",
+            "C": "Who told you that? It's not true.",
+            "D": "I've already joined another team."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังให้เหตุผลว่าทำไมอยากออก (เกรดตก พ่อแม่ไม่พอใจ) จึงยอมรับว่ากำลังคิดจะออกจริง",
+          "distractor_notes_th": {
+            "A": "ขัดกับเหตุผลที่ตามมา",
+            "C": "ปฏิเสธข่าว แต่ประโยคหลังอธิบายเหตุผลที่จะออก",
+            "D": "เหตุผลคือเกรดตก ย้ายทีมไม่ช่วยอะไร"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 14,
+          "n": 14
+        },
+        {
+          "item_id": "UT-003-15",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Why don't you just quit, then?",
+            "B": "Have your grades gone up since?",
+            "C": "Couldn't you skip some of the practices?",
+            "D": "Who's the new coach this year?"
+          },
+          "key": "C",
+          "rationale_th": "ต้นตอบว่าโค้ชบังคับให้มาซ้อมครบทั้ง 4 ครั้ง แปลว่านกเสนอให้ซ้อมน้อยลง",
+          "distractor_notes_th": {
+            "A": "ขัดกับ That's a pity ที่นกไม่อยากให้ออก",
+            "B": "ต้นเพิ่งบอกว่าเกรดตก",
+            "D": "คำตอบไม่ใช่เรื่องโค้ชคนใหม่"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถาม (attend all four → ข้อเสนอเรื่องจำนวนครั้งที่ซ้อม)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 15,
+          "n": 15
+        },
+        {
+          "item_id": "UT-003-16",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's very generous of him.",
+            "B": "Then you have no problem.",
+            "C": "I'm glad to hear that.",
+            "D": "That seems a bit strict."
+          },
+          "key": "D",
+          "rationale_th": "กฎต้องซ้อมครบทุกครั้งทำให้ต้นลำบาก นกจึงว่ากฎเข้มไป แล้วแนะนำให้ไปคุยกับโค้ช",
+          "distractor_notes_th": {
+            "A": "กฎนี้ไม่ใช่ความใจดี",
+            "B": "ต้นยังมีปัญหาอยู่",
+            "C": "ข่าวนี้ไม่ใช่ข่าวดีสำหรับต้น"
+          },
+          "trick_th": "ประโยคหลัง (talk to him about it) = มองว่ากฎเป็นปัญหา → ท่าทีเชิงลบ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 16,
+          "n": 16
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-SC3",
+      "section": "sconv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Agent: Thank you for calling ShopEasy. How can I help?\nCustomer: [17]\nAgent: I'm sorry to hear that. Could you give me your order number?\nCustomer: It's 58214.\nAgent: Thanks. [18]\nCustomer: Yes, the jacket arrived on Monday, but it's a size too small.\nAgent: [19] We can send you a larger one free of charge, or give you a full refund.\nCustomer: [20] I really like the colour.\nAgent: No problem. A courier will collect the old one on Thursday."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-17",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I've got a problem with my order.",
+            "B": "I'd like to order a jacket.",
+            "C": "Can I speak to the courier?",
+            "D": "Thank you for calling."
+          },
+          "key": "A",
+          "rationale_th": "พนักงานตอบ I'm sorry to hear that และขอเลขคำสั่งซื้อ แปลว่าลูกค้ามีปัญหากับของที่สั่ง",
+          "distractor_notes_th": {
+            "B": "ถ้าจะสั่งใหม่ พนักงานจะไม่ขอโทษ",
+            "C": "พนักงานไม่ได้โอนสายไปหาคนส่งของ",
+            "D": "เป็นประโยคของพนักงาน"
+          },
+          "trick_th": "บทบาท + คำตอบหลังช่อง (I'm sorry to hear that) → ลูกค้าแจ้งปัญหา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 17,
+          "n": 17
+        },
+        {
+          "item_id": "UT-003-18",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "What colour would you like?",
+            "B": "Has the item been delivered?",
+            "C": "How would you like to pay?",
+            "D": "Is this your first order?"
+          },
+          "key": "B",
+          "rationale_th": "ลูกค้าตอบ Yes, the jacket arrived on Monday คำถามจึงถามว่าของส่งถึงหรือยัง",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ใช่สี",
+            "C": "คำตอบไม่ใช่วิธีจ่ายเงิน",
+            "D": "Yes แล้วเล่าว่าของมาถึง ไม่เข้ากับคำถามนี้"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถาม",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 18,
+          "n": 18
+        },
+        {
+          "item_id": "UT-003-19",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'm afraid we can't help with that.",
+            "B": "That's good news.",
+            "C": "We apologise for the inconvenience.",
+            "D": "Then you'll have to pay for a new one."
+          },
+          "key": "C",
+          "rationale_th": "ได้ของผิดไซซ์ พนักงานขอโทษก่อน แล้วเสนอทางแก้",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่เสนอเปลี่ยนหรือคืนเงินทันที",
+            "B": "ของผิดไซซ์ไม่ใช่ข่าวดี",
+            "D": "ขัดกับ free of charge"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ (มีทางแก้ให้ → ขอโทษ ไม่ใช่ปฏิเสธ)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 19,
+          "n": 19
+        },
+        {
+          "item_id": "UT-003-20",
+          "section": "sconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I'd rather have my money back.",
+            "B": "I don't want it any more.",
+            "C": "Can I change the colour?",
+            "D": "I'd prefer an exchange, please."
+          },
+          "key": "D",
+          "rationale_th": "ลูกค้าชอบสีนี้มาก จึงขอเปลี่ยนเป็นตัวใหญ่ขึ้น (exchange) ไม่ขอคืนเงิน",
+          "distractor_notes_th": {
+            "A": "= ขอคืนเงิน ขัดกับที่ชอบสี",
+            "B": "ขัดกับที่ชอบเสื้อตัวนี้",
+            "C": "ขัดกับ I really like the colour"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ (ชอบสี → เก็บตัวเดิมแต่เปลี่ยนไซซ์)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 20,
+          "n": 20
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-LC1",
+      "section": "lconv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Advisor: Come in, Kan. You wanted to see me?\nKan: [21] I need some advice about next semester.\nAdvisor: Of course. What's on your mind?\nKan: I've been offered an internship at a design company, but I've also applied for the exchange programme in Japan. [22]\nAdvisor: When do you need to give the company an answer?\nKan: By Friday. The exchange results won't be out until next month.\nAdvisor: [23] Have you asked the company whether they could wait?\nKan: Not yet. I was worried they'd think I wasn't serious.\nAdvisor: [24] Most companies respect honesty, and the worst they can say is no.\nKan: I suppose you're right. [25]\nAdvisor: Good. And whatever happens, you'll have gained useful experience."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-21",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Yes, if you have a few minutes.",
+            "B": "Sorry, I'm in a hurry.",
+            "C": "Come in and sit down.",
+            "D": "No, I'm just passing by."
+          },
+          "key": "A",
+          "rationale_th": "กานต์ตอบว่าใช่ แล้วบอกว่าอยากได้คำแนะนำ",
+          "distractor_notes_th": {
+            "B": "ขัดกับที่ขอคำปรึกษาต่อ",
+            "C": "เป็นประโยคของอาจารย์",
+            "D": "ขัดกับ I need some advice"
+          },
+          "trick_th": "บทบาท: นักศึกษามาหาอาจารย์ → ตอบรับแบบสุภาพ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 21,
+          "n": 21
+        },
+        {
+          "item_id": "UT-003-22",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I've already accepted the internship.",
+            "B": "I'm not sure which to go for.",
+            "C": "Japan is my favourite country.",
+            "D": "The company has rejected me."
+          },
+          "key": "B",
+          "rationale_th": "มีสองทางเลือก (ฝึกงาน กับ แลกเปลี่ยน) และมาขอคำแนะนำ จึงยังเลือกไม่ได้",
+          "distractor_notes_th": {
+            "A": "ถ้ารับแล้วไม่ต้องขอคำแนะนำ และอาจารย์ยังถามว่าต้องตอบบริษัทเมื่อไร",
+            "C": "ไม่ใช่ปัญหาที่มาปรึกษา",
+            "D": "ขัดกับ I've been offered an internship"
+          },
+          "trick_th": "go for = เลือก · มี but + 2 ทางเลือก → ลังเล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 22,
+          "n": 22
+        },
+        {
+          "item_id": "UT-003-23",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Then the choice is easy.",
+            "B": "Congratulations on getting in!",
+            "C": "So the timing is a problem.",
+            "D": "So you'll be in Japan by Friday."
+          },
+          "key": "C",
+          "rationale_th": "ต้องตอบบริษัทวันศุกร์ แต่ผลแลกเปลี่ยนออกเดือนหน้า เวลาจึงไม่ลงกัน",
+          "distractor_notes_th": {
+            "A": "ยังเลือกไม่ได้เพราะไม่รู้ผล",
+            "B": "ผลยังไม่ออก",
+            "D": "ผลยังไม่ออกและไม่ได้ไปวันศุกร์"
+          },
+          "trick_th": "เทียบสองเวลา (By Friday ↔ next month) → ปัญหาเรื่องเวลา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 23,
+          "n": 23
+        },
+        {
+          "item_id": "UT-003-24",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "You're right to be worried.",
+            "B": "They will probably say no.",
+            "C": "Then don't ask them anything.",
+            "D": "I don't think you need to worry about that."
+          },
+          "key": "D",
+          "rationale_th": "ประโยคหลังบอกว่าบริษัทส่วนใหญ่ชอบความตรงไปตรงมา จึงบอกว่าไม่ต้องกังวล",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Most companies respect honesty",
+            "B": "อาจารย์บอกแค่ว่าแย่ที่สุดคือเขาปฏิเสธ ไม่ได้บอกว่าน่าจะปฏิเสธ",
+            "C": "ขัดกับที่อาจารย์แนะนำให้ถาม"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 24,
+          "n": 24
+        },
+        {
+          "item_id": "UT-003-25",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'll raise it with them today.",
+            "B": "I'll turn down both offers.",
+            "C": "I'll wait until next month to reply.",
+            "D": "I'll keep it to myself for now."
+          },
+          "key": "A",
+          "rationale_th": "กานต์ยอมรับคำแนะนำ (you're right) ว่าจะไปถามบริษัทวันนี้ raise it with = ยกเรื่องขึ้นมาคุย",
+          "distractor_notes_th": {
+            "B": "ยังไม่รู้ผลแลกเปลี่ยน และอาจารย์ตอบ Good",
+            "C": "เลยกำหนดวันศุกร์",
+            "D": "= ไม่บอกใคร ขัดกับคำแนะนำให้ถาม"
+          },
+          "trick_th": "I suppose you're right → ทำตามคำแนะนำ (ถามบริษัท)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 25,
+          "n": 25
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-LC2",
+      "section": "lconv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Mai: So, how are the plans for the charity concert going?\nJay: Not great, to be honest. [26]\nMai: Really? But we sold nearly 300 tickets last year.\nJay: I know, but this year the hall costs twice as much. [27]\nMai: What if we held it outdoors, on the football field?\nJay: [28] But what happens if it rains?\nMai: We could rent a few large tents. They're much cheaper than the hall.\nJay: [29] I'll ask the sports department tomorrow.\nMai: Great. And let's ask some local cafés to sponsor us, too.\nJay: [30] Every little bit helps."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-26",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Everything is going perfectly.",
+            "B": "We might not be able to cover our costs.",
+            "C": "We've already sold out.",
+            "D": "The band cancelled yesterday."
+          },
+          "key": "B",
+          "rationale_th": "ใหม่แย้งว่าปีที่แล้วขายบัตรได้ 300 ใบ แปลว่าเจย์กังวลเรื่องเงิน",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Not great",
+            "C": "ขายหมดแล้วจะไม่บอกว่า Not great",
+            "D": "ใหม่ตอบเรื่องยอดขายบัตร ไม่ใช่เรื่องวง"
+          },
+          "trick_th": "ประโยคหลังช่อง (But we sold 300 tickets) โต้แย้งเรื่องเงิน → ช่องคือความกังวลเรื่องเงิน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 26,
+          "n": 26
+        },
+        {
+          "item_id": "UT-003-27",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "So we'll make twice as much profit.",
+            "B": "That's why the hall is so popular.",
+            "C": "Ticket sales alone won't be enough.",
+            "D": "Luckily, the price has come down."
+          },
+          "key": "C",
+          "rationale_th": "ค่าหอประชุมแพงขึ้นเท่าตัว เงินจากขายบัตรอย่างเดียวจึงไม่พอ",
+          "distractor_notes_th": {
+            "A": "ค่าใช้จ่ายเพิ่ม กำไรไม่เพิ่ม",
+            "B": "ไม่เกี่ยวกับปัญหาเงิน",
+            "D": "ขัดกับ costs twice as much"
+          },
+          "trick_th": "เหตุ (แพงขึ้น 2 เท่า) → ผล (เงินไม่พอ)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 27,
+          "n": 27
+        },
+        {
+          "item_id": "UT-003-28",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "D3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's out of the question.",
+            "B": "No, the field is too small.",
+            "C": "I've never been there.",
+            "D": "That's not a bad idea."
+          },
+          "key": "D",
+          "rationale_th": "But what happens if it rains? = เห็นด้วยแต่มีข้อกังวล จึงต้องตอบรับก่อน",
+          "distractor_notes_th": {
+            "A": "= เป็นไปไม่ได้เลย ไม่ต้องถามต่อเรื่องฝน",
+            "B": "ปฏิเสธแล้วไม่ต้องห่วงเรื่องฝน",
+            "C": "ไม่เกี่ยวกับข้อเสนอ"
+          },
+          "trick_th": "[ช่อง] + But... → ช่องคือการยอมรับบางส่วน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 28,
+          "n": 28
+        },
+        {
+          "item_id": "UT-003-29",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "It's worth looking into.",
+            "B": "Tents are far too expensive.",
+            "C": "Let's book the hall, then.",
+            "D": "I'd rather cancel the concert."
+          },
+          "key": "A",
+          "rationale_th": "เจย์จะไปถามฝ่ายกีฬาพรุ่งนี้ แปลว่าเห็นว่าน่าลองดู",
+          "distractor_notes_th": {
+            "B": "ขัดกับ much cheaper than the hall",
+            "C": "ขัดกับที่จะไปขอใช้สนาม",
+            "D": "ขัดกับที่จะไปติดต่อต่อ"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ (I'll ask... → เห็นด้วย)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 29,
+          "n": 29
+        },
+        {
+          "item_id": "UT-003-30",
+          "section": "lconv",
+          "question_type": "conversation_fill",
+          "rule": "I1",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "It's not worth the effort.",
+            "B": "It can't hurt to ask.",
+            "C": "They'll never agree to it.",
+            "D": "Let's not push our luck."
+          },
+          "key": "B",
+          "rationale_th": "Every little bit helps = ได้นิดหน่อยก็ยังดี จึงเห็นด้วยว่าลองขอดู ไม่เสียอะไร",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Every little bit helps",
+            "C": "มองแง่ร้าย ขัดกับประโยคหลัง",
+            "D": "push our luck = เสี่ยงเกินไป จึงไม่ควรขอ ขัดกับประโยคหลัง"
+          },
+          "trick_th": "can't hurt = ไม่เสียหาย (ปฏิเสธแต่ความหมายบวก) · ประโยคหลังบวก → เลือกตัวบวก",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 30,
+          "n": 30
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-T1",
+      "section": "tc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Cities are often several degrees hotter than the countryside around them, an effect known as the \"urban heat island.\" Concrete and asphalt absorb heat during the day and [31] it slowly at night, so temperatures stay high long after sunset. In Bangkok, researchers [32] that some districts can be up to 7°C warmer than nearby farmland. Planting trees is one of the simplest ways to [33] this problem. A single large tree can cool the air around it as much as several air conditioners, [34] it provides shade and releases water through its leaves. [35], trees are not a quick fix. A young tree may need ten years or more to grow large enough to make a real difference, and many die before they reach that size because of poor soil or [36] maintenance. For this reason, experts argue that cities should not only plant more trees but also protect the old ones [37] already exist. Green roofs and lighter-coloured buildings, which reflect sunlight [38] absorbing it, can also help in the meantime."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-31",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "releasing",
+            "B": "released",
+            "C": "release",
+            "D": "releases"
+          },
+          "key": "C",
+          "rationale_th": "and เชื่อมกริยา 2 ตัวของประธานเดียวกัน (Concrete and asphalt absorb ... and release) ใช้รูปเดียวกับ absorb",
+          "distractor_notes_th": {
+            "A": "ไม่ขนานกับ absorb",
+            "B": "ไม่ขนานกับ absorb (ประโยคเป็นปัจจุบัน)",
+            "D": "ประธานพหูพจน์ (2 สิ่ง) ไม่เติม s"
+          },
+          "trick_th": "and เชื่อมกริยา → รูปเดียวกับตัวหน้า (absorb → release)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 31,
+          "n": 31
+        },
+        {
+          "item_id": "UT-003-32",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "has found",
+            "B": "finding",
+            "C": "have been found",
+            "D": "have found"
+          },
+          "key": "D",
+          "rationale_th": "researchers พหูพจน์ และค้นพบมาจนถึงตอนนี้ ใช้ have found ตามด้วย that-clause (เป็น active)",
+          "distractor_notes_th": {
+            "A": "has ใช้กับประธานเอกพจน์",
+            "B": "V-ing เป็นกริยาแท้ไม่ได้",
+            "C": "passive ผิด: นักวิจัยเป็นคนค้นพบ และมี that ตามเป็นกรรม"
+          },
+          "trick_th": "ประธานพหูพจน์ + กรรมเป็น that... → active (have found)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 32,
+          "n": 32
+        },
+        {
+          "item_id": "UT-003-33",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "E7",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "tackle",
+            "B": "deal",
+            "C": "cope",
+            "D": "struggle"
+          },
+          "key": "A",
+          "rationale_th": "tackle a problem = จัดการปัญหา ตามด้วยกรรมได้ทันที",
+          "distractor_notes_th": {
+            "B": "ต้องเป็น deal with",
+            "C": "ต้องเป็น cope with",
+            "D": "ต้องเป็น struggle with และแปลว่าดิ้นรน"
+          },
+          "trick_th": "หลังช่องเป็นกรรมเลย ไม่มีบุพบท → ตัดกริยาที่ต้องมี with",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 33,
+          "n": 33
+        },
+        {
+          "item_id": "UT-003-34",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "K2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "because of",
+            "B": "because",
+            "C": "so that",
+            "D": "although"
+          },
+          "key": "B",
+          "rationale_th": "ต้นไม้ทำให้เย็นได้ เพราะให้ร่มเงาและคายน้ำ และหลังช่องเป็นประโยค",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยคำนาม แต่หลังช่องเป็นประโยค",
+            "C": "= เพื่อที่จะ ความหมายไม่ใช่จุดประสงค์",
+            "D": "ไม่ได้ขัดกัน"
+          },
+          "trick_th": "หลังช่องเป็นประโยค + ให้เหตุผล → because",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 34,
+          "n": 34
+        },
+        {
+          "item_id": "UT-003-35",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "In other words",
+            "B": "As a result",
+            "C": "That said",
+            "D": "Even though"
+          },
+          "key": "C",
+          "rationale_th": "ก่อนหน้าชมว่าต้นไม้ช่วยได้ แต่ประโยคนี้บอกข้อเสีย (not a quick fix) = ขัดกัน That said = อย่างไรก็ตาม",
+          "distractor_notes_th": {
+            "A": "ใช้อธิบายซ้ำด้วยคำอื่น ไม่ได้ขัดกัน",
+            "B": "ไม่ใช่ผลของประโยคก่อน",
+            "D": "ต้องเชื่อม 2 ประโยคในประโยคเดียว ใช้ขึ้นต้นแล้วตามด้วยจุลภาคไม่ได้"
+          },
+          "trick_th": "ดีมาก → แต่ไม่เร็ว = ขัดกัน · มีจุลภาคตามหลัง → That said / However",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 35,
+          "n": 35
+        },
+        {
+          "item_id": "UT-003-36",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "sufficient",
+            "B": "regular",
+            "C": "careful",
+            "D": "inadequate"
+          },
+          "key": "D",
+          "rationale_th": "ต้นไม้ตายเพราะดินไม่ดี หรือการดูแลที่ไม่เพียงพอ (inadequate) ต้องเป็นคำเชิงลบคู่กับ poor soil",
+          "distractor_notes_th": {
+            "A": "= เพียงพอ ไม่ทำให้ต้นไม้ตาย",
+            "B": "การดูแลสม่ำเสมอไม่ทำให้ตาย",
+            "C": "การดูแลอย่างดีไม่ทำให้ตาย"
+          },
+          "trick_th": "or เชื่อมเหตุผลแนวเดียวกับ poor → คำเชิงลบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 36,
+          "n": 36
+        },
+        {
+          "item_id": "UT-003-37",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "where",
+            "D": "they"
+          },
+          "key": "A",
+          "rationale_th": "the old ones (ต้นไม้เก่า) + กริยา exist ใช้ that ขยายคำนาม",
+          "distractor_notes_th": {
+            "B": "what ไม่ตามหลังคำนาม",
+            "C": "where ต้องตามด้วยประโยคครบ แต่ที่นี่ขาดประธาน",
+            "D": "ทำให้มีกริยาแท้ 2 ตัวโดยไม่มีคำเชื่อม"
+          },
+          "trick_th": "คำนาม + ___ + กริยา → who/which/that",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 37,
+          "n": 37
+        },
+        {
+          "item_id": "UT-003-38",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "instead",
+            "B": "instead of",
+            "C": "because of",
+            "D": "as long as"
+          },
+          "key": "B",
+          "rationale_th": "สะท้อนแสงแดด แทนที่จะดูดซับ และหลังช่องเป็น V-ing",
+          "distractor_notes_th": {
+            "A": "ขาด of จึงตามด้วย V-ing ไม่ได้",
+            "C": "ความหมายผิด สะท้อนแสงไม่ได้เกิดจากการดูดซับ",
+            "D": "ต้องตามด้วยประโยค ไม่ใช่ V-ing"
+          },
+          "trick_th": "หลังช่องเป็น V-ing → ต้องเป็นบุพบท (instead of) แล้วค่อยดูความหมาย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 38,
+          "n": 38
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-T2",
+      "section": "tc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Buying second-hand clothes used to be something people did only when they [39] afford new ones. Today, it has become a popular choice, especially among young shoppers [40] care about the environment. The fashion industry produces a huge amount of waste: millions of tonnes of clothing end up in landfills every year, and making a single pair of jeans can [41] thousands of litres of water. By buying used items, shoppers can [42] the life of clothes that would otherwise be thrown away. Online platforms have made this easier than ever. Sellers simply upload photos, and buyers can browse thousands of items [43] leaving home. Critics, however, point out that the trend is not entirely positive. Some people buy far more than they need simply because the prices are low, which [44] the very purpose of shopping second-hand. [45], the most sustainable option is still to buy less and keep clothes for longer."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-39",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "could",
+            "B": "mustn't",
+            "C": "couldn't",
+            "D": "needn't"
+          },
+          "key": "C",
+          "rationale_th": "ซื้อของมือสองเมื่อไม่มีเงินซื้อของใหม่ และเล่าอดีต (used to)",
+          "distractor_notes_th": {
+            "A": "ความหมายกลับ: มีเงินซื้อของใหม่ก็ไม่ต้องซื้อมือสอง",
+            "B": "= ห้าม ความหมายไม่เข้า",
+            "D": "= ไม่จำเป็น ความหมายไม่เข้า"
+          },
+          "trick_th": "afford = มีเงินพอ · ซื้อมือสองเพราะไม่มีเงิน → couldn't afford",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 39,
+          "n": 39
+        },
+        {
+          "item_id": "UT-003-40",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "whose",
+            "B": "which",
+            "C": "what",
+            "D": "who"
+          },
+          "key": "D",
+          "rationale_th": "young shoppers เป็นคน และหลังช่องเป็นกริยา care",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยคำนาม",
+            "B": "ใช้กับสิ่งของ",
+            "C": "ไม่ตามหลังคำนาม"
+          },
+          "trick_th": "คน + กริยา → who",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 40,
+          "n": 40
+        },
+        {
+          "item_id": "UT-003-41",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "E7",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "consume",
+            "B": "spend",
+            "C": "contain",
+            "D": "save"
+          },
+          "key": "A",
+          "rationale_th": "การผลิตกางเกงยีนส์ใช้น้ำหลายพันลิตร (consume = ใช้ทรัพยากร)",
+          "distractor_notes_th": {
+            "B": "spend ใช้กับเงินหรือเวลา ไม่ใช้กับน้ำ",
+            "C": "กางเกงไม่ได้บรรจุน้ำไว้",
+            "D": "ความหมายกลับ ย่อหน้ากำลังพูดถึงความสิ้นเปลือง"
+          },
+          "trick_th": "คำคู่: consume water / energy · spend money / time",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 41,
+          "n": 41
+        },
+        {
+          "item_id": "UT-003-42",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "E7",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "expand",
+            "B": "extend",
+            "C": "widen",
+            "D": "rise"
+          },
+          "key": "B",
+          "rationale_th": "extend the life of = ยืดอายุการใช้งาน",
+          "distractor_notes_th": {
+            "A": "= ขยายขนาด ไม่ใช้กับอายุ",
+            "C": "= ทำให้กว้างขึ้น",
+            "D": "เป็นกริยาไม่มีกรรม ตามด้วย the life ไม่ได้"
+          },
+          "trick_th": "คำคู่: extend the life / extend a deadline",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 42,
+          "n": 42
+        },
+        {
+          "item_id": "UT-003-43",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "unless",
+            "B": "except",
+            "C": "without",
+            "D": "instead"
+          },
+          "key": "C",
+          "rationale_th": "ดูของได้หลายพันชิ้นโดยไม่ต้องออกจากบ้าน และ without ตามด้วย V-ing ได้",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยประโยค",
+            "B": "= ยกเว้น ความหมายไม่เข้า",
+            "D": "ขาด of จึงตามด้วย V-ing ไม่ได้"
+          },
+          "trick_th": "บุพบท + V-ing · ซื้อออนไลน์ = ไม่ต้องออกจากบ้าน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 43,
+          "n": 43
+        },
+        {
+          "item_id": "UT-003-44",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "fulfils",
+            "B": "serves",
+            "C": "reflects",
+            "D": "defeats"
+          },
+          "key": "D",
+          "rationale_th": "ซื้อเยอะเกินจำเป็นทำให้เป้าหมายของการซื้อมือสอง (ลดขยะ) ไร้ความหมาย defeat the purpose = ทำลายจุดประสงค์",
+          "distractor_notes_th": {
+            "A": "= ทำให้สำเร็จ ขัดกับคำวิจารณ์ (not entirely positive)",
+            "B": "= ตอบจุดประสงค์ ความหมายบวก ขัดกับคำวิจารณ์",
+            "C": "= สะท้อน ไม่ได้บอกว่าเป็นผลเสีย"
+          },
+          "trick_th": "ย่อหน้าเป็นคำวิจารณ์ (Critics, not positive) → ต้องเป็นคำเชิงลบ · defeat the purpose",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 44,
+          "n": 44
+        },
+        {
+          "item_id": "UT-003-45",
+          "section": "tc",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Ultimately",
+            "B": "For example",
+            "C": "Otherwise",
+            "D": "Meanwhile"
+          },
+          "key": "A",
+          "rationale_th": "ประโยคสุดท้ายสรุปว่าทางที่ยั่งยืนที่สุดคือซื้อให้น้อยลง Ultimately = ท้ายที่สุดแล้ว",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่ตัวอย่างของประโยคก่อน",
+            "C": "= ไม่อย่างนั้น ความหมายไม่เข้า",
+            "D": "= ในขณะเดียวกัน ไม่ใช่การสรุป"
+          },
+          "trick_th": "ประโยคสุดท้ายของบทความ + most ... still → คำสรุป (Ultimately / In the end)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 45,
+          "n": 45
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-R1",
+      "section": "rc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Most students prepare for exams the same way: they read their notes again and again, often highlighting the most important lines. It feels productive, and after a few readings the material starts to look familiar. The problem is that familiarity is not the same as memory. Recognising a page when you see it tells you very little about whether you could recall the information on a blank sheet of paper.\n\nPsychologists have known for decades that a different method works far better. Known as \"retrieval practice,\" it simply means trying to bring information back from memory, for example by answering practice questions or explaining a topic aloud without looking at notes. In one common type of experiment, two groups study the same text. One group rereads it several times, while the other reads it once and then tries to write down everything they remember. A week later, the second group usually remembers considerably more, even though they spent less time looking at the text.\n\nWhy, then, do so few students use it? Part of the answer is that retrieval practice feels harder. Struggling to remember something is uncomfortable, and many learners take that discomfort as a sign that the method is not working. In fact, the opposite is true: the effort of recalling is exactly what strengthens memory. Teachers can help by giving short, low-stakes quizzes that do not count towards final grades, so that students get used to testing themselves without fear."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-46",
+          "section": "rc",
+          "question_type": "main_idea_purpose",
+          "rule": "M2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "How highlighting helps students remember key ideas",
+            "B": "Why testing yourself works better than rereading",
+            "C": "Why students should spend more hours studying",
+            "D": "How teachers should design final examinations"
+          },
+          "key": "B",
+          "rationale_th": "ทั้งบทความเทียบการอ่านซ้ำกับการดึงความจำ (retrieval practice) และบอกว่าแบบหลังดีกว่า",
+          "distractor_notes_th": {
+            "A": "บทความบอกว่าการไฮไลต์แค่ทำให้รู้สึกคุ้น",
+            "C": "กลุ่มที่จำได้มากกว่าใช้เวลาน้อยกว่า",
+            "D": "พูดถึงแบบทดสอบสั้นที่ไม่นับคะแนน ไม่ใช่ข้อสอบปลายภาค"
+          },
+          "trick_th": "ใจความหลัก: ย่อหน้าแรก + ประโยคสรุป ตัดตัวที่เป็นแค่รายละเอียด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the passage mainly about?",
+          "n": 46
+        },
+        {
+          "item_id": "UT-003-47",
+          "section": "rc",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "It takes more time than most students have.",
+            "B": "It makes students feel anxious and tired.",
+            "C": "It creates familiarity rather than real memory.",
+            "D": "It only works for students who highlight."
+          },
+          "key": "C",
+          "rationale_th": "familiarity is not the same as memory = ความคุ้นตาไม่ใช่ความจำจริง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงเวลาไม่พอ",
+            "B": "ความรู้สึกไม่สบายใจเป็นเรื่องของ retrieval practice",
+            "D": "ไม่มีในบทความ"
+          },
+          "trick_th": "scan หาคำสำคัญจากคำถาม อ่านแค่ประโยคนั้น (problem → The problem is that...)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, what is the problem with rereading notes?",
+          "n": 47
+        },
+        {
+          "item_id": "UT-003-48",
+          "section": "rc",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Retrieval practice is a recently discovered method.",
+            "B": "Rereading works well if it is done several times.",
+            "C": "Quizzes should count towards students' final grades.",
+            "D": "The group that recalled the text spent less time on it."
+          },
+          "key": "D",
+          "rationale_th": "even though they spent less time looking at the text = กลุ่มที่เขียนสิ่งที่จำได้ใช้เวลาน้อยกว่า",
+          "distractor_notes_th": {
+            "A": "รู้มาหลายสิบปีแล้ว (for decades)",
+            "B": "กลุ่มที่อ่านซ้ำหลายรอบจำได้น้อยกว่า",
+            "C": "บทความบอกให้ไม่นับคะแนน (do not count)"
+          },
+          "trick_th": "ข้อ TRUE: ตัวลวงผิดคำเดียว (recently ↔ for decades, should count ↔ do not count)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE according to the passage?",
+          "n": 48
+        },
+        {
+          "item_id": "UT-003-49",
+          "section": "rc",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "They may wrongly think they are learning less.",
+            "B": "They should go back to rereading their notes.",
+            "C": "They are not ready to take real exams.",
+            "D": "They usually remember less than other students."
+          },
+          "key": "A",
+          "rationale_th": "ผู้เรียนมองความยากว่าเป็นสัญญาณว่าวิธีไม่ได้ผล แต่ the opposite is true จึงเข้าใจผิด",
+          "distractor_notes_th": {
+            "B": "ขัดกับใจความของบทความ",
+            "C": "ไม่มีหลักฐาน",
+            "D": "ความพยายามนึกทำให้จำได้ดีขึ้น"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ฟังดูดีแต่ไม่มีหลักฐาน (In fact, the opposite is true)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about students who find retrieval practice difficult?",
+          "n": 49
+        },
+        {
+          "item_id": "UT-003-50",
+          "section": "rc",
+          "question_type": "word_in_context",
+          "rule": "N5",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "very short and simple",
+            "B": "having few serious consequences",
+            "C": "given without any warning",
+            "D": "designed for weak students"
+          },
+          "key": "B",
+          "rationale_th": "low-stakes quizzes that do not count towards final grades = ผลไม่ร้ายแรง ไม่มีผลต่อเกรด",
+          "distractor_notes_th": {
+            "A": "short อยู่ในประโยคแล้ว เป็นคำคนละคำ",
+            "C": "ไม่มีในบทความ",
+            "D": "ไม่มีในบทความ"
+          },
+          "trick_th": "หาคำอธิบายข้าง ๆ (that do not count towards final grades) แล้วเทียบตัวเลือก",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, the phrase \"low-stakes\" is closest in meaning to",
+          "n": 50
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-R2",
+      "section": "rc",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "",
+          "body": "Subject: Changes to Building C during the renovation\n\nDear Residents of Building C,\n\nAs announced last month, the renovation of the bathrooms on floors 2 to 4 will begin on Monday, 9 June, and is expected to last three weeks. During this period, residents of these floors will not be able to use the bathrooms on their own floors. Temporary shower rooms will be set up next to the bicycle parking area and will be open from 6 a.m. to midnight. Residents of floors 5 and 6 are not affected and should continue to use their usual facilities.\n\nPlease note that there may be noise between 9 a.m. and 5 p.m. on weekdays. Work will not take place at weekends. If you have an exam during this period and need a quiet place to study, the reading room on the ground floor of Building A will stay open 24 hours until the renovation is finished.\n\nResidents who would prefer to move to another building for the three weeks may apply for a temporary room. However, only 20 rooms are available, and they will be given out in the order in which applications are received. Applications must be made through the housing website, not by email, no later than 2 June.\n\nWe apologise for any inconvenience and thank you for your patience.\n\nHousing Services Office"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-51",
+          "section": "rc",
+          "question_type": "main_idea_purpose",
+          "rule": "M4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To invite residents to help renovate the bathrooms",
+            "B": "To announce that Building C will close permanently",
+            "C": "To explain how a building project will affect residents",
+            "D": "To remind residents to pay for their rooms on time"
+          },
+          "key": "C",
+          "rationale_th": "ทั้งอีเมลบอกว่าการซ่อมห้องน้ำกระทบผู้พักอย่างไร และมีทางเลือกอะไรบ้าง",
+          "distractor_notes_th": {
+            "A": "ผู้พักไม่ได้ไปช่วยซ่อม",
+            "B": "ซ่อมแค่ 3 สัปดาห์",
+            "D": "ไม่ได้พูดถึงค่าห้อง"
+          },
+          "trick_th": "จุดประสงค์: หัวเรื่อง (Changes ... during the renovation) + ย่อหน้าแรก",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the email?",
+          "n": 51
+        },
+        {
+          "item_id": "UT-003-52",
+          "section": "rc",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "On the fifth or sixth floor",
+            "B": "In Building A",
+            "C": "In a bathroom on the second floor",
+            "D": "Near the bicycle parking area"
+          },
+          "key": "D",
+          "rationale_th": "ชั้น 2–4 ใช้ห้องน้ำชั้นตัวเองไม่ได้ ต้องใช้ห้องอาบน้ำชั่วคราวข้างที่จอดจักรยาน",
+          "distractor_notes_th": {
+            "A": "ห้องน้ำชั้น 5–6 สำหรับผู้พักชั้นนั้น",
+            "B": "ตึก A มีห้องอ่านหนังสือ ไม่ใช่ห้องอาบน้ำ",
+            "C": "ชั้น 2 อยู่ในช่วงซ่อมด้วย"
+          },
+          "trick_th": "โยงเลขชั้นในคำถาม (3) กับช่วง floors 2 to 4",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Where should a resident of the third floor take a shower during the renovation?",
+          "n": 52
+        },
+        {
+          "item_id": "UT-003-53",
+          "section": "rc",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Construction noise may continue on Saturdays.",
+            "B": "The work is expected to take about three weeks.",
+            "C": "The reading room in Building A will be open all night.",
+            "D": "Residents of the sixth floor need not change anything."
+          },
+          "key": "A",
+          "rationale_th": "Work will not take place at weekends = เสาร์อาทิตย์ไม่มีงาน จึงไม่มีเสียง",
+          "distractor_notes_th": {
+            "B": "จริง: last three weeks",
+            "C": "จริง: open 24 hours",
+            "D": "จริง: floors 5 and 6 are not affected"
+          },
+          "trick_th": "ข้อ NOT: เทียบทีละตัว ระวังคำเวลา (weekdays ↔ Saturdays)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is NOT true according to the email?",
+          "n": 53
+        },
+        {
+          "item_id": "UT-003-54",
+          "section": "rc",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Every resident who applies will receive a room.",
+            "B": "Applying early gives a better chance of getting one.",
+            "C": "Applications sent by email are accepted until 2 June.",
+            "D": "Only students with exams are allowed to apply."
+          },
+          "key": "B",
+          "rationale_th": "ห้องมีแค่ 20 ห้อง และให้ตามลำดับใบสมัคร คนสมัครก่อนจึงมีโอกาสมากกว่า",
+          "distractor_notes_th": {
+            "A": "มีแค่ 20 ห้อง",
+            "C": "ต้องสมัครทางเว็บไซต์ ไม่ใช่อีเมล",
+            "D": "ใครก็สมัครได้ (Residents who would prefer)"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ฟังดูดีแต่ไม่มีหลักฐาน (only 20 + in the order received)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about applying for a temporary room?",
+          "n": 54
+        },
+        {
+          "item_id": "UT-003-55",
+          "section": "rc",
+          "question_type": "reference",
+          "rule": "N4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "the residents",
+            "B": "the applications",
+            "C": "the available rooms",
+            "D": "the three weeks"
+          },
+          "key": "C",
+          "rationale_th": "สิ่งที่ถูกแจก (given out) คือห้อง 20 ห้อง",
+          "distractor_notes_th": {
+            "A": "ผู้พักเป็นคนรับ ไม่ได้ถูกแจก",
+            "B": "ใบสมัครเป็นตัวกำหนดลำดับ ไม่ได้ถูกแจก",
+            "D": "เวลาแจกไม่ได้"
+          },
+          "trick_th": "คำอ้างอิง: ใส่ตัวเลือกแทน they (the rooms will be given out)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, the word \"they\" in \"they will be given out\" refers to",
+          "n": 55
+        }
+      ]
+    },
+    {
+      "group_id": "UT-003-R3",
+      "section": "rc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "For most of human history, a clear night sky was full of stars. Today, more than a third of the world's population cannot see the Milky Way from where they live, and in many large cities only a handful of the brightest stars remain visible. The cause is light pollution: artificial light that is wasted, misdirected or simply unnecessary.\n\nLight pollution is often dismissed as a problem only for astronomers, but its effects reach much further. Many animals depend on natural patterns of light and darkness. Newly hatched sea turtles, for instance, find the ocean by moving towards the brightest horizon, which on an undeveloped beach is the sea reflecting the moon. Near brightly lit coastal roads, many head inland instead and never reach the water. Migrating birds can also become confused by illuminated buildings, sometimes circling them until they are exhausted.\n\nHumans are not immune either. Exposure to bright light late in the evening can delay the release of melatonin, a hormone that helps regulate sleep. Some researchers suspect that this may contribute to poor sleep in people who live in heavily lit areas, although the evidence is still being debated.\n\nUnlike many environmental problems, however, light pollution is relatively easy to reverse. Shielding street lamps so that they point downwards, using warmer-coloured bulbs and switching off decorative lighting after midnight can make a noticeable difference almost immediately. Several towns that have adopted such measures report that residents can once again see stars from their own gardens, without any increase in crime or road accidents."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-003-56",
+          "section": "rc",
+          "question_type": "title",
+          "rule": "M3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "How Sea Turtles Find the Ocean",
+            "B": "The Best Places to Watch the Stars",
+            "C": "Why Astronomers Need Bigger Telescopes",
+            "D": "Losing the Dark: A Problem We Can Fix"
+          },
+          "key": "D",
+          "rationale_th": "บทความเล่าปัญหามลพิษทางแสง ผลกระทบ และปิดท้ายว่าแก้ได้ง่าย",
+          "distractor_notes_th": {
+            "A": "แคบไป เป็นแค่ตัวอย่างในย่อหน้า 2",
+            "B": "ไม่ได้แนะนำสถานที่ดูดาว",
+            "C": "ไม่ได้พูดถึงกล้องโทรทรรศน์"
+          },
+          "trick_th": "ชื่อเรื่อง: ต้องครอบคลุมทั้งปัญหาและทางแก้ (ย่อหน้าแรก + ย่อหน้าสุดท้าย)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which of the following is the best title for the passage?",
+          "n": 56
+        },
+        {
+          "item_id": "UT-003-57",
+          "section": "rc",
+          "question_type": "writer_purpose",
+          "rule": "L5",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "To show that light pollution affects wildlife, not only astronomers",
+            "B": "To explain why turtles are becoming popular with tourists",
+            "C": "To prove that the moon is brighter than artificial lights",
+            "D": "To describe how beaches are developed for tourism"
+          },
+          "key": "A",
+          "rationale_th": "ประโยคแรกของย่อหน้าบอกว่าผลกระทบไปไกลกว่านักดาราศาสตร์ แล้วยกเต่าทะเลเป็นตัวอย่าง (for instance)",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงนักท่องเที่ยว",
+            "C": "ไฟถนนสว่างกว่าจนเต่าหลงทาง ความหมายกลับ",
+            "D": "ชายหาดเป็นแค่ฉาก ไม่ใช่ประเด็น"
+          },
+          "trick_th": "Why mention X? → อ่านประโยคแรกของย่อหน้า X คือตัวอย่างของประโยคนั้น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention sea turtles?",
+          "n": 57
+        },
+        {
+          "item_id": "UT-003-58",
+          "section": "rc",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "It has been clearly proven by researchers.",
+            "B": "It is possible but not yet fully proven.",
+            "C": "It only affects people who live near the coast.",
+            "D": "It is less serious than its effect on astronomers."
+          },
+          "key": "B",
+          "rationale_th": "suspect, may contribute, evidence is still being debated = เป็นไปได้แต่ยังไม่ยืนยัน",
+          "distractor_notes_th": {
+            "A": "ขัดกับ still being debated",
+            "C": "พูดถึงคนในพื้นที่ที่มีแสงมาก ไม่ใช่ชายฝั่ง",
+            "D": "ไม่มีการเปรียบเทียบนี้"
+          },
+          "trick_th": "ดูคำที่บอกความไม่แน่นอน (suspect, may, debated) → ยังไม่พิสูจน์",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What does the passage suggest about the link between artificial light and poor sleep?",
+          "n": 58
+        },
+        {
+          "item_id": "UT-003-59",
+          "section": "rc",
+          "question_type": "writer_purpose",
+          "rule": "L5",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "show that the towns were already very safe",
+            "B": "argue that more lights cause more accidents",
+            "C": "answer a likely objection to dimmer street lighting",
+            "D": "explain why residents wanted to see stars"
+          },
+          "key": "C",
+          "rationale_th": "คนมักกังวลว่าลดไฟแล้วจะไม่ปลอดภัย ผู้เขียนจึงบอกไว้ก่อนว่าไม่มีปัญหานี้ เพื่อตอบข้อโต้แย้ง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าเมืองปลอดภัยอยู่แล้ว",
+            "B": "บอกแค่ว่าไม่เพิ่มขึ้น ไม่ได้บอกว่าไฟทำให้เกิดอุบัติเหตุ",
+            "D": "ไม่เกี่ยวกับเหตุผลที่อยากดูดาว"
+          },
+          "trick_th": "ข้อมูลที่เติมท้าย (without any...) มักใช้ตอบความกังวลของผู้อ่าน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "The writer adds \"without any increase in crime or road accidents\" most likely in order to",
+          "n": 59
+        },
+        {
+          "item_id": "UT-003-60",
+          "section": "rc",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Making street lamps point downwards",
+            "B": "Using bulbs with a warmer colour",
+            "C": "Turning off decorative lights late at night",
+            "D": "Replacing street lamps with solar-powered ones"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าสุดท้ายพูดถึงการบังไฟให้ส่องลง หลอดสีอุ่น และปิดไฟตกแต่งหลังเที่ยงคืน ไม่มีพลังงานแสงอาทิตย์",
+          "distractor_notes_th": {
+            "A": "มีในบทความ (Shielding ... point downwards)",
+            "B": "มีในบทความ (warmer-coloured bulbs)",
+            "C": "มีในบทความ (switching off ... after midnight)"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในย่อหน้าสุดท้ายทีละตัว เจอแล้วตัด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is NOT mentioned as a way to reduce light pollution?",
+          "n": 60
+        }
+      ]
+    }
+  ]
+}

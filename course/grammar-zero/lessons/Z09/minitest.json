@@ -54,7 +54,7 @@
       "rationale_th": "วางแผนแล้ว (ลงประกาศขายแล้ว)",
       "distractor_notes_th": {
         "A": "will ไม่ตามด้วย to",
-        "B": "ผิดรูป",
+        "B": "หลัง is ต้องใช้ going ไม่ใช่ go: is going to",
         "C": "ขาด is"
       },
       "trick_th": "มีแผน → going to",
@@ -81,7 +81,7 @@
       "key": "B",
       "rationale_th": "นัดแล้ว (จองโต๊ะแล้ว) → are + V-ing",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "meet ตามด้วยคนเลย ไม่มี at และนัดแล้วใช้ are meeting",
         "C": "tomorrow เป็นอนาคต",
         "D": "are + V1 ผิด"
       },
@@ -138,7 +138,7 @@
       "rationale_th": "จุดเวลาในอนาคต + กำลังทำ",
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
-        "B": "ผิดรูป",
+        "B": "take an exam ไม่มี at และกำลังทำตอน 10 โมงใช้ will be taking",
         "D": "เป็นอดีต"
       },
       "trick_th": "will be + ing",
@@ -194,7 +194,7 @@
       "rationale_th": "ครบ 20 ปีก่อนจุดในอนาคต → will have + V3 (been)",
       "distractor_notes_th": {
         "A": "next June ต้องมี will",
-        "B": "ผิดรูป",
+        "B": "ใส่ at หน้า married ไม่ได้ และ By + อนาคต ใช้ will have been",
         "C": "เป็นอดีต"
       },
       "trick_th": "By + อนาคต → will have V3",
@@ -222,8 +222,8 @@
       "rationale_th": "เห็นหลักฐานตรงหน้า (กำลังจะล้ม)",
       "distractor_notes_th": {
         "A": "will ไม่ตามด้วย to",
-        "B": "ผิดรูป",
-        "D": "ผิดรูป"
+        "B": "are + V1 ไม่ได้ ต้องเป็น are going to fall",
+        "D": "*go to* แปลว่าเดินทางไป และ you ต้องมี are: are going to"
       },
       "trick_th": "เห็นเหตุการณ์ใกล้เกิด → going to",
       "trick_level": "narrow",

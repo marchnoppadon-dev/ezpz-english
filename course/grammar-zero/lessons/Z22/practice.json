@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z22-P",
+  "lesson": "Z22",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z22-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How ______ brothers do you have?",
+      "options": {
+        "A": "more",
+        "B": "many",
+        "C": "lot",
+        "D": "much"
+      },
+      "key": "B",
+      "rationale_th": "brothers นับได้ → How many",
+      "distractor_notes_th": {
+        "A": "ถามจำนวนใช้ How many ไม่ใช่ How more",
+        "C": "ไม่มีรูป How lot ในภาษาอังกฤษ",
+        "D": "brothers นับได้ (มี s) ต้องใช้ many"
+      },
+      "trick_th": "มี s นับได้ → many",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I need some ______ about my visa.",
+      "options": {
+        "A": "inform",
+        "B": "information",
+        "C": "informed",
+        "D": "informations"
+      },
+      "key": "B",
+      "rationale_th": "information นับไม่ได้ ไม่เติม s",
+      "distractor_notes_th": {
+        "A": "inform เป็นกริยา (แจ้ง) หลัง some ต้องเป็นคำนาม",
+        "C": "informed เป็นคุณศัพท์ ไม่ใช่คำนาม",
+        "D": "information นับไม่ได้ ไม่เติม s"
+      },
+      "trick_th": "information / advice / news ไม่มี s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "There isn't ______ milk in the fridge.",
+      "options": {
+        "A": "much",
+        "B": "a few",
+        "C": "few",
+        "D": "many"
+      },
+      "key": "A",
+      "rationale_th": "milk นับไม่ได้ + ปฏิเสธ → much",
+      "distractor_notes_th": {
+        "B": "a few ใช้กับนามนับได้เท่านั้น",
+        "C": "few ใช้กับนามนับได้เท่านั้น",
+        "D": "milk นับไม่ได้ ใช้ many ไม่ได้"
+      },
+      "trick_th": "นับไม่ได้ → much",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I have ______ friends in Japan.",
+      "options": {
+        "A": "a little",
+        "B": "a lot",
+        "C": "a few",
+        "D": "much"
+      },
+      "key": "C",
+      "rationale_th": "friends นับได้ → a few",
+      "distractor_notes_th": {
+        "A": "friends นับได้ ใช้ a little ไม่ได้",
+        "B": "ขาด of ต้องเป็น a lot of friends",
+        "D": "friends นับได้ ใช้ much ไม่ได้"
+      },
+      "trick_th": "นับได้ → a few · นับไม่ได้ → a little",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Would you like ______ tea?",
+      "options": {
+        "A": "any",
+        "B": "some",
+        "C": "few",
+        "D": "many"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคเสนอ → some",
+      "distractor_notes_th": {
+        "A": "ประโยคเสนอ (Would you like) ใช้ some ไม่ใช่ any",
+        "C": "few ใช้กับนามนับได้ แต่ tea นับไม่ได้",
+        "D": "tea นับไม่ได้ ใช้ many ไม่ได้"
+      },
+      "trick_th": "เสนอ / ขอ → some แม้เป็นคำถาม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We bought new ______ for the living room.",
+      "options": {
+        "A": "furnish",
+        "B": "furnitures",
+        "C": "furnished",
+        "D": "furniture"
+      },
+      "key": "D",
+      "rationale_th": "furniture นับไม่ได้ ไม่เติม s",
+      "distractor_notes_th": {
+        "A": "furnish เป็นกริยา หลัง new ต้องเป็นคำนาม",
+        "B": "furniture นับไม่ได้ ไม่เติม s",
+        "C": "furnished เป็นคุณศัพท์ ต้องมีคำนามตามหลัง"
+      },
+      "trick_th": "furniture ไม่มี s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How ______ does this shirt cost?",
+      "options": {
+        "A": "long",
+        "B": "many",
+        "C": "often",
+        "D": "much"
+      },
+      "key": "D",
+      "rationale_th": "ถามราคา → How much",
+      "distractor_notes_th": {
+        "A": "How long ถามระยะเวลาหรือความยาว ไม่ใช่ราคา",
+        "B": "ถามราคาใช้ How much",
+        "C": "How often ถามความถี่ ไม่ใช่ราคา"
+      },
+      "trick_th": "cost / ราคา → How much",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "There aren't ______ students in the classroom.",
+      "options": {
+        "A": "much",
+        "B": "little",
+        "C": "some",
+        "D": "any"
+      },
+      "key": "D",
+      "rationale_th": "ปฏิเสธ + นับได้พหูพจน์ → any",
+      "distractor_notes_th": {
+        "A": "students นับได้ ใช้ much ไม่ได้",
+        "B": "students นับได้ ใช้ little ไม่ได้",
+        "C": "ประโยคปฏิเสธใช้ any ไม่ใช่ some"
+      },
+      "trick_th": "not → any",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Add ______ salt to the soup.",
+      "options": {
+        "A": "a little",
+        "B": "a few",
+        "C": "a lot",
+        "D": "many"
+      },
+      "key": "A",
+      "rationale_th": "salt นับไม่ได้ → a little",
+      "distractor_notes_th": {
+        "B": "salt นับไม่ได้ ใช้ a few ไม่ได้",
+        "C": "ขาด of ต้องเป็น a lot of salt",
+        "D": "salt นับไม่ได้ ใช้ many ไม่ได้"
+      },
+      "trick_th": "เกลือ น้ำตาล น้ำ → a little",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Can I give you ______ advice?",
+      "options": {
+        "A": "an",
+        "B": "many",
+        "C": "a piece of",
+        "D": "a few"
+      },
+      "key": "C",
+      "rationale_th": "นับ advice ด้วยหน่วย → a piece of advice",
+      "distractor_notes_th": {
+        "A": "advice นับไม่ได้ ใช้ an ไม่ได้",
+        "B": "advice นับไม่ได้ ใช้ many ไม่ได้",
+        "D": "advice นับไม่ได้ ใช้ a few ไม่ได้"
+      },
+      "trick_th": "นับไม่ได้ อยากนับ → a piece of",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My teacher gave us a lot of ______ today.",
+      "options": {
+        "A": "homework",
+        "B": "a homework",
+        "C": "homeworking",
+        "D": "homeworks"
+      },
+      "key": "A",
+      "rationale_th": "homework นับไม่ได้",
+      "distractor_notes_th": {
+        "B": "homework นับไม่ได้ ใช้ a ไม่ได้ และ a lot of ตามด้วย a ไม่ได้",
+        "C": "ไม่มีคำนาม homeworking ในความหมายการบ้าน",
+        "D": "homework นับไม่ได้ ไม่เติม s"
+      },
+      "trick_th": "homework ไม่มี s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Very ______ people came to the party, so it was quiet.",
+      "options": {
+        "A": "a few",
+        "B": "little",
+        "C": "few",
+        "D": "much"
+      },
+      "key": "C",
+      "rationale_th": "นับได้ + น้อยจนแทบไม่มี → few",
+      "distractor_notes_th": {
+        "A": "very ใช้กับ few ไม่ใช่ a few และงานเงียบ = แทบไม่มีคน",
+        "B": "people นับได้ ใช้ little ไม่ได้",
+        "D": "people นับได้ ใช้ much ไม่ได้"
+      },
+      "trick_th": "few (ไม่มี a) = แทบไม่มี",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She doesn't have ______ money left after shopping.",
+      "options": {
+        "A": "a few",
+        "B": "much",
+        "C": "many",
+        "D": "lots"
+      },
+      "key": "B",
+      "rationale_th": "money นับไม่ได้ + ปฏิเสธ → much",
+      "distractor_notes_th": {
+        "A": "money นับไม่ได้ ใช้ a few ไม่ได้",
+        "C": "money นับไม่ได้ ใช้ many ไม่ได้",
+        "D": "ขาด of ต้องเป็น lots of money"
+      },
+      "trick_th": "money นับไม่ได้ (นับแบงก์ได้ แต่คำว่า money นับไม่ได้)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The news ______ very good today.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "key": "A",
+      "rationale_th": "news นับไม่ได้ → is",
+      "distractor_notes_th": {
+        "B": "news นับไม่ได้ ใช้กริยาเอกพจน์ แม้ลงท้ายด้วย s",
+        "C": "หลังประธานต้องผันกริยา ใช้ be เดี่ยวๆ ไม่ได้",
+        "D": "were เป็นพหูพจน์และเป็นอดีต แต่ today เป็นปัจจุบัน"
+      },
+      "trick_th": "news ลงท้าย s แต่เป็นเอกพจน์",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

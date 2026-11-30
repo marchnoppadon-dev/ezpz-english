@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z23-M",
+  "lesson": "Z23",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z23-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Let's meet ______ 6 p.m.",
+      "options": {
+        "A": "for",
+        "B": "on",
+        "C": "at",
+        "D": "in"
+      },
+      "key": "C",
+      "rationale_th": "เวลาเป๊ะ → at",
+      "distractor_notes_th": {
+        "A": "for บอกระยะเวลา ไม่ใช่เวลานัด",
+        "B": "on ใช้กับวัน ไม่ใช่เวลาบนนาฬิกา",
+        "D": "เวลาเป๊ะใช้ at"
+      },
+      "trick_th": "นาฬิกา → at",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Thai people celebrate Songkran ______ April.",
+      "options": {
+        "A": "on",
+        "B": "in",
+        "C": "to",
+        "D": "at"
+      },
+      "key": "B",
+      "rationale_th": "เดือน → in",
+      "distractor_notes_th": {
+        "A": "เดือนเฉยๆ ใช้ in (on ใช้กับวันที่)",
+        "C": "to บอกทิศทาง ไม่ใช้บอกเวลา",
+        "D": "at ใช้กับเวลาเป๊ะ ไม่ใช่เดือน"
+      },
+      "trick_th": "เดือน → in",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "There is a picture ______ the wall.",
+      "options": {
+        "A": "of",
+        "B": "at",
+        "C": "in",
+        "D": "on"
+      },
+      "key": "D",
+      "rationale_th": "ติดบนผนัง → on",
+      "distractor_notes_th": {
+        "A": "of ไม่ใช้บอกตำแหน่ง",
+        "B": "at ใช้กับจุด ไม่ใช่สิ่งที่ติดบนพื้นผิว",
+        "C": "ภาพติดบนพื้นผิวของผนัง ไม่ได้อยู่ข้างในผนัง"
+      },
+      "trick_th": "ผนัง โต๊ะ พื้น → on",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The meeting is ______ Friday afternoon.",
+      "options": {
+        "A": "on",
+        "B": "in",
+        "C": "by",
+        "D": "at"
+      },
+      "key": "A",
+      "rationale_th": "มีชื่อวัน → on",
+      "distractor_notes_th": {
+        "B": "มีชื่อวันนำหน้า ต้องใช้ on แม้มีคำว่า afternoon",
+        "C": "by แปลว่าภายใน ผิดความหมาย",
+        "D": "at ใช้กับเวลาเป๊ะ ไม่ใช่วัน"
+      },
+      "trick_th": "มีชื่อวันเมื่อไร → on",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "We moved to Bangkok ______ last year.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "(no preposition)"
+      },
+      "key": "D",
+      "rationale_th": "last year ไม่มีบุพบท",
+      "distractor_notes_th": {
+        "A": "หน้า last ไม่ใส่บุพบท",
+        "B": "หน้า last ไม่ใส่บุพบท",
+        "C": "หน้า last ไม่ใส่บุพบท"
+      },
+      "trick_th": "last / next / this → ไม่ใส่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "My mother is ______ home today.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "to"
+      },
+      "key": "B",
+      "rationale_th": "อยู่บ้าน → at home",
+      "distractor_notes_th": {
+        "A": "on ใช้กับพื้นผิว ไม่ใช่บ้าน",
+        "C": "at home เป็นสำนวน",
+        "D": "to ใช้กับการเดินทาง ไม่ใช้กับ be"
+      },
+      "trick_th": "at home / at work / at school",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Please listen ______ the teacher.",
+      "options": {
+        "A": "to",
+        "B": "on",
+        "C": "at",
+        "D": "for"
+      },
+      "key": "A",
+      "rationale_th": "listen to",
+      "distractor_notes_th": {
+        "B": "listen คู่กับ to ไม่ใช่ on",
+        "C": "listen คู่กับ to ไม่ใช่ at",
+        "D": "listen คู่กับ to (wait คู่กับ for)"
+      },
+      "trick_th": "listen → to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z23-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "prepositions_time_place",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I left my bag ______ the taxi.",
+      "options": {
+        "A": "on",
+        "B": "by",
+        "C": "in",
+        "D": "at"
+      },
+      "key": "C",
+      "rationale_th": "ในรถเล็ก → in",
+      "distractor_notes_th": {
+        "A": "แท็กซี่เป็นรถเล็ก ยืนในรถไม่ได้ ใช้ in",
+        "B": "by taxi ไม่มี the และแปลว่าเดินทางด้วยแท็กซี่",
+        "D": "at ไม่ใช้บอกว่าของอยู่ในรถ"
+      },
+      "trick_th": "รถเล็ก → in · รถใหญ่ → on",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

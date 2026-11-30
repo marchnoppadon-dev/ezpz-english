@@ -249,7 +249,7 @@
       "key": "B",
       "rationale_th": "swim → swimming",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง are ต้องเป็น V-ing และไม่มีรูป *swimed* (V2 คือ swam)",
         "C": "สระสั้น + พยัญชนะ ต้องเบิ้ล m",
         "D": "หลัง are ต้อง V-ing"
       },
@@ -390,7 +390,7 @@
       "rationale_th": "these days = แนวโน้มช่วงนี้ → are + V-ing",
       "distractor_notes_th": {
         "A": "prices เป็นพหูพจน์",
-        "C": "ผิดรูป",
+        "C": "these days ต้องใช้ are + V-ing และหน้า every month ไม่ใช้ at",
         "D": "prices พหูพจน์ใช้ are"
       },
       "trick_th": "these days / กำลังเปลี่ยนแปลง → กำลัง",

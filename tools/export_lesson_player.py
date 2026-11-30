@@ -283,7 +283,7 @@ def kp_bundle(set_rel):
 
 
 # Course lessons with full-length mocks (page steps "Mock ..."); explanations kept: course content
-GOV_MOCKS = {"G12": ["gov/KP-002", "gov/KP-003"], "U16": ["uni/UT-002", "uni/UA-001"], "S12": ["starter/ST-001"], "B16": ["booster/BT-001"],
+GOV_MOCKS = {"G12": ["gov/KP-002", "gov/KP-003"], "U16": ["uni/UT-002", "uni/UA-001", "uni/UT-003", "uni/UA-003"], "S12": ["starter/ST-001"], "B16": ["booster/BT-001"],
              "K10": ["kru/KR-002"], "J08": ["job/JR-001"],
              "A12": ["abroad/AB-002"], "Z20": ["grammar/GZ-001"]}
 # Intro lessons that run the free pre-test as a step: same file and saved result as the free route (#kp / #tgat)
@@ -348,7 +348,8 @@ def build_lessons(course_dir, syllabus, assets):
         if les["id"] in PRETEST:
             c["kptest"] = PRETEST[les["id"]]
         if les["id"] in GOV_MOCKS:
-            c["kpmock"] = [kp_bundle(rel) for rel in GOV_MOCKS[les["id"]]]
+            # mocks added later (UT-003 / UA-003: calibrated to real TCAS means) join once their item file exists
+            c["kpmock"] = [kp_bundle(rel) for rel in GOV_MOCKS[les["id"]] if (ROOT / "items" / f"{rel}.json").exists()]
         content[les["id"]] = c
     return content
 

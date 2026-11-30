@@ -27,7 +27,7 @@
       "distractor_notes_th": {
         "A": "รถล้างตัวเองไม่ได้",
         "B": "รถล้างตัวเองไม่ได้",
-        "D": "ผิดรูป"
+        "D": "by ไม่มีผู้ทำตามหลัง และ right now ต้องใช้ is being washed"
       },
       "trick_th": "now + ถูกทำ → is being V3",
       "trick_level": "narrow",
@@ -53,7 +53,7 @@
       "key": "D",
       "rationale_th": "will be + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "ไม่ใช้ at หน้า tomorrow และอนาคตต้องใช้ will be announced",
         "B": "tomorrow เป็นอนาคต",
         "C": "ผลประกาศตัวเองไม่ได้"
       },
@@ -195,7 +195,7 @@
       "distractor_notes_th": {
         "A": "saw เป็นอดีต",
         "C": "ผู้ต้องสงสัยถูกสอบสวน ไม่ได้เป็นผู้สอบ",
-        "D": "ผิดรูป"
+        "D": "ใส่ at หน้า by ไม่ได้ และขาด was being: กำลังถูกสอบสวน"
       },
       "trick_th": "was being V3",
       "trick_level": "narrow",
@@ -223,7 +223,7 @@
       "distractor_notes_th": {
         "A": "เป็นอดีต",
         "B": "has broken ผิดความหมายและผิด tense",
-        "D": "ผิดรูป"
+        "D": "was + V1 ไม่ได้ ต้องใช้ got + V3 (got broken) = ถูก...(อดีต)"
       },
       "trick_th": "got + V3",
       "trick_level": "narrow",

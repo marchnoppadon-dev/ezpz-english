@@ -27,7 +27,7 @@
       "distractor_notes_th": {
         "B": "ถนนซ่อมตัวเองไม่ได้",
         "C": "ถนนซ่อมตัวเองไม่ได้",
-        "D": "ผิดรูป"
+        "D": "มี at อยู่แล้ว และ at the moment ต้องใช้ is being repaired"
       },
       "trick_th": "กำลังถูกทำ → be being V3",
       "trick_level": "narrow",
@@ -54,7 +54,7 @@
       "rationale_th": "ถูกทำเสร็จแล้ว → has been + V3",
       "distractor_notes_th": {
         "A": "ความหมายผิด",
-        "B": "ผิดรูป",
+        "B": "was + V1 ไม่ได้ และ already + ผลตอนนี้ ใช้ has been finished",
         "D": "รายงานทำตัวเองไม่ได้"
       },
       "trick_th": "have + V3 → have been + V3",
@@ -75,14 +75,14 @@
       "options": {
         "A": "will open at",
         "B": "will be opened",
-        "C": "will be open by",
+        "C": "will opened",
         "D": "is opened"
       },
       "key": "B",
       "rationale_th": "อนาคต + ถูกทำ → will be + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
-        "C": "ผิดรูป",
+        "A": "ไม่ใช้ at หน้า next year และโรงพยาบาลถูกเปิด ต้องใช้ will be opened",
+        "C": "will ต้องตามด้วย V1 หรือ be + V3 ไม่มีรูป *will opened*",
         "D": "next year เป็นอนาคต"
       },
       "trick_th": "will → will be + V3",
@@ -194,7 +194,7 @@
       "rationale_th": "can't + be + V3",
       "distractor_notes_th": {
         "A": "โทรศัพท์ใช้ตัวเองไม่ได้",
-        "C": "ผิดรูป",
+        "C": "หลัง can't ใช้ V-ing ไม่ได้ และต้องเป็น passive: be used",
         "D": "หลัง can't ต้องมี be"
       },
       "trick_th": "modal + be + V3",
@@ -249,7 +249,7 @@
       "key": "C",
       "rationale_th": "are building → is being + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*is built at* ไม่จบความ และ are building ต้องเป็น is being built",
         "B": "โรงเรียนสร้างตัวเองไม่ได้",
         "D": "are building เป็นปัจจุบัน"
       },
@@ -307,7 +307,7 @@
       "distractor_notes_th": {
         "B": "has fired ความหมายคือเขาไล่คนอื่นออก",
         "C": "เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "was + V1 ไม่ได้ ต้องใช้ got + V3 = ถูก...(อดีต)"
       },
       "trick_th": "got + V3 = ถูก...",
       "trick_level": "narrow",
@@ -389,7 +389,7 @@
       "key": "C",
       "rationale_th": "Has + S + been + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "has ต้องตามด้วย been + V3 และ by ไม่มีผู้ทำตามหลัง",
         "B": "หลัง has ใช้ been",
         "D": "หลัง has ใช้ been"
       },

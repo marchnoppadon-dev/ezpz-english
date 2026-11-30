@@ -55,7 +55,7 @@
       "distractor_notes_th": {
         "A": "เป็นอดีต",
         "C": "Look! = ตอนนี้",
-        "D": "ผิดรูป"
+        "D": "*has come at* ไม่จบความ และ Look! บอกว่ากำลังเกิด ใช้ is coming"
       },
       "trick_th": "Look! → be + ing",
       "trick_level": "solve",
@@ -109,7 +109,7 @@
       "key": "A",
       "rationale_th": "when + อนาคต → V1",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "am + V1 ไม่ได้ หลัง when ใช้ V1 เฉยๆ คือ arrive",
         "C": "เป็นอดีต",
         "D": "หลัง when ไม่ใส่ will"
       },
@@ -167,7 +167,7 @@
       "distractor_notes_th": {
         "B": "it ต้องเติม s",
         "C": "พูดถึงเป็นประจำทุกปี",
-        "D": "ผิดรูป"
+        "D": "ใส่ at หน้า a lot ไม่ได้ และเรื่องประจำทุกปีใช้ rains"
       },
       "trick_th": "ความจริงประจำ → Simple",
       "trick_level": "narrow",
@@ -193,7 +193,7 @@
       "key": "D",
       "rationale_th": "By + อนาคต → will have + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "find ตามด้วยกรรมเลย ไม่มี at และ By 2030 ใช้ will have found",
         "B": "2030 เป็นอนาคต",
         "C": "เป็นอดีต"
       },
@@ -221,7 +221,7 @@
       "key": "C",
       "rationale_th": "2 เหตุการณ์ยาวพร้อมกันในอดีต",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "set the table ไม่มี at และกำลังทำพร้อมกันในอดีตใช้ was setting",
         "B": "เป็นปัจจุบัน",
         "D": "was cooking เป็นอดีต"
       },

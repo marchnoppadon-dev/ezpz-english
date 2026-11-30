@@ -14,10 +14,11 @@
     "goal": "จำและเลือก 12 Tense ได้ แปลง Active / Passive ได้ ทำประโยคคำถาม ปฏิเสธ modal if gerund เปรียบเทียบ relative clause และ reported speech ได้"
   },
   "length": {
-    "weeks": 5,
-    "lessons": 20,
+    "weeks": 6,
+    "lessons": 23,
     "per_week": 4,
-    "minutes_per_lesson": 30
+    "minutes_per_lesson": 30,
+    "note": "สัปดาห์ 1-5 = 20 บทหลัก (Z20 แบบทดสอบจบคอร์ส) · สัปดาห์ 6 = บทเสริม Z21-Z23 เรียนเมื่อไรก็ได้"
   },
   "lesson_template": {
     "video": "วิดีโอ 6-8 นาที ภาษาไทย: หลัก 1 เรื่อง + ทริคช่วยจำ + ทำโจทย์ 3 ข้อแบบคิดออกเสียง",
@@ -328,6 +329,51 @@
       "level_out": 3,
       "practice_items": 0,
       "mini_test_items": 0
+    },
+    {
+      "id": "Z21",
+      "week": 6,
+      "skill": "grammar",
+      "title_th": "บทเสริม: a / an / the และตอนไหนไม่ต้องใส่",
+      "focus": [
+        "a + เสียงพยัญชนะ · an + เสียงสระ (an hour, a university)",
+        "ครั้งแรก a · ครั้งที่สอง / รู้กัน the",
+        "ไม่ใส่: พูดทั่วไป กีฬา มื้ออาหาร by bus · อาชีพต้องมี a / an"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z22",
+      "week": 6,
+      "skill": "grammar",
+      "title_th": "บทเสริม: นามนับได้ vs นับไม่ได้ (many / much / a few / a little)",
+      "focus": [
+        "information, advice, furniture, homework ไม่เติม s",
+        "many / a few + นับได้ · much / a little + นับไม่ได้",
+        "some / any และหน่วยนับ a piece of"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z23",
+      "week": 6,
+      "skill": "grammar",
+      "title_th": "บทเสริม: in / on / at เวลาและสถานที่",
+      "focus": [
+        "ปิรามิด in → on → at",
+        "at night แต่ in the morning · at home",
+        "next / last / every ไม่ใส่บุพบท · คู่คำ interested in, depend on"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
     }
   ]
 }

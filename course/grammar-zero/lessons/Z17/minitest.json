@@ -54,7 +54,7 @@
       "rationale_th": "คำยาว → more",
       "distractor_notes_th": {
         "B": "คำยาวใช้ more",
-        "C": "ผิดรูป",
+        "C": "*the valuable* ไม่ใช่ขั้นกว่า มี than ต้องใช้ more valuable",
         "D": "มี than"
       },
       "trick_th": "more ... than",
@@ -109,9 +109,9 @@
       "key": "B",
       "rationale_th": "as ... as",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "as ต้องคู่กับ as: *as old so* ไม่มีในภาษาอังกฤษ",
         "C": "as ... as",
-        "D": "ผิดรูป"
+        "D": "as ... as ต้องปิดด้วย as ไม่ใช่ like"
       },
       "trick_th": "as คู่ as",
       "trick_level": "solve",
@@ -138,7 +138,7 @@
       "rationale_th": "the -est + of + กลุ่ม",
       "distractor_notes_th": {
         "A": "กลุ่มคนใช้ of",
-        "B": "ผิดรูป",
+        "B": "ขั้นสูงสุด + กลุ่มคน (the four sisters) ใช้ of ไม่ใช่ at",
         "C": "ขั้นสูงสุดไม่ใช้ than"
       },
       "trick_th": "กลุ่ม → of",
@@ -222,7 +222,7 @@
       "rationale_th": "the most + คำยาว",
       "distractor_notes_th": {
         "A": "คำยาวใช้ most",
-        "B": "ผิดรูป",
+        "B": "ขั้นสูงสุดต้องมี the และไม่ใช้คู่กับ than",
         "D": "in town → ขั้นสูงสุด"
       },
       "trick_th": "the most",

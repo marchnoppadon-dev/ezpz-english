@@ -53,7 +53,7 @@
       "key": "A",
       "rationale_th": "เห็นหลักฐาน (เมฆดำ) → be going to",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "ไม่มีรูป *is rain to* และมี rain หลังช่องแล้ว ต้องใช้ is going to",
         "C": "ต้องเป็น is going to",
         "D": "will be + V1 ผิด"
       },
@@ -81,7 +81,7 @@
       "key": "D",
       "rationale_th": "วางแผนแล้ว (จองโรงแรมแล้ว) → are going to",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง are ต้องใช้ going ไม่ใช่ go: are going to",
         "B": "will ไม่ตามด้วย to",
         "C": "ขาด are"
       },
@@ -137,7 +137,7 @@
       "key": "D",
       "rationale_th": "นัดหมายที่จัดไว้แล้ว → Present Continuous",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "see ตามด้วยกรรมเลย ไม่มี at และนัดที่จัดไว้แล้วใช้ am seeing",
         "B": "am + V1 ผิด",
         "C": "tomorrow เป็นอนาคต"
       },
@@ -221,7 +221,7 @@
       "key": "B",
       "rationale_th": "ณ จุดหนึ่งในอนาคต กำลังทำ → will be + V-ing",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "มี on อยู่แล้ว ใส่ at ซ้ำไม่ได้ และกำลังทำในอนาคตใช้ will be lying",
         "C": "เป็นอดีต",
         "D": "next week ต้องมี will"
       },
@@ -251,7 +251,7 @@
       "distractor_notes_th": {
         "B": "เป็นอดีต",
         "C": "6 p.m. ในอนาคต ต้องมี will",
-        "D": "ผิดรูป"
+        "D": "finish ตามด้วยกรรมเลย ไม่มี at และ By + เวลาอนาคต ใช้ will have V3"
       },
       "trick_th": "By + เวลาอนาคต → will have V3",
       "trick_level": "narrow",
@@ -306,7 +306,7 @@
       "rationale_th": "If + อนาคต → Present Simple",
       "distractor_notes_th": {
         "B": "หลัง if ที่พูดถึงอนาคต ใช้ Present Simple",
-        "C": "ผิดรูป",
+        "C": "is + V1 ไม่ได้ และหลัง if ที่พูดถึงอนาคตใช้ rains",
         "D": "เป็นอดีต"
       },
       "trick_th": "If + V1/V-s, will + V1",
@@ -333,7 +333,7 @@
       "key": "D",
       "rationale_th": "เวลา 8 โมงในอนาคตจะกำลังกินข้าว",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "have dinner ไม่มี at และกำลังทำตอน 8 โมงใช้ will be having",
         "B": "เป็นอดีต",
         "C": "เป็นปัจจุบัน"
       },
@@ -362,7 +362,7 @@
       "rationale_th": "มีหลักฐาน/แผนแน่นอนแล้ว (ตั้งครรภ์) → is going to",
       "distractor_notes_th": {
         "B": "ขาด to",
-        "C": "ผิดรูป",
+        "C": "*goes to* แปลว่าเดินทางไป บอกอนาคตต้องใช้ is going to",
         "D": "will be + V1 ผิด"
       },
       "trick_th": "มีหลักฐานชัด → going to",
@@ -391,7 +391,7 @@
       "distractor_notes_th": {
         "A": "arrive ในอนาคต ต้องมี will",
         "C": "เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "eat dinner ไม่มี at และ By the time ใช้ will have eaten"
       },
       "trick_th": "By the time + V1 → will have V3",
       "trick_level": "narrow",

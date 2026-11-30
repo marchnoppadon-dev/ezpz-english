@@ -53,7 +53,7 @@
       "key": "C",
       "rationale_th": "ความจริง → V1",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง will ต้องใช้ V1 ไม่ใช่ V2 *melted* และความจริงใช้ V1",
         "B": "ความจริงใช้ปัจจุบัน",
         "D": "ความจริง"
       },
@@ -109,7 +109,7 @@
       "key": "D",
       "rationale_th": "If + V-s → will",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "If + V-s (calls) เป็นแบบ 1 ต้องคู่กับ will ไม่ใช่ did",
         "B": "If + V-s → will",
         "C": "am + V1 ผิด"
       },
@@ -165,9 +165,9 @@
       "key": "D",
       "rationale_th": "If I were you, I would ...",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*am take* ผิด: am ไม่ตามด้วย V1 และ If I were you คู่กับ would",
         "B": "If I were → would",
-        "C": "ผิดรูป"
+        "C": "*was take* ผิด: was ไม่ตามด้วย V1 และ If I were you คู่กับ would"
       },
       "trick_th": "If I were you → would",
       "trick_level": "solve",

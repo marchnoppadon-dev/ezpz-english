@@ -165,7 +165,7 @@
       "key": "C",
       "rationale_th": "เพื่อซื้อบ้าน → to V1",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*for buying a a house* มี a ซ้ำ และบอกจุดประสงค์ใช้ to V1",
         "B": "ขาด to",
         "D": "บอกจุดประสงค์ใช้ to V1"
       },
@@ -222,8 +222,8 @@
       "rationale_th": "จำได้ว่าเคยเจอ → remember + V-ing",
       "distractor_notes_th": {
         "B": "จำได้ว่าเคยเจอแล้ว ใช้ V-ing",
-        "C": "ผิดรูป",
-        "D": "ผิดรูป"
+        "C": "*remember met* กริยาซ้อน 2 ตัว เรื่องที่เคยทำใช้ V-ing",
+        "D": "remember ไม่ตามด้วย V1 เปล่าๆ เรื่องที่เคยทำใช้ V-ing"
       },
       "trick_th": "เรื่องที่ทำไปแล้ว → V-ing",
       "trick_level": "narrow",

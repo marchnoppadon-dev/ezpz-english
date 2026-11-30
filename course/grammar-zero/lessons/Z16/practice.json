@@ -165,8 +165,8 @@
       "key": "A",
       "rationale_th": "กิจกรรมเป็นประธาน → V-ing",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
-        "C": "ผิดรูป",
+        "B": "ไม่มีรูป *To reading* ในภาษาอังกฤษ: to ต้องตามด้วย V1",
+        "C": "*Reads* เป็นกริยาผัน ใช้เป็นประธานไม่ได้ ต้องใช้ V-ing",
         "D": "ประธานที่เป็นกิจกรรมใช้ V-ing"
       },
       "trick_th": "V-ing เป็นประธานได้",
@@ -193,7 +193,7 @@
       "key": "A",
       "rationale_th": "ไปเพื่อซื้อ → to + V1",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "หลัง for ต้องใช้ V-ing และบอกจุดประสงค์ใช้ to V1",
         "C": "บอกจุดประสงค์ของคนใช้ to V1",
         "D": "บอกจุดประสงค์ใช้ to V1"
       },
@@ -333,9 +333,9 @@
       "key": "C",
       "rationale_th": "เลิกสูบ → stop + V-ing",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง stop ไม่ใช้ V1 เปล่าๆ เลิกสูบต้องเป็น V-ing",
         "B": "= หยุดเพื่อไปสูบ ขัดกับ healthier",
-        "D": "ผิดรูป"
+        "D": "*stopped smoked* กริยาซ้อน 2 ตัว เลิกสูบต้องเป็น V-ing"
       },
       "trick_th": "stop V-ing = เลิก · stop to V1 = หยุดเพื่อไปทำ",
       "trick_level": "meaning",
@@ -363,7 +363,7 @@
       "distractor_notes_th": {
         "A": "to ในวลีนี้เป็นบุพบท ต้องตามด้วย V-ing",
         "B": "ผิดความหมาย",
-        "D": "ผิดรูป"
+        "D": "to ในวลีนี้เป็นบุพบท ต้องตามด้วย V-ing ไม่ใช่ V2 *saw*"
       },
       "trick_th": "look forward to → V-ing (to เป็นบุพบท)",
       "trick_level": "narrow",
@@ -390,7 +390,7 @@
       "rationale_th": "อย่าลืมทำ (ยังไม่ทำ) → remember + to V1",
       "distractor_notes_th": {
         "A": "ขาด to",
-        "B": "ผิดรูป",
+        "B": "remember ตามด้วย to V1 หรือ V-ing ไม่ใช่ V2 *locked*",
         "C": "remember V-ing = จำได้ว่าทำแล้ว ที่นี่ยังไม่ได้ทำ"
       },
       "trick_th": "remember to = อย่าลืมทำ · remember V-ing = จำได้ว่าทำแล้ว",

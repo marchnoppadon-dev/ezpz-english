@@ -1,4 +1,4 @@
-# QC report (3598 items + 64 Club questions)
+# QC report (3804 items + 64 Club questions)
 
 ## DUP (0)
 - none

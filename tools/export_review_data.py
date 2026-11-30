@@ -147,6 +147,7 @@ COURSE_TESTS = [("gov", "gov-free", "gov/KP-001", "แบบทดสอบฟ�
                 ("uni", "uni-free", "uni/UA-002", "แบบทดสอบฟรี A-Level"),
                 ("gov", "gov-mock", "gov/KP-002", "Mock"), ("gov", "gov-mock", "gov/KP-003", "Mock"),
                 ("uni", "uni-mock", "uni/UT-002", "Mock TGAT1"), ("uni", "uni-mock", "uni/UA-001", "Mock A-Level"),
+                ("uni", "uni-mock", "uni/UT-003", "Mock TGAT1 ชุด 2 (ระดับข้อสอบจริง)"), ("uni", "uni-mock", "uni/UA-003", "Mock A-Level ชุด 2 (ระดับข้อสอบจริง)"),
                 ("starter", "starter-exit", "starter/ST-001", "แบบทดสอบจบคอร์ส"),
                 ("booster", "booster-exit", "booster/BT-001", "แบบทดสอบท้ายคอร์ส"),
                 ("kru", "kru-free", "kru/KR-001", "แบบวัดพื้นฐาน"), ("kru", "kru-mock", "kru/KR-002", "Mock"),
@@ -200,6 +201,8 @@ def course_set_records(course, group, label, s):
 def course_records():
     records = []
     for course, group, rel, label in COURSE_TESTS:
+        if not (ROOT / "items" / f"{rel}.json").exists():  # a mock still being written
+            continue
         s = json.loads((ROOT / "items" / f"{rel}.json").read_text(encoding="utf-8"))
         records += course_set_records(course, group, f"{s['set_id']} {label}", s)
     for course, folder in COURSE_LESSONS:

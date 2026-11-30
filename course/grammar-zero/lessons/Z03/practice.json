@@ -110,7 +110,7 @@
       "rationale_th": "stop → stopped (เบิ้ล p)",
       "distractor_notes_th": {
         "B": "ขาด was",
-        "C": "ซ้ำคำและผิดรูป",
+        "C": "*stops at in front of* ใช้ at ซ้อนกับ in front of ไม่ได้",
         "D": "สระสั้น + พยัญชนะต้องเบิ้ล p"
       },
       "trick_th": "คำพยางค์เดียว สระสั้น + พยัญชนะ 1 ตัว → เบิ้ลตัวท้าย",
@@ -155,7 +155,7 @@
       "cefr": "A1",
       "domain": "daily_life",
       "rule": "R1",
-      "stem": "My sister ______ English in London.",
+      "stem": "My sister ______ English in London last year.",
       "options": {
         "A": "studys",
         "B": "studied",
@@ -165,8 +165,8 @@
       "key": "B",
       "rationale_th": "study → studied",
       "distractor_notes_th": {
-        "A": "ผิดรูปและเป็นปัจจุบัน",
-        "C": "ประธานคนเดียวไม่เติม s และไม่ใช่อดีต",
+        "A": "ไม่มีรูป *studys* พยัญชนะ + y ต้องเปลี่ยนเป็น ies",
+        "C": "มี last year บอกอดีต ต้องใช้ V2 คือ studied",
         "D": "พยัญชนะ + y ต้องเปลี่ยนเป็น ied"
       },
       "trick_th": "พยัญชนะ + y → ied",
@@ -194,7 +194,7 @@
       "rationale_th": "feel-felt-felt",
       "distractor_notes_th": {
         "B": "fell เป็น V2 ของ fall แปลว่าล้ม",
-        "C": "ผิดรูป",
+        "C": "feel ตามด้วยคำคุณศัพท์ (tired) ได้เลย ไม่มี at",
         "D": "feel เป็นกลุ่ม ABB"
       },
       "trick_th": "feel → felt (รู้สึก) · fall → fell (ล้ม)",
@@ -250,7 +250,7 @@
       "rationale_th": "become-became-become V3 = become",
       "distractor_notes_th": {
         "A": "หลัง has ใช้ V3",
-        "B": "ผิดรูป",
+        "B": "หลัง has ต้องใช้ V3 *become* และไม่มี at หน้า a famous singer",
         "D": "ไม่มีรูปนี้"
       },
       "trick_th": "กลุ่ม ABA: ช่อง 3 กลับมาเหมือนช่อง 1",

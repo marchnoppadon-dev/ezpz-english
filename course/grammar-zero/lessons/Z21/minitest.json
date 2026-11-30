@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z21-M",
+  "lesson": "Z21",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z21-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She bought ______ umbrella yesterday.",
+      "options": {
+        "A": "the",
+        "B": "(no article)",
+        "C": "an",
+        "D": "a"
+      },
+      "key": "C",
+      "rationale_th": "เสียงสระ → an",
+      "distractor_notes_th": {
+        "A": "เพิ่งซื้อ พูดถึงครั้งแรก",
+        "B": "umbrella นับได้และเป็นเอกพจน์ ต้องมี article",
+        "D": "umbrella ขึ้นต้นด้วยเสียงสระ อัม"
+      },
+      "trick_th": "สระ → an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Is your father ______ doctor?",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "(no article)"
+      },
+      "key": "A",
+      "rationale_th": "บอกอาชีพ → a",
+      "distractor_notes_th": {
+        "B": "doctor ขึ้นต้นด้วยเสียงพยัญชนะ ด",
+        "C": "ถามอาชีพ ไม่ได้ชี้หมอคนที่รู้กัน",
+        "D": "อาชีพของคนคนเดียวต้องมี a / an"
+      },
+      "trick_th": "อาชีพ → a / an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Neil Armstrong walked on ______ moon.",
+      "options": {
+        "A": "a",
+        "B": "(no article)",
+        "C": "the",
+        "D": "an"
+      },
+      "key": "C",
+      "rationale_th": "มีหนึ่งเดียว → the",
+      "distractor_notes_th": {
+        "A": "ดวงจันทร์ของโลกมีดวงเดียว ใช้ the",
+        "B": "moon เป็นนามเอกพจน์ ต้องมี article",
+        "D": "moon ขึ้นต้นเสียงพยัญชนะ และมีดวงเดียว"
+      },
+      "trick_th": "มีหนึ่งเดียว → the",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I go to ______ bed at ten o'clock.",
+      "options": {
+        "A": "the",
+        "B": "an",
+        "C": "a",
+        "D": "(no article)"
+      },
+      "key": "D",
+      "rationale_th": "go to bed = เข้านอน",
+      "distractor_notes_th": {
+        "A": "go to the bed = เดินไปที่เตียง ไม่ได้แปลว่าเข้านอน",
+        "B": "bed ขึ้นต้นเสียงพยัญชนะ และสำนวนนี้ไม่ใส่ article",
+        "C": "go to bed (เข้านอน) เป็นสำนวน ไม่ใส่ article"
+      },
+      "trick_th": "go to bed / school / work → ไม่ใส่",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "There is a cat and a dog in the garden. ______ cat is black.",
+      "options": {
+        "A": "A",
+        "B": "The",
+        "C": "An",
+        "D": "(no article)"
+      },
+      "key": "B",
+      "rationale_th": "พูดถึงครั้งที่สอง → the",
+      "distractor_notes_th": {
+        "A": "cat ถูกพูดถึงแล้ว ครั้งที่สองใช้ the",
+        "C": "cat ขึ้นต้นเสียงพยัญชนะ และเป็นตัวที่พูดถึงแล้ว",
+        "D": "cat เป็นนามเอกพจน์ ต้องมี article"
+      },
+      "trick_th": "ครั้งที่สอง → the",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "It's ______ honest answer.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "(no article)",
+        "D": "the"
+      },
+      "key": "A",
+      "rationale_th": "honest อ่านว่า ออ-เนสท์ → an",
+      "distractor_notes_th": {
+        "B": "honest ไม่ออกเสียง h เสียงแรกคือสระ ออ",
+        "C": "answer นับได้และเป็นเอกพจน์ ต้องมี article",
+        "D": "ไม่ได้ชี้คำตอบที่รู้กันมาก่อน"
+      },
+      "trick_th": "h ไม่ออกเสียง → an",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My grandmother doesn't like ______ coffee.",
+      "options": {
+        "A": "a",
+        "B": "(no article)",
+        "C": "the",
+        "D": "an"
+      },
+      "key": "B",
+      "rationale_th": "นับไม่ได้ + พูดทั่วไป → ไม่ใส่ article",
+      "distractor_notes_th": {
+        "A": "coffee แบบทั่วไปนับไม่ได้ ใช้ a ไม่ได้",
+        "C": "พูดถึงกาแฟทั่วไป ไม่ได้ชี้แก้วที่รู้กัน",
+        "D": "coffee ขึ้นต้นเสียงพยัญชนะ และนับไม่ได้"
+      },
+      "trick_th": "like + สิ่งทั่วไป → ไม่ใส่",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z21-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "January is ______ first month of the year.",
+      "options": {
+        "A": "(no article)",
+        "B": "an",
+        "C": "a",
+        "D": "the"
+      },
+      "key": "D",
+      "rationale_th": "ลำดับที่ → the",
+      "distractor_notes_th": {
+        "A": "ลำดับที่ต้องมี the นำหน้า",
+        "B": "first ขึ้นต้นเสียงพยัญชนะ และลำดับที่ใช้ the",
+        "C": "ลำดับที่ (first) ต้องใช้ the"
+      },
+      "trick_th": "the first / the second",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

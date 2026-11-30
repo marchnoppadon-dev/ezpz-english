@@ -110,7 +110,7 @@
       "rationale_th": "ขออนุญาต → Can I ...?",
       "distractor_notes_th": {
         "A": "Do I use ความหมายผิด",
-        "B": "ผิดรูป",
+        "B": "*Have I use* ผิด: have ต้องตามด้วย V3 และไม่ใช้ขออนุญาต",
         "C": "must ไม่ใช้ขออนุญาต"
       },
       "trick_th": "ขออนุญาต → Can / May I",
@@ -167,7 +167,7 @@
       "distractor_notes_th": {
         "A": "ขาด to",
         "B": "broke เป็นอดีต",
-        "C": "ผิดรูป"
+        "C": "must ไม่มี to ตามหลัง และ must ไม่มีรูปอดีต ใช้ had to"
       },
       "trick_th": "อดีต → had to",
       "trick_level": "narrow",

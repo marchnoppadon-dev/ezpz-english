@@ -54,7 +54,7 @@
       "rationale_th": "คำยาว + than → more",
       "distractor_notes_th": {
         "A": "คำยาวใช้ more",
-        "B": "ผิดรูป",
+        "B": "*the expensive* ไม่ใช่ขั้นกว่า มี than ต้องใช้ more expensive",
         "C": "มี than ใช้ขั้นกว่า"
       },
       "trick_th": "คำยาว → more",
@@ -111,7 +111,7 @@
       "distractor_notes_th": {
         "A": "คำสั้นใช้ -est",
         "B": "in the world → ขั้นสูงสุด",
-        "C": "ผิดรูป"
+        "C": "ขั้นสูงสุดต้องมี the และไม่ใช้คู่กับ than"
       },
       "trick_th": "in the world / of all → the -est",
       "trick_level": "solve",
@@ -138,7 +138,7 @@
       "rationale_th": "as + adj ปกติ + as",
       "distractor_notes_th": {
         "B": "as ... as ใช้คำปกติ",
-        "C": "ผิดรูป",
+        "C": "as ... as ไม่ใช้ than และหลัง is ใช้ adjective (good)",
         "D": "as ... as ใช้คำปกติ"
       },
       "trick_th": "as ... as → คำปกติ ไม่เติมอะไร",
@@ -195,7 +195,7 @@
       "distractor_notes_th": {
         "A": "ever read → ขั้นสูงสุด",
         "C": "คำยาวใช้ the most",
-        "D": "ผิดรูป"
+        "D": "ขั้นสูงสุดต้องมี the และไม่ใช้คู่กับ than"
       },
       "trick_th": "I have ever ... → ขั้นสูงสุด",
       "trick_level": "narrow",
@@ -306,7 +306,7 @@
       "rationale_th": "not as ... as",
       "distractor_notes_th": {
         "A": "ผิดตำแหน่ง",
-        "C": "ผิดรูป",
+        "C": "not as ... as ต้องปิดด้วย as ไม่ใช่ like",
         "D": "not as ... as คู่กับ as"
       },
       "trick_th": "as ... as คู่กันเสมอ",

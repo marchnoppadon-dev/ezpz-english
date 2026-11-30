@@ -55,7 +55,7 @@
       "distractor_notes_th": {
         "A": "say ไม่ตามด้วยคน",
         "B": "ผิดความหมาย",
-        "C": "ผิดรูป"
+        "C": "talk ไม่ตามด้วยคน (us) ตรงๆ เล่าเรื่องให้ใครฟังใช้ tell"
       },
       "trick_th": "มีคน → tell",
       "trick_level": "solve",
@@ -110,7 +110,7 @@
       "rationale_th": "Yes/No → if",
       "distractor_notes_th": {
         "A": "คำถาม Yes/No ใช้ if",
-        "B": "ผิดรูป",
+        "B": "*asked me do I spoke* ผิด: คำถาม Yes/No ใช้ if เชื่อม",
         "C": "ไม่ใช่ Wh-"
       },
       "trick_th": "asked if",
@@ -137,9 +137,9 @@
       "key": "A",
       "rationale_th": "told + คน + to V1",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "told + คน + to V1 ไม่ใช่ *drinks*",
         "C": "ขาด to",
-        "D": "ผิดรูป"
+        "D": "told + คน + to V1 ไม่ใช่ V-ing"
       },
       "trick_th": "คำแนะนำ/คำสั่ง → to V1",
       "trick_level": "solve",

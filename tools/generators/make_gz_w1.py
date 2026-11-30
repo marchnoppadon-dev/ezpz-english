@@ -120,7 +120,7 @@ Z02_P = [
     (2, "R5", "My cat ______ fish.", "likes", [("is like", "is ใช้คู่กับ V1 ไม่ได้"), ("like", "ประธานคนเดียวต้องเติม s"), ("liking", "ขาด is และ like ไม่ใช้รูป ing")], "my cat = it → likes", "มีกริยาแท้แล้วไม่ต้องมี is", S),
     (2, "R3", "The shop ______ at 9 a.m.", "opens", [("open", "the shop เอกพจน์ต้องเติม s"), ("is open at", "ซ้ำคำ at"), ("opening", "ขาด is")], "the shop = it → opens", "คำนามเอกพจน์ = it → เติม s", S),
     (3, "R4", "The box of pens ______ on the table.", "is", [("are", "หลักคือ box ไม่ใช่ pens"), ("am", "am ใช้กับ I"), ("be", "ต้องผัน be")], "คำนามหลักคือ the box (เอกพจน์)", "ตัดส่วน of ... ทิ้ง แล้วดูคำนามข้างหน้า", N),
-    (3, "R4", "Everyone in my class ______ English.", "speaks", [("speak", "everyone นับเป็นเอกพจน์"), ("are speaking at", "ซ้ำคำ at และผิดรูป"), ("speaking", "ขาด is")], "everyone ใช้กริยาเอกพจน์", "every- / each / -one / -body = เอกพจน์", N),
+    (3, "R4", "Everyone in my class ______ English.", "speaks", [("speak", "everyone นับเป็นเอกพจน์"), ("are speaking at", "everyone ใช้ is ไม่ใช่ are และ speak English ไม่ต้องมี at"), ("speaking", "ขาด is")], "everyone ใช้กริยาเอกพจน์", "every- / each / -one / -body = เอกพจน์", N),
     (3, "R5", "He ______ in a hospital.", "works", [("is work", "is + V1 ผิด"), ("work", "he ต้องเติม s"), ("working", "ขาด is")], "he + works", "ห้าม be + V1", S),
     (3, "R2", "A: Are you tired?\nB: Yes, I ______.", "am", [("are", "ตอบด้วย I ใช้ am"), ("do", "ถามด้วย Are ตอบด้วย be"), ("is", "is ใช้กับ he / she / it")], "ตอบสั้น Yes, I am.", "ถามด้วยตัวไหน ตอบด้วยตัวนั้นที่ผันตามประธาน", S),
     (3, "R4", "My friends and I ______ ready.", "are", [("am", "ประธานคือ friends and I = we"), ("is", "ประธานหลายคน"), ("be", "ต้องผัน be")], "A and B = พหูพจน์ → are", "and รวมประธาน = เรา / พวกเขา → are", N),
@@ -134,7 +134,7 @@ Z02_M = [
     (2, "R2", "He ______ a teacher. He is a doctor.", "isn't", [("aren't", "he ใช้ isn't"), ("doesn't", "ไม่มีกริยาแท้ ใช้ be"), ("not", "ต้องมี is")], "เป็นหมอ ไม่ใช่ครู → isn't", "ปฏิเสธ be: isn't / aren't", S),
     (3, "R4", "The students in this room ______ quiet.", "are", [("is", "หลักคือ students (พหูพจน์)"), ("am", "am ใช้กับ I"), ("be", "ต้องผัน")], "ตัด in this room ทิ้ง เหลือ The students → are", "ตัดส่วนขยายแล้วดูคำนามหลัก", N),
     (3, "R5", "She ______ English at a school.", "teaches", [("is teach", "is + V1 ผิด"), ("teach", "she ต้องเติม es"), ("teachs", "ลงท้าย ch ต้องเติม es")], "she + teaches", "ห้าม be + V1 · ch → es", S),
-    (3, "R4", "Each child ______ a book.", "has", [("have", "each นับเป็นเอกพจน์"), ("are having a", "ผิดรูป"), ("haves", "ไม่มีรูปนี้")], "each + เอกพจน์ → has", "each / every → เอกพจน์", N),
+    (3, "R4", "Each child ______ a book.", "has", [("have", "each นับเป็นเอกพจน์"), ("are having a", "each ไม่ใช้ are, have (มี) ไม่ใช้ ing และ a ซ้ำกับ a book"), ("haves", "ไม่มีรูปนี้")], "each + เอกพจน์ → has", "each / every → เอกพจน์", N),
 ]
 Z02_SHEET = """
 # Z02 เอกสารสรุป: Verb to be + ประธานกับกริยาต้องตรงกัน
@@ -191,12 +191,12 @@ Z03_P = [
     (1, "R1", "Yesterday I ______ my room.", "cleaned", [("clean", "yesterday ต้องใช้ V2"), ("cleaning", "ขาด was"), ("cleans", "เป็นปัจจุบัน")], "yesterday = อดีต → V2 cleaned", "yesterday → V2", S),
     (1, "R5", "We ______ to the beach last weekend.", "went", [("go", "last weekend ต้องใช้ V2"), ("gone", "gone เป็น V3 ต้องมี have"), ("goed", "ไม่มีรูปนี้ go เป็นกริยาไม่ปกติ")], "go-went-gone ใช้ V2 went", "last ... → V2 · go → went", S),
     (2, "R3", "She ______ a new dress last Saturday.", "bought", [("buyed", "buy เป็นกริยาไม่ปกติ"), ("brought", "brought เป็น V2 ของ bring แปลว่านำมา"), ("buy", "ต้องใช้ V2")], "buy-bought-bought", "buy → bought (ซื้อ) · bring → brought (นำมา) ระวังสะกดคล้าย", N),
-    (2, "R1", "The bus ______ in front of the school.", "stopped", [("stoped", "สระสั้น + พยัญชนะต้องเบิ้ล p"), ("stopping", "ขาด was"), ("stops at", "ซ้ำคำและผิดรูป")], "stop → stopped (เบิ้ล p)", "คำพยางค์เดียว สระสั้น + พยัญชนะ 1 ตัว → เบิ้ลตัวท้าย", S),
+    (2, "R1", "The bus ______ in front of the school.", "stopped", [("stoped", "สระสั้น + พยัญชนะต้องเบิ้ล p"), ("stopping", "ขาด was"), ("stops at", "*stops at in front of* ใช้ at ซ้อนกับ in front of ไม่ได้")], "stop → stopped (เบิ้ล p)", "คำพยางค์เดียว สระสั้น + พยัญชนะ 1 ตัว → เบิ้ลตัวท้าย", S),
     (2, "R2", "He ______ his finger while he was cooking.", "cut", [("cutted", "cut เป็นกลุ่ม AAA ไม่เติม ed"), ("cuts", "เป็นปัจจุบัน"), ("cutting", "ขาด was")], "cut-cut-cut", "กลุ่ม AAA: cut put hit cost ไม่เปลี่ยนรูป", S),
-    (2, "R1", "My sister ______ English in London.", "studied", [("studyed", "พยัญชนะ + y ต้องเปลี่ยนเป็น ied"), ("studys", "ผิดรูปและเป็นปัจจุบัน"), ("study", "ประธานคนเดียวไม่เติม s และไม่ใช่อดีต")], "study → studied", "พยัญชนะ + y → ied", S),
-    (2, "R3", "I ______ very tired after the trip.", "felt", [("feeled", "feel เป็นกลุ่ม ABB"), ("fell", "fell เป็น V2 ของ fall แปลว่าล้ม"), ("feel at", "ผิดรูป")], "feel-felt-felt", "feel → felt (รู้สึก) · fall → fell (ล้ม)", N),
+    (2, "R1", "My sister ______ English in London last year.", "studied", [("studyed", "พยัญชนะ + y ต้องเปลี่ยนเป็น ied"), ("studys", "ไม่มีรูป *studys* พยัญชนะ + y ต้องเปลี่ยนเป็น ies"), ("study", "มี last year บอกอดีต ต้องใช้ V2 คือ studied")], "study → studied", "พยัญชนะ + y → ied", S),
+    (2, "R3", "I ______ very tired after the trip.", "felt", [("feeled", "feel เป็นกลุ่ม ABB"), ("fell", "fell เป็น V2 ของ fall แปลว่าล้ม"), ("feel at", "feel ตามด้วยคำคุณศัพท์ (tired) ได้เลย ไม่มี at")], "feel-felt-felt", "feel → felt (รู้สึก) · fall → fell (ล้ม)", N),
     (3, "R5", "I have ______ this movie three times.", "seen", [("saw", "หลัง have ใช้ V3"), ("see", "หลัง have ใช้ V3"), ("seed", "ไม่มีรูปนี้")], "have + V3 → seen", "have / has / had + V3 เสมอ", S),
-    (3, "R4", "She has ______ a famous singer.", "become", [("became", "หลัง has ใช้ V3"), ("becomed", "ไม่มีรูปนี้"), ("becoming at", "ผิดรูป")], "become-became-become V3 = become", "กลุ่ม ABA: ช่อง 3 กลับมาเหมือนช่อง 1", N),
+    (3, "R4", "She has ______ a famous singer.", "become", [("became", "หลัง has ใช้ V3"), ("becomed", "ไม่มีรูปนี้"), ("becoming at", "หลัง has ต้องใช้ V3 *become* และไม่มี at หน้า a famous singer")], "become-became-become V3 = become", "กลุ่ม ABA: ช่อง 3 กลับมาเหมือนช่อง 1", N),
     (3, "R5", "Have you ever ______ in the sea?", "swum", [("swam", "swam เป็น V2"), ("swimmed", "ไม่มีรูปนี้"), ("swim", "หลัง have ต้องเป็น V3")], "swim-swam-swum", "กลุ่มเสียง i-a-u: swim swam swum", N),
     (3, "R3", "He ______ me a funny story yesterday.", "told", [("telled", "tell เป็นกริยาไม่ปกติ"), ("tell", "yesterday ต้องเป็น V2"), ("talked", "talk ต้องมี to และความหมายไม่เข้ากับ story")], "tell-told-told", "tell → told · sell → sold", S),
     (4, "R5", "They have already ______ lunch.", "eaten", [("ate", "ate เป็น V2"), ("eat", "หลัง have ใช้ V3"), ("eated", "ไม่มีรูปนี้")], "eat-ate-eaten", "V3 กลุ่ม ABC มัก ลงท้าย -en: eaten, taken, written, spoken", S),
@@ -206,11 +206,11 @@ Z03_P = [
 Z03_M = [
     (1, "R1", "They ______ football yesterday.", "played", [("play", "yesterday ต้องใช้ V2"), ("plaied", "สระ + y ไม่เปลี่ยนเป็น ied"), ("playing", "ขาด were")], "play → played (สระ + y เติม ed เลย)", "สระ + y → ed", S),
     (2, "R3", "I ______ my keys at home this morning.", "left", [("leaved", "leave เป็นกริยาไม่ปกติ"), ("leave", "เหตุการณ์จบแล้ว ต้องใช้ V2"), ("lived", "lived แปลว่าอาศัยอยู่")], "leave-left-left", "leave → left", S),
-    (2, "R5", "She ______ a letter to her friend.", "wrote", [("written", "written เป็น V3 ต้องมี have"), ("writed", "ไม่มีรูปนี้"), ("writes at", "ผิดรูป")], "write-wrote-written V2 = wrote", "ไม่มี have → V2", S),
-    (2, "R2", "The ticket ______ 500 baht last year.", "cost", [("costed", "cost เป็นกลุ่ม AAA"), ("costs at", "ผิดรูป"), ("costing", "ขาด was")], "cost-cost-cost", "AAA: cost ไม่เปลี่ยน", S),
+    (2, "R5", "She ______ a letter to her friend.", "wrote", [("written", "written เป็น V3 ต้องมี have"), ("writed", "ไม่มีรูปนี้"), ("writes at", "write ตามด้วยกรรม (a letter) ได้เลย ไม่มี at")], "write-wrote-written V2 = wrote", "ไม่มี have → V2", S),
+    (2, "R2", "The ticket ______ 500 baht last year.", "cost", [("costed", "cost เป็นกลุ่ม AAA"), ("costs at", "last year เป็นอดีต และ cost ตามด้วยราคาได้เลย ไม่มี at"), ("costing", "ขาด was")], "cost-cost-cost", "AAA: cost ไม่เปลี่ยน", S),
     (3, "R5", "Have you ______ your homework?", "done", [("did", "หลัง have ใช้ V3"), ("do", "หลัง have ใช้ V3"), ("doed", "ไม่มีรูปนี้")], "do-did-done", "have + V3: done", S),
-    (3, "R4", "The bus has ______ late again.", "come", [("came", "หลัง has ใช้ V3"), ("comed", "ไม่มีรูปนี้"), ("coming at", "ผิดรูป")], "come-came-come", "ABA: V3 = V1", N),
-    (3, "R5", "I have never ______ Korean food.", "eaten", [("ate", "ate เป็น V2"), ("eat", "หลัง have ใช้ V3"), ("eating", "ผิดรูป")], "eat-ate-eaten", "have + V3", S),
+    (3, "R4", "The bus has ______ late again.", "come", [("came", "หลัง has ใช้ V3"), ("comed", "ไม่มีรูปนี้"), ("coming at", "หลัง has ต้องใช้ V3 *come* และไม่มี at หน้า late")], "come-came-come", "ABA: V3 = V1", N),
+    (3, "R5", "I have never ______ Korean food.", "eaten", [("ate", "ate เป็น V2"), ("eat", "หลัง have ใช้ V3"), ("eating", "หลัง have ต้องใช้ V3 *eaten* ไม่ใช่ V-ing")], "eat-ate-eaten", "have + V3", S),
     (4, "R5", "He has ______ too much coffee today.", "drunk", [("drank", "drank เป็น V2"), ("drinked", "ไม่มีรูปนี้"), ("drink", "หลัง has ใช้ V3")], "drink-drank-drunk", "i-a-u: drink drank drunk", N),
 ]
 Z03_SHEET = """
@@ -273,7 +273,7 @@ Z04_P = [
      "every day = Present Simple ใช้ V1", "ไม่มีตัวช่วย + V1 = Present Simple", S),
     (2, "R2", "We ______ dinner when you called.", "were having", [("are having", "when you called เป็นอดีต"), ("will have", "เป็นอนาคต"), ("have", "ไม่ใช่ทำประจำ")],
      "ตอนที่คุณโทรมา (อดีต) เรากำลังกินข้าว → was/were + V-ing", "ตัวช่วยอดีต (were) + ing = Past Continuous", N),
-    (2, "R4", "She ______ in Bangkok since 2020.", "has lived", [("lives", "since บอกว่าเริ่มในอดีตต่อเนื่องถึงตอนนี้"), ("lived", "since ใช้กับ Perfect"), ("is living since", "ผิดรูปและ since ต่อจากช่องว่างแล้ว")],
+    (2, "R4", "She ______ in Bangkok since 2020.", "has lived", [("lives", "since บอกว่าเริ่มในอดีตต่อเนื่องถึงตอนนี้"), ("lived", "since ใช้กับ Perfect"), ("is living since", "since ซ้ำสองครั้ง และ since ต้องใช้ has + V3 ไม่ใช่ is + ing")],
      "since + จุดเวลา → have/has + V3", "since / for → บล็อก Perfect (have + V3)", S),
     (2, "R5", "I ______ my grandparents tomorrow.", "will visit", [("visited", "tomorrow เป็นอนาคต"), ("visit", "ต้องมี will"), ("have visited", "Perfect ไม่ใช้กับ tomorrow")],
      "tomorrow → will + V1", "อนาคต → will + V1", S),
@@ -301,9 +301,9 @@ Z04_M = [
     (1, "R5", "He ______ his car last week.", "sold", [("sells", "last week เป็นอดีต"), ("has sold", "last week ไม่ใช้กับ Perfect"), ("will sell", "เป็นอนาคต")], "last week → V2 sold", "last ... → V2", S),
     (2, "R4", "I ______ this phone for three years.", "have had", [("have", "for three years ต่อเนื่องมาถึงตอนนี้"), ("had", "ยังมีอยู่ ไม่ใช่จบในอดีต"), ("am having", "have ที่แปลว่ามีไม่ใช้ ing")], "for + ช่วงเวลา → have + V3", "for / since → have + V3", N),
     (2, "R2", "It ______ when we left the house.", "was raining", [("is raining", "left เป็นอดีต"), ("rains", "เป็นปัจจุบัน"), ("will rain", "เป็นอนาคต")], "ตอนออกจากบ้าน (อดีต) ฝนกำลังตก", "was + ing = Past Continuous", N),
-    (3, "R4", "By the time we got there, the shop ______.", "had closed", [("has closed", "got เป็นอดีต ใช้ had"), ("closes", "เป็นปัจจุบัน"), ("was closing at", "ผิดรูป")], "ร้านปิดก่อนเราไปถึง → had + V3", "อดีตซ้อนอดีต → had V3", N),
-    (3, "R2", "Next month she ______ to Japan.", "will travel", [("travelled", "next month เป็นอนาคต"), ("travels at", "ผิดรูป"), ("has travelled", "ไม่ใช่เสร็จแล้ว")], "next month → will + V1", "next ... → will", S),
-    (3, "R3", "They ______ English for six months now.", "have been learning", [("learn", "ระยะเวลาต่อเนื่องถึงตอนนี้"), ("learned", "ยังเรียนอยู่"), ("are learning since", "ผิดรูป")], "เรียนมา 6 เดือนจนถึงตอนนี้และยังเรียนอยู่", "for ... now + ยังทำอยู่ → have been + ing", N),
+    (3, "R4", "By the time we got there, the shop ______.", "had closed", [("has closed", "got เป็นอดีต ใช้ had"), ("closes", "เป็นปัจจุบัน"), ("was closing at", "ร้านปิดก่อนเราไปถึงต้องใช้ had + V3 และ at ลอยท้ายประโยคไม่ได้")], "ร้านปิดก่อนเราไปถึง → had + V3", "อดีตซ้อนอดีต → had V3", N),
+    (3, "R2", "Next month she ______ to Japan.", "will travel", [("travelled", "next month เป็นอนาคต"), ("travels at", "*travels at to* ใช้ at ซ้อนกับ to ไม่ได้"), ("has travelled", "ไม่ใช่เสร็จแล้ว")], "next month → will + V1", "next ... → will", S),
+    (3, "R3", "They ______ English for six months now.", "have been learning", [("learn", "ระยะเวลาต่อเนื่องถึงตอนนี้"), ("learned", "ยังเรียนอยู่"), ("are learning since", "since ซ้อนกับ for ไม่ได้ และ for ... now ต้องใช้ have been + ing")], "เรียนมา 6 เดือนจนถึงตอนนี้และยังเรียนอยู่", "for ... now + ยังทำอยู่ → have been + ing", N),
     (4, "R4", "By 2030, they ______ the new airport.", "will have built", [("will build", "By + อนาคต = เสร็จก่อนจุดนั้น"), ("have built", "2030 เป็นอนาคต ต้องมี will"), ("built", "เป็นอดีต")], "เสร็จก่อนปี 2030 → will have + V3", "By + อนาคต → will have V3", N),
 ]
 Z04_SHEET = """

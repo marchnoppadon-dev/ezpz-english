@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z22-M",
+  "lesson": "Z22",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z22-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How ______ apples do you want?",
+      "options": {
+        "A": "lot",
+        "B": "many",
+        "C": "much",
+        "D": "more"
+      },
+      "key": "B",
+      "rationale_th": "apples นับได้ → How many",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูป How lot ในภาษาอังกฤษ",
+        "C": "apples นับได้ (มี s) ต้องใช้ many",
+        "D": "ถามจำนวนใช้ How many ไม่ใช่ How more"
+      },
+      "trick_th": "มี s → many",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Can I have some ______, please? I'm thirsty.",
+      "options": {
+        "A": "watered",
+        "B": "waters",
+        "C": "water",
+        "D": "watering"
+      },
+      "key": "C",
+      "rationale_th": "water นับไม่ได้ ไม่เติม s",
+      "distractor_notes_th": {
+        "A": "watered เป็นกริยาช่อง 2 / 3 ไม่ใช่คำนาม",
+        "B": "water นับไม่ได้ ไม่เติม s",
+        "D": "watering แปลว่าการรดน้ำ ไม่ใช่น้ำดื่ม"
+      },
+      "trick_th": "น้ำ ข้าว เงิน → ไม่มี s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "There are ______ cars on the road today.",
+      "options": {
+        "A": "little",
+        "B": "a little",
+        "C": "many",
+        "D": "much"
+      },
+      "key": "C",
+      "rationale_th": "cars นับได้ → many",
+      "distractor_notes_th": {
+        "A": "cars นับได้ ใช้ little ไม่ได้",
+        "B": "cars นับได้ ใช้ a little ไม่ได้",
+        "D": "cars นับได้ ใช้ much ไม่ได้"
+      },
+      "trick_th": "มี s → many",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I don't have ______ questions.",
+      "options": {
+        "A": "some",
+        "B": "much",
+        "C": "a little",
+        "D": "any"
+      },
+      "key": "D",
+      "rationale_th": "ปฏิเสธ → any",
+      "distractor_notes_th": {
+        "A": "ประโยคปฏิเสธใช้ any ไม่ใช่ some",
+        "B": "questions นับได้ ใช้ much ไม่ได้",
+        "C": "questions นับได้ ใช้ a little ไม่ได้"
+      },
+      "trick_th": "not → any",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "We still have ______ time before the train leaves.",
+      "options": {
+        "A": "a little",
+        "B": "a few",
+        "C": "few",
+        "D": "many"
+      },
+      "key": "A",
+      "rationale_th": "time นับไม่ได้ + ยังมีบ้าง → a little",
+      "distractor_notes_th": {
+        "B": "time (เวลา) นับไม่ได้ ใช้ a few ไม่ได้",
+        "C": "few ใช้กับนามนับได้ และ still have บอกว่ายังมีอยู่บ้าง",
+        "D": "time (เวลา) นับไม่ได้ ใช้ many ไม่ได้"
+      },
+      "trick_th": "นับไม่ได้ + มีบ้าง → a little",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How ______ sugar do you take in your coffee?",
+      "options": {
+        "A": "much",
+        "B": "often",
+        "C": "many",
+        "D": "long"
+      },
+      "key": "A",
+      "rationale_th": "sugar นับไม่ได้ → How much",
+      "distractor_notes_th": {
+        "B": "How often ถามความถี่ ไม่ใช่ปริมาณ",
+        "C": "sugar นับไม่ได้ ใช้ many ไม่ได้",
+        "D": "How long ถามระยะเวลา ไม่ใช่ปริมาณน้ำตาล"
+      },
+      "trick_th": "นับไม่ได้ → How much",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The gym has a lot of new ______.",
+      "options": {
+        "A": "equipments",
+        "B": "equip",
+        "C": "equipped",
+        "D": "equipment"
+      },
+      "key": "D",
+      "rationale_th": "equipment นับไม่ได้ ไม่เติม s",
+      "distractor_notes_th": {
+        "A": "equipment นับไม่ได้ ไม่เติม s",
+        "B": "equip เป็นกริยา หลัง new ต้องเป็นคำนาม",
+        "C": "equipped เป็นคุณศัพท์ ไม่ใช่คำนาม"
+      },
+      "trick_th": "equipment / furniture ไม่มี s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z22-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "countable_uncountable",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She bought two ______ bread.",
+      "options": {
+        "A": "loaves",
+        "B": "loaves of",
+        "C": "breads",
+        "D": "loaf of"
+      },
+      "key": "B",
+      "rationale_th": "นับ bread ด้วยหน่วย → two loaves of",
+      "distractor_notes_th": {
+        "A": "ขาด of ต้องเป็น two loaves of bread",
+        "C": "bread นับไม่ได้ ไม่เติม s และขาดหน่วยนับ",
+        "D": "มี two ต้องใช้พหูพจน์ loaves"
+      },
+      "trick_th": "ตัวเลข + หน่วย + of + นามนับไม่ได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

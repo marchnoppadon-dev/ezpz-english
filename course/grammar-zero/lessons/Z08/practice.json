@@ -25,7 +25,7 @@
       "key": "A",
       "rationale_th": "รอต่อเนื่องจนถึงตอนนี้ → have been + V-ing",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "for ซ้ำกับ for the bus และรอมาถึงตอนนี้ต้องใช้ have been + ing",
         "C": "ขาด been",
         "D": "ยังรออยู่ ไม่ใช่จบในอดีต"
       },
@@ -53,7 +53,7 @@
       "key": "C",
       "rationale_th": "หนังเริ่มก่อนเรามาถึง → had + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "was + V1 ไม่มีในภาษาอังกฤษ หนังเริ่มก่อนต้องใช้ had + V3",
         "B": "เป็นปัจจุบัน",
         "D": "arrived เป็นอดีต ใช้ had"
       },
@@ -83,7 +83,7 @@
       "distractor_notes_th": {
         "B": "เป็นปัจจุบันทั่วไป",
         "C": "since = ต่อเนื่องถึงตอนนี้",
-        "D": "ผิดรูป"
+        "D": "since ซ้ำสองครั้ง และ since ต้องใช้ has been + ing ไม่ใช่ is + ing"
       },
       "trick_th": "since + กิจกรรมต่อเนื่อง → has been + ing",
       "trick_level": "narrow",
@@ -139,7 +139,7 @@
       "distractor_notes_th": {
         "A": "came เป็นอดีต ใช้ had",
         "C": "เป็นปัจจุบัน",
-        "D": "ผิดรูป"
+        "D": "was + V1 ผิด หนีไปก่อนตำรวจมาต้องใช้ had + V3"
       },
       "trick_th": "By the time + V2 → had V3",
       "trick_level": "narrow",
@@ -165,7 +165,7 @@
       "key": "D",
       "rationale_th": "เคยดูมาก่อนเหตุการณ์ในอดีต → had + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "see ตามด้วยกรรม (it) ได้เลย ไม่มี at",
         "B": "didn't watch เป็นอดีต",
         "C": "เป็นปัจจุบัน"
       },
@@ -250,7 +250,7 @@
       "rationale_th": "ทำการบ้านเสร็จก่อนเข้านอน → had + V3",
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
-        "B": "ผิดรูป",
+        "B": "finish ตามด้วยกรรมได้เลย ไม่มี at และทำเสร็จก่อนต้องใช้ had + V3",
         "C": "went เป็นอดีต"
       },
       "trick_th": "after + เหตุการณ์ที่เกิดก่อน → had V3",
@@ -277,9 +277,9 @@
       "key": "B",
       "rationale_th": "เหนื่อยเพราะทำต่อเนื่องทั้งวัน",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หน้า all day ไม่ใช้ at และเน้นทำต่อเนื่องใช้ have been + ing",
         "C": "ไม่ใช่ทำเป็นประจำ",
-        "D": "ผิดรูป"
+        "D": "*all all day* ซ้ำคำ all และทำมาจนเหนื่อยต้องใช้ have been + ing"
       },
       "trick_th": "all day + ผลตอนนี้ (เหนื่อย) → have been + ing",
       "trick_level": "narrow",
@@ -335,7 +335,7 @@
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
         "C": "arrived เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "*waited at for* ใช้ at ซ้อนกับ for ไม่ได้ ต้องใช้ had been + ing"
       },
       "trick_th": "for + จุดในอดีต → had been + ing",
       "trick_level": "narrow",
@@ -363,7 +363,7 @@
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
         "C": "told เป็นอดีต เล่าเรื่องที่เกิดก่อน",
-        "D": "ผิดรูป"
+        "D": "was + V1 ผิด ส่งก่อนที่เธอจะบอกต้องใช้ had + V3"
       },
       "trick_th": "told / said + เรื่องที่เกิดก่อน → had V3",
       "trick_level": "narrow",
@@ -390,7 +390,7 @@
       "rationale_th": "ทำต่อเนื่องตั้งแต่มกราคมจนถึงตอนนี้",
       "distractor_notes_th": {
         "B": "it's almost finished เป็นปัจจุบัน",
-        "C": "ผิดรูป",
+        "C": "since ซ้ำสองครั้ง และ since ต้องใช้ have been + ing ไม่ใช่ are + ing",
         "D": "since = ต่อเนื่องถึงตอนนี้"
       },
       "trick_th": "since + ตอนนี้ → have been + ing",

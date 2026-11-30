@@ -1,0 +1,2637 @@
+{
+  "set_id": "UA-003",
+  "exam": "tcas_a_level_82_english_style",
+  "version": 1,
+  "created": "2026-12-01",
+  "note": "EZPZ original full-length mock (set 2) in the A-Level 82 English format (mytcas blueprint: 80 items, 90 minutes; listening & speaking 20, reading 40, writing 20). Calibrated to the real exam: A2 4 / B1 28 / B2 40 / C1 8 items, long articles of 500-600 words, so scores should sit near the real national mean (about 42-46%). Listening & speaking items are written dialogues, as in the blueprint samples. Used in UNI-ENG U16. Not an official TCAS paper.",
+  "minutes": 90,
+  "pass_items": null,
+  "sections": [
+    [
+      "ls",
+      "ฟัง-พูด"
+    ],
+    [
+      "ra",
+      "อ่าน: โฆษณา รีวิว ข่าว"
+    ],
+    [
+      "rg",
+      "อ่าน: ตาราง"
+    ],
+    [
+      "rl",
+      "อ่าน: บทความยาว"
+    ],
+    [
+      "wt",
+      "เขียน: เติมข้อความ"
+    ],
+    [
+      "wp",
+      "เขียน: เรียงประโยค"
+    ]
+  ],
+  "meta": {
+    "title": "Mock A-Level อังกฤษ ชุด 2 · ระดับข้อสอบจริง",
+    "bar": "Mock A-Level 80 ข้อ 90 นาที · แนะนำ: ฟัง-พูด 15 · อ่าน 50 · เขียน 25 นาที",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ จำนวนข้อ เวลา และสัดส่วนเท่ากับ A-Level ภาษาอังกฤษตาม Blueprint และปรับความยากให้ใกล้ข้อสอบจริง (ค่าเฉลี่ยระดับประเทศประมาณ 42–46%) คะแนนชุดนี้จึงมักต่ำกว่าชุดที่ 1 เป็นเรื่องปกติ ส่วนฟัง-พูดเป็นบทสนทนาแบบอ่านเหมือนตัวอย่างใน Blueprint ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ.",
+    "error_note": "ทุกข้อคะแนนเท่ากัน (1.25 คะแนน) ตามสัดส่วนใน Blueprint จำนวนข้อและเวลาเท่าข้อสอบจริง แต่ข้อสอบจริงแต่ละปียากไม่เท่ากัน ใช้ดูระดับ ไม่ใช่การทำนายคะแนนจริง",
+    "scale": 100,
+    "national_mean": 42.42,
+    "mean_year": "2569",
+    "top_advice": "คะแนนระดับนี้แข่งคณะที่ใช้ A-Level อังกฤษสูงได้ ทำ Mock ซ้ำเพื่อรักษาความเร็ว โดยเฉพาะบทความยาว",
+    "quick_win": "บทสนทนาและการเติมข้อความ (สำนวนและโครงสร้าง)",
+    "low_advice": "เริ่มจากส่วนที่ตอบได้ด้วยโครงสร้าง: บทสนทนา (U14) และเติมข้อความ (U09) ก่อนฝึกบทความยาว",
+    "lessons": {
+      "ls": "U14",
+      "ra": "U11",
+      "rg": "U12",
+      "rl": "U13",
+      "wt": "U09",
+      "wp": "U10"
+    },
+    "goal": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)",
+    "src": "u16-alevel-mock2"
+  },
+  "items": [],
+  "sets": [
+    {
+      "group_id": "UA-003-SC1",
+      "section": "ls",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Nina: Have you heard from Krit about the slides? The presentation's on Friday.\nPloy: [1] He keeps saying he'll send them \"tonight\", but nothing ever arrives.\nNina: This is the third time. [2]\nPloy: I know, but I don't want to make things awkward. We still have to work with him all term.\nNina: [3] If we say nothing, we'll end up doing his part again.\nPloy: Fair point. Maybe we could talk to him together after class?\nNina: [4] It'll sound less like an attack if we both go."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-01",
+          "n": 1,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Yes, they look amazing.",
+            "B": "Not a word, I'm afraid.",
+            "C": "He's already presented them.",
+            "D": "I sent them to him last night."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังบอกว่าเขาสัญญาว่าจะส่ง แต่ไม่เคยส่งมา แปลว่ายังไม่ได้ข่าวเลย (Not a word = ไม่มีข่าวสักคำ)",
+          "distractor_notes_th": {
+            "A": "ถ้าได้สไลด์แล้วคงไม่บ่นว่า nothing ever arrives",
+            "C": "การนำเสนอยังไม่ถึง (วันศุกร์)",
+            "D": "คนที่ต้องส่งคือกฤษ ไม่ใช่พลอย"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 1
+        },
+        {
+          "item_id": "UA-003-02",
+          "n": 2,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "We can't just let it slide.",
+            "B": "Let's give him another week.",
+            "C": "At least he's always on time.",
+            "D": "I'm sure the slides are finished."
+          },
+          "key": "A",
+          "rationale_th": "นีน่าเสนอว่าต้องทำอะไรสักอย่าง พลอยจึงตอบว่า I know, but ... ไม่อยากให้อึดอัด (let it slide = ปล่อยผ่าน)",
+          "distractor_notes_th": {
+            "B": "พลอยตอบว่าไม่อยากให้อึดอัด แปลว่านีน่าเสนอให้คุยกับเขา ไม่ใช่รอต่อ",
+            "C": "ขัดกับที่เขาผิดนัดมาสามครั้ง",
+            "D": "ขัดกับที่ยังไม่ได้สไลด์"
+          },
+          "trick_th": "คำตอบที่ขึ้นด้วย I know, but... แปลว่าอีกฝ่ายเพิ่งเสนอสิ่งที่ผู้พูดลังเลจะทำ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 2
+        },
+        {
+          "item_id": "UA-003-03",
+          "n": 3,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "You're right, let's forget the whole thing.",
+            "B": "That's exactly why I'm angry with you.",
+            "C": "Awkward? He's our most helpful member.",
+            "D": "I get that, but staying quiet hasn't worked."
+          },
+          "key": "D",
+          "rationale_th": "นีน่ายอมรับความรู้สึกของพลอย (I get that) แล้วแย้งต่อว่าเงียบไม่ได้ผล ซึ่งต่อกับ If we say nothing ...",
+          "distractor_notes_th": {
+            "A": "ขัดกับประโยคหลังที่ยังยืนยันว่าต้องพูด",
+            "B": "นีน่าไม่ได้โกรธพลอย",
+            "C": "ขัดกับที่กฤษไม่ส่งงาน"
+          },
+          "trick_th": "รับความเห็น + but + แย้ง = ท่าทีสุภาพที่ข้อสอบชอบ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 3
+        },
+        {
+          "item_id": "UA-003-04",
+          "n": 4,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'd rather go on my own.",
+            "B": "Let's not bother.",
+            "C": "That's a much better idea.",
+            "D": "Class finishes too late."
+          },
+          "key": "C",
+          "rationale_th": "ประโยคหลัง if we both go แปลว่านีน่าเห็นด้วยที่จะไปคุยด้วยกัน",
+          "distractor_notes_th": {
+            "A": "ขัดกับ if we both go",
+            "B": "ขัดกับที่นีน่าอยากคุยมาตลอด",
+            "D": "ขัดกับที่ยังวางแผนจะไปด้วยกัน"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 4
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-SC2",
+      "section": "ls",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Agent: Good afternoon, BrightBuy customer service. How can I help?\nCustomer: Hi. I ordered a blue backpack last week, but the one that arrived is grey. [5]\nAgent: I'm sorry about that. [6]\nCustomer: Sure, it's BB-40217.\nAgent: Thank you. I can see the mistake was on our side. [7]\nCustomer: That would be great, but I need it before the 15th – I'm going on a trip.\nAgent: [8] If we can't get it to you by then, we'll refund you in full and you can keep the grey one.\nCustomer: That's very fair. Thank you."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-05",
+          "n": 5,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Grey is actually my favourite colour.",
+            "B": "I'd like to order another grey one.",
+            "C": "Could you sort it out for me?",
+            "D": "Who delivered it to your office?"
+          },
+          "key": "C",
+          "rationale_th": "ลูกค้าโทรมาแจ้งของผิดสี จึงขอให้ช่วยแก้ไข (sort it out = จัดการแก้ปัญหา) พนักงานจึงขอโทษ",
+          "distractor_notes_th": {
+            "A": "ถ้าชอบสีเทาก็ไม่ต้องโทรมาร้องเรียน",
+            "B": "ลูกค้าต้องการสีน้ำเงิน",
+            "D": "ลูกค้าเป็นคนได้รับของ ไม่ใช่พนักงาน"
+          },
+          "trick_th": "บทโทรร้องเรียน: แจ้งปัญหา → ขอให้แก้ไข",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 5
+        },
+        {
+          "item_id": "UA-003-06",
+          "n": 6,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Could I have your home address, please?",
+            "B": "When did you place the order?",
+            "C": "What colour would you like instead?",
+            "D": "Could I have your order number, please?"
+          },
+          "key": "D",
+          "rationale_th": "ลูกค้าตอบเป็นรหัส BB-40217 ซึ่งคือเลขคำสั่งซื้อ",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ใช่ที่อยู่",
+            "B": "คำตอบไม่ใช่เวลา",
+            "C": "ลูกค้าบอกแล้วว่าอยากได้สีน้ำเงิน และคำตอบไม่ใช่สี"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถาม",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 6
+        },
+        {
+          "item_id": "UA-003-07",
+          "n": 7,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I'm afraid we can't do anything about it.",
+            "B": "You'll need to pay for the return postage.",
+            "C": "We'll send you a blue one at no extra cost.",
+            "D": "Please send us the blue one first."
+          },
+          "key": "C",
+          "rationale_th": "พนักงานยอมรับว่าผิดเอง แล้วเสนอส่งสีน้ำเงินให้ฟรี ลูกค้าจึงตอบ That would be great",
+          "distractor_notes_th": {
+            "A": "ขัดกับ That would be great",
+            "B": "ลูกค้าคงไม่ตอบว่า great กับการต้องจ่ายเงิน และร้านเป็นฝ่ายผิด",
+            "D": "ลูกค้าไม่มีกระเป๋าสีน้ำเงิน"
+          },
+          "trick_th": "ประโยคหลังตอบรับ (That would be great) → ช่องต้องเป็นข้อเสนอที่ดีต่อลูกค้า",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 7
+        },
+        {
+          "item_id": "UA-003-08",
+          "n": 8,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "I can't promise that, but we'll do our best.",
+            "B": "It's guaranteed to arrive by tomorrow.",
+            "C": "Then you'll have to cancel your trip.",
+            "D": "Sorry, we don't deliver to your area."
+          },
+          "key": "A",
+          "rationale_th": "ประโยคหลังมีเงื่อนไข If we can't get it to you by then แปลว่าพนักงานรับประกันไม่ได้ แต่จะพยายาม",
+          "distractor_notes_th": {
+            "B": "ถ้ารับประกันแล้วไม่ต้องพูดว่า If we can't",
+            "C": "ขัดกับข้อเสนอคืนเงินที่ตามมา และไม่สุภาพ",
+            "D": "ขัดกับที่เพิ่งส่งของมาให้ลูกค้าได้"
+          },
+          "trick_th": "ประโยคหลังมี if ... can't → ช่องต้องเป็นคำตอบที่ไม่แน่นอน (can't promise / we'll try)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": 8
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-SC3",
+      "section": "ls",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Mai: So, did you decide about the exchange programme in Korea?\nTon: Not yet. [9]\nMai: What's holding you back? You've wanted this for ages.\nTon: Mainly the cost. The scholarship only covers tuition, not housing. [10]\nMai: Have you looked into the university dorms? They're usually much cheaper than renting.\nTon: [11] Apparently there's a waiting list, and international students are last in line.\nMai: That's annoying. But you could still apply and see. [12]\nTon: True. I'll fill in the form tonight, just in case."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-09",
+          "n": 9,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I've already bought my ticket.",
+            "B": "I'm still weighing it up.",
+            "C": "I decided last month.",
+            "D": "I've never heard of it."
+          },
+          "key": "B",
+          "rationale_th": "ต้นตอบ Not yet แล้วบอกว่ายังชั่งใจอยู่ (weigh up = ชั่งข้อดีข้อเสีย) ไหมจึงถามว่าอะไรทำให้ลังเล",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Not yet",
+            "C": "ขัดกับ Not yet",
+            "D": "ขัดกับที่ไหมบอกว่าอยากไปมานาน"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 9
+        },
+        {
+          "item_id": "UA-003-10",
+          "n": 10,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "So money isn't a problem at all.",
+            "B": "Housing there is free for everyone.",
+            "C": "That's why I've already said yes.",
+            "D": "And Seoul isn't exactly cheap."
+          },
+          "key": "D",
+          "rationale_th": "ต้นกังวลเรื่องค่าที่พัก จึงเสริมว่าโซลค่าครองชีพไม่ถูกเลย (isn't exactly cheap = แพงพอสมควร)",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Mainly the cost",
+            "B": "ขัดกับที่ทุนไม่ครอบคลุมค่าที่พัก",
+            "C": "ต้นยังไม่ได้ตัดสินใจ"
+          },
+          "trick_th": "isn't exactly + คำบวก = พูดอ้อม ๆ ว่าตรงข้าม",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 10
+        },
+        {
+          "item_id": "UA-003-11",
+          "n": 11,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Yes, and I've already got a room there.",
+            "B": "No, I'd rather pay more for a flat.",
+            "C": "I have, but there's a catch.",
+            "D": "They're actually more expensive than renting."
+          },
+          "key": "C",
+          "rationale_th": "ต้นเคยดูหอแล้ว แต่มีข้อติด (a catch = เงื่อนไขที่เป็นปัญหา) คือคิวยาวและนักศึกษาต่างชาติอยู่ท้ายคิว",
+          "distractor_notes_th": {
+            "A": "ถ้าได้ห้องแล้วจะไม่มีปัญหาคิวรอ",
+            "B": "ขัดกับที่ต้นกังวลเรื่องเงิน",
+            "D": "ประโยคหลังพูดเรื่องคิว ไม่ใช่ราคา"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 11
+        },
+        {
+          "item_id": "UA-003-12",
+          "n": 12,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "You've got nothing to lose.",
+            "B": "It's far too late for that.",
+            "C": "You'd better give up on Korea.",
+            "D": "There's no point in trying."
+          },
+          "key": "A",
+          "rationale_th": "ไหมให้กำลังใจให้สมัครหอไว้ก่อน ต้นตอบ True แล้วจะกรอกฟอร์มคืนนี้",
+          "distractor_notes_th": {
+            "B": "ขัดกับ you could still apply",
+            "C": "ขัดกับการให้กำลังใจ",
+            "D": "ขัดกับ True. I'll fill in the form"
+          },
+          "trick_th": "สำนวน nothing to lose = ลองไปก็ไม่เสียอะไร",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 12
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-LC1",
+      "section": "ls",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Dr Hale: Come in, Pim. [13]\nPim: Yes, it's about my essay. I got a C, and honestly I expected more.\nDr Hale: I understand. [14]\nPim: Well, I did a lot of research. I used over twenty sources.\nDr Hale: You certainly did, and that showed. The problem wasn't the amount of research. [15]\nPim: What do you mean?\nDr Hale: Most of the essay summarises what other writers think, one after another. [16]\nPim: So you're saying I need more of my own argument.\nDr Hale: Exactly. [17] A strong essay uses sources to support a position, not to replace one.\nPim: [18] Is it too late to improve this one?\nDr Hale: You can't resubmit it, I'm afraid, but the next essay is worth twice as much. [19]\nPim: That would really help. Could I send you an outline next week?\nDr Hale: [20] Just keep it to one page.\nPim: I will. Thanks for being so honest."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-13",
+          "n": 13,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "What did you think of today's lecture?",
+            "B": "Are you here about the essay results?",
+            "C": "When is your next exam?",
+            "D": "Why didn't you hand in your essay?"
+          },
+          "key": "B",
+          "rationale_th": "พิมตอบ Yes, it's about my essay คำถามจึงต้องเป็น Yes/No เรื่องเรียงความ",
+          "distractor_notes_th": {
+            "A": "Yes ตอบคำถามความเห็นไม่ได้",
+            "C": "คำตอบไม่ใช่เวลา",
+            "D": "พิมส่งแล้วและได้เกรด C"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถาม",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 13
+        },
+        {
+          "item_id": "UA-003-14",
+          "n": 14,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Let's not talk about grades today.",
+            "B": "What makes you feel it deserved more?",
+            "C": "A C is the highest grade I give.",
+            "D": "Then you should change your major."
+          },
+          "key": "B",
+          "rationale_th": "พิมตอบด้วยเหตุผล (I did a lot of research) ช่องจึงถามว่าทำไมคิดว่าควรได้มากกว่านี้",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่คุยเรื่องเกรดต่อ",
+            "C": "ไม่สมเหตุผล และพิมคงไม่ผิดหวัง",
+            "D": "ไม่สุภาพ และไม่ต่อกับเหตุผลที่พิมให้"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถาม",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 14
+        },
+        {
+          "item_id": "UA-003-15",
+          "n": 15,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "You didn't use enough sources.",
+            "B": "It was what you did with it.",
+            "C": "Your research was far too short.",
+            "D": "It was mainly your spelling."
+          },
+          "key": "B",
+          "rationale_th": "อาจารย์บอกว่าปัญหาไม่ใช่ปริมาณข้อมูล แต่เป็นวิธีใช้ข้อมูล ซึ่งอธิบายต่อว่าเอาแต่สรุปความเห็นคนอื่น",
+          "distractor_notes_th": {
+            "A": "ขัดกับ The problem wasn't the amount",
+            "C": "ขัดกับ The problem wasn't the amount",
+            "D": "ขัดกับคำอธิบายที่ตามมาเรื่องการสรุปความคนอื่น"
+          },
+          "trick_th": "not A ... → ช่องต้องเป็น B ที่ต่างจาก A และต่อกับคำอธิบายข้างหลัง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": 15
+        },
+        {
+          "item_id": "UA-003-16",
+          "n": 16,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "I kept waiting to hear what you thought.",
+            "B": "That's exactly what a good essay does.",
+            "C": "Your own opinions were far too strong.",
+            "D": "You should have used more quotations."
+          },
+          "key": "A",
+          "rationale_th": "อาจารย์ติอ้อม ๆ ว่าอ่านแล้วไม่เจอความเห็นของพิมเอง พิมจึงสรุปว่าต้องมี argument ของตัวเองมากขึ้น",
+          "distractor_notes_th": {
+            "B": "ขัดกับที่อาจารย์กำลังติ",
+            "C": "ตรงข้าม ปัญหาคือแทบไม่มีความเห็นตัวเอง",
+            "D": "การยกคำพูดเพิ่มยิ่งเป็นการสรุปคนอื่นมากขึ้น"
+          },
+          "trick_th": "ดูประโยคสรุปของอีกฝ่าย (So you're saying ...) แล้วเลือกตัวที่สื่อความเดียวกันแบบอ้อม ๆ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 16
+        },
+        {
+          "item_id": "UA-003-17",
+          "n": 17,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "The reader wants a list of every source.",
+            "B": "The reader wants to know where you stand.",
+            "C": "Opinions don't belong in academic essays.",
+            "D": "You should stop reading other writers."
+          },
+          "key": "B",
+          "rationale_th": "อาจารย์ยืนยันว่าต้องแสดงจุดยืนของตัวเอง (where you stand) และใช้แหล่งข้อมูลสนับสนุนจุดยืนนั้น",
+          "distractor_notes_th": {
+            "A": "ขัดกับ not to replace one",
+            "C": "ขัดกับ Exactly ที่ยืนยันว่าต้องมีความเห็นตัวเอง",
+            "D": "อาจารย์ยังให้ใช้แหล่งข้อมูลสนับสนุน"
+          },
+          "trick_th": "สำนวนและท่าทีต้องตรงกับสิ่งที่อีกฝ่ายเพิ่งพูด และต่อกับประโยคหลังได้",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 17
+        },
+        {
+          "item_id": "UA-003-18",
+          "n": 18,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "So the research was the problem after all.",
+            "B": "That makes a lot of sense.",
+            "C": "Then I'll just add more sources.",
+            "D": "I see, so my grade will be changed."
+          },
+          "key": "B",
+          "rationale_th": "พิมยอมรับคำแนะนำ แล้วถามต่อว่ายังแก้งานนี้ทันไหม",
+          "distractor_notes_th": {
+            "A": "อาจารย์บอกแล้วว่าปัญหาไม่ใช่ปริมาณการค้นคว้า",
+            "C": "เข้าใจผิด ปัญหาไม่ใช่จำนวนแหล่งข้อมูล",
+            "D": "ขัดกับที่พิมถามต่อว่าสายไปไหมที่จะแก้"
+          },
+          "trick_th": "ตัดตัวเลือกที่แสดงว่าผู้พูดเข้าใจผิด เหลือตัวที่รับคำแนะนำ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": 18
+        },
+        {
+          "item_id": "UA-003-19",
+          "n": 19,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "So this grade doesn't matter at all.",
+            "B": "I'm happy to look at a plan before you start.",
+            "C": "Don't ask anyone for help with it.",
+            "D": "I won't be marking that one, though."
+          },
+          "key": "B",
+          "rationale_th": "อาจารย์เสนอช่วยดูโครงงานก่อนเขียน พิมจึงตอบ That would really help และขอส่ง outline",
+          "distractor_notes_th": {
+            "A": "อาจารย์ไม่ได้บอกว่าเกรดนี้ไม่สำคัญ",
+            "C": "ขัดกับ That would really help",
+            "D": "ไม่ใช่ข้อเสนอที่ช่วยพิม"
+          },
+          "trick_th": "ประโยคหลังตอบ That would really help → ช่องเป็นข้อเสนอช่วยเหลือ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": 19
+        },
+        {
+          "item_id": "UA-003-20",
+          "n": 20,
+          "section": "ls",
+          "question_type": "conversation_fill",
+          "rule": "I1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "By all means.",
+            "B": "I'd rather you didn't.",
+            "C": "It's too late for that.",
+            "D": "Only if it's ten pages long."
+          },
+          "key": "A",
+          "rationale_th": "By all means = ได้เลย ยินดี อาจารย์อนุญาตแล้วเสริมว่าขอแค่หน้าเดียว",
+          "distractor_notes_th": {
+            "B": "ขัดกับ Just keep it to one page",
+            "C": "ขัดกับที่อาจารย์เพิ่งเสนอช่วย",
+            "D": "ขัดกับ one page"
+          },
+          "trick_th": "สำนวนตอบรับ: By all means / Go ahead / Sure thing",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": 20
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-AD1",
+      "section": "ra",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "NORTHGATE STUDY HUB – Quiet space, 24 hours a day\n\nTired of noisy cafés and crowded libraries? Northgate Study Hub offers silent desks, group rooms and high-speed Wi-Fi just five minutes' walk from the university gate.\n\n• Day pass: 120 baht (8 a.m.–8 p.m.)\n• Night pass: 90 baht (8 p.m.–8 a.m.)\n• 10-visit card: 900 baht – valid for 60 days, any time of day\n\nGroup rooms (up to 6 people) cost an extra 50 baht per hour and must be booked at least 24 hours in advance. Food is allowed in the lounge only. During the exam period (1–20 March), the 10-visit card is not available for purchase, so buy yours early!"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-21",
+          "n": 21,
+          "section": "ra",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "A café that serves late-night food",
+            "B": "A university library",
+            "C": "A company that rents out laptops",
+            "D": "A place where people can study"
+          },
+          "key": "D",
+          "rationale_th": "หัวโฆษณาและประโยคแรก: พื้นที่อ่านหนังสือเงียบ ๆ เปิด 24 ชั่วโมง",
+          "distractor_notes_th": {
+            "A": "โฆษณาบอกว่าดีกว่าคาเฟ่ที่เสียงดัง",
+            "B": "อยู่ใกล้มหาวิทยาลัย แต่ไม่ใช่ห้องสมุดของมหาวิทยาลัย",
+            "C": "ไม่ได้พูดถึงการเช่าคอมพิวเตอร์"
+          },
+          "trick_th": "หัวโฆษณา + ประโยคแรก = สิ่งที่ขาย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is being advertised?"
+        },
+        {
+          "item_id": "UA-003-22",
+          "n": 22,
+          "section": "ra",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Buy ten day passes",
+            "B": "Buy ten night passes",
+            "C": "Buy one 10-visit card",
+            "D": "Buy five day and five night passes"
+          },
+          "key": "C",
+          "rationale_th": "บัตร 10 ครั้ง 900 บาท ใช้ได้ทุกเวลาภายใน 60 วัน ถูกกว่าบัตรรายวัน 10 ใบ (1,200 บาท) และเดือนเมษายนไม่ใช่ช่วงงดขาย",
+          "distractor_notes_th": {
+            "A": "10 × 120 = 1,200 บาท แพงกว่า",
+            "B": "ราคาเท่ากัน แต่บัตรกลางคืนใช้ได้แค่ 2 ทุ่ม–8 โมงเช้า ไม่ตรงเวลาที่ต้องการ",
+            "D": "บัตรกลางคืนใช้ช่วงกลางวันไม่ได้"
+          },
+          "trick_th": "คำนวณราคาแล้วเช็กเงื่อนไขเวลา ตัวเลือกที่ราคาเท่ากันมักผิดเงื่อนไข",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "A student wants to study there from 9 a.m. to 5 p.m. on ten days in April. What is the cheapest way to pay?"
+        },
+        {
+          "item_id": "UA-003-23",
+          "n": 23,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "It can only be used at night.",
+            "B": "It can be bought at any time of year.",
+            "C": "It includes free use of group rooms.",
+            "D": "It costs less per visit than a day pass."
+          },
+          "key": "D",
+          "rationale_th": "900 ÷ 10 = 90 บาทต่อครั้ง ถูกกว่าบัตรรายวัน 120 บาท",
+          "distractor_notes_th": {
+            "A": "any time of day = ใช้ได้ทุกเวลา",
+            "B": "ช่วง 1–20 มีนาคมไม่ขาย",
+            "C": "ห้องกลุ่มต้องจ่ายเพิ่ม 50 บาทต่อชั่วโมง"
+          },
+          "trick_th": "อนุมานจากตัวเลข: หารราคาต่อครั้งแล้วเทียบ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about the 10-visit card?"
+        },
+        {
+          "item_id": "UA-003-24",
+          "n": 24,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Prices will rise after the exam period.",
+            "B": "Only a few cards are left in stock.",
+            "C": "The card will not be on sale in early March.",
+            "D": "The hub will close during the exams."
+          },
+          "key": "C",
+          "rationale_th": "ประโยคก่อนหน้าบอกว่าช่วงสอบ 1–20 มีนาคมงดขายบัตร 10 ครั้ง จึงควรซื้อไว้ก่อน",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงการขึ้นราคา",
+            "B": "ไม่ได้บอกว่าบัตรใกล้หมด",
+            "D": "เปิด 24 ชั่วโมง แค่งดขายบัตร"
+          },
+          "trick_th": "so + คำแนะนำ → เหตุผลอยู่ในส่วนก่อน so",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the advertisement tell readers to \"buy yours early\"?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-AD2",
+      "section": "ra",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "PART-TIME RESEARCH ASSISTANT WANTED\nFaculty of Public Health – Air Quality Project\n\nWe are looking for a reliable undergraduate to help collect and enter data for a six-month study of air pollution near schools in Chiang Mai.\n\nDuties: visiting three schools twice a week to check air sensors; entering readings into a spreadsheet; occasionally helping with interviews with teachers.\n\nRequirements: second-year student or above; basic Excel skills; own motorbike and licence. Knowledge of Northern Thai is an advantage but not essential.\n\nPay: 180 baht per hour (around 10 hours a week). Travel costs are reimbursed.\n\nApply by e-mail with a short CV and your class timetable by 30 June. Only shortlisted applicants will be contacted."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-25",
+          "n": 25,
+          "section": "ra",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To invite schools to join a study",
+            "B": "To find a student to help with research",
+            "C": "To advertise a course in data science",
+            "D": "To warn people about air pollution"
+          },
+          "key": "B",
+          "rationale_th": "หัวประกาศ: รับสมัครผู้ช่วยวิจัย (Research Assistant Wanted)",
+          "distractor_notes_th": {
+            "A": "โรงเรียนเป็นสถานที่เก็บข้อมูล ไม่ได้ถูกเชิญ",
+            "C": "ไม่ใช่การเปิดคอร์ส",
+            "D": "มลพิษเป็นหัวข้อวิจัย ไม่ใช่จุดประสงค์ของประกาศ"
+          },
+          "trick_th": "หัวประกาศ = จุดประสงค์",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the advertisement?"
+        },
+        {
+          "item_id": "UA-003-26",
+          "n": 26,
+          "section": "ra",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "A first-year student who has a motorbike and uses Excel",
+            "B": "A fourth-year student who speaks Northern Thai but cannot drive",
+            "C": "A second-year student with a licence who has never used Excel",
+            "D": "A third-year student with Excel skills, a motorbike and a licence"
+          },
+          "key": "D",
+          "rationale_th": "ต้องเป็นปี 2 ขึ้นไป ใช้ Excel ได้ มีมอเตอร์ไซค์และใบขับขี่ ตัวเลือกนี้ครบทุกข้อ",
+          "distractor_notes_th": {
+            "A": "ปี 1 ยังไม่ถึงเกณฑ์",
+            "B": "ขับรถไม่ได้ และภาษาเหนือเป็นแค่ข้อได้เปรียบ",
+            "C": "ไม่มีทักษะ Excel"
+          },
+          "trick_th": "ข้อ ALL: ทำรายการเงื่อนไขก่อน แล้วตัดตัวเลือกที่ขาดข้อใดข้อหนึ่ง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which applicant meets ALL the requirements?"
+        },
+        {
+          "item_id": "UA-003-27",
+          "n": 27,
+          "section": "ra",
+          "question_type": "word_in_context",
+          "rule": "A5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "required for all applicants",
+            "B": "not allowed during interviews",
+            "C": "helpful but not required",
+            "D": "more important than Excel"
+          },
+          "key": "C",
+          "rationale_th": "an advantage = ข้อได้เปรียบ not essential = ไม่จำเป็น",
+          "distractor_notes_th": {
+            "A": "ตรงข้ามกับ not essential",
+            "B": "ไม่มีข้อห้าม",
+            "D": "Excel เป็นเงื่อนไขบังคับ จึงสำคัญกว่า"
+          },
+          "trick_th": "แปลทีละส่วน: advantage (+) but not essential (−)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The phrase \"an advantage but not essential\" means that Northern Thai is"
+        },
+        {
+          "item_id": "UA-003-28",
+          "n": 28,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "To show how good their grades are",
+            "B": "So the faculty can choose their courses",
+            "C": "Because the pay depends on their classes",
+            "D": "To show when they can visit the schools"
+          },
+          "key": "D",
+          "rationale_th": "งานต้องไปโรงเรียนสัปดาห์ละสองครั้ง คณะจึงต้องรู้ว่าผู้สมัครว่างช่วงไหน",
+          "distractor_notes_th": {
+            "A": "ตารางเรียนไม่ได้บอกเกรด",
+            "B": "คณะไม่ได้เลือกวิชาให้",
+            "C": "ค่าจ้างคิดรายชั่วโมง ไม่เกี่ยวกับวิชาที่เรียน"
+          },
+          "trick_th": "อนุมาน: โยงสิ่งที่ขอ (timetable) กับหน้าที่งาน (visit twice a week)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why do applicants most likely need to send their class timetable?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-RV1",
+      "section": "ra",
+      "passages": [
+        {
+          "passage_type": "review",
+          "title": "",
+          "body": "Book review: The Quiet Hour by Dana Whitlock\n\nWhitlock's argument is simple enough to fit on a postcard: we are drowning in noise, and we have forgotten how to be bored. Her new book spends 300 pages repeating it. That is not to say the book lacks value. The early chapters, in which she describes a month spent without a phone in a small fishing village, are genuinely moving, and her account of how children's attention spans have changed is carefully researched and worrying.\n\nThe trouble begins when Whitlock moves from describing the problem to solving it. Her advice – switch off notifications, take walks, keep a notebook – will surprise nobody who has read a magazine in the past decade. And her claim that \"one quiet hour a day can cure modern anxiety\" is the kind of promise the rest of the book seems too intelligent to make.\n\nStill, readers who have never questioned their screen habits may find it a useful wake-up call. Everyone else can safely read the first half and stop."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-29",
+          "n": 29,
+          "section": "ra",
+          "question_type": "attitude",
+          "rule": "A2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "It is the best book on the subject so far.",
+            "B": "It is badly researched from start to finish.",
+            "C": "It is too difficult for most readers.",
+            "D": "Parts are valuable, but it has clear weaknesses."
+          },
+          "key": "D",
+          "rationale_th": "ชมครึ่งแรก (moving, carefully researched) แต่ติว่ายาวซ้ำ และคำแนะนำไม่ใหม่",
+          "distractor_notes_th": {
+            "A": "ไม่มีคำชมระดับนี้ และติหลายจุด",
+            "B": "บอกว่าส่วนเรื่องเด็กค้นคว้าอย่างดี",
+            "C": "ไม่ได้บอกว่ายาก"
+          },
+          "trick_th": "รีวิวแบบผสม: หาคำชม + คำติ (That is not to say / The trouble / Still)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the reviewer's overall opinion of the book?"
+        },
+        {
+          "item_id": "UA-003-30",
+          "n": 30,
+          "section": "ra",
+          "question_type": "word_in_context",
+          "rule": "A5",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "too personal to share publicly",
+            "B": "easy to sum up in a few words",
+            "C": "written mainly for travellers",
+            "D": "difficult for readers to believe"
+          },
+          "key": "B",
+          "rationale_th": "โปสการ์ดเขียนได้ไม่กี่คำ แปลว่าแนวคิดสรุปสั้น ๆ ได้ และผู้รีวิวบอกต่อว่าหนังสือยาว 300 หน้าพูดซ้ำแค่เรื่องนี้",
+          "distractor_notes_th": {
+            "A": "โปสการ์ดในที่นี้ใช้เปรียบขนาด ไม่ใช่ความเป็นส่วนตัว",
+            "C": "แปลตรงตัวเกินไป",
+            "D": "ไม่ได้พูดถึงความน่าเชื่อ"
+          },
+          "trick_th": "สำนวนเปรียบเทียบ: ถามว่าภาพนั้นสื่อคุณสมบัติอะไร (โปสการ์ด = สั้น)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The phrase \"simple enough to fit on a postcard\" suggests that the argument is"
+        },
+        {
+          "item_id": "UA-003-31",
+          "n": 31,
+          "section": "ra",
+          "question_type": "attitude",
+          "rule": "A2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The account of a month without a phone",
+            "B": "The practical advice in the second half",
+            "C": "The promise about curing anxiety",
+            "D": "The list of useful magazines"
+          },
+          "key": "A",
+          "rationale_th": "The early chapters ... are genuinely moving = ประทับใจจริง ๆ",
+          "distractor_notes_th": {
+            "B": "ผู้รีวิวบอกว่าไม่ใหม่",
+            "C": "ผู้รีวิวติว่าเป็นคำสัญญาที่เกินจริง",
+            "D": "นิตยสารถูกพูดถึงเพื่อติ ไม่ได้มีรายการ"
+          },
+          "trick_th": "หาคำชมที่แรงที่สุด (genuinely moving)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the reviewer, which part of the book is most successful?"
+        },
+        {
+          "item_id": "UA-003-32",
+          "n": 32,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "To recommend reading magazines instead",
+            "B": "To show the advice is too difficult",
+            "C": "To praise the author's magazine work",
+            "D": "To suggest the advice is not original"
+          },
+          "key": "D",
+          "rationale_th": "ไม่มีใครแปลกใจ = เป็นคำแนะนำที่ทุกคนเคยได้ยินแล้ว ไม่ใหม่",
+          "distractor_notes_th": {
+            "A": "ไม่ได้แนะนำให้อ่านนิตยสาร",
+            "B": "คำแนะนำง่ายมาก ไม่ใช่ยาก",
+            "C": "ไม่ได้พูดถึงงานนิตยสารของผู้เขียน"
+          },
+          "trick_th": "จุดประสงค์ของประโยค: อยู่ในย่อหน้า The trouble → เป็นการติ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the reviewer say the advice \"will surprise nobody who has read a magazine in the past decade\"?"
+        },
+        {
+          "item_id": "UA-003-33",
+          "n": 33,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "Most readers will not finish the first half.",
+            "B": "The book's second half adds little of value.",
+            "C": "The book should be read at least twice.",
+            "D": "Only experts will enjoy the second half."
+          },
+          "key": "B",
+          "rationale_th": "อ่านครึ่งแรกแล้วหยุดได้อย่างปลอดภัย = ครึ่งหลังไม่ได้ให้อะไรเพิ่ม",
+          "distractor_notes_th": {
+            "A": "ผู้รีวิวแนะนำให้อ่านครึ่งแรก",
+            "C": "ตรงข้าม ให้หยุดครึ่งทาง",
+            "D": "ไม่ได้พูดถึงผู้เชี่ยวชาญ"
+          },
+          "trick_th": "safely ... stop = ไม่เสียอะไรถ้าไม่อ่านต่อ → ส่วนที่เหลือไม่มีค่า",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "What does the reviewer imply in the final sentence?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-NW1",
+      "section": "ra",
+      "passages": [
+        {
+          "passage_type": "news",
+          "title": "",
+          "body": "Four-Day Week Trial for Rural Schools Divides Parents\n\nNAN – Twelve rural secondary schools in Nan province will move to a four-day teaching week from next semester under a two-year pilot approved by the provincial education office on Monday. Pupils will attend classes from Monday to Thursday, with slightly longer school days, while Fridays will be used for optional sports, tutoring and teacher training.\n\nOfficials say the change is intended to cut transport costs and reduce teacher burnout, citing a recent survey in which nearly 60 percent of local teachers reported working more than 55 hours a week. Supporters also point to similar schemes abroad, where attendance reportedly improved.\n\nNot everyone is convinced. Some parents who work on Fridays fear they will have to pay for childcare, and a local pupils' association has questioned whether longer days will simply leave students too tired to concentrate in afternoon lessons. \"Nobody asked us,\" said one Year 10 student.\n\nThe education office says it will publish attendance and test results after each semester and that schools may leave the scheme early if results fall."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-34",
+          "n": 34,
+          "section": "ra",
+          "question_type": "main_idea_purpose",
+          "rule": "A3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The closing of twelve rural schools",
+            "B": "A survey on teachers' working hours",
+            "C": "A new sports programme for pupils",
+            "D": "A shorter school week and mixed reactions to it"
+          },
+          "key": "D",
+          "rationale_th": "พาดหัวและย่อหน้าแรก: ทดลองเรียน 4 วัน และย่อหน้าต่อมาเล่าทั้งฝ่ายหนุนและฝ่ายค้าน",
+          "distractor_notes_th": {
+            "A": "โรงเรียนไม่ได้ปิด แค่ลดวันเรียน",
+            "B": "แบบสำรวจเป็นแค่เหตุผลประกอบ",
+            "C": "กีฬาเป็นแค่กิจกรรมวันศุกร์"
+          },
+          "trick_th": "พาดหัว + ย่อหน้าแรก = ใจความหลัก ระวังตัวเลือกที่เป็นรายละเอียด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the news mainly about?"
+        },
+        {
+          "item_id": "UA-003-35",
+          "n": 35,
+          "section": "ra",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Pupils can choose whether to join activities.",
+            "B": "Normal lessons will run for fewer hours.",
+            "C": "Schools will be completely closed.",
+            "D": "Teachers will give weekly exams."
+          },
+          "key": "A",
+          "rationale_th": "optional sports, tutoring = กิจกรรมไม่บังคับ นักเรียนเลือกเองได้",
+          "distractor_notes_th": {
+            "B": "เรียนปกติแค่จันทร์–พฤหัส",
+            "C": "ยังมีกิจกรรมและการอบรมครูที่โรงเรียน",
+            "D": "ไม่ได้พูดถึงการสอบ"
+          },
+          "trick_th": "optional = เลือกได้ ไม่บังคับ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the article, what will happen on Fridays?"
+        },
+        {
+          "item_id": "UA-003-36",
+          "n": 36,
+          "section": "ra",
+          "question_type": "word_in_context",
+          "rule": "A5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "a fire in a school building",
+            "B": "the loss of a teaching job",
+            "C": "exhaustion caused by overwork",
+            "D": "a lack of proper training"
+          },
+          "key": "C",
+          "rationale_th": "ประโยคถัดมายกผลสำรวจว่าครูทำงานเกิน 55 ชั่วโมงต่อสัปดาห์ จึงหมายถึงความเหนื่อยล้าจากงานหนัก",
+          "distractor_notes_th": {
+            "A": "แปลตรงตัวจาก burn",
+            "B": "ไม่มีใครตกงาน",
+            "D": "ไม่ได้พูดถึงการขาดการอบรม"
+          },
+          "trick_th": "หาหลักฐานในประโยคถัดไป (55 hours a week)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The word \"burnout\" in paragraph 2 is closest in meaning to"
+        },
+        {
+          "item_id": "UA-003-37",
+          "n": 37,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "To prove the teachers' survey was never done",
+            "B": "To suggest that pupils support the change",
+            "C": "To explain why the trial was approved",
+            "D": "To show some pupils feel left out of the decision"
+          },
+          "key": "D",
+          "rationale_th": "อยู่ในย่อหน้า Not everyone is convinced นักเรียนบ่นว่าไม่มีใครถามความเห็น",
+          "distractor_notes_th": {
+            "A": "แบบสำรวจเป็นของครู และไม่มีหลักฐานว่าไม่ได้ทำ",
+            "B": "อยู่ฝั่งคนที่ไม่เห็นด้วย",
+            "C": "เหตุผลที่อนุมัติอยู่ย่อหน้า 2"
+          },
+          "trick_th": "คำพูดที่ยกมาสนับสนุนประโยคหัวย่อหน้า (Not everyone is convinced)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer include the quotation \"Nobody asked us\"?"
+        },
+        {
+          "item_id": "UA-003-38",
+          "n": 38,
+          "section": "ra",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "The trial could end before two years have passed.",
+            "B": "All schools in Nan will change from next semester.",
+            "C": "Parents who work on Fridays support the plan.",
+            "D": "Similar schemes abroad have lowered attendance."
+          },
+          "key": "A",
+          "rationale_th": "schools may leave the scheme early if results fall = ออกก่อนกำหนดได้",
+          "distractor_notes_th": {
+            "B": "มีแค่ 12 โรงเรียน",
+            "C": "ผู้ปกครองกลุ่มนี้กังวลเรื่องค่าดูแลลูก",
+            "D": "ข่าวบอกว่า attendance improved"
+          },
+          "trick_th": "ข้อ supported: หาหลักฐานทีละตัวเลือก ระวังคำ All",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is supported by the article?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-GR1",
+      "section": "rg",
+      "passages": [
+        {
+          "passage_type": "text",
+          "title": "",
+          "body": "A student union surveyed 1,200 undergraduates about their average monthly spending. Its report argued that rising housing costs are \"squeezing\" other areas of student life, although spending in one category grew even faster than rent."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-39",
+          "n": 39,
+          "section": "rg",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Mobile & internet",
+            "B": "Rent",
+            "C": "Food",
+            "D": "Leisure"
+          },
+          "key": "A",
+          "rationale_th": "Mobile & internet 400 → 600 เพิ่ม 50% (ข้อความก็บอกว่ามีหมวดหนึ่งโตเร็วกว่าค่าเช่า)",
+          "distractor_notes_th": {
+            "B": "เพิ่มมากที่สุดเป็นบาท (800) แต่เป็น 20%",
+            "C": "เพิ่ม 10%",
+            "D": "ลดลง 20%"
+          },
+          "trick_th": "เปอร์เซ็นต์ ≠ จำนวนบาท: หารส่วนต่างด้วยค่าปีแรก",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which category increased by the largest percentage?"
+        },
+        {
+          "item_id": "UA-003-40",
+          "n": 40,
+          "section": "rg",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "about 17%",
+            "B": "8%",
+            "C": "20%",
+            "D": "80%"
+          },
+          "key": "C",
+          "rationale_th": "(4,800 − 4,000) ÷ 4,000 = 800 ÷ 4,000 = 20%",
+          "distractor_notes_th": {
+            "A": "หารด้วยค่าปีหลัง (4,800) ผิดฐาน",
+            "B": "เอา 800 ไปเทียบผิดหลัก",
+            "D": "เลื่อนจุดทศนิยมผิด"
+          },
+          "trick_th": "เปอร์เซ็นต์การเปลี่ยนแปลง = ส่วนต่าง ÷ ค่าปีแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "By what percentage did rent rise between 2024 and 2026?"
+        },
+        {
+          "item_id": "UA-003-41",
+          "n": 41,
+          "section": "rg",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The rises in food and leisure",
+            "B": "The falls in transport and leisure",
+            "C": "The rises in rent and food",
+            "D": "The fall in mobile & internet"
+          },
+          "key": "B",
+          "rationale_th": "ค่าเช่าสูงขึ้นแล้วหมวดอื่นถูกบีบให้ลด: transport 1,200 → 1,080 และ leisure 1,500 → 1,200",
+          "distractor_notes_th": {
+            "A": "leisure ลดลง ไม่ได้เพิ่ม",
+            "C": "หมวดที่เพิ่มไม่ได้แสดงการถูกบีบ",
+            "D": "mobile เพิ่มขึ้น"
+          },
+          "trick_th": "squeeze = บีบให้เล็กลง → หาแถวที่ลดลง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which figures best support the report's claim that rent is \"squeezing\" other areas?"
+        },
+        {
+          "item_id": "UA-003-42",
+          "n": 42,
+          "section": "rg",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "about 40%",
+            "B": "about 30%",
+            "C": "about 50%",
+            "D": "about 60%"
+          },
+          "key": "A",
+          "rationale_th": "รวมปี 2026 = 11,530 บาท ค่าเช่า 4,800 ÷ 11,530 ≈ 42%",
+          "distractor_notes_th": {
+            "B": "ต่ำเกินไป",
+            "C": "ต้องมีค่าเช่าประมาณ 5,800 บาทจึงจะถึง 50%",
+            "D": "สูงเกินไปมาก"
+          },
+          "trick_th": "รวมทั้งคอลัมน์ก่อน แล้วหารแบบประมาณ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Roughly what share of total monthly spending went on rent in 2026?"
+        },
+        {
+          "item_id": "UA-003-43",
+          "n": 43,
+          "section": "rg",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Food spending rose by more baht than rent.",
+            "B": "Leisure spending fell by 200 baht.",
+            "C": "Transport was the smallest category in both years.",
+            "D": "Total spending rose by less than 1,000 baht."
+          },
+          "key": "D",
+          "rationale_th": "รวม 10,600 → 11,530 เพิ่ม 930 บาท",
+          "distractor_notes_th": {
+            "A": "อาหารเพิ่ม 350 ค่าเช่าเพิ่ม 800",
+            "B": "ลดลง 300",
+            "C": "Mobile & internet น้อยที่สุดทั้งสองปี"
+          },
+          "trick_th": "ข้อ TRUE กับตาราง: เทียบตัวเลขทุกตัวในตัวเลือก ระวังคำ more / less / smallest",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Average Monthly Spending per Student (baht)",
+        "columns": [
+          "Category",
+          "2024",
+          "2026"
+        ],
+        "rows": [
+          [
+            "Rent",
+            "4,000",
+            "4,800"
+          ],
+          [
+            "Food",
+            "3,500",
+            "3,850"
+          ],
+          [
+            "Transport",
+            "1,200",
+            "1,080"
+          ],
+          [
+            "Mobile & internet",
+            "400",
+            "600"
+          ],
+          [
+            "Leisure",
+            "1,500",
+            "1,200"
+          ]
+        ]
+      }
+    },
+    {
+      "group_id": "UA-003-GR2",
+      "section": "rg",
+      "passages": [
+        {
+          "passage_type": "text",
+          "title": "",
+          "body": "A university asked 800 students – 200 from each year group – where they most often study. The library director admitted that \"the library loses students as they move through university\", but argued that this reflected changes in how older students work rather than any problem with the library itself."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-44",
+          "n": 44,
+          "section": "rg",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "90",
+            "B": "45",
+            "C": "22",
+            "D": "180"
+          },
+          "key": "A",
+          "rationale_th": "ตารางเป็นเปอร์เซ็นต์ ปี 1 มี 200 คน → 45% × 200 = 90 คน",
+          "distractor_notes_th": {
+            "B": "เป็นเปอร์เซ็นต์ ไม่ใช่จำนวนคน",
+            "C": "เป็นเปอร์เซ็นต์ของปี 4",
+            "D": "คิดจาก 400 คน"
+          },
+          "trick_th": "ดูหน่วยในชื่อตาราง (%) แล้วแปลงเป็นจำนวนคนด้วยข้อมูลในข้อความ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How many Year 1 students said they most often study in the library?"
+        },
+        {
+          "item_id": "UA-003-45",
+          "n": 45,
+          "section": "rg",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Faculty study room",
+            "B": "Café",
+            "C": "Dormitory / home",
+            "D": "Library"
+          },
+          "key": "A",
+          "rationale_th": "10 → 12 → 15 → 25 เพิ่มขึ้นทุกปี",
+          "distractor_notes_th": {
+            "B": "ปี 3 และปี 4 เท่ากัน (20) ไม่ได้เพิ่ม",
+            "C": "ลดจาก 35 เป็น 33 ในปี 4",
+            "D": "ลดลงทุกปี"
+          },
+          "trick_th": "เช็กทุกช่องในแถว ระวังช่องที่เท่ากัน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which location's share rose from each year group to the next?"
+        },
+        {
+          "item_id": "UA-003-46",
+          "n": 46,
+          "section": "rg",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Year 1",
+            "B": "Year 2",
+            "C": "Year 3",
+            "D": "Year 4"
+          },
+          "key": "C",
+          "rationale_th": "ปี 3: หอพัก/บ้าน 35 มากกว่าห้องสมุด 30 เป็นครั้งแรก",
+          "distractor_notes_th": {
+            "A": "ห้องสมุด 45 มากกว่า",
+            "B": "ห้องสมุด 38 มากกว่า 32",
+            "D": "หอพักมากกว่าจริง แต่ไม่ใช่ครั้งแรก"
+          },
+          "trick_th": "คำว่า FIRST: ไล่จากซ้ายไปขวาแล้วหยุดที่ช่องแรกที่ตรงเงื่อนไข",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In which year group did dormitory / home FIRST become more popular than the library?"
+        },
+        {
+          "item_id": "UA-003-47",
+          "n": 47,
+          "section": "rg",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Café use is equal in Years 3 and 4.",
+            "B": "Its share falls from 45% to 22%.",
+            "C": "Dormitory / home is top in Year 3.",
+            "D": "Faculty rooms are least used in Year 1."
+          },
+          "key": "B",
+          "rationale_th": "ห้องสมุดลดลงทุกปีจาก 45% เหลือ 22% ตรงกับคำว่า loses students",
+          "distractor_notes_th": {
+            "A": "จริง แต่ไม่ได้พูดถึงห้องสมุด",
+            "C": "จริง แต่ไม่แสดงการเปลี่ยนแปลงของห้องสมุดตามชั้นปี",
+            "D": "จริง แต่ไม่ได้พูดถึงห้องสมุด"
+          },
+          "trick_th": "ข้อ support: ตัวเลือกอาจจริงทุกข้อ ให้เลือกตัวที่ตรงกับคำกล่าวที่สุด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which figures best support the director's statement that \"the library loses students\"?"
+        },
+        {
+          "item_id": "UA-003-48",
+          "n": 48,
+          "section": "rg",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Café use doubled between Years 1 and 4.",
+            "B": "About half of Year 2 students studied at home.",
+            "C": "Fewer than 40 Year 4 students chose the library.",
+            "D": "In Year 4, the faculty study room beat the library."
+          },
+          "key": "D",
+          "rationale_th": "ปี 4: ห้องเรียนคณะ 25% มากกว่าห้องสมุด 22%",
+          "distractor_notes_th": {
+            "A": "15 → 20 ไม่ถึงสองเท่า",
+            "B": "32% ไม่ใช่ครึ่ง",
+            "C": "22% × 200 = 44 คน มากกว่า 40"
+          },
+          "trick_th": "ข้อ TRUE กับตาราง: เทียบตัวเลขทุกตัวในตัวเลือก ระวังคำ more / less / smallest",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Where Students Most Often Study (% of each year group)",
+        "columns": [
+          "Location",
+          "Year 1",
+          "Year 2",
+          "Year 3",
+          "Year 4"
+        ],
+        "rows": [
+          [
+            "Library",
+            "45",
+            "38",
+            "30",
+            "22"
+          ],
+          [
+            "Dormitory / home",
+            "30",
+            "32",
+            "35",
+            "33"
+          ],
+          [
+            "Café",
+            "15",
+            "18",
+            "20",
+            "20"
+          ],
+          [
+            "Faculty study room",
+            "10",
+            "12",
+            "15",
+            "25"
+          ]
+        ]
+      }
+    },
+    {
+      "group_id": "UA-003-LA1",
+      "section": "rl",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Why cities are hotter",
+          "body": "[1] On a summer afternoon in Bangkok, the temperature on a busy road can be several degrees higher than in a leafy park only a kilometre away. This difference is not an accident of weather. It is the result of what scientists call the urban heat island effect: the tendency of cities to trap and generate heat in ways that the surrounding countryside does not. As more of the world's population moves into cities, understanding this effect has become less a matter of academic curiosity and more a matter of public health.\n\n[2] Several factors combine to produce the effect. Dark surfaces such as asphalt roads and roofs absorb most of the sunlight that falls on them and release it slowly as heat, often long after sunset. Tall buildings block wind that might otherwise carry warm air away, and they reflect heat back and forth between their walls. Air conditioners, cars and factories add heat of their own. Perhaps most importantly, cities have replaced soil and plants with concrete. In the countryside, plants release water through their leaves, a process that cools the air in much the same way that sweat cools the skin. Concrete offers no such relief.\n\n[3] The consequences go far beyond discomfort. During heatwaves, death rates rise sharply, especially among elderly people and those with heart or lung conditions. Because heat islands are strongest at night, residents of the hottest neighbourhoods may get little chance to recover from the heat of the day. Energy use climbs as people run air conditioners for longer, which adds both to electricity bills and to the waste heat pumped into the streets – a cycle that is difficult to break. The burden is rarely shared equally: poorer districts tend to have fewer trees, more densely packed housing and less money for cooling.\n\n[4] Fortunately, the effect can be reduced, and some of the most promising solutions are surprisingly low-tech. Painting roofs white or light grey allows them to reflect sunlight rather than absorb it; studies in several cities have found that \"cool roofs\" can lower the temperature inside top-floor rooms by two or three degrees. Planting trees along streets provides shade and moisture at the same time. Medellín, in Colombia, turned dozens of roads and waterways into \"green corridors\" and reported falls in local temperatures of around two degrees within a few years.\n\n[5] Such projects are not without difficulties, however. Trees take years to grow, need water during dry seasons and compete for space with roads, power lines and car parks. White roofs can cause glare for neighbours in taller buildings, and in cooler climates they may slightly increase heating costs in winter. Critics also warn that greening projects can raise property values so much that the low-income residents they were meant to help are eventually priced out of their own neighbourhoods.\n\n[6] None of these problems is a reason to do nothing. Rather, they suggest that cooling a city is as much a question of planning as of technology. The most successful schemes have involved residents from the start, choosing locally suitable trees and protecting affordable housing alongside new parks. As summers grow hotter, cities that treat shade as a basic public service, like clean water or street lighting, are likely to be the ones that remain liveable."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-49",
+          "n": 49,
+          "section": "rl",
+          "question_type": "main_idea_purpose",
+          "rule": "L2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "White roofs are the most effective way to cool any city.",
+            "B": "The countryside is becoming as hot as the city.",
+            "C": "Cities trap heat in harmful ways, but good planning can reduce it.",
+            "D": "Heat islands mainly affect people who own air conditioners."
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า 1–3 อธิบายสาเหตุและผลเสีย ย่อหน้า 4–6 เสนอทางแก้และสรุปว่าต้องวางแผนให้ดี",
+          "distractor_notes_th": {
+            "A": "เป็นแค่ตัวอย่างหนึ่ง และย่อหน้า 5 บอกข้อเสียของหลังคาขาว",
+            "B": "บทความบอกว่าชนบทเย็นกว่า",
+            "D": "คนจนที่มีเงินซื้อแอร์น้อยได้รับผลกระทบมากกว่า"
+          },
+          "trick_th": "บทความยาว: อ่านคำถามก่อน จดใจความรายย่อหน้า แล้วตอบข้อภาพรวมท้ายสุด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which of the following best states the main idea of the passage?"
+        },
+        {
+          "item_id": "UA-003-50",
+          "n": 50,
+          "section": "rl",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "By releasing water through their leaves",
+            "B": "By blocking the wind between buildings",
+            "C": "By reflecting sunlight back into the sky",
+            "D": "By absorbing heat and releasing it at night"
+          },
+          "key": "A",
+          "rationale_th": "plants release water through their leaves, a process that cools the air",
+          "distractor_notes_th": {
+            "B": "ตึกสูงเป็นตัวบังลม และนั่นทำให้ร้อนขึ้น",
+            "C": "หลังคาสีขาวสะท้อนแสง (ย่อหน้า 4)",
+            "D": "เป็นคุณสมบัติของพื้นผิวสีเข้ม"
+          },
+          "trick_th": "อ่านเฉพาะย่อหน้าที่ระบุ ระวังตัวเลือกที่ยกมาจากประโยคอื่น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to paragraph 2, how do plants help to cool the air?"
+        },
+        {
+          "item_id": "UA-003-51",
+          "n": 51,
+          "section": "rl",
+          "question_type": "word_in_context",
+          "rule": "L6",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "cooling buildings creates heat that increases the need for cooling",
+            "B": "heatwaves return to the city every summer",
+            "C": "electricity companies raise their prices each year",
+            "D": "elderly people cannot recover from the heat at night"
+          },
+          "key": "A",
+          "rationale_th": "เปิดแอร์นานขึ้น → ปล่อยความร้อนออกสู่ถนน → ร้อนขึ้นอีก → ต้องเปิดแอร์มากขึ้น วนเป็นวงจร",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงฤดูร้อนที่วนกลับมา",
+            "C": "ค่าไฟสูงขึ้นเพราะใช้มากขึ้น ไม่ใช่เพราะบริษัทขึ้นราคา",
+            "D": "อยู่ในประโยคก่อนหน้า ไม่ใช่วงจรนี้"
+          },
+          "trick_th": "คำอ้างอิงหลังขีด (–) ชี้กลับไปที่ทั้งประโยคหน้า หาว่าอะไรวนกลับมาเป็นเหตุของตัวเอง",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, \"a cycle that is difficult to break\" refers to the way that"
+        },
+        {
+          "item_id": "UA-003-52",
+          "n": 52,
+          "section": "rl",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Wealthy districts are hotter because they use more air conditioning.",
+            "B": "Poorer districts have reduced the effect by planting trees.",
+            "C": "Heat affects every resident of a city to the same degree.",
+            "D": "People with the least money may face the greatest heat risk."
+          },
+          "key": "D",
+          "rationale_th": "ย่านคนจนมีต้นไม้น้อย บ้านแออัด และมีเงินซื้อความเย็นน้อย จึงเสี่ยงมากที่สุด",
+          "distractor_notes_th": {
+            "A": "บทความไม่ได้บอกว่าย่านรวยร้อนกว่า",
+            "B": "ย่านคนจนมีต้นไม้น้อยกว่า",
+            "C": "ขัดกับ rarely shared equally"
+          },
+          "trick_th": "อนุมาน: รวมรายละเอียดหลายข้อในประโยคเดียวเป็นข้อสรุป",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred from paragraph 3 about heat and inequality?"
+        },
+        {
+          "item_id": "UA-003-53",
+          "n": 53,
+          "section": "rl",
+          "question_type": "paragraph_function",
+          "rule": "L3",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "To introduce a new cause of urban heat islands",
+            "B": "To argue that cities should stop planting trees",
+            "C": "To give more evidence that cool roofs work",
+            "D": "To point out drawbacks of the solutions in paragraph 4"
+          },
+          "key": "D",
+          "rationale_th": "Such projects are not without difficulties = ทางแก้ในย่อหน้า 4 ก็มีข้อเสีย แล้วไล่ข้อเสียของต้นไม้และหลังคาขาว",
+          "distractor_notes_th": {
+            "A": "สาเหตุอยู่ย่อหน้า 2",
+            "B": "ย่อหน้า 6 บอกว่าไม่ใช่เหตุผลที่จะไม่ทำอะไร",
+            "C": "ตรงข้าม พูดถึงข้อเสียของหลังคาขาว"
+          },
+          "trick_th": "หน้าที่ของย่อหน้า: ประโยคแรก + คำเชื่อม (however) บอกว่าย่อหน้านี้ทำอะไรกับย่อหน้าก่อน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of paragraph 5?"
+        },
+        {
+          "item_id": "UA-003-54",
+          "n": 54,
+          "section": "rl",
+          "question_type": "attitude",
+          "rule": "L4",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "Keeping cities cool should be treated as an essential public duty.",
+            "B": "Technology alone will soon solve the problem.",
+            "C": "The problems in paragraph 5 make greening too risky.",
+            "D": "Only wealthy cities can afford to fight urban heat."
+          },
+          "key": "A",
+          "rationale_th": "ผู้เขียนเปรียบร่มเงาเป็นบริการสาธารณะพื้นฐานเหมือนน้ำสะอาดและไฟถนน",
+          "distractor_notes_th": {
+            "B": "ผู้เขียนบอกว่าเป็นเรื่องการวางแผนพอ ๆ กับเทคโนโลยี",
+            "C": "None of these problems is a reason to do nothing",
+            "D": "ทางแก้หลายอย่างราคาถูก (low-tech) และไม่ได้พูดถึงเมืองรวย"
+          },
+          "trick_th": "ทัศนคติ: ดูการเปรียบเทียบและคำตัดสินท้ายบท (a basic public service)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement best reflects the writer's view in the final paragraph?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-LA2",
+      "section": "rl",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The bilingual brain debate",
+          "body": "[1] For much of the twentieth century, parents were often warned that raising a child with two languages would cause confusion and slow the child's development. By the early 2000s, the story had been turned on its head. A series of widely reported studies suggested that bilingual people performed better on tasks requiring \"executive control\" – the mental skills we use to ignore distractions, switch between activities and keep information in mind. Speaking two languages, it seemed, was a kind of daily workout for the brain.\n\n[2] The explanation sounded convincing. A bilingual speaker, researchers argued, must constantly keep one language quiet while using the other, choosing \"perro\" rather than \"dog\", for instance, in a conversation in Spanish. This constant practice in suppressing the unwanted word was thought to strengthen the brain's general ability to manage competing demands. Some studies went further, reporting that lifelong bilinguals developed symptoms of dementia several years later than people who spoke only one language.\n\n[3] Yet as the number of studies grew, the picture became less clear. Many of the early experiments had involved fairly small groups, sometimes fewer than thirty people, and small studies are more likely to produce striking results by chance. When larger teams tried to repeat them with hundreds or even thousands of participants, the advantage frequently shrank or disappeared altogether. One review of the research found that studies reporting a bilingual advantage were considerably more likely to be published than those that found no difference – a pattern suggesting that the published evidence gave an overly flattering impression.\n\n[4] There is also the problem of comparison. Bilingual and monolingual groups often differ in ways that have nothing to do with language. In some studies, the bilingual participants were immigrants who had moved countries, an experience that may itself require flexibility and determination. In others, they came from wealthier families with better access to education. Separating the effect of a second language from the effects of income, culture and schooling has proved extremely difficult, and critics argue that some apparent advantages may have been produced by these hidden differences rather than by bilingualism.\n\n[5] None of this means that learning a second language is worthless. Even researchers who doubt the mental advantage agree that bilingualism brings obvious benefits: it opens doors to other cultures, to wider job opportunities and to friendships that would otherwise be impossible. The debate is narrower than headlines sometimes suggest. It concerns whether speaking two languages makes people better at tasks that have nothing to do with language, such as ignoring a flashing light on a computer screen.\n\n[6] For now, the most honest answer may be that any such advantage, if it exists, is smaller and less reliable than was once believed. That conclusion is less exciting than the claim that two languages build a better brain, and it is unlikely to make headlines. But it is a useful reminder of how science corrects itself: not through a single dramatic discovery, but through the slow, often unglamorous work of checking whether the first results can be repeated."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-55",
+          "n": 55,
+          "section": "rl",
+          "question_type": "main_idea_purpose",
+          "rule": "L2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "How children should be taught a second language",
+            "B": "Why a popular claim about bilingualism now looks doubtful",
+            "C": "Why bilinguals are less likely to develop dementia",
+            "D": "The difficulty of learning Spanish as an adult"
+          },
+          "key": "B",
+          "rationale_th": "บทความเล่าว่าเคยเชื่อว่าสองภาษาทำให้สมองดีขึ้น แล้วอธิบายว่าทำไมหลักฐานอ่อนลง (ย่อหน้า 3–4) และสรุปในย่อหน้า 6",
+          "distractor_notes_th": {
+            "A": "ไม่ได้สอนวิธีสอนภาษา",
+            "C": "เป็นแค่ข้ออ้างในย่อหน้า 2 ที่ถูกตั้งคำถาม",
+            "D": "ภาษาสเปนเป็นแค่ตัวอย่าง"
+          },
+          "trick_th": "บทความยาว: อ่านคำถามก่อน จดใจความรายย่อหน้า แล้วตอบข้อภาพรวมท้ายสุด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the passage mainly about?"
+        },
+        {
+          "item_id": "UA-003-56",
+          "n": 56,
+          "section": "rl",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "Speakers must learn twice as many grammar rules.",
+            "B": "Speakers usually have to move between countries.",
+            "C": "Speakers constantly hold back one language while using the other.",
+            "D": "Speakers spend more time reading than others."
+          },
+          "key": "C",
+          "rationale_th": "must constantly keep one language quiet while using the other = ต้องกดอีกภาษาไว้ตลอด",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงกฎไวยากรณ์",
+            "B": "การย้ายประเทศอยู่ย่อหน้า 4 และเป็นข้อโต้แย้ง ไม่ใช่คำอธิบาย",
+            "D": "ไม่ได้พูดถึงการอ่าน"
+          },
+          "trick_th": "อ่านเฉพาะย่อหน้าที่ระบุ จับคำ keep ... quiet = hold back",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to paragraph 2, why was bilingualism thought to train the brain?"
+        },
+        {
+          "item_id": "UA-003-57",
+          "n": 57,
+          "section": "rl",
+          "question_type": "paragraph_function",
+          "rule": "L5",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "show that bilingual speakers are rare",
+            "B": "suggest why some early results may be unreliable",
+            "C": "prove that the bilingual advantage is real",
+            "D": "criticise studies that used too many people"
+          },
+          "key": "B",
+          "rationale_th": "ประโยคเดียวกันบอกว่างานวิจัยกลุ่มเล็กมีโอกาสได้ผลน่าตื่นเต้นโดยบังเอิญ",
+          "distractor_notes_th": {
+            "A": "กลุ่มเล็กเพราะการออกแบบงานวิจัย ไม่ใช่เพราะคนสองภาษาหายาก",
+            "C": "ตรงข้าม ใช้เพื่อตั้งข้อสงสัย",
+            "D": "ตรงข้าม ปัญหาคือกลุ่มเล็กเกินไป"
+          },
+          "trick_th": "ข้อ in order to: ดูว่ารายละเอียดนั้นอยู่ในย่อหน้าที่เปิดด้วยอะไร (Yet ... less clear)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "The writer mentions studies with \"fewer than thirty people\" in order to"
+        },
+        {
+          "item_id": "UA-003-58",
+          "n": 58,
+          "section": "rl",
+          "question_type": "word_in_context",
+          "rule": "L6",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "praised the researchers too much",
+            "B": "was too difficult for ordinary readers",
+            "C": "hid the names of the participants",
+            "D": "made the advantage look bigger than it was"
+          },
+          "key": "D",
+          "rationale_th": "งานที่พบผลดีได้ตีพิมพ์มากกว่างานที่ไม่พบความต่าง จึงทำให้ข้อได้เปรียบดูดีเกินจริง",
+          "distractor_notes_th": {
+            "A": "flattering ในที่นี้ไม่ได้หมายถึงชมนักวิจัย",
+            "B": "ไม่ได้พูดถึงความยาก",
+            "C": "ไม่ได้พูดถึงชื่อผู้เข้าร่วม"
+          },
+          "trick_th": "overly = มากเกินไป flattering = ทำให้ดูดี → ดูดีเกินจริง",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, \"an overly flattering impression\" means that the published evidence"
+        },
+        {
+          "item_id": "UA-003-59",
+          "n": 59,
+          "section": "rl",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "One testing the same children before and after learning a language",
+            "B": "One using thousands of participants from a single city",
+            "C": "One comparing rich bilingual children with poorer monolingual ones",
+            "D": "One measuring skills that have nothing to do with language"
+          },
+          "key": "C",
+          "rationale_th": "นักวิจารณ์กังวลว่ากลุ่มที่เทียบกันต่างกันเรื่องรายได้และการศึกษา ผลที่ได้อาจมาจากความรวย ไม่ใช่ภาษา",
+          "distractor_notes_th": {
+            "A": "เทียบเด็กกลุ่มเดียวกันจึงไม่มีความต่างแอบแฝง",
+            "B": "กลุ่มใหญ่เป็นสิ่งที่ย่อหน้า 3 ชม และเมืองเดียวกันไม่ได้สร้างความต่างเรื่องรายได้",
+            "D": "นี่คือสิ่งที่การถกเถียงต้องการวัด (ย่อหน้า 5) ไม่ใช่ปัญหา"
+          },
+          "trick_th": "ข้อประยุกต์: สรุปหลักการของย่อหน้าก่อน (กลุ่มต่างกันหลายอย่าง) แล้วหาสถานการณ์ที่ตรงหลักการ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which study would the critics in paragraph 4 most likely see as a problem?"
+        },
+        {
+          "item_id": "UA-003-60",
+          "n": 60,
+          "section": "rl",
+          "question_type": "attitude",
+          "rule": "L4",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "Upset that newspapers ignored the early studies",
+            "B": "Certain that the advantage has been fully proven",
+            "C": "Positive about how science checks its own claims",
+            "D": "Doubtful that science can correct its mistakes"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้าสุดท้าย: ข้อสรุปตื่นเต้นน้อยลง But ... a useful reminder of how science corrects itself",
+          "distractor_notes_th": {
+            "A": "งานแรก ๆ ถูกรายงานอย่างกว้างขวาง (widely reported)",
+            "B": "ผู้เขียนบอกว่าถ้ามีก็น้อยกว่าที่เคยเชื่อ",
+            "D": "ตรงข้ามกับ science corrects itself"
+          },
+          "trick_th": "ทัศนคติ: ประโยคหลัง But ในตอนจบคือความเห็นจริงของผู้เขียน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's attitude toward how the debate has developed?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-TC1",
+      "section": "wt",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Coral reefs cover less than one percent of the ocean floor, [61] they support around a quarter of all marine species. In recent decades, rising sea temperatures have caused widespread \"bleaching\", a process [62] corals push out the tiny algae that give them both colour and food. If temperatures return to normal quickly, the corals can recover; [63], they starve and die. Scientists are now experimenting with heat-resistant corals, but most agree that such efforts can only [64] time. Without deep cuts in carbon emissions, reefs [65] to decline."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-61",
+          "n": 61,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "yet",
+            "B": "so",
+            "C": "because",
+            "D": "unless"
+          },
+          "key": "A",
+          "rationale_th": "พื้นที่น้อยมาก แต่รองรับสัตว์ทะเลจำนวนมาก = ขัดกัน yet = แต่",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่ผลของประโยคแรก",
+            "C": "พื้นที่น้อยไม่ใช่เหตุผลที่สัตว์เยอะ",
+            "D": "ไม่ใช่เงื่อนไข"
+          },
+          "trick_th": "น้อย ↔ มาก = ขัดกัน → yet / but",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 61
+        },
+        {
+          "item_id": "UA-003-62",
+          "n": 62,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "in which",
+            "B": "which",
+            "C": "whose",
+            "D": "what"
+          },
+          "key": "A",
+          "rationale_th": "a process + ประโยคครบ (corals push out the algae) ต้องใช้ in which = ซึ่งในกระบวนการนั้น",
+          "distractor_notes_th": {
+            "B": "หลัง which ต้องขาดประธานหรือกรรม แต่ประโยคนี้ครบแล้ว",
+            "C": "whose + คำนามที่เป็นของ process ไม่เข้าความหมาย",
+            "D": "what ไม่ใช้ขยายคำนาม"
+          },
+          "trick_th": "คำนาม + ___ + ประโยคครบ → บุพบท + which (in which / where)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 62
+        },
+        {
+          "item_id": "UA-003-63",
+          "n": 63,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "therefore",
+            "B": "moreover",
+            "C": "otherwise",
+            "D": "for instance"
+          },
+          "key": "C",
+          "rationale_th": "ถ้าอุณหภูมิกลับปกติเร็วปะการังฟื้นได้ ไม่อย่างนั้น (otherwise) จะอดตาย",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ผลของการฟื้นตัว",
+            "B": "ไม่ใช่การเพิ่มข้อมูลไปทางเดียวกัน",
+            "D": "ไม่ใช่ตัวอย่าง"
+          },
+          "trick_th": "ประโยคหน้าบอกเงื่อนไขดี + ประโยคหลังบอกผลถ้าไม่เป็นอย่างนั้น → otherwise",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 63
+        },
+        {
+          "item_id": "UA-003-64",
+          "n": 64,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "E7",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "spend",
+            "B": "pass",
+            "C": "buy",
+            "D": "kill"
+          },
+          "key": "C",
+          "rationale_th": "buy time = ยื้อเวลา ความพยายามนี้แค่ช่วยถ่วงเวลา ถ้าไม่ลดคาร์บอน ปะการังก็ยังลดลง",
+          "distractor_notes_th": {
+            "A": "spend time = ใช้เวลา ไม่เข้าความหมาย",
+            "B": "pass time = ฆ่าเวลาแบบไม่ทำอะไร",
+            "D": "kill time = ฆ่าเวลาระหว่างรอ ไม่เข้าความหมาย"
+          },
+          "trick_th": "collocation กับ time: buy time (ยื้อ), save time (ประหยัด), kill time (ฆ่าเวลา)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 64
+        },
+        {
+          "item_id": "UA-003-65",
+          "n": 65,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "continued",
+            "B": "will continue",
+            "C": "had continued",
+            "D": "would have continued"
+          },
+          "key": "B",
+          "rationale_th": "Without ... = If there are no ... (เงื่อนไขที่เป็นไปได้ในอนาคต) จึงใช้ will",
+          "distractor_notes_th": {
+            "A": "อดีต ไม่เข้ากับคำเตือนเรื่องอนาคต",
+            "C": "past perfect ใช้กับเหตุการณ์ก่อนอดีต",
+            "D": "third conditional ใช้กับอดีตที่ไม่ได้เกิดขึ้น"
+          },
+          "trick_th": "Without + คำนาม = If not ... → ดูเวลาของเรื่อง (คำเตือนอนาคต → will)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 65
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-TC2",
+      "section": "wt",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Employers increasingly complain that new graduates lack \"soft skills\" such as teamwork and communication. [66] these skills are difficult to judge from a CV alone, many companies now ask candidates to complete group tasks during interviews. Candidates who dominate the discussion are not necessarily the ones [67] get hired; recruiters are often more impressed by those who listen carefully and [68] on other people's ideas. For students, the lesson is clear: group projects are worth taking seriously, [69] frustrating they may sometimes be. Universities, too, are being urged to [70] greater emphasis on such skills."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-66",
+          "n": 66,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "As",
+            "B": "Unless",
+            "C": "Despite",
+            "D": "So that"
+          },
+          "key": "A",
+          "rationale_th": "ทักษะเหล่านี้ดูจาก CV ยาก บริษัทจึงให้ทำงานกลุ่ม = เหตุผล As = เพราะ",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่เงื่อนไข",
+            "C": "Despite ต้องตามด้วยคำนาม ไม่ใช่ประโยค",
+            "D": "so that บอกจุดประสงค์ และต้องอยู่หลังประโยคหลัก"
+          },
+          "trick_th": "ประโยคแรก = เหตุ ประโยคหลัง = ผล → As / Since / Because",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 66
+        },
+        {
+          "item_id": "UA-003-67",
+          "n": 67,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "whom",
+            "B": "who",
+            "C": "whose",
+            "D": "what"
+          },
+          "key": "B",
+          "rationale_th": "the ones = คน หลังช่องเป็นกริยา get ทันที จึงต้องใช้ who เป็นประธาน",
+          "distractor_notes_th": {
+            "A": "whom เป็นกรรม ใช้เป็นประธานของ get ไม่ได้",
+            "C": "whose ต้องตามด้วยคำนาม",
+            "D": "what ไม่ขยายคำนาม"
+          },
+          "trick_th": "คน + ___ + กริยา → who",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 67
+        },
+        {
+          "item_id": "UA-003-68",
+          "n": 68,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "building",
+            "B": "built",
+            "C": "build",
+            "D": "to build"
+          },
+          "key": "C",
+          "rationale_th": "who listen carefully and build ... ใช้ and เชื่อมกริยาแท้สองตัวให้เป็นรูปเดียวกัน (parallel)",
+          "distractor_notes_th": {
+            "A": "ไม่ขนานกับ listen",
+            "B": "เวลาไม่ตรงกับ listen (ปัจจุบัน)",
+            "D": "ไม่ขนานกับ listen"
+          },
+          "trick_th": "and เชื่อมสิ่งที่เท่ากัน → รูปเดียวกับกริยาตัวแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 68
+        },
+        {
+          "item_id": "UA-003-69",
+          "n": 69,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "although",
+            "B": "however",
+            "C": "no matter",
+            "D": "even"
+          },
+          "key": "B",
+          "rationale_th": "however + adj + ประธาน + กริยา = ไม่ว่าจะ...แค่ไหน (however frustrating they may be)",
+          "distractor_notes_th": {
+            "A": "although ต้องตามด้วยประโยคเรียงปกติ ไม่ใช่ adj ขึ้นก่อน",
+            "C": "ต้องเป็น no matter how",
+            "D": "even + adj วางหน้าประโยคแบบนี้ไม่ได้"
+          },
+          "trick_th": "___ + adj + they may be → however (= no matter how)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 69
+        },
+        {
+          "item_id": "UA-003-70",
+          "n": 70,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "E7",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "make",
+            "B": "place",
+            "C": "do",
+            "D": "take"
+          },
+          "key": "B",
+          "rationale_th": "collocation: place / put emphasis on = ให้ความสำคัญกับ",
+          "distractor_notes_th": {
+            "A": "ไม่ใช้ make emphasis",
+            "C": "ไม่ใช้ do emphasis",
+            "D": "ไม่ใช้ take emphasis"
+          },
+          "trick_th": "emphasis มากับ place / put / lay เท่านั้น",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 70
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-TC3",
+      "section": "wt",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "\"Voluntourism\" – short trips in which travellers pay to work on projects abroad – has grown into a multi-million-dollar industry. Supporters say it gives young people valuable experience [71] bringing much-needed help to poor communities. Critics, [72], argue that unskilled volunteers who build schools or care for orphans for a week or two may do more harm than good. Local builders lose paid work, and children can become [73] to adults who appear and then disappear. Some organisations have responded by [74] volunteers to stay longer and to work only under local supervision. Had such rules been introduced earlier, many problems [75] avoided."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-71",
+          "n": 71,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "during",
+            "B": "despite",
+            "C": "while",
+            "D": "unless"
+          },
+          "key": "C",
+          "rationale_th": "while + V-ing = ในขณะเดียวกันก็ ได้ประสบการณ์ไปพร้อมกับช่วยชุมชน",
+          "distractor_notes_th": {
+            "A": "during ต้องตามด้วยคำนาม ไม่ใช่ V-ing",
+            "B": "ความหมายขัดกัน แต่สองอย่างนี้เป็นข้อดีทั้งคู่",
+            "D": "ไม่ใช่เงื่อนไข"
+          },
+          "trick_th": "สองข้อดีเกิดพร้อมกัน + V-ing → while",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 71
+        },
+        {
+          "item_id": "UA-003-72",
+          "n": 72,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "therefore",
+            "B": "however",
+            "C": "for example",
+            "D": "as a result"
+          },
+          "key": "B",
+          "rationale_th": "ฝ่ายสนับสนุนพูดข้อดี ฝ่ายวิจารณ์แย้ง = ขัดกัน",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ผลของประโยคก่อน",
+            "C": "ไม่ใช่ตัวอย่าง",
+            "D": "ไม่ใช่ผล"
+          },
+          "trick_th": "Supporters say ... Critics, ___, argue → however",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 72
+        },
+        {
+          "item_id": "UA-003-73",
+          "n": 73,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "attached",
+            "B": "attaching",
+            "C": "attachment",
+            "D": "attach"
+          },
+          "key": "A",
+          "rationale_th": "become + คำคุณศัพท์ become attached to = ผูกพันกับ",
+          "distractor_notes_th": {
+            "B": "become attaching ไม่ใช่รูปที่ใช้",
+            "C": "หลัง become ต้องการคำคุณศัพท์ และไม่มี an",
+            "D": "หลัง become ใช้กริยารูปปกติไม่ได้"
+          },
+          "trick_th": "become + adj (-ed เมื่อพูดถึงความรู้สึกของคน)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 73
+        },
+        {
+          "item_id": "UA-003-74",
+          "n": 74,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "require",
+            "B": "required",
+            "C": "requiring",
+            "D": "to require"
+          },
+          "key": "C",
+          "rationale_th": "หลังบุพบท by ต้องใช้ V-ing",
+          "distractor_notes_th": {
+            "A": "หลังบุพบทใช้กริยารูปปกติไม่ได้",
+            "B": "หลังบุพบทใช้ V3 ไม่ได้",
+            "D": "หลังบุพบทใช้ to V ไม่ได้"
+          },
+          "trick_th": "บุพบท (by / for / without) + V-ing",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 74
+        },
+        {
+          "item_id": "UA-003-75",
+          "n": 75,
+          "section": "wt",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "student_life",
+          "options": {
+            "A": "will be",
+            "B": "had been",
+            "C": "are being",
+            "D": "would have been"
+          },
+          "key": "D",
+          "rationale_th": "Had + ประธาน + V3 = If ... had been (third conditional) ผลต้องเป็น would have + V3",
+          "distractor_notes_th": {
+            "A": "first conditional ไม่เข้ากับอดีตที่ไม่ได้เกิด",
+            "B": "ใช้ในส่วนเงื่อนไข ไม่ใช่ส่วนผล",
+            "C": "ปัจจุบันกำลังเกิด ไม่เข้ากับเงื่อนไขในอดีต"
+          },
+          "trick_th": "ประโยคขึ้นต้น Had + ประธาน = If ... had (inversion) → would have + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 75
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-PO1",
+      "section": "wp",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) In fact, their main value lies in pollination, the process that allows many plants to produce fruit and seeds.\n(2) This is why the recent decline in bee numbers worries farmers far more than honey lovers.\n(3) Many people assume that bees matter mainly because they produce honey.\n(4) Without this service, crops such as almonds and apples would yield only a fraction of their current harvests."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-76",
+          "n": 76,
+          "section": "wp",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "3-1-4-2",
+            "B": "1-3-4-2",
+            "C": "3-4-1-2",
+            "D": "3-1-2-4"
+          },
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (3) → (1) → (4) → (2) (3) ความเชื่อทั่วไป → (1) In fact แย้ง → (4) this service = pollination → (2) This is why สรุป",
+          "distractor_notes_th": {
+            "B": "In fact (1) ใช้แย้งความเชื่อ จึงต้องตามหลัง (3)",
+            "C": "this service (4) อ้างถึง pollination ซึ่งยังไม่ถูกพูดถึงก่อน (1)",
+            "D": "This is why (2) เป็นข้อสรุป ต้องตามหลังผลต่อพืชผลใน (4)"
+          },
+          "trick_th": "ตามคำอ้างอิง (this, such, neither) และคำเชื่อม (In fact, Yet, However) แล้วตัดตัวเลือกที่ขัดกับคู่ที่ชัดที่สุด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the most logical order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-PO2",
+      "section": "wp",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) Within a year, bag use had dropped by almost 80 percent, and complaints had all but disappeared.\n(2) When the city introduced a fee for plastic bags in 2019, many shop owners predicted angry customers and falling sales.\n(3) The scheme's success has since encouraged officials to consider a similar fee for disposable cups.\n(4) Neither prediction came true."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-77",
+          "n": 77,
+          "section": "wp",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "4-2-1-3",
+            "B": "2-1-4-3",
+            "C": "2-4-1-3",
+            "D": "2-4-3-1"
+          },
+          "key": "C",
+          "rationale_th": "ลำดับที่ถูกคือ (2) → (4) → (1) → (3) (2) เหตุการณ์และคำทำนาย → (4) Neither prediction → (1) ตัวเลขยืนยัน → (3) ผลต่อเนื่องปัจจุบัน",
+          "distractor_notes_th": {
+            "A": "Neither prediction (4) ขึ้นต้นไม่ได้ เพราะยังไม่มีคำทำนาย",
+            "B": "Neither prediction (4) ต้องตามหลังคำทำนายใน (2) ทันที ก่อนผลลัพธ์ (1)",
+            "D": "The scheme's success (3) ต้องตามหลังผลสำเร็จใน (1)"
+          },
+          "trick_th": "ตามคำอ้างอิง (this, such, neither) และคำเชื่อม (In fact, Yet, However) แล้วตัดตัวเลือกที่ขัดกับคู่ที่ชัดที่สุด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the most logical order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-PO3",
+      "section": "wp",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) However, more recent studies disagree about how much of this growth continues into old age.\n(2) This view began to change in the 1990s, when researchers found new cells forming in a region linked to memory.\n(3) Such findings raised the hope that damaged brains might one day be helped to repair themselves.\n(4) Scientists once believed that the adult brain could not grow new nerve cells."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-78",
+          "n": 78,
+          "section": "wp",
+          "question_type": "paragraph_organisation",
+          "rule": "O4",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "2-4-3-1",
+            "B": "4-1-2-3",
+            "C": "4-2-1-3",
+            "D": "4-2-3-1"
+          },
+          "key": "D",
+          "rationale_th": "ลำดับที่ถูกคือ (4) → (2) → (3) → (1) (4) ความเชื่อเดิม → (2) This view เปลี่ยน → (3) Such findings ให้ความหวัง → (1) However แย้งด้วยงานใหม่",
+          "distractor_notes_th": {
+            "A": "This view (2) ต้องตามหลังความเชื่อใน (4)",
+            "B": "However (1) แย้งการค้นพบที่ยังไม่ได้พูดถึง และ this growth ต้องมีการเติบโตก่อน",
+            "C": "Such findings (3) อ้างถึงการค้นพบใน (2) ไม่ใช่ความเห็นแย้งใน (1)"
+          },
+          "trick_th": "ตามคำอ้างอิง (this, such, neither) และคำเชื่อม (In fact, Yet, However) แล้วตัดตัวเลือกที่ขัดกับคู่ที่ชัดที่สุด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the most logical order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-PO4",
+      "section": "wp",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) Not surprisingly, some owners have been tempted to post fake reviews of their own businesses.\n(2) A single extra star on a popular website can raise a restaurant's income by several percent.\n(3) In response, several websites now use software to detect such posts, and offenders risk having their pages removed.\n(4) Online reviews have become one of the most powerful forces in the restaurant business."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-79",
+          "n": 79,
+          "section": "wp",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "4-1-2-3",
+            "B": "4-2-3-1",
+            "C": "2-4-1-3",
+            "D": "4-2-1-3"
+          },
+          "key": "D",
+          "rationale_th": "ลำดับที่ถูกคือ (4) → (2) → (1) → (3) (4) หัวข้อ → (2) หลักฐาน → (1) Not surprisingly ผลที่ตามมา → (3) In response การแก้ปัญหา",
+          "distractor_notes_th": {
+            "A": "Not surprisingly (1) ต้องตามเหตุผลเรื่องรายได้ใน (2)",
+            "B": "such posts (3) อ้างถึงรีวิวปลอมใน (1) จึงต้องมาหลัง",
+            "C": "(2) เป็นหลักฐานของพลังรีวิว ต้องตามหลังประโยคหัวข้อ (4)"
+          },
+          "trick_th": "ตามคำอ้างอิง (this, such, neither) และคำเชื่อม (In fact, Yet, However) แล้วตัดตัวเลือกที่ขัดกับคู่ที่ชัดที่สุด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the most logical order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UA-003-PO5",
+      "section": "wp",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) Most of us believe we can tell when someone is lying.\n(2) Experts therefore suggest paying attention to what people say, rather than how they look while saying it.\n(3) Part of the problem is that we rely on signs, such as avoiding eye contact, that have little real connection with dishonesty.\n(4) Yet in laboratory tests, people identify lies correctly only slightly more often than they would by guessing."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UA-003-80",
+          "n": 80,
+          "section": "wp",
+          "question_type": "paragraph_organisation",
+          "rule": "O4",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "student_life",
+          "options": {
+            "A": "4-1-3-2",
+            "B": "1-3-4-2",
+            "C": "1-4-2-3",
+            "D": "1-4-3-2"
+          },
+          "key": "D",
+          "rationale_th": "ลำดับที่ถูกคือ (1) → (4) → (3) → (2) (1) ความเชื่อ → (4) Yet ผลทดลองแย้ง → (3) Part of the problem สาเหตุ → (2) therefore ข้อแนะนำ",
+          "distractor_notes_th": {
+            "A": "Yet (4) แย้งความเชื่อใน (1) จึงขึ้นต้นไม่ได้",
+            "B": "Part of the problem (3) ต้องตามหลังปัญหาใน (4)",
+            "C": "therefore (2) เป็นข้อเสนอที่มาจากสาเหตุใน (3)"
+          },
+          "trick_th": "ตามคำอ้างอิง (this, such, neither) และคำเชื่อม (In fact, Yet, However) แล้วตัดตัวเลือกที่ขัดกับคู่ที่ชัดที่สุด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the most logical order of the sentences?"
+        }
+      ]
+    }
+  ]
+}

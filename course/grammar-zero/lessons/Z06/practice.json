@@ -111,7 +111,7 @@
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
         "C": "last night เป็นอดีต",
-        "D": "ผิดรูป"
+        "D": "watch ตามด้วยกรรมได้เลย ไม่มี at และจุดเวลานี้ต้องใช้ was + ing"
       },
       "trick_th": "at + เวลา + อดีต → was/were + ing",
       "trick_level": "narrow",
@@ -362,7 +362,7 @@
       "rationale_th": "all morning = ต่อเนื่องในอดีต → was + V-ing",
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
-        "C": "ผิดรูป",
+        "C": "หน้า all morning ไม่ใช้ at และเน้นต่อเนื่องจึงใช้ was + ing",
         "D": "stayed เป็นอดีต"
       },
       "trick_th": "all morning / all day + อดีต → was + ing",

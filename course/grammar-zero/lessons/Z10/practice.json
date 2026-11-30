@@ -55,7 +55,7 @@
       "distractor_notes_th": {
         "A": "ago เป็นอดีต",
         "B": "ago ใช้ Past Simple",
-        "C": "ผิดรูป"
+        "C": "was + V1 ไม่ได้ ago บอกอดีต ใช้ V2 คือ heard"
       },
       "trick_th": "ago → V2",
       "trick_level": "solve",
@@ -138,7 +138,7 @@
       "rationale_th": "this time + อนาคต → will be + V-ing",
       "distractor_notes_th": {
         "B": "เป็นอดีต",
-        "C": "ผิดรูป",
+        "C": "มี to อยู่แล้ว ใส่ at ไม่ได้ และ this time tomorrow ใช้ will be flying",
         "D": "tomorrow เป็นอนาคต"
       },
       "trick_th": "this time tomorrow → will be + ing",
@@ -165,8 +165,8 @@
       "key": "D",
       "rationale_th": "since → have + V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
-        "B": "ผิดรูป",
+        "A": "มี in อยู่แล้ว ใส่ at ซ้ำไม่ได้ และ since ใช้ have lived",
+        "B": "มี since ท้ายประโยคแล้ว และ since ต้องใช้ have + V3 ไม่ใช่ are + ing",
         "C": "since ต้องเป็น Perfect"
       },
       "trick_th": "since → have V3",
@@ -305,7 +305,7 @@
       "key": "C",
       "rationale_th": "กำลังทำอยู่ตอนที่เพื่อนโทรมา",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "do homework ไม่มี at และกำลังทำตอนเพื่อนโทรมาใช้ was doing",
         "B": "called เป็นอดีต",
         "D": "ไม่ใช่เสร็จแล้ว"
       },
@@ -333,7 +333,7 @@
       "key": "A",
       "rationale_th": "next → will + V1",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
+        "B": "launch ตามด้วยกรรมเลย ไม่มี at และ next Friday ใช้ will launch",
         "C": "ยังไม่เกิด",
         "D": "next Friday เป็นอนาคต"
       },
@@ -363,7 +363,7 @@
       "distractor_notes_th": {
         "A": "look เป็นปัจจุบัน",
         "B": "for three hours + ผลตอนนี้ ไม่ใช่จบในอดีต",
-        "C": "ผิดรูป"
+        "C": "มี for อยู่แล้ว และทำต่อเนื่องมาถึงตอนนี้ใช้ have been driving"
       },
       "trick_th": "for + ผลตอนนี้ → have been + ing",
       "trick_level": "narrow",

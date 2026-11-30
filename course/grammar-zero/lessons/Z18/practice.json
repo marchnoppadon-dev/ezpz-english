@@ -167,7 +167,7 @@
       "distractor_notes_th": {
         "B": "the people พหูพจน์",
         "C": "ห้ามใส่ประธานซ้ำ",
-        "D": "ผิดรูป"
+        "D": "*who living are* เรียงผิด ต้องเป็น who + กริยาผัน (live)"
       },
       "trick_th": "กริยาผันตามคำนามหน้า who",
       "trick_level": "narrow",
@@ -333,7 +333,7 @@
       "key": "B",
       "rationale_th": "The man (who) you met yesterday + is → ละ who ไปแล้ว",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "man เป็นคน ใช้ which ไม่ได้ และประโยคหลักยังขาดกริยา",
         "C": "ประโยคหลักต้องมีกริยา ไม่ใช่ who",
         "D": "ใส่ประธานซ้ำ"
       },

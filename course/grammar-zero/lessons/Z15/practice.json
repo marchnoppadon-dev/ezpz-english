@@ -55,7 +55,7 @@
       "distractor_notes_th": {
         "A": "เป็นความจริง ไม่ใช่สมมติ",
         "B": "ความจริงใช้ปัจจุบัน",
-        "C": "ผิดรูป"
+        "C": "หลัง will ต้องใช้ V1 ไม่ใช่ V2 และความจริงใช้ V1 เฉยๆ"
       },
       "trick_th": "ความจริง → If + V1, V1",
       "trick_level": "solve",
@@ -139,7 +139,7 @@
       "distractor_notes_th": {
         "A": "am + V1 ผิด",
         "B": "If + V2 (had) คู่กับ would",
-        "D": "ผิดรูป"
+        "D": "If + V2 (had) เป็นการสมมติ ต้องคู่กับ would ไม่ใช่ did"
       },
       "trick_th": "had (V2) → คู่กับ would",
       "trick_level": "solve",
@@ -167,7 +167,7 @@
       "distractor_notes_th": {
         "B": "หลัง If ห้าม will",
         "C": "ให้คำแนะนำแบบสมมติ ใช้ were",
-        "D": "ผิดรูป"
+        "D": "If I were you เป็นรูปตายตัว ไม่ใช้ *was being*"
       },
       "trick_th": "If I were you → would",
       "trick_level": "solve",
@@ -333,7 +333,7 @@
       "key": "C",
       "rationale_th": "ความจริง → V1, V1",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "หลัง will ต้องใช้ V1 ไม่ใช่ V2 *got* และความจริงใช้ V1 เฉยๆ",
         "B": "เป็นความจริง",
         "D": "ความจริงใช้ปัจจุบัน"
       },

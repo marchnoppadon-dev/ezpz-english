@@ -138,7 +138,7 @@
       "rationale_th": "live → lived",
       "distractor_notes_th": {
         "A": "ถอยแค่ 1 ขั้น V1 → V2",
-        "C": "ผิดรูป",
+        "C": "ถอย tense: live (V1) ต้องเป็น V2 lived ไม่ใช่ *is living*",
         "D": "ถอย V1 → V2"
       },
       "trick_th": "V1 → V2",
@@ -222,7 +222,7 @@
       "rationale_th": "คำถาม Yes/No → asked if",
       "distractor_notes_th": {
         "A": "คำถาม Yes/No ใช้ if",
-        "B": "ผิดรูป",
+        "B": "*asked me do I was* ผิด: คำถาม Yes/No ใช้ if เชื่อม",
         "C": "ไม่ใช่คำถาม Wh-"
       },
       "trick_th": "Yes/No → if / whether",
@@ -250,7 +250,7 @@
       "rationale_th": "คำสั่ง → told + คน + to V1",
       "distractor_notes_th": {
         "B": "told + คน + to V1",
-        "C": "ผิดรูป",
+        "C": "told + คน + to V1 ไม่ใช่ *that be*",
         "D": "told + คน + to V1"
       },
       "trick_th": "คำสั่ง → to V1",
@@ -305,7 +305,7 @@
       "key": "B",
       "rationale_th": "can → could",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*was swim* ผิด: was ไม่ตามด้วย V1 ต้องถอย can → could",
         "C": "ผิดความหมาย",
         "D": "ถอย can → could"
       },
@@ -333,8 +333,8 @@
       "key": "A",
       "rationale_th": "ปฏิเสธคำสั่ง → not to V1",
       "distractor_notes_th": {
-        "B": "ผิดรูป",
-        "C": "ผิดรูป",
+        "B": "หลัง to ใช้ V1 ไม่ใช่ V-ing และ not วางหน้า to: not to be",
+        "C": "คำสั่งที่เล่าต่อไม่ใช้ don't: ต้องเป็น told + คน + not to V1",
         "D": "ขาด to"
       },
       "trick_th": "ห้าม → not to V1",
@@ -353,7 +353,7 @@
       "rule": "R1",
       "stem": "\"I have finished.\" → She said she ______ finished.",
       "options": {
-        "A": "was",
+        "A": "did",
         "B": "has",
         "C": "have",
         "D": "had"
@@ -361,7 +361,7 @@
       "key": "D",
       "rationale_th": "have V3 → had V3",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*did finished* ผิด: หลัง did ต้องใช้ V1 และ have finished ต้องถอยเป็น had finished",
         "B": "ถอย have → had",
         "C": "ถอย have → had"
       },
@@ -391,7 +391,7 @@
       "distractor_notes_th": {
         "B": "คำถามรายงานไม่มี did",
         "C": "ไม่มี does และต้องถอย",
-        "D": "ผิดรูป"
+        "D": "*opens did* เรียงผิด: ถอย opens → opened และไม่มี did"
       },
       "trick_th": "ไม่สลับ ไม่ใช้ do + ถอย tense",
       "trick_level": "narrow",

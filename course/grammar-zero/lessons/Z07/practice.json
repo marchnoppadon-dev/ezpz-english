@@ -194,7 +194,7 @@
       "rationale_th": "ทำหายแล้วและผลยังอยู่ (ยังหาไม่เจอ)",
       "distractor_notes_th": {
         "A": "my father ใช้ has",
-        "B": "ผิดรูป",
+        "B": "lose ตามด้วยกรรม (his car keys) ได้เลย ไม่มี at",
         "D": "has + V3"
       },
       "trick_th": "ผลยังอยู่ตอนนี้ → has + V3",
@@ -277,7 +277,7 @@
       "key": "D",
       "rationale_th": "ไปแล้วยังไม่กลับ → has gone",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "*went at to* ใช้ at ซ้อนกับ to ไม่ได้ และยังไม่กลับต้องใช้ has gone",
         "B": "has been = ไปแล้วกลับมาแล้ว แต่เธอยังไม่อยู่",
         "C": "เป็นปัจจุบัน"
       },
@@ -391,7 +391,7 @@
       "distractor_notes_th": {
         "B": "the company ใช้ has",
         "C": "ไม่ใช่ทำเป็นประจำ",
-        "D": "ผิดรูป"
+        "D": "open ตามด้วยกรรม (three new shops) ได้เลย ไม่มี at"
       },
       "trick_th": "this year / today (ยังไม่จบ) → have + V3",
       "trick_level": "narrow",

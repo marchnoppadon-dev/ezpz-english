@@ -139,7 +139,7 @@
       "distractor_notes_th": {
         "A": "เป็นปัจจุบัน",
         "B": "got เป็นอดีต ใช้ had",
-        "D": "ผิดรูป"
+        "D": "ร้านปิดก่อนเราไปถึงต้องใช้ had + V3 และ at ลอยท้ายประโยคไม่ได้"
       },
       "trick_th": "อดีตซ้อนอดีต → had V3",
       "trick_level": "narrow",
@@ -167,7 +167,7 @@
       "distractor_notes_th": {
         "B": "ไม่ใช่เสร็จแล้ว",
         "C": "next month เป็นอนาคต",
-        "D": "ผิดรูป"
+        "D": "*travels at to* ใช้ at ซ้อนกับ to ไม่ได้"
       },
       "trick_th": "next ... → will",
       "trick_level": "solve",
@@ -193,7 +193,7 @@
       "key": "D",
       "rationale_th": "เรียนมา 6 เดือนจนถึงตอนนี้และยังเรียนอยู่",
       "distractor_notes_th": {
-        "A": "ผิดรูป",
+        "A": "since ซ้อนกับ for ไม่ได้ และ for ... now ต้องใช้ have been + ing",
         "B": "ยังเรียนอยู่",
         "C": "ระยะเวลาต่อเนื่องถึงตอนนี้"
       },
