@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta charset="utf-8">
+<title>EZPZ English</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Kanit:wght@500;600;700;800&display=swap">
+<style>
+/* Layout: a dark "test arcade". The hero is a fan of free-test cards over a perspective grid, each card a bright
+   EZPZ colour with its own score as a 3D numeral (B1, 550+, 13/25, Band 6.5). Grammar tokens (be + ing, have + V3)
+   float as tiles. Below: every test in a grid, the built-in 15-item placement test, and the courses coming next.
+   Phase 1 = tests only: no links into courses. Single dark look by design. */
+:root {
+  --bg: #090c17;          /* ink night */
+  --bg-2: #0e1324;
+  --surface: #131a31;     /* panels */
+  --surface-2: #1b2442;
+  --line: rgb(173 190 255 / .10);
+  --line-2: rgb(173 190 255 / .18);
+  --ink: #f2f4fb;
+  --muted: #9ba6c4;
+  --pink: #ff5c93;        /* the four EZPZ letters */
+  --mint: #2fe0ad;
+  --sun: #ffc53d;
+  --sky: #4f8dff;
+  --violet: #8d6bff;
+  --coral: #ff7a59;
+  --bad: #ff6b81;
+  --f-head: "Kanit", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", "Kanit", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.7 var(--f-body); overflow-x: hidden; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+a { color: var(--sky); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 600; margin: 0; text-wrap: balance; line-height: 1.2; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--mint); }
+.muted { color: var(--muted); }
+.fine { font-size: .82rem; color: var(--muted); }
+
+/* Buttons */
+.btn { --c: var(--ink); --t: var(--bg); display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--c); background: var(--c); color: var(--t);
+  font: 600 1rem/1.2 var(--f-head); padding: 13px 22px; border-radius: 999px; text-decoration: none; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 28px -8px var(--c); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.ghost { --t: var(--ink); background: transparent; border-color: var(--line-2); }
+.btn.ghost:hover { border-color: var(--ink); box-shadow: none; }
+.btn.mint { --c: var(--mint); --t: #06231b; }
+.btn.pink { --c: var(--pink); --t: #2a0614; }
+.btn .arrow { transition: transform .2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* Nav */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgb(9 12 23 / .72); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+.logo { font-family: var(--f-head); font-weight: 800; font-size: 1.5rem; letter-spacing: .02em; text-decoration: none; color: var(--ink); display: flex; align-items: baseline; gap: 8px; }
+.logo b span:nth-child(1) { color: var(--pink); } .logo b span:nth-child(2) { color: var(--mint); }
+.logo b span:nth-child(3) { color: var(--sun); } .logo b span:nth-child(4) { color: var(--sky); }
+.logo small { font-family: var(--f-body); font-weight: 500; font-size: .9rem; color: var(--muted); }
+.links { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+.links a { color: var(--muted); text-decoration: none; font-size: .92rem; padding: 6px 14px; border-radius: 999px; transition: color .15s, background .15s; }
+.links a:hover { color: var(--ink); background: var(--surface-2); }
+.nav .btn { padding: 9px 18px; font-size: .95rem; }
+@media (max-width: 860px) { .links { display: none; } }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; overflow: hidden; isolation: isolate; padding-block: 56px 0; }
+.hero::before { /* back wall grid */ content: ""; position: absolute; inset: 0 0 35%; z-index: -2;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px; mask-image: radial-gradient(ellipse 70% 80% at 50% 0%, #000 30%, transparent 75%); }
+.floor { position: absolute; left: -30%; right: -30%; bottom: -10%; height: 62%; z-index: -2;
+  background-image: linear-gradient(var(--line-2) 1px, transparent 1px), linear-gradient(90deg, var(--line-2) 1px, transparent 1px);
+  background-size: 72px 72px; transform: perspective(520px) rotateX(62deg); transform-origin: 50% 0;
+  mask-image: linear-gradient(to bottom, transparent, #000 35%, #000 70%, transparent); animation: floor 6s linear infinite; }
+@keyframes floor { to { background-position: 0 72px; } }
+.glow { position: absolute; z-index: -1; width: 46vw; height: 46vw; max-width: 620px; max-height: 620px; border-radius: 50%; filter: blur(90px); opacity: .28; }
+.glow.a { background: var(--pink); left: -12%; top: 18%; } .glow.b { background: var(--sky); right: -14%; top: 30%; }
+.hero-copy { text-align: center; max-width: 820px; margin: 0 auto; }
+.badge { display: inline-flex; align-items: center; gap: 8px; font-size: .86rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px 5px 6px; }
+.badge b { color: var(--sun); font-weight: 600; background: rgb(255 197 61 / .12); border-radius: 999px; padding: 1px 10px; }
+.hero h1 { font-size: clamp(2.3rem, 6.4vw, 4.6rem); font-weight: 800; line-height: 1.08; letter-spacing: -.01em; margin-top: 18px; }
+.hero h1 .w { display: inline-block; animation: rise .7s cubic-bezier(.2,.9,.25,1.2) both; }
+.hero h1 .w:nth-child(2) { animation-delay: .08s; } .hero h1 .w:nth-child(3) { animation-delay: .16s; } .hero h1 .w:nth-child(4) { animation-delay: .24s; }
+.hero h1 em { font-style: normal; color: var(--mint); }
+@keyframes rise { from { transform: translateY(24px); opacity: .2; } }
+.hero .lead { color: var(--muted); max-width: 600px; margin: 14px auto 0; font-size: 1.05rem; }
+.hero .cta { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; }
+
+/* Floating grammar tiles */
+.tile { position: absolute; z-index: -1; font: 700 1rem/1 var(--f-head); color: var(--ink); background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line-2); border-radius: 14px; padding: 12px 14px; box-shadow: 0 18px 40px -18px #000; animation: bob 6s ease-in-out infinite; white-space: nowrap; }
+.tile small { display: block; font: 500 .7rem/1.3 var(--f-body); color: var(--muted); margin-top: 4px; }
+.tile i { font-style: normal; color: var(--c, var(--mint)); }
+.tile.t1 { left: 4%; top: 120px; --c: var(--pink); transform: rotate(-8deg); }
+.tile.t2 { right: 5%; top: 96px; --c: var(--sun); animation-delay: -2s; transform: rotate(7deg); }
+.tile.t3 { left: 9%; top: 330px; --c: var(--sky); animation-delay: -4s; transform: rotate(5deg); }
+.tile.t4 { right: 8%; top: 320px; --c: var(--mint); animation-delay: -1s; transform: rotate(-6deg); }
+@keyframes bob { 50% { translate: 0 -14px; } }
+@media (max-width: 980px) { .tile.t3, .tile.t4 { display: none; } .tile.t1 { left: 2%; top: 24px; } .tile.t2 { right: 2%; top: 20px; } }
+@media (max-width: 620px) { .tile { display: none; } }
+
+/* Fanned test cards */
+.fan { position: relative; height: clamp(360px, 40vw, 470px); margin-top: 34px; }
+.fan-stage { position: absolute; left: 50%; top: 0; width: 0; height: 100%; }
+.tcard { --w: clamp(200px, 21vw, 262px); position: absolute; left: calc(var(--w) / -2); top: 10px; width: var(--w); aspect-ratio: 5 / 7;
+  border-radius: 28px; padding: 20px; color: #0b0f1c; text-decoration: none; display: flex; flex-direction: column; overflow: hidden;
+  background: linear-gradient(165deg, var(--c1), var(--c2)); box-shadow: 0 30px 60px -24px rgb(0 0 0 / .8), inset 0 1px 0 rgb(255 255 255 / .45);
+  transition: transform .7s cubic-bezier(.2,.85,.25,1), opacity .5s, filter .5s; transform-style: preserve-3d; will-change: transform; }
+.tcard::before { /* fine diagonal sheen */ content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: repeating-linear-gradient(135deg, rgb(255 255 255 / .06) 0 2px, transparent 2px 9px), radial-gradient(120% 70% at 20% 0%, rgb(255 255 255 / .35), transparent 60%); }
+.tcard .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; position: relative; }
+.tcard h3 { font-size: clamp(1.2rem, 1.9vw, 1.6rem); font-weight: 800; line-height: 1.1; }
+.tcard .sub { font-size: .84rem; font-weight: 500; opacity: .75; margin-top: 3px; }
+.tcard .chip { flex: none; font: 700 .78rem/1 var(--f-head); background: rgb(11 15 28 / .82); color: #fff; border-radius: 999px; padding: 6px 10px; }
+.tcard .big { flex: 1; display: grid; place-items: center; position: relative; font: 800 clamp(3.4rem, 6.4vw, 5.2rem)/1 var(--f-head); letter-spacing: -.03em; color: #fff;
+  text-shadow: 0 1px 0 var(--c3), 0 2px 0 var(--c3), 0 3px 0 var(--c3), 0 4px 0 var(--c3), 0 5px 0 var(--c3), 0 6px 0 var(--c3), 0 18px 26px rgb(0 0 0 / .35); }
+.tcard .big small { display: block; font-size: .32em; letter-spacing: 0; text-align: center; margin-bottom: -4px; text-shadow: 0 2px 0 var(--c3); }
+.tcard .foot { display: flex; justify-content: space-between; align-items: center; font-size: .85rem; font-weight: 600; position: relative; }
+.tcard .go { width: 38px; height: 38px; border-radius: 50%; background: #0b0f1c; color: #fff; display: grid; place-items: center; font-size: 1.1rem; transition: transform .2s; }
+.tcard:hover .go { transform: rotate(-45deg); }
+.tcard[data-slot="0"] { filter: none; }
+.tcard[data-slot="far"] { opacity: 0; pointer-events: none; }
+.fan-ctrl { position: absolute; left: 0; right: 0; bottom: 4px; display: flex; justify-content: center; align-items: center; gap: 14px; z-index: 30; }
+.fan-ctrl button.arr { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); font-size: 1.1rem; }
+.fan-ctrl button.arr:hover { background: var(--surface-2); }
+.dots { display: flex; gap: 6px; }
+.dots button { width: 8px; height: 8px; border-radius: 99px; border: 0; padding: 0; background: var(--line-2); transition: width .3s, background .3s; }
+.dots button[aria-current="true"] { width: 26px; background: var(--ink); }
+.fan-caption { text-align: center; color: var(--muted); font-size: .9rem; margin: 6px 0 0; min-height: 1.6em; }
+
+/* ---------- Sections ---------- */
+.block { padding-block: 84px 0; }
+.sec-head { max-width: 720px; display: grid; gap: 8px; margin-bottom: 28px; }
+.sec-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700; }
+.sec-head p { margin: 0; color: var(--muted); }
+
+.facts { border-block: 1px solid var(--line); background: var(--bg-2); margin-top: 40px; }
+.facts .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-block: 22px; gap: 16px; }
+.fact b { display: block; font: 700 1.6rem/1.1 var(--f-head); font-variant-numeric: tabular-nums; }
+.fact span { color: var(--muted); font-size: .9rem; }
+.fact:nth-child(1) b { color: var(--pink); } .fact:nth-child(2) b { color: var(--mint); } .fact:nth-child(3) b { color: var(--sun); } .fact:nth-child(4) b { color: var(--sky); }
+@media (max-width: 720px) { .facts .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Test grid */
+.tests { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.tg { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; overflow: hidden; transition: transform .25s, border-color .25s, background .25s; }
+.tg::after { content: ""; position: absolute; right: -40px; top: -40px; width: 120px; height: 120px; border-radius: 50%; background: var(--c1); opacity: .18; filter: blur(8px); transition: opacity .25s, transform .4s; }
+.tg:hover { transform: translateY(-4px); border-color: var(--c1); background: var(--surface-2); }
+.tg:hover::after { opacity: .4; transform: scale(1.3); }
+.tg .k { font-size: .78rem; font-weight: 600; letter-spacing: .04em; color: var(--c1); }
+.tg h3 { font-size: 1.12rem; }
+.tg p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.6; flex: 1; }
+.tg .go { font: 600 .9rem/1 var(--f-head); color: var(--ink); margin-top: 6px; }
+@media (max-width: 1020px) { .tests { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .tests { grid-template-columns: minmax(0, 1fr); } }
+
+/* Goal chips (sent with the placement result) */
+.goals { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.goal { border: 1px solid var(--line-2); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 8px 16px; font-size: .92rem; transition: all .15s; }
+.goal:hover { color: var(--ink); border-color: var(--ink); }
+.goal[aria-pressed="true"] { background: var(--mint); border-color: var(--mint); color: #06231b; font-weight: 600; }
+.goal-label { font-size: .9rem; color: var(--muted); margin: 0 0 10px; }
+
+/* Placement test */
+.demo { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+@media (max-width: 900px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+.paper { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(18px, 3vw, 30px); min-width: 0; scroll-margin-top: 90px; }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+.meta b { color: var(--ink); font-family: var(--f-head); font-weight: 600; font-size: 1rem; }
+.lvl, .skill { font-size: .78rem; font-weight: 600; border-radius: 999px; padding: 3px 10px; background: var(--surface-2); color: var(--muted); }
+.qtags { display: flex; gap: 6px; }
+.skill { color: var(--mint); }
+.intro-h { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: 14px 0 6px; }
+.intro-list { margin: 8px 0 0; padding-left: 1.2em; color: var(--muted); display: grid; gap: 4px; }
+.paper-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+.demo-note { font-size: .84rem; color: var(--muted); }
+.qbar { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin: 12px 0 18px; }
+.qbar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--pink), var(--sun)); transition: width .4s; }
+.stem { font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.7; margin: 6px 0 16px; }
+.blank { display: inline-block; min-width: 5.5em; border-bottom: 2.5px solid var(--sun); text-align: center; color: var(--sun); font-weight: 600; }
+.opts { display: grid; gap: 8px; }
+.opts.letters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.opts.letters.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opt { display: flex; align-items: center; gap: 12px; text-align: left; border: 1.5px solid var(--line-2); background: var(--bg-2); border-radius: 14px; padding: 12px 14px; color: var(--ink); transition: border-color .15s, background .15s, transform .15s; }
+.opts.letters .opt { justify-content: center; }
+.opt:hover:not(:disabled) { border-color: var(--sky); transform: translateY(-1px); }
+.opt:disabled { cursor: default; }
+.opt .dot { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font: 600 .9rem/1 var(--f-head); color: var(--muted); }
+.opt.right { border-color: var(--mint); background: rgb(47 224 173 / .12); } .opt.right .dot { background: var(--mint); color: #06231b; }
+.opt.wrong { border-color: var(--bad); background: rgb(255 107 129 / .12); } .opt.wrong .dot { background: var(--bad); color: #2a0614; }
+.media { display: grid; gap: 12px; justify-items: start; margin-bottom: 16px; }
+.media img { max-width: min(460px, 100%); border-radius: 16px; border: 1px solid var(--line); }
+.play { display: inline-flex; align-items: center; gap: 12px; border: 0; background: var(--sky); color: #04122e; font: 600 1rem/1 var(--f-head); border-radius: 999px; padding: 12px 20px 12px 14px; }
+.play:disabled { opacity: .55; cursor: default; }
+.eq { display: inline-flex; gap: 3px; align-items: flex-end; height: 16px; }
+.eq i { width: 4px; height: 6px; background: currentColor; border-radius: 2px; }
+.play.on .eq i { animation: eq .8s ease-in-out infinite; } .play.on .eq i:nth-child(2) { animation-delay: .2s; } .play.on .eq i:nth-child(3) { animation-delay: .4s; }
+@keyframes eq { 50% { height: 16px; } }
+.listen-hint { margin: 0; color: var(--muted); font-size: .92rem; }
+.feedback { margin-top: 14px; color: var(--muted); }
+.feedback b { color: var(--ink); }
+.transcript { margin-top: 8px; font-size: .9rem; }
+.skip { border: 0; background: none; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; padding: 8px 0; }
+.skip:disabled { opacity: .45; cursor: default; }
+.meter { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 22px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 80px); }
+.meter h3 { font-size: 1.05rem; }
+.stairs { display: flex; align-items: flex-end; gap: 5px; height: 120px; margin: 16px 0 6px; }
+.stairs i { flex: 1; border-radius: 6px 6px 2px 2px; background: var(--surface-2); transition: background .4s; }
+.stairs i.on { background: rgb(79 141 255 / .45); } .stairs i.band { background: rgb(255 197 61 / .45); } .stairs i.cur { background: var(--sun); box-shadow: 0 0 22px rgb(255 197 61 / .55); }
+.scale { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); }
+#meter-msg { font-size: .92rem; color: var(--muted); margin: 14px 0; }
+.conf { display: grid; gap: 6px; }
+.confbar { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+.confbar i { display: block; height: 100%; width: 0; background: var(--mint); transition: width .4s; }
+/* result */
+.res-top { display: flex; flex-wrap: wrap; gap: 26px; align-items: end; margin: 16px 0; }
+.res-cefr { font: 800 4rem/1 var(--f-head); background: linear-gradient(120deg, var(--pink), var(--sun)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.res-toeic span { display: block; font-size: .85rem; color: var(--muted); }
+.res-toeic b { font: 700 1.9rem/1.1 var(--f-head); font-variant-numeric: tabular-nums; }
+.skills { display: grid; gap: 10px; }
+.srow { display: grid; grid-template-columns: 8.5em minmax(0, 1fr) 2.6em; gap: 12px; align-items: center; font-size: .92rem; }
+.srow b { text-align: right; font-family: var(--f-head); }
+.track { height: 10px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: 99px; }
+.res-note { color: var(--muted); font-size: .88rem; margin: 16px 0 0; }
+.res-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.review { margin-top: 18px; color: var(--muted); font-size: .92rem; }
+.review summary { cursor: pointer; color: var(--ink); }
+.mark-r { color: var(--mint); font-weight: 700; } .mark-w { color: var(--bad); font-weight: 700; } .mark-s { color: var(--muted); }
+
+/* Courses coming next */
+.courses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.course { border: 1px dashed var(--line-2); border-radius: 18px; padding: 18px; display: grid; gap: 4px; align-content: start; background: linear-gradient(180deg, rgb(255 255 255 / .02), transparent); }
+.course .n { font: 700 .82rem/1 var(--f-head); color: var(--c); }
+.course h3 { font-size: 1.05rem; }
+.course p { margin: 0; font-size: .9rem; color: var(--muted); line-height: 1.6; }
+.course .soon { justify-self: start; margin-top: 6px; font-size: .74rem; font-weight: 600; color: var(--muted); border: 1px solid var(--line-2); border-radius: 999px; padding: 2px 10px; }
+@media (max-width: 900px) { .courses { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .courses { grid-template-columns: minmax(0, 1fr); } }
+.phase { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; margin-top: 18px; padding: 18px 22px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
+.phase p { margin: 0; color: var(--muted); max-width: 640px; }
+.phase b { color: var(--ink); }
+
+/* FAQ + final */
+.faq { display: grid; gap: 10px; max-width: 860px; }
+.faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+.faq summary { cursor: pointer; font-family: var(--f-head); font-weight: 600; }
+.faq p { margin: 8px 0 0; color: var(--muted); }
+.final { margin-top: 70px; border-radius: 28px; padding: clamp(24px, 5vw, 44px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;
+  background: radial-gradient(120% 140% at 0% 0%, rgb(255 92 147 / .35), transparent 55%), radial-gradient(120% 140% at 100% 100%, rgb(79 141 255 / .35), transparent 55%), var(--surface); border: 1px solid var(--line-2); }
+.final h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+.final p { margin: 6px 0 0; color: var(--muted); }
+footer { margin-top: 80px; border-top: 1px solid var(--line); background: var(--bg-2); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; padding-block: 28px 36px; font-size: .86rem; color: var(--muted); }
+footer nav { display: flex; flex-wrap: wrap; gap: 16px; } footer nav a { color: var(--muted); text-decoration: none; } footer nav a:hover { color: var(--ink); }
+@media (max-width: 760px) { footer .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="EZPZ English หน้าแรก"><b><span>E</span><span>Z</span><span>P</span><span>Z</span></b><small>English</small></a>
+    <nav class="links" aria-label="เมนูหลัก"><a href="#tests">แบบทดสอบ</a><a href="#test">วัดระดับ 15 ข้อ</a><a href="#courses">คอร์สที่จะเปิด</a><a href="#faq">คำถาม</a></nav>
+    <a class="btn mint" href="#test">วัดระดับฟรี</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="glow a" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div>
+    <div class="tile t1" aria-hidden="true"><i>be</i> + ing<small>กำลังทำ</small></div>
+    <div class="tile t2" aria-hidden="true"><i>have</i> + V3<small>ทำแล้ว</small></div>
+    <div class="tile t3" aria-hidden="true">A1 <i>→</i> C1<small>CEFR</small></div>
+    <div class="tile t4" aria-hidden="true">by <i>zombies</i><small>passive?</small></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="badge"><b>เฟส 1</b>ทดลองฟรี ไม่ต้องสมัคร ไม่มีค่าใช้จ่าย</span>
+        <h1 id="hero-h"><span class="w">รู้ระดับ</span> <span class="w">ภาษาอังกฤษ</span><br><span class="w">ใน</span> <span class="w"><em>8 นาที</em></span></h1>
+        <p class="lead">แบบทดสอบฟรี 8 แบบ ตั้งแต่วัดระดับ 15 ข้อ ไปจนถึง TOEIC, ก.พ., TGAT, A-Level, ครูผู้ช่วย และแนว IELTS ได้ผลทันทีพร้อมจุดที่ควรเสริม</p>
+        <div class="cta">
+          <a class="btn pink" href="#test">เริ่มวัดระดับ 15 ข้อ <span class="arrow">→</span></a>
+          <a class="btn ghost" href="#tests">ดูแบบทดสอบทั้งหมด</a>
+        </div>
+      </div>
+      <div class="fan" id="fan">
+        <div class="fan-stage" id="fan-stage"></div>
+        <div class="fan-ctrl">
+          <button class="arr" type="button" id="fan-prev" aria-label="แบบทดสอบก่อนหน้า">‹</button>
+          <div class="dots" id="fan-dots" role="tablist" aria-label="เลือกแบบทดสอบ"></div>
+          <button class="arr" type="button" id="fan-next" aria-label="แบบทดสอบถัดไป">›</button>
+        </div>
+      </div>
+      <p class="fan-caption" id="fan-caption" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="ข้อมูลโดยย่อ">
+    <div class="wrap">
+      <div class="fact"><b>8 แบบ</b><span>แบบทดสอบฟรี ไม่ต้องสมัคร</span></div>
+      <div class="fact"><b>15 ข้อ</b><span>วัดระดับแบบปรับความยากตามคำตอบ</span></div>
+      <div class="fact"><b>4 สำเนียง</b><span>US, UK, AU, CA ในข้อฟัง</span></div>
+      <div class="fact"><b>9 คอร์ส</b><span>130 บท กำลังจะเปิดในเฟสถัดไป</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="tests">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">แบบทดสอบฟรี</span><h2>เลือกแบบทดสอบที่ตรงกับเป้าหมาย</h2><p>ข้อสอบทุกชุด EZPZ เขียนขึ้นใหม่ ไม่ใช่ข้อสอบจริง ได้คะแนนโดยประมาณพร้อมหมวดที่ควรทวน</p></div>
+      <div class="tests" id="test-grid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="test">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">วัดระดับ 15 ข้อ</span><h2>ทำได้เลยตรงนี้ ประมาณ 8 นาที</h2><p>ตอบถูก ข้อต่อไปจะยากเท่าเดิมหรือยากขึ้น ตอบผิด ข้อต่อไปจะง่ายลง ระบบคำนวณระดับใหม่ทุกข้อ ผลจึงไม่ได้มาจากการนับข้อถูกอย่างเดียว</p></div>
+      <p class="goal-label">อยากใช้ภาษาอังกฤษเพื่ออะไร (ไม่บังคับ เลือกแล้วจะส่งไปพร้อมผล)</p>
+      <div class="goals" role="group" aria-label="เป้าหมาย">
+        <button class="goal" type="button" id="goal-toeic" aria-pressed="false">สอบ TOEIC</button>
+        <button class="goal" type="button" id="goal-uni" aria-pressed="false">สอบเข้ามหาวิทยาลัย</button>
+        <button class="goal" type="button" id="goal-gov" aria-pressed="false">สอบราชการ / ก.พ.</button>
+        <button class="goal" type="button" id="goal-kru" aria-pressed="false">สอบครูผู้ช่วย</button>
+        <button class="goal" type="button" id="goal-abroad" aria-pressed="false">ไปเรียนต่อ</button>
+        <button class="goal" type="button" id="goal-job" aria-pressed="false">สมัครงาน</button>
+        <button class="goal" type="button" id="goal-speak" aria-pressed="false">พูดให้คล่อง</button>
+      </div>
+      <div class="demo">
+        <div class="paper" id="paper">
+          <div id="pt-intro">
+            <div class="meta"><b>Placement test</b><span class="lvl">15 ข้อ · ประมาณ 8 นาที</span></div>
+            <h3 class="intro-h">รู้ระดับภาษาอังกฤษของคุณใน 8 นาที</h3>
+            <ul class="intro-list">
+              <li>Grammar 6 ข้อ, คำศัพท์ 3 ข้อ และ Listening 6 ข้อ คละกัน</li>
+              <li>ข้อ Listening ฟังได้ 2 ครั้ง ใส่หูฟังจะชัดที่สุด</li>
+              <li>ถ้าไม่รู้จริงๆ กด "ไม่รู้ ข้ามไป" ได้ ผลจะแม่นกว่าการเดา</li>
+            </ul>
+            <div class="paper-foot"><span class="demo-note">ข้อสอบแนว TOEIC ที่ EZPZ เขียนขึ้นเอง</span><button class="btn pink" type="button" id="pt-start">เริ่มทำแบบทดสอบ <span class="arrow">→</span></button></div>
+          </div>
+          <div id="pt-q" hidden>
+            <div class="meta"><b id="q-no">ข้อ 1 / 15</b><span class="qtags"><span class="skill" id="q-skill"></span><span class="lvl" id="q-lvl"></span></span></div>
+            <div class="qbar"><i id="q-bar"></i></div>
+            <div id="q-media"></div>
+            <p class="stem" id="q-stem"></p>
+            <div class="opts" id="q-opts" role="group" aria-label="ตัวเลือกคำตอบ"></div>
+            <div class="feedback" id="q-feedback" aria-live="polite"></div>
+            <div class="paper-foot">
+              <button class="skip" type="button" id="q-skip">ไม่รู้ ข้ามไป</button>
+              <button class="btn" type="button" id="q-next" hidden>ข้อต่อไป <span class="arrow">→</span></button>
+            </div>
+          </div>
+          <div id="pt-result" hidden></div>
+        </div>
+        <aside class="meter" aria-label="ระดับระหว่างทำแบบทดสอบ">
+          <h3>ระดับของคุณตอนนี้</h3>
+          <div class="stairs" id="stairs"></div>
+          <div class="scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span></div>
+          <p id="meter-msg">ระบบเริ่มที่ระดับ B1 แล้วขยับตามคำตอบของคุณทุกข้อ</p>
+          <div class="conf"><span class="fine">ความแม่นยำของผล</span><div class="confbar"><i id="conf-bar"></i></div><span class="fine" id="conf-text">ยังไม่มีข้อมูล</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="courses">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">เฟสถัดไป</span><h2>คอร์สที่กำลังจะเปิด</h2><p>ทุกคอร์สมีวิดีโอ เอกสารสรุปพร้อมทริค แบบฝึกที่เฉลยทุกตัวเลือก และ Mini Test จับเวลา ตอนนี้เปิดเฉพาะแบบทดสอบก่อน</p></div>
+      <div class="courses">
+        <div class="course" style="--c: var(--pink)"><span class="n">20 บท · 5 สัปดาห์</span><h3>Grammar Zero</h3><p>ปูพื้นไวยากรณ์จากศูนย์ 12 Tense ด้วยตาราง 3 × 4 และทริคช่วยจำ Passive, modal, If</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--sky)"><span class="n">12 บท · 4 สัปดาห์</span><h3>EZPZ Starter</h3><p>ปูพื้นก่อนเรียน TOEIC สำหรับระดับต่ำกว่า A2</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--sun)"><span class="n">24 บท · 8 สัปดาห์</span><h3>TOEIC Foundation</h3><p>ครบ 7 Part เป้าหมาย 550 ขึ้นไป มี Full Mock 200 ข้อ</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--violet)"><span class="n">16 บท · 8 สัปดาห์</span><h3>TOEIC Booster</h3><p>จาก 550 ไป 750+ แก้จุดรั่ว Part 2, 3, 4 และ 7</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--mint)"><span class="n">12 บท · 4 สัปดาห์</span><h3>ภาษาอังกฤษสอบราชการ</h3><p>ภาค ก ของ ก.พ. และท้องถิ่น เป้าหมาย 16 จาก 25 ข้อ</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--coral)"><span class="n">16 บท · 8 สัปดาห์</span><h3>TGAT1 + A-Level</h3><p>ภาษาอังกฤษสอบเข้ามหาวิทยาลัยในระบบ TCAS</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--sky)"><span class="n">10 บท · 5 สัปดาห์</span><h3>ครูผู้ช่วย วิชาเอกอังกฤษ</h3><p>ภาค ข: ไวยากรณ์ขั้นสูง สัทศาสตร์ วิธีสอน การวัดผล</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--pink)"><span class="n">12 บท · 6 สัปดาห์</span><h3>ไปเรียนต่อ แนว IELTS</h3><p>อ่านบทความวิชาการ ฟังเลกเชอร์ และ Full Mock 80 ข้อ</p><span class="soon">เร็วๆ นี้</span></div>
+        <div class="course" style="--c: var(--sun)"><span class="n">8 บท · 4 สัปดาห์</span><h3>Job Ready English</h3><p>สัมภาษณ์งาน อีเมล cover letter และภาษาใน CV</p><span class="soon">เร็วๆ นี้</span></div>
+      </div>
+      <div class="phase">
+        <p><b>อยากเรียนคอร์สไหน?</b> ทำแบบทดสอบแล้วกด "รับผลละเอียด + แผนเรียน" ในหน้าผล เราจะแจ้งคุณก่อนใครเมื่อคอร์สเปิด</p>
+        <a class="btn mint" href="#test">ทำแบบทดสอบก่อน <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">คำถามที่พบบ่อย</span><h2>ก่อนเริ่ม อาจอยากรู้เรื่องนี้</h2></div>
+      <div class="faq">
+        <details><summary>ข้อสอบเป็นข้อสอบจริงไหม</summary><p>ไม่ใช่ เป็นข้อสอบแนวต่างๆ ที่ EZPZ เขียนขึ้นใหม่ทั้งหมด รูปแบบ ความยาก และเวลาเลียนแบบข้อสอบจริง แต่ไม่ได้ใช้ข้อสอบของผู้จัดสอบ และ EZPZ ไม่ได้เกี่ยวข้องกับ ETS, IDP, British Council, สำนักงาน ก.พ. หรือ ทปอ.</p></details>
+        <details><summary>ผลวัดระดับแม่นแค่ไหน</summary><p>จากการจำลองผู้สอบ 2,800 คน ประมาณ 85% ได้ผลห่างจากระดับจริงไม่เกิน 1 ขั้น ช่วงคะแนนที่แสดงจึงเป็นช่วง ไม่ใช่ตัวเลขเดียว ระหว่างช่วงทดลองเราจะใช้ผลของผู้ทดสอบจริงปรับความยากของแต่ละข้อให้แม่นขึ้น</p></details>
+        <details><summary>ต้องสมัครสมาชิกหรือจ่ายเงินไหม</summary><p>ไม่ต้อง แบบทดสอบทุกแบบในเฟสนี้ฟรี ถ้าอยากได้ผลละเอียดและแผนเรียน กดปุ่ม "รับผลละเอียด + แผนเรียน" ในหน้าผล แล้วกรอกช่องทางติดต่อ</p></details>
+        <details><summary>คอร์สเปิดเมื่อไหร่</summary><p>เฟสแรกเปิดเฉพาะแบบทดสอบ เพื่อเก็บผลไปปรับความยากของข้อสอบ คอร์สทั้ง 9 คอร์สจะเปิดในเฟสถัดไป คนที่ส่งผลไว้จะได้รับแจ้งก่อน</p></details>
+        <details><summary>ข้อมูลของฉันถูกเก็บอย่างไร</summary><p>หน้าเว็บไม่เก็บข้อมูลส่วนตัวของคุณ ข้อมูลที่ส่งมาให้เรามีเฉพาะสิ่งที่คุณกรอกในแบบฟอร์มเอง โดยต้องติ๊กยินยอมก่อน และถอนความยินยอมได้ทุกเมื่อ</p></details>
+        <details><summary>เปิดเสียงข้อ Listening ไม่ได้ ทำอย่างไร</summary><p>ลองกดปุ่มเล่นเสียงอีกครั้ง เช็กว่ามือถือไม่ได้เปิดโหมดเงียบ หรือลองเปิดในเบราว์เซอร์อื่น ถ้ายังไม่ได้ แจ้งเราในแบบฟอร์มพร้อมบอกรุ่นมือถือ</p></details>
+      </div>
+      <div class="final">
+        <div><h2>พร้อมแล้ว เริ่มจากรู้ระดับของตัวเอง</h2><p>ใช้เวลา 8 นาที ฟรี ไม่ต้องสมัคร</p></div>
+        <a class="btn pink" href="#test">เริ่มวัดระดับฟรี <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top" style="font-size:1.2rem"><b><span>E</span><span>Z</span><span>P</span><span>Z</span></b><small>English</small></a>
+      <p style="margin:8px 0 0">ภาษาอังกฤษง่ายนิดเดียว มาเรียนด้วยกัน · เว็บไซต์ช่วงทดลองเฟส 1</p>
+      <p style="margin:6px 0 0">TOEIC is a registered trademark of ETS. IELTS is a registered trademark of the British Council, IDP and Cambridge. EZPZ is not affiliated with them.</p>
+    </div>
+    <nav aria-label="ลิงก์ท้ายหน้า"><a href="#tests">แบบทดสอบ</a><a href="#test">วัดระดับ</a><a href="#courses">คอร์สที่จะเปิด</a><a href="#faq">คำถาม</a></nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const MAIN = "test/", ABROAD = "test/";
+
+  // ---------- Phase 1 tests (cards in the hero fan + the grid) ----------
+  // c1/c2 = card gradient, c3 = numeral depth colour. href "#paper" = the placement test on this page.
+  const TESTS = [
+    { t: "วัดระดับ", sub: "CEFR + คะแนน TOEIC", chip: "15 ข้อ", big: "B1", tag: "ระดับของคุณ", time: "8 นาที", href: "#paper", c1: "#ff7aa8", c2: "#ff3d7f", c3: "#b8164f",
+      k: "เร็ว · 15 ข้อ · 8 นาที", d: "Grammar, คำศัพท์ และ Listening ปรับความยากตามคำตอบ ทำได้บนหน้านี้เลย" },
+    { t: "TOEIC แบบสั้น", sub: "ครบ 7 Part", chip: "40 ข้อ", big: "550+", tag: "คะแนนโดยประมาณ", time: "30 นาที", href: MAIN + "#short", c1: "#6aa3ff", c2: "#2f63f0", c3: "#173a9e",
+      k: "TOEIC · 40 ข้อ · 30 นาที", d: "Listening 20 + Reading 20 รูปแบบเหมือนจริง ได้คะแนนโดยประมาณและ Part ที่ควรทวน" },
+    { t: "ก.พ.", sub: "ภาษาอังกฤษ ภาค ก", chip: "25 ข้อ", big: "13", tag: "เกณฑ์ผ่าน /25", time: "30 นาที", href: MAIN + "#kp", c1: "#47f0c0", c2: "#12b98b", c3: "#06775a",
+      k: "สอบราชการ · 25 ข้อ · 30 นาที", d: "บทสนทนา ไวยากรณ์ คำศัพท์ การอ่าน รู้ว่าห่างเกณฑ์ผ่าน 13 ข้อแค่ไหน" },
+    { t: "TGAT1", sub: "ภาษาอังกฤษสอบเข้า", chip: "30 ข้อ", big: "60", tag: "เป้าหมาย /100", time: "30 นาที", href: MAIN + "#tgat", c1: "#ffd66b", c2: "#ffad1f", c3: "#b76a00",
+      k: "สอบเข้ามหาวิทยาลัย · 30 ข้อ", d: "ครบทุกแบบข้อของ TGAT1 เทียบกับค่าเฉลี่ยประเทศ 40 คะแนน" },
+    { t: "แนว IELTS", sub: "อ่านวิชาการ", chip: "24 ข้อ", big: "6.5", tag: "Band ที่มหาวิทยาลัยขอ", time: "30 นาที", href: ABROAD + "#abroadtest", c1: "#a990ff", c2: "#6b45f2", c3: "#3f1fb0",
+      k: "ไปเรียนต่อ · 24 ข้อ · 30 นาที", d: "True/False/Not Given, heading และคำศัพท์วิชาการ รู้ว่าพร้อมเตรียม 6.0+ หรือยัง" },
+    { t: "A-Level", sub: "ภาษาอังกฤษ", chip: "30 ข้อ", big: "A", tag: "ฟัง-พูด อ่าน เขียน", time: "35 นาที", href: MAIN + "#alevel", c1: "#ff9a7a", c2: "#ff5f3d", c3: "#b5301a",
+      k: "สอบเข้ามหาวิทยาลัย · 30 ข้อ", d: "โฆษณา รีวิว ตาราง บทความยาว และเรียงประโยค เทียบค่าเฉลี่ยประเทศ 42 คะแนน" },
+    { t: "ครูผู้ช่วย", sub: "วิชาเอกอังกฤษ ภาค ข", chip: "30 ข้อ", big: "60%", tag: "เกณฑ์ผ่าน", time: "40 นาที", href: MAIN + "#krutest", c1: "#5fd6ff", c2: "#1a9fe0", c3: "#0b5f8f",
+      k: "สอบครูผู้ช่วย · 30 ข้อ · 40 นาที", d: "ไวยากรณ์ขั้นสูง สัทศาสตร์ วิธีสอน การวัดผล และการอ่านวิชาการ" },
+    { t: "TOEIC Full Mock", sub: "เหมือนวันสอบจริง", chip: "200 ข้อ", big: "990", tag: "คะแนนเต็ม", time: "2 ชั่วโมง", href: MAIN + "#mock200", c1: "#c7d2ff", c2: "#7f8fe8", c3: "#3b4aa8",
+      k: "TOEIC · 200 ข้อ · 2 ชั่วโมง", d: "Listening 100 ข้อ ฟังได้ครั้งเดียว และ Reading 100 ข้อ จับเวลา 75 นาที" },
+  ];
+  const ext = (h) => h.startsWith("http");
+  const mk = (tag, attrs, html) => { const n = document.createElement(tag); Object.entries(attrs || {}).forEach(([k, v]) => n.setAttribute(k, v)); if (html != null) n.innerHTML = html; return n; };
+
+  // Grid
+  const grid = document.getElementById("test-grid");
+  TESTS.forEach((x) => {
+    const a = mk("a", { class: "tg", href: x.href, style: `--c1:${x.c1}`, ...(ext(x.href) ? { target: "_blank", rel: "noopener" } : {}) });
+    a.append(mk("span", { class: "k" }, x.k), mk("h3", null, x.t + (x.sub ? ` <span class="muted" style="font-weight:500;font-size:.85em">${x.sub}</span>` : "")),
+      mk("p", null, x.d), mk("span", { class: "go" }, x.href === "#paper" ? "ทำบนหน้านี้ ↓" : "เปิดแบบทดสอบ ↗"));
+    grid.append(a);
+  });
+
+  // Fan: cards sit in slots -2..2 around the active one; the rest wait behind ("far")
+  const stage = document.getElementById("fan-stage"), dots = document.getElementById("fan-dots"), cap = document.getElementById("fan-caption");
+  const cards = TESTS.map((x, i) => {
+    const a = mk("a", { class: "tcard", href: x.href, style: `--c1:${x.c1};--c2:${x.c2};--c3:${x.c3}`, "aria-label": `${x.t} ${x.chip} ${x.time}`,
+      ...(ext(x.href) ? { target: "_blank", rel: "noopener" } : {}) });
+    a.innerHTML = `<div class="top"><div><h3>${x.t}</h3><div class="sub">${x.sub}</div></div><span class="chip">${x.chip}</span></div>
+      <div class="big"><div><small>${x.tag}</small>${x.big}</div></div>
+      <div class="foot"><span>${x.time} · ฟรี</span><span class="go" aria-hidden="true">→</span></div>`;
+    a.addEventListener("click", (e) => { if (Number(a.dataset.pos) !== 0) { e.preventDefault(); go(i); } });
+    stage.append(a);
+    const d = mk("button", { type: "button", role: "tab", "aria-label": x.t }); d.addEventListener("click", () => go(i)); dots.append(d);
+    return a;
+  });
+  let active = 0, timer = null, tilt = { x: 0, y: 0 };
+  const N = cards.length;
+  function layout() {
+    const narrow = innerWidth < 640, gap = narrow ? Math.min(96, innerWidth * .24) : Math.min(210, innerWidth * .16);
+    cards.forEach((c, i) => {
+      let s = (i - active + N) % N; if (s > N / 2) s -= N;
+      c.dataset.pos = s; const a = Math.abs(s);
+      c.dataset.slot = a > 2 ? "far" : String(a);
+      const tx = s * gap, ty = a * (narrow ? 18 : 26), rot = s * (narrow ? 6 : 8), sc = 1 - a * .09;
+      const tl = s === 0 ? ` rotateX(${tilt.y}deg) rotateY(${tilt.x}deg)` : "";
+      c.style.transform = `translateX(${tx}px) translateY(${ty}px) rotate(${rot}deg) scale(${a > 2 ? .7 : sc})${tl}`;
+      c.style.zIndex = String(10 - a);
+      c.style.filter = a === 0 ? "none" : `brightness(${1 - a * .14}) saturate(${1 - a * .1})`;
+      c.tabIndex = a === 0 ? 0 : -1;
+    });
+    [...dots.children].forEach((d, i) => d.setAttribute("aria-current", String(i === active)));
+    cap.textContent = `${TESTS[active].t} · ${TESTS[active].k.split(" · ").slice(1).join(" · ")} — กดการ์ดตรงกลางเพื่อเริ่ม`;
+  }
+  function go(i) { active = (i + N) % N; tilt = { x: 0, y: 0 }; layout(); restart(); }
+  function restart() { clearInterval(timer); if (!reduce) timer = setInterval(() => go(active + 1), 4200); }
+  document.getElementById("fan-prev").addEventListener("click", () => go(active - 1));
+  document.getElementById("fan-next").addEventListener("click", () => go(active + 1));
+  const fan = document.getElementById("fan");
+  fan.addEventListener("mouseenter", () => clearInterval(timer));
+  fan.addEventListener("mouseleave", () => { tilt = { x: 0, y: 0 }; layout(); restart(); });
+  fan.addEventListener("focusin", () => clearInterval(timer));
+  // Tilt the active card toward the pointer
+  if (!reduce) fan.addEventListener("pointermove", (e) => {
+    const c = cards[active], r = c.getBoundingClientRect();
+    if (e.clientX < r.left - 60 || e.clientX > r.right + 60) return;
+    tilt = { x: ((e.clientX - r.left) / r.width - .5) * 16, y: -((e.clientY - r.top) / r.height - .5) * 12 };
+    layout();
+  });
+  // Swipe on phones
+  let sx = null;
+  fan.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; }, { passive: true });
+  fan.addEventListener("touchend", (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) go(active + (dx < 0 ? 1 : -1)); sx = null; });
+  addEventListener("resize", layout);
+  // Deal-in: start stacked at the centre, then fan out
+  cards.forEach((c) => { c.style.transform = "translateY(60px) scale(.8)"; });
+  requestAnimationFrame(() => requestAnimationFrame(() => { layout(); restart(); }));
+  if (reduce) layout();
+
+  // Goal chips: remember the pick (sent with the result)
+  document.querySelectorAll(".goal").forEach(card => card.addEventListener("click", () => {
+    const on = card.getAttribute("aria-pressed") !== "true";
+    document.querySelectorAll(".goal").forEach(c => c.setAttribute("aria-pressed", String(on && c === card)));
+  }));
+
+  // ---------- Placement test: 15 adaptive items ----------
+  // Scoring: a 3-parameter IRT model over a grid of abilities (EAP estimate after every answer).
+  // Item difficulty comes from the item's level (1-9). Guessing is built in (25-33% chance),
+  // "I don't know" counts as wrong without the guessing allowance, and very fast answers count half.
+  const $ = (id) => document.getElementById(id);
+  const PLAN = ["grammar", "listening", "grammar", "vocab", "listening", "grammar", "listening", "grammar",
+                "vocab", "listening", "grammar", "listening", "grammar", "vocab", "listening"];
+  const SKILL_TH = { grammar: "Grammar", vocab: "คำศัพท์", listening: "Listening" };
+  const SKILL_COLOR = { grammar: "var(--pink)", vocab: "var(--sun)", listening: "var(--sky)" };
+  const A = 1.3, START_LEVEL = 4;
+  const bOf = (L) => (L - 5) * 0.8;
+  const GRID = []; for (let t = -4; t <= 4.0001; t += 0.05) GRID.push(t);
+  const PRIOR = GRID.map(t => Math.exp(-0.5 * ((t - bOf(START_LEVEL) - 0.4) / 1.5) ** 2));
+  const guess = (it) => (it.options.length === 3 ? 0.27 : 0.2);
+  const p3 = (t, it) => guess(it) + (1 - guess(it)) / (1 + Math.exp(-A * (t - bOf(it.level))));
+  const p2 = (t, it) => 1 / (1 + Math.exp(-A * (t - bOf(it.level))));
+
+  function estimate(rs) {
+    const post = PRIOR.slice();
+    rs.forEach(r => GRID.forEach((t, i) => {
+      const p = r.result === "right" ? p3(t, r.item) : r.result === "wrong" ? 1 - p3(t, r.item) : 1 - p2(t, r.item);
+      post[i] *= Math.pow(Math.max(p, 1e-9), r.w);
+    }));
+    const z = post.reduce((s, v) => s + v, 0);
+    const m = post.reduce((s, v, i) => s + v * GRID[i], 0) / z;
+    const sd = Math.sqrt(post.reduce((s, v, i) => s + v * (GRID[i] - m) ** 2, 0) / z);
+    return { level: Math.min(9, Math.max(1, m / 0.8 + 5)), sdLevel: sd / 0.8 };
+  }
+  const cefrOf = (L) => L < 1.5 ? "A1" : L < 3.5 ? "A2" : L < 5.5 ? "B1" : L < 7.5 ? "B2" : "C1";
+  const TOEIC = [[1, 100], [2, 200], [3, 300], [4, 450], [5, 550], [6, 650], [7, 785], [8, 900], [9, 970]];
+  function toeicOf(L) {
+    L = Math.min(9, Math.max(1, L));
+    for (let i = 0; i < TOEIC.length - 1; i++) {
+      const [l0, s0] = TOEIC[i], [l1, s1] = TOEIC[i + 1];
+      if (L <= l1) return Math.round((s0 + (s1 - s0) * (L - l0) / (l1 - l0)) / 5) * 5;
+    }
+    return 970;
+  }
+
+  let pool = [], rs = [], used = new Set(), cur = null, shownAt = 0, plays = 0, answered = false, audio = null;
+  const stairs = $("stairs");
+  for (let i = 1; i <= 9; i++) { const b = document.createElement("i"); b.style.height = `${12 + i * 9}%`; stairs.append(b); }
+  function paintMeter() {
+    const est = rs.length ? estimate(rs) : { level: START_LEVEL, sdLevel: 2.2 };
+    const c = Math.round(est.level);
+    [...stairs.children].forEach((b, i) => {
+      const L = i + 1;
+      b.className = L === c ? "cur" : Math.abs(L - est.level) <= est.sdLevel ? "band" : L < c ? "on" : "";
+    });
+    const conf = Math.max(0, Math.min(1, (2.2 - est.sdLevel) / 1.6));
+    $("conf-bar").style.width = `${Math.round(conf * 100)}%`;
+    const ended = rs.length >= PLAN.length;
+    $("conf-text").textContent = !rs.length ? "ยังไม่มีข้อมูล"
+      : est.sdLevel < 0.75 ? "สูง ผลค่อนข้างนิ่งแล้ว"
+      : est.sdLevel < 1.15 ? (ended ? "ปานกลาง ผลจริงอาจคลาดได้ประมาณครึ่งระดับ" : "ปานกลาง ทำต่ออีกนิดจะแม่นขึ้น")
+      : (ended ? "ค่อนข้างต่ำ คำตอบยังขึ้นลง ลองทำใหม่อีกรอบ" : "ยังต่ำ ระบบกำลังหาระดับของคุณ");
+    return est;
+  }
+
+  function pick(skill) {
+    let cands = pool.filter(it => it.skill === skill && !used.has(it.id));
+    const target = rs.length ? estimate(rs).level : START_LEVEL;
+    const last = rs[rs.length - 1];
+    if (last) {
+      const L = last.item.level;
+      const dir = last.result === "right" ? cands.filter(c => c.level >= L) : cands.filter(c => c.level < L);
+      if (dir.length) cands = dir;
+      else cands = [cands.reduce((a, b) => (last.result === "right" ? (b.level > a.level ? b : a) : (b.level < a.level ? b : a)))];
+    }
+    cands.sort((x, y) => Math.abs(x.level - target) - Math.abs(y.level - target));
+    const best = Math.abs(cands[0].level - target);
+    const top = cands.filter(c => Math.abs(c.level - target) <= best + 0.5).slice(0, 3);
+    return top[Math.floor(Math.random() * top.length)];
+  }
+
+  function start() {
+    rs = []; used = new Set();
+    $("pt-intro").hidden = true; $("pt-result").hidden = true; $("pt-q").hidden = false;
+    $("meter-msg").textContent = "ระบบเริ่มที่ระดับ B1 แล้วขยับตามคำตอบของคุณทุกข้อ";
+    next();
+  }
+
+  function next() {
+    if (audio) { audio.pause(); audio = null; }
+    const n = rs.length;
+    if (n >= PLAN.length) return finish();
+    cur = pick(PLAN[n]); used.add(cur.id); answered = false; plays = 0;
+    $("q-no").textContent = `ข้อ ${n + 1} / ${PLAN.length}`;
+    $("q-skill").textContent = SKILL_TH[cur.skill];
+    $("q-lvl").textContent = `ความยาก ${cur.cefr}`;
+    $("q-bar").style.width = `${(n / PLAN.length) * 100}%`;
+    $("q-feedback").replaceChildren();
+    $("q-next").hidden = true; $("q-skip").hidden = false;
+    const media = $("q-media"); media.replaceChildren(); media.className = "";
+    const stem = $("q-stem"); stem.replaceChildren();
+    const box = $("q-opts"); box.replaceChildren();
+    const isListen = cur.skill === "listening";
+    box.className = "opts" + (isListen ? " letters" + (cur.options.length === 3 ? " three" : "") : "");
+
+    if (isListen) {
+      media.className = "media";
+      if (cur.photo) { const img = document.createElement("img"); img.src = cur.photo; img.alt = "ภาพประกอบโจทย์"; media.append(img); }
+      const play = document.createElement("button"); play.type = "button"; play.className = "play"; play.id = "q-play";
+      const eq = document.createElement("span"); eq.className = "eq"; eq.append(document.createElement("i"), document.createElement("i"), document.createElement("i"));
+      const label = document.createElement("span");
+      play.append(eq, label);
+      const setLabel = () => { label.textContent = plays === 0 ? "กดฟังโจทย์ (ฟังได้ 2 ครั้ง)" : plays === 1 ? "ฟังอีกครั้ง (เหลือ 1 ครั้ง)" : "ฟังครบแล้ว"; play.disabled = plays >= 2; };
+      setLabel();
+      play.addEventListener("click", () => {
+        if (plays >= 2 || (audio && !audio.paused)) return;
+        audio = new Audio(cur.audio); plays++; setLabel(); play.classList.add("on"); play.disabled = true;
+        audio.addEventListener("ended", () => { play.classList.remove("on"); setLabel(); unlock(); shownAt = performance.now(); });
+        audio.play().catch(() => { play.classList.remove("on"); plays--; setLabel(); });
+      });
+      const hint = document.createElement("p"); hint.className = "listen-hint";
+      hint.textContent = cur.kind === "photo" ? "ฟัง 4 ประโยค แล้วเลือกประโยคที่บรรยายภาพได้ตรงที่สุด" : "ฟังคำถาม 1 ประโยค แล้วเลือกคำตอบที่เหมาะที่สุดจาก 3 ข้อ";
+      media.append(play, hint);
+      stem.hidden = true;
+    } else {
+      stem.hidden = false;
+      const [a, b] = cur.stem.split("______");
+      const blank = document.createElement("span"); blank.className = "blank"; blank.id = "q-blank"; blank.textContent = " ";
+      stem.append(document.createTextNode(a), blank, document.createTextNode(b));
+    }
+    cur.options.forEach((o, i) => {
+      const btn = document.createElement("button"); btn.type = "button"; btn.className = "opt"; btn.id = `opt-${i}`;
+      const dot = document.createElement("span"); dot.className = "dot"; dot.textContent = "ABCD"[i];
+      btn.append(dot); if (!isListen) btn.append(document.createTextNode(o));
+      btn.disabled = isListen;
+      btn.addEventListener("click", () => answer(i));
+      box.append(btn);
+    });
+    $("q-skip").disabled = isListen;
+    shownAt = performance.now();
+  }
+  function unlock() { if (!answered) { document.querySelectorAll("#q-opts .opt").forEach(b => { b.disabled = false; }); $("q-skip").disabled = false; } }
+
+  function answer(i) {
+    if (answered) return; answered = true;
+    if (audio) audio.pause();
+    const secs = (performance.now() - shownAt) / 1000;
+    const result = i === null ? "skip" : i === cur.key ? "right" : "wrong";
+    const tooFast = result !== "skip" && cur.skill !== "listening" && secs < 2.5;
+    rs.push({ item: cur, result, w: tooFast ? 0.5 : 1, choice: i, sec: Math.round(secs) });
+    document.querySelectorAll("#q-opts .opt").forEach((b, j) => { b.disabled = true; if (j === cur.key) b.classList.add("right"); if (j === i && result === "wrong") b.classList.add("wrong"); });
+    const blank = $("q-blank"); if (blank) blank.textContent = cur.options[cur.key];
+    const play = $("q-play"); if (play) play.disabled = true;
+    const fb = $("q-feedback"); fb.replaceChildren();
+    const head = document.createElement("b");
+    head.textContent = result === "right" ? "ถูกต้อง! " : result === "wrong" ? "ยังไม่ใช่ " : "ข้ามไปแล้ว ";
+    // Free test: placement-items.json carries no explanations or transcripts (export_placement_pool.py strips them)
+    fb.append(head);
+    if (cur.why) fb.append(document.createTextNode(cur.why));
+    if (cur.transcript) {
+      const tr = document.createElement("div"); tr.className = "transcript";
+      const lines = (cur.transcript.prompt ? [`Q: ${cur.transcript.prompt}`] : []).concat(cur.transcript.responses.map((r, k) => `(${"ABCD"[k]}) ${r}`));
+      tr.textContent = lines.join("   ");
+      fb.append(tr);
+    }
+    if (tooFast) { const s = document.createElement("p"); s.className = "fine"; s.textContent = "ตอบเร็วมาก ระบบจึงให้น้ำหนักข้อนี้น้อยลงครึ่งหนึ่ง"; fb.append(s); }
+    $("q-skip").hidden = true;
+    const nb = $("q-next"); nb.hidden = false;
+    nb.firstChild.textContent = rs.length >= PLAN.length ? "ดูผลลัพธ์ " : "ข้อต่อไป ";
+    const est = paintMeter();
+    $("meter-msg").textContent = rs.length >= PLAN.length ? "ครบ 15 ข้อแล้ว กดดูผลลัพธ์ได้เลย"
+      : result === "right" ? `ตอบถูกข้อระดับ ${cur.cefr} ข้อต่อไปจะยากเท่าเดิมหรือยากขึ้น (ตอนนี้ประมาณ ${cefrOf(est.level)})`
+      : `ข้อต่อไปจะง่ายกว่าระดับ ${cur.cefr} เพื่อหาจุดที่พอดีกับคุณ (ตอนนี้ประมาณ ${cefrOf(est.level)})`;
+  }
+
+  function finish() {
+    const est = paintMeter();
+    $("pt-q").hidden = true;
+    const box = $("pt-result"); box.hidden = false; box.replaceChildren();
+    const el = (t, c, txt) => { const n = document.createElement(t); if (c) n.className = c; if (txt != null) n.textContent = txt; return n; };
+    const meta = el("div", "meta"); meta.append(el("b", null, "ผลการวัดระดับ"), el("span", "lvl", `15 ข้อ · ถูก ${rs.filter(r => r.result === "right").length} ข้อ`));
+    const lo = toeicOf(est.level - est.sdLevel), hi = toeicOf(est.level + est.sdLevel);
+    const top = el("div", "res-top");
+    const cefr = el("div"); cefr.append(el("span", "fine", "ระดับ CEFR"), el("div", "res-cefr", cefrOf(est.level)));
+    const toe = el("div", "res-toeic"); toe.append(el("span", null, "คะแนน TOEIC โดยประมาณ"), el("b", null, `${lo}–${hi}`));
+    top.append(cefr, toe);
+    const skills = el("div", "skills");
+    const skLevel = {};
+    ["grammar", "vocab", "listening"].forEach(s => {
+      const sub = rs.filter(r => r.item.skill === s);
+      const e = estimate(sub);
+      skLevel[s] = e.level;
+      const row = el("div", "srow"); const tr = el("div", "track"); const bar = el("i");
+      bar.style.width = `${Math.round((e.level - 1) / 8 * 100)}%`; bar.style.background = SKILL_COLOR[s]; tr.append(bar);
+      row.append(el("span", null, `${SKILL_TH[s]} (${sub.length})`), tr, el("b", null, cefrOf(e.level)));
+      skills.append(row);
+    });
+    const note = el("p", "res-note", `ช่วงคะแนนกว้างเท่ากับความคลาดเคลื่อนของการวัด 15 ข้อ ผลรายทักษะที่มีข้อน้อย (เช่น คำศัพท์ 3 ข้อ) ยังเป็นค่าคร่าวๆ ถ้าอยากได้คะแนน TOEIC ที่ใกล้เคียงกว่านี้ ลองทำ TOEIC แบบสั้น 40 ข้อ หรือ Full Mock 200 ข้อ`);
+    const cta = el("div", "res-cta");
+    // Send the result to the trial Google Form (prefilled; the person adds contact details + PDPA consent there).
+    // Data code: ezpz1;src=pt;o;g;v;l (levels);sd;ans=<item>:<r|w|s>:<seconds>,...  (tools/summarize_responses.py reads it)
+    const GOALS = { "goal-toeic": "สอบ TOEIC", "goal-uni": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)", "goal-abroad": "เรียนต่อต่างประเทศ", "goal-speak": "พูดให้คล่อง", "goal-job": "สมัครงาน", "goal-gov": "สอบราชการ / ก.พ.", "goal-kru": "สอบครูผู้ช่วย" };
+    const picked = document.querySelector('.goal[aria-pressed="true"]');
+    const code = [`ezpz1`, `src=pt`, `o=${est.level.toFixed(2)}`, `g=${skLevel.grammar.toFixed(2)}`, `v=${skLevel.vocab.toFixed(2)}`,
+      `l=${skLevel.listening.toFixed(2)}`, `sd=${est.sdLevel.toFixed(2)}`,
+      `ans=` + rs.map(r => `${r.item.id}:${r.result[0]}:${r.sec}`).join(",")].join(";");
+    const q = new URLSearchParams({ usp: "pp_url", "entry.1686644908": code });
+    if (picked && GOALS[picked.id]) q.set("entry.1778048767", GOALS[picked.id]);
+    const save = el("a", "btn pink", "รับผลละเอียด + แผนเรียน (ฟรี)");
+    save.href = "https://docs.google.com/forms/d/e/1FAIpQLSebVSOb8dE3ahSPj7ffkpCIl2IEiVMejlE0Z2oaQruIVCdehQ/viewform?" + q;
+    save.target = "_blank"; save.rel = "noopener";
+    // Phase 1 = tests only: point to the other free tests instead of the course path
+    const more = el("a", "btn mint", "ลองแบบทดสอบอื่น"); more.href = "#tests";
+    const again = el("button", "btn ghost", "ทำใหม่"); again.type = "button"; again.addEventListener("click", start);
+    cta.append(save, more, again);
+    const rev = el("details", "review"); rev.append(el("summary", null, "ดูคำตอบทั้ง 15 ข้อ"));
+    const ol = el("ol");
+    rs.forEach(r => {
+      const li = el("li");
+      const mark = r.result === "right" ? el("span", "mark-r", "✓ ") : r.result === "wrong" ? el("span", "mark-w", "✗ ") : el("span", "mark-s", "– ");
+      const text = r.item.stem ? r.item.stem.replace("______", `[${r.item.options[r.item.key]}]`) : (r.item.transcript.prompt || r.item.transcript.responses[r.item.key]);
+      li.append(mark, document.createTextNode(text + " "), el("span", null, `(${SKILL_TH[r.item.skill]} · ${r.item.cefr})`));
+      ol.append(li);
+    });
+    rev.append(ol);
+    box.append(meta, top, skills, note, cta, rev);
+    $("meter-msg").textContent = `ระดับโดยรวมประมาณ ${cefrOf(est.level)} จาก 15 ข้อ`;
+    box.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
+  }
+
+  $("pt-start").addEventListener("click", () => { if (pool.length) start(); });
+  $("q-skip").addEventListener("click", () => answer(null));
+  $("q-next").addEventListener("click", next);
+  fetch("placement-items.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(items => { pool = items; })
+    .catch(() => { const s = $("pt-start"); s.disabled = true; s.firstChild.textContent = "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้า "; });
+  paintMeter();
+})();
+</script>
+</html>
