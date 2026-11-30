@@ -391,10 +391,18 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   // Phase 1 domain build (tools/build_site.py sets window.EZPZ_TEST_ONLY): free tests only, no course data shipped,
   // every other route lands on the test list.
   const TEST_ONLY = !!window.EZPZ_TEST_ONLY;
+  // Phase 2 build (tools/build_site_phase2.py sets window.EZPZ_PHASE2 = { private: [...], courses: [...] }): public bundles hold
+  // the lesson lists + free lessons; member lessons (DATA.phase2.member) and full mocks come from /api/content/<bundle> after login.
+  // Without the flag (artifact pages, phase 1) none of this runs.
+  const P2 = TEST_ONLY ? null : window.EZPZ_PHASE2 || null, PHASE2 = !!P2;
+  let ME = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false };
+  const isMember = (D, id) => PHASE2 && !!D && !!D.phase2 && D.phase2.member.includes(id);
+  const dataURL = (f) => PHASE2 && P2.private.includes(f) ? "/api/content/" + f.replace(/\.json$/, "") : f;
   const homeHash = () => TEST_ONLY ? "#tests" : DATA === GOV ? "#gov" : DATA === UNI ? "#uni" : DATA === STR ? "#starter" : DATA === BST ? "#booster" : DATA === KRU ? "#kru" : DATA === JOB ? "#job" : DATA === ABR ? "#abroad" : DATA === GRM ? "#grammar" : "#map";
-  const built = (id) => !!DATA.content[id];
+  const built = (id) => !!DATA.content[id] || isMember(DATA, id);
   const stepsOf = (id) => {
-    const c = DATA.content[id]; const s = [["video", "วิดีโอ"], ["sheet", "เอกสารสรุป"]];
+    const c = DATA.content[id]; if (!c) return [["locked", "สำหรับสมาชิก"]]; // phase 2: member lesson not loaded yet
+    const s = [["video", "วิดีโอ"], ["sheet", "เอกสารสรุป"]];
     if (id === "L01") s.push(["goal", "ตั้งเป้าคะแนน"]);
     if (c.drill) s.push(["drill", "ฝึกหู"]);
     if (c.practice) s.push(["practice", "แบบฝึก"]);
@@ -410,6 +418,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   function route() {
     stopAudio(); clearTimers();
     const h = location.hash.replace("#", "");
+    if (PHASE2 && (h === "" || h === "courses")) return renderCourseHub();
     if (TEST_ONLY) {
       const r = { short: renderShort, kp: renderKP, tgat: renderTGAT, alevel: renderALevel, krutest: renderKru, abroadtest: renderAbroadTest, mock200: renderMock200 }[h];
       return r ? r() : renderTestHub();
@@ -526,8 +535,10 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
         if (st === "focus") pills.push(el("span", { class: "pill focus" }, "เน้น"));
         if (st === "test_out") pills.push(el("span", { class: "pill out" }, "ข้ามได้"));
         if (!ok) pills.push(el("span", { class: "pill soon" }, "กำลังทำ"));
+        const memberOnly = ok && !DATA.content[l.id];
+        if (memberOnly) pills.push(el("span", { class: "pill soon" }, "🔒 สมาชิก"));
         let dots = null;
-        if (ok) { const s = stepsOf(l.id); dots = el("span", { class: "dots", title: "ความคืบหน้า" }, s.map(([k]) => el("i", { class: isStepDone(l.id, k) ? "on" : "" }))); }
+        if (ok && !memberOnly) { const s = stepsOf(l.id); dots = el("span", { class: "dots", title: "ความคืบหน้า" }, s.map(([k]) => el("i", { class: isStepDone(l.id, k) ? "on" : "" }))); }
         const inner = [el("span", { class: "id" }, l.id), el("h3", null, l.title_th),
           el("div", { class: "foot" }, el("span", { class: "muted" }, SKILL_TH[l.skill]), ...pills, dots)];
         row.append(ok ? el("a", { class: `card sk-${l.skill}`, href: "#" + l.id.toLowerCase() }, inner)
@@ -679,6 +690,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   let curStep = null;
   let curRules = {};
   function renderLesson(id) {
+    if (PHASE2 && !DATA.content[id]) return renderMember(id);
     const les = DATA.lessons.find((l) => l.id === id); const c = DATA.content[id];
     curRules = c.rules || {};
     const steps = stepsOf(id);
@@ -897,7 +909,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
           el("tbody", null, rows.map((x) => el("tr", { style: x === weak ? "background:#fdecef" : null },
             el("td", null, `${x.s.title}${x === weak ? " (อ่อนที่สุด)" : ""}`), el("td", null, `${x.r}/${x.n}`),
             el("td", null, `${Math.round(x.r / x.n * 100)}%`),
-            el("td", null, lessonsOf[x.s.id].split(", ").map((id) => (GOV && GOV.content[id]) || (UNI && UNI.content[id]) || (STR && STR.content[id]) || (BST && BST.content[id]) || (KRU && KRU.content[id]) || (JOB && JOB.content[id]) || (ABR && ABR.content[id]) || (GRM && GRM.content[id])
+            el("td", null, lessonsOf[x.s.id].split(", ").map((id) => (GOV && GOV.content[id]) || (UNI && UNI.content[id]) || (STR && STR.content[id]) || (BST && BST.content[id]) || (KRU && KRU.content[id]) || (JOB && JOB.content[id]) || (ABR && ABR.content[id]) || (GRM && GRM.content[id]) || [GOV, UNI, STR, BST, KRU, JOB, ABR, GRM].some((D) => isMember(D, id))
               ? el("a", { href: "#" + id.toLowerCase(), style: "margin-right:8px" }, id)
               : el("span", { class: "muted", style: "margin-right:8px" }, `${id} (${TEST_ONLY ? "คอร์สเปิดเร็วๆ นี้" : "กำลังทำ"})`))))))))),
         reviewBlock(KP.sections.map((sec) => [sec.title, qsOf(sec).filter((q) => answers[q.id] !== q.key)]),
@@ -919,7 +931,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
     }
     if (course) { KP = cfg.data; intro(); return; }
     box.replaceChildren(el("p", null, "กำลังโหลดข้อสอบ..."));
-    (TESTS[FILE] ? Promise.resolve(TESTS[FILE]) : fetch(FILE).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
+    (TESTS[FILE] ? Promise.resolve(TESTS[FILE]) : fetch(dataURL(FILE)).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
       .then((m) => { KP = TESTS[FILE] = m; intro(); })
       .catch(() => box.replaceChildren(el("p", null, "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง")));
   }
@@ -1496,7 +1508,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
       window.scrollTo({ top: 0 });
     }
     box.replaceChildren(el("p", null, "กำลังโหลดข้อสอบ..."));
-    (TESTS[C.file] ? Promise.resolve(TESTS[C.file]) : fetch(C.file).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
+    (TESTS[C.file] ? Promise.resolve(TESTS[C.file]) : fetch(dataURL(C.file)).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }))
       .then((m) => { MOCK = TESTS[C.file] = m; intro(); })
       .catch(() => box.replaceChildren(el("p", null, "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง")));
   }
@@ -1627,13 +1639,110 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
     intro();
   }
 
+  // ---------- phase 2: courses, account, member lessons (only with window.EZPZ_PHASE2) ----------
+  const api = (path, body) => fetch(path, body === undefined ? { credentials: "same-origin" }
+    : { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+    .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || r.status), { status: r.status, body: j }); return j; });
+  const owns = (course) => ME.entitlements.includes(course) || ME.entitlements.includes("all");
+  const priceOf = (course) => (ME.catalog[course] || {}).price ?? null;
+  const NO_API = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false };
+  function refreshMe() {
+    return api("/api/me").then((j) => { ME = Object.assign({}, NO_API, j); })
+      .catch(() => { ME = NO_API; }) // no API (plain static host): member lessons just say "เร็วๆ นี้"
+      .then(paintAccount);
+  }
+  function paintAccount() {
+    let box = document.getElementById("acct");
+    if (!box) {
+      const bar = document.querySelector(".top .wrap"), link = bar.querySelector(":scope > .btn");
+      if (link) link.style.marginLeft = "auto"; // logo left; test link + account right
+      box = el("span", { id: "acct", class: "row", style: "gap:8px;align-items:center;flex-wrap:nowrap" });
+      bar.append(box, el("style", null, "#acct .btn{white-space:nowrap}@media (max-width:560px){#acct .who,.top .logo small,.top .wrap>a.btn{display:none}}"));
+    }
+    box.replaceChildren(ME.user
+      ? [el("span", { class: "muted who", style: "font-size:.85rem" }, ME.user.display),
+        el("button", { class: "btn small ghost", type: "button", onclick: () => api("/api/auth/logout", {}).catch(() => null).then(refreshMe).then(route) }, "ออกจากระบบ")]
+      : ME.auth.length ? el("button", { class: "btn small", type: "button", onclick: renderLogin }, "เข้าสู่ระบบ") : null);
+  }
+  function renderCourseHub() {
+    $app.replaceChildren(
+      el("section", { class: "hero" }, el("h1", null, "คอร์สเรียน ", el("span", { class: "marker" }, "ตามเป้าหมาย")),
+        el("p", null, "ทุกคอร์สเรียนบทแรกๆ ได้ฟรี ไม่ต้องสมัคร บทที่เหลือ ข้อสอบเสมือนจริงจับเวลา และเฉลยละเอียด สำหรับสมาชิก"),
+        el("div", { class: "row", style: "margin-top:12px" }, el("a", { class: "btn small ghost", href: "../test/" }, "แบบทดสอบฟรี"), el("a", { class: "btn small ghost", href: "../" }, "← หน้าแรก"))),
+      el("div", { class: "weeks" }, el("div", { class: "week w4", style: "grid-template-columns:repeat(auto-fill,minmax(220px,1fr))" },
+        P2.courses.map((c) => el("a", { class: "card sk-reading", href: c.hash }, el("span", { class: "id" }, `ฟรี ${c.free}`), el("h3", null, c.title),
+          el("div", { class: "foot" }, el("span", { class: "muted" }, owns(c.id) ? "✓ เป็นสมาชิกแล้ว" : priceOf(c.id) != null ? `฿${priceOf(c.id).toLocaleString()}` : "สมาชิก: เร็วๆ นี้")))))));
+    window.scrollTo(0, 0);
+  }
+  function renderLogin() {
+    const back = location.hash || "#courses", msg = el("p", { class: "muted" });
+    const email = el("input", { type: "email", autocomplete: "email", placeholder: "อีเมลของคุณ", style: "padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit;min-width:0;flex:1" });
+    const start = (provider) => {
+      msg.textContent = "กำลังดำเนินการ…";
+      api("/api/auth/start", { provider, email: email.value.trim() || undefined, return_to: location.pathname + back })
+        .then((j) => { if (j.redirect) location.href = j.redirect; else if (j.sent) msg.textContent = "ส่งลิงก์เข้าสู่ระบบไปที่อีเมลแล้ว เปิดลิงก์จากเครื่องนี้ภายใน 15 นาที"; else refreshMe().then(() => { if (location.hash === back) route(); else location.hash = back; }); })
+        .catch((e) => { msg.textContent = e.status === 503 ? "ระบบเข้าสู่ระบบยังไม่เปิด" : e.status === 400 ? "ตรวจอีเมลอีกครั้ง" : "เข้าสู่ระบบไม่สำเร็จ ลองอีกครั้ง"; });
+    };
+    const mailBased = ME.auth.filter((a) => a === "email" || a === "dev");
+    $app.replaceChildren(el("a", { class: "back", href: back }, "← กลับ"),
+      el("section", { class: "hero" }, el("h1", null, "เข้าสู่ระบบ"),
+        el("p", null, "ใช้เพื่อจำว่าคุณเป็นสมาชิกคอร์สไหน เราเก็บแค่อีเมล (หรือรหัสผู้ใช้ LINE) ไม่เก็บชื่อหรือเบอร์โทร ความคืบหน้ายังเก็บในเบราว์เซอร์นี้ · ",
+          el("a", { href: "../privacy.html" }, "นโยบายความเป็นส่วนตัว"))),
+      el("div", { class: "fb", style: "display:grid;gap:12px;max-width:480px" },
+        mailBased.length ? el("div", { class: "row" }, email, ...mailBased.map((a) => el("button", { class: "btn", type: "button", onclick: () => start(a) }, a === "dev" ? "[DEV] เข้าสู่ระบบทันที" : "ส่งลิงก์เข้าสู่ระบบ"))) : null,
+        ME.auth.includes("line") ? el("button", { class: "btn mint", type: "button", onclick: () => start("line") }, "เข้าสู่ระบบด้วย LINE") : null,
+        ME.auth.length ? null : el("p", null, "ระบบสมาชิกเปิดเร็วๆ นี้"), msg));
+    window.scrollTo(0, 0);
+  }
+  function memberPanel(course) {
+    const price = priceOf(course), msg = el("p", { class: "muted" });
+    const soon = () => el("button", { class: "btn", type: "button", disabled: true }, "สมัครสมาชิก · เร็วๆ นี้");
+    const buy = (provider) => {
+      msg.textContent = "กำลังดำเนินการ…";
+      api("/api/checkout", { course, provider, return_to: location.pathname + location.hash })
+        .then((j) => { if (j.redirect) location.href = j.redirect; else if (j.qr) msg.replaceChildren(el("img", { src: j.qr, alt: "QR PromptPay", style: "max-width:240px;display:block" }), "สแกนจ่ายแล้วรีเฟรชหน้านี้"); else refreshMe().then(route); })
+        .catch((e) => { msg.textContent = e.status === 401 ? "เข้าสู่ระบบก่อน" : "ยังซื้อไม่ได้ตอนนี้ ลองใหม่ภายหลัง"; });
+    };
+    return el("div", { class: "fb lockbox" }, el("h4", null, "🔒 บทนี้สำหรับสมาชิก"),
+      el("p", null, "สมาชิกเรียนคอร์สนี้ได้ครบทุกบท พร้อมข้อสอบเสมือนจริงจับเวลา และเฉลยละเอียดทุกข้อ (ทำไมข้อที่ถูกถึงถูก ทำไมตัวเลือกอื่นผิด และทริคทำข้อสอบเร็ว)"),
+      el("div", { class: "row" },
+        price == null || !ME.auth.length || !ME.pay ? soon()
+          : !ME.user ? el("button", { class: "btn", type: "button", onclick: renderLogin }, `เข้าสู่ระบบเพื่อสมัคร ฿${price.toLocaleString()}`)
+          : el("button", { class: "btn", type: "button", onclick: () => buy(ME.pay) }, `สมัครสมาชิก ฿${price.toLocaleString()}`),
+        !ME.user && ME.auth.length ? el("button", { class: "btn small ghost", type: "button", onclick: renderLogin }, "เข้าสู่ระบบ") : null,
+        ME.dev && ME.user ? el("button", { class: "btn small sun", type: "button", onclick: () => buy("dev") }, "[DEV] ทดลองซื้อ (ไม่เสียเงิน)") : null,
+        el("a", { class: "btn small ghost", href: homeHash() }, "ดูบทเรียนฟรี")), msg);
+  }
+  const loading = {};
+  function loadMember(D) {
+    const b = D.phase2.bundle;
+    return loading[b] = loading[b] || api("/api/content/" + b).then((j) => { Object.assign(D.content, j.content); })
+      .catch((e) => { delete loading[b]; throw e; });
+  }
+  function renderMember(id) {
+    const D = DATA, les = D.lessons.find((l) => l.id === id), course = D.phase2.course;
+    const body = el("div");
+    $app.replaceChildren(el("a", { class: "back", href: homeHash() }, "← แผนที่คอร์ส"),
+      el("div", { class: `lhead sk-${les.skill}` },
+        el("div", { class: "row" }, el("span", { class: "id" }, `${les.id} · สัปดาห์ ${les.week}`), el("span", { class: "muted" }, SKILL_TH[les.skill]), el("span", { class: "pill soon" }, "🔒 สมาชิก")),
+        el("h1", null, les.title_th), el("ul", { class: "focus-list" }, les.focus.map((f) => el("li", null, f)))), body);
+    window.scrollTo(0, 0);
+    if (!owns(course)) return body.append(memberPanel(course));
+    body.append(el("p", { class: "muted" }, "กำลังโหลดบทเรียน…"));
+    loadMember(D).then(() => { if (location.hash.toLowerCase() === "#" + id.toLowerCase() && D.content[id]) { DATA = D; renderLesson(id); } })
+      .catch((e) => body.replaceChildren(e.status === 401 || e.status === 403 ? memberPanel(course) : el("p", null, "โหลดบทเรียนไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง")));
+  }
+
   // ---------- boot ----------
   const getJSON = (f) => fetch(f).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
   if (TEST_ONLY) { window.addEventListener("hashchange", route); route(); return; }
   Promise.all([getJSON("course.json").catch(() => null), getJSON("gov.json").catch(() => null), getJSON("uni.json").catch(() => null),
     getJSON("starter.json").catch(() => null), getJSON("booster.json").catch(() => null), getJSON("kru-course.json").catch(() => null), getJSON("job.json").catch(() => null), getJSON("abroad.json").catch(() => null), getJSON("grammar.json").catch(() => null)]).then(([d, g, u, st, bs, kr, jo, ab, gr]) => {
     if (!d && !bs && !ab && !gr) throw new Error("no course data");
-    FND = d; GOV = g; UNI = u; STR = st; BST = bs; KRU = kr; JOB = jo; ABR = ab; GRM = gr; DATA = FND || BST || ABR || GRM; window.addEventListener("hashchange", route); route();
+    FND = d; GOV = g; UNI = u; STR = st; BST = bs; KRU = kr; JOB = jo; ABR = ab; GRM = gr; DATA = FND || BST || ABR || GRM;
+    const start = () => { window.addEventListener("hashchange", route); route(); };
+    if (PHASE2) return refreshMe().then(start);
+    start();
   }).catch(() => {
     $app.replaceChildren(el("p", null, "โหลดข้อมูลบทเรียนไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง"));
   });

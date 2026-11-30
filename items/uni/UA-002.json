@@ -1,9 +1,9 @@
 {
   "set_id": "UA-002",
   "exam": "tcas_a_level_82_english_style",
-  "version": 1,
+  "version": 2,
   "created": "2026-11-27",
-  "note": "EZPZ original free 30-item short test in the A-Level 82 English format (about 1/3 of the blueprint). Page route #alevel. Not an official TCAS paper.",
+  "note": "EZPZ original free 30-item short test in the A-Level 82 English format (about 1/3 of the blueprint). Page route #alevel. Not an official TCAS paper. v2 2026-12-01: recalibrated to the real exam (owner decision 1 Dec 2026; national mean ~42-46%): all items rewritten, CEFR A2 2 / B1 10 / B2 15 / C1 3 (average level ~5.7), long article ~500 words. Generator: tools/generators/make_ua2_v2.py.",
   "minutes": 35,
   "pass_items": null,
   "sections": [
@@ -35,7 +35,7 @@
   "meta": {
     "title": "A-Level ภาษาอังกฤษ แบบสั้น",
     "bar": "A-Level แบบสั้น 30 ข้อ 35 นาที · แนะนำ: ฟัง-พูด 5 · อ่าน 22 · เขียน 8 นาที",
-    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามโครงสร้าง A-Level ภาษาอังกฤษ (ฟัง-พูด อ่าน เขียน สัดส่วนประมาณ 1 ใน 3 ของข้อสอบจริง) ส่วนฟัง-พูดเป็นบทสนทนาแบบอ่าน ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. คะแนนที่ได้เป็นค่าประมาณ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามโครงสร้าง A-Level ภาษาอังกฤษ (ฟัง-พูด อ่าน เขียน สัดส่วนประมาณ 1 ใน 3 ของข้อสอบจริง) และปรับความยากให้ใกล้ข้อสอบจริงแล้ว (ปรับเมื่อ 1 ธ.ค. 2569) ค่าเฉลี่ยระดับประเทศอยู่ที่ประมาณ 42–46% ได้คะแนนไม่ถึงครึ่งจึงเป็นเรื่องปกติ ส่วนฟัง-พูดเป็นบทสนทนาแบบอ่าน ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. คะแนนที่ได้เป็นค่าประมาณ",
     "error_note": "ข้อสอบ 30 ข้อคลาดเคลื่อนได้ประมาณ ±8 คะแนน และข้อสอบจริงมี 80 ข้อ ใช้ดูระดับคร่าว ๆ ไม่ใช่การทำนายคะแนนจริง",
     "scale": 100,
     "national_mean": 42.42,
@@ -63,7 +63,7 @@
         {
           "passage_type": "dialogue",
           "title": "",
-          "body": "Nina: Hi, Ploy! Are you going to the career fair tomorrow?\nPloy: [1] I have a group presentation in the morning.\nNina: That's too bad. Some big companies will be there.\nPloy: [2] What time does it finish?\nNina: At four. [3]\nPloy: Great. Then I'll go after my presentation."
+          "body": "Arm: Have you seen this month's electricity bill? It's almost double what we paid in October.\nBank: [1] I've been running the air conditioner all night because of the heat.\nArm: I figured. I'm not blaming you, but I think we should split it differently from now on.\nBank: [2] Why don't we check the meter each week, and I'll cover whatever is above our usual amount?\nArm: That sounds more than fair. [3]\nBank: Deal. I'll set the timer so it switches off at three."
         }
       ],
       "items": [
@@ -72,81 +72,81 @@
           "n": 1,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "I'd love to, but I can't go early.",
-            "B": "Yes, I went yesterday.",
-            "C": "No, I don't like careers.",
-            "D": "It's on the second floor."
+            "A": "Yes, I paid it at the shop yesterday.",
+            "B": "Don't worry, the landlord covers it.",
+            "C": "No, I've been away all month.",
+            "D": "Sorry, that's probably down to me."
           },
-          "key": "A",
-          "rationale_th": "อยากไปแต่ไปช่วงเช้าไม่ได้ เพราะมีพรีเซนต์ตอนเช้า",
+          "key": "D",
+          "rationale_th": "แบงก์อธิบายต่อทันทีว่าเปิดแอร์ทั้งคืน แปลว่ากำลังยอมรับว่าค่าไฟที่สูงเป็นเพราะตัวเอง (down to me = เป็นเพราะฉัน)",
           "distractor_notes_th": {
-            "B": "งานคือพรุ่งนี้",
-            "C": "ขัดกับที่สุดท้ายจะไป",
-            "D": "ไม่ได้ตอบคำถาม"
+            "A": "ประโยคหลังเป็นเหตุผลว่าทำไมค่าไฟแพง ไม่ใช่เรื่องจ่ายบิลแล้ว",
+            "B": "ถ้าเจ้าของห้องจ่าย ทั้งคู่คงไม่ต้องคุยกันเรื่องแบ่งค่าไฟ",
+            "C": "ขัดกับที่บอกว่าเปิดแอร์ทุกคืน"
           },
-          "trick_th": "อ่านประโยคหลังช่อง (presentation in the morning) แล้วเลือกคำตอบที่โยงกัน",
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 1
+          "question": 1
         },
         {
           "item_id": "UA-002-02",
           "n": 2,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "I don't know them.",
-            "B": "I know. Maybe I can go later.",
-            "C": "They finished it already.",
-            "D": "I work for a big company."
+            "A": "That's only fair, since I'm the one using it.",
+            "B": "Why should I? We agreed to share everything.",
+            "C": "You're right, so you should pay the extra.",
+            "D": "Let's just stop paying the bill altogether."
           },
-          "key": "B",
-          "rationale_th": "รู้ว่ามีบริษัทใหญ่ อาจไปทีหลัง แล้วถามเวลาปิด",
+          "key": "A",
+          "rationale_th": "อาร์มเสนอให้แบ่งใหม่ แบงก์ยอมรับว่าสมควร เพราะตัวเองใช้ไฟมาก แล้วเสนอวิธีจ่ายส่วนเกินเอง ซึ่งไปทางเดียวกัน",
           "distractor_notes_th": {
-            "A": "ไม่โยงกับคำถามต่อไป",
-            "C": "ผิดเหตุการณ์",
-            "D": "ไม่เกี่ยว"
+            "B": "ปฏิเสธ แต่ประโยคถัดมาแบงก์กลับเสนอจะจ่ายส่วนเกินเอง ขัดกัน",
+            "C": "กลับด้าน คนที่เปิดแอร์คือแบงก์ ไม่ใช่อาร์ม",
+            "D": "ไม่สมเหตุสมผล และไม่ต่อกับข้อเสนอให้เช็กมิเตอร์ทุกสัปดาห์"
           },
-          "trick_th": "ประโยคหลังช่องถาม What time does it finish? → ต้องเป็นแผนจะไปทีหลัง",
+          "trick_th": "ดูทั้งประโยคก่อนและหลังช่อง คำตอบต้องสอดคล้องกับข้อเสนอที่ผู้พูดคนเดิมพูดต่อ",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 2
+          "question": 2
         },
         {
           "item_id": "UA-002-03",
           "n": 3,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "It started at nine this morning.",
-            "B": "The fair was cancelled because of the rain.",
-            "C": "So you'll still have time in the afternoon.",
-            "D": "Four people from our class are going."
+            "A": "So I'll pay more than you from now on.",
+            "B": "Did you remember to set the timer last night?",
+            "C": "I'd rather we kept splitting it in half.",
+            "D": "Could you also avoid leaving it on all night?"
           },
-          "key": "C",
-          "rationale_th": "ปิดสี่โมง จึงยังมีเวลาช่วงบ่าย และ Ploy ตอบว่าจะไปหลังพรีเซนต์",
+          "key": "D",
+          "rationale_th": "แบงก์ตอบ Deal (ตกลง) แล้วบอกว่าจะตั้งเวลาปิดแอร์ แปลว่าอาร์มเพิ่งขอร้องเรื่องการเปิดแอร์ทั้งคืน",
           "distractor_notes_th": {
-            "A": "ไม่ได้ช่วยตอบ",
-            "B": "ขัดกับ Great",
-            "D": "เล่นคำ four"
+            "A": "ขัดกับข้อตกลงที่แบงก์จะจ่ายส่วนเกิน (อาร์มไม่ได้ใช้ไฟเพิ่ม)",
+            "B": "เป็นคำถามเรื่องอดีต คำว่า Deal ใช้ตอบข้อเสนอ ไม่ใช่ตอบคำถามแบบนี้",
+            "C": "ขัดกับที่อาร์มเพิ่งบอกว่าข้อเสนอนั้น more than fair"
           },
-          "trick_th": "ประโยคถัดไป (Great. Then I'll go...) ยืนยันว่ายังมีเวลา",
+          "trick_th": "Deal / Sure / Fine ตามหลังช่อง → ช่องต้องเป็นคำขอหรือข้อเสนอ แล้วดูว่าประโยคต่อไปตอบรับเรื่องอะไร",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 3
+          "question": 3
         }
       ]
     },
@@ -157,7 +157,7 @@
         {
           "passage_type": "dialogue",
           "title": "",
-          "body": "Clerk: Good afternoon. How can I help you?\nBen: I bought these headphones here last week, but the left side doesn't work.\nClerk: [4]\nBen: Yes, here it is.\nClerk: Thank you. [5]\nBen: An exchange, please. I really like this model.\nClerk: [6] I'll get a new pair from the back."
+          "body": "Staff: Student Centre, Dao speaking.\nJay: Hi. Our band has booked Music Room 1 for six tomorrow evening, but there won't be enough space for all of us. [4]\nStaff: Let me see... Room 3 is bigger, and it's free at that time.\nJay: Great. [5]\nStaff: It's 200 baht an hour, but students get half price before five.\nJay: [6] We'll keep it at six, then. Most of us have classes until half past five.\nStaff: No problem. I'll move your booking to Room 3."
         }
       ],
       "items": [
@@ -166,81 +166,81 @@
           "n": 4,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 2,
+          "difficulty_level": 3,
           "cefr": "A2",
           "domain": "student_life",
           "options": {
-            "A": "What color do you want?",
-            "B": "How much were they?",
-            "C": "Do you like music?",
-            "D": "Do you have the receipt?"
+            "A": "Do you have a larger room?",
+            "B": "What time do you close?",
+            "C": "Can I cancel the booking?",
+            "D": "Where can I buy a guitar?"
           },
-          "key": "D",
-          "rationale_th": "Ben ตอบ Yes, here it is = ยื่นใบเสร็จ",
+          "key": "A",
+          "rationale_th": "เจย์บอกว่าห้องไม่พอ แล้วพนักงานตอบว่าห้อง 3 ใหญ่กว่าและว่าง จึงต้องเป็นคำถามขอห้องที่ใหญ่กว่า",
           "distractor_notes_th": {
-            "A": "ตอบ Yes ไม่ได้",
-            "B": "ตอบ Yes ไม่ได้",
-            "C": "ไม่เกี่ยวกับการคืนของ"
+            "B": "พนักงานไม่ได้ตอบเรื่องเวลาปิด",
+            "C": "เจย์ยังอยากซ้อม และพนักงานเสนอห้องใหม่ ไม่ได้ยกเลิก",
+            "D": "ไม่เกี่ยวกับการจองห้อง"
           },
-          "trick_th": "ดูคำตอบถัดไป: Yes, here it is → ขอสิ่งของ (receipt)",
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบของอีกฝ่ายแล้วย้อนหาคำถาม",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 4
+          "question": 4
         },
         {
           "item_id": "UA-002-05",
           "n": 5,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 5,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "Would you like a refund or an exchange?",
-            "B": "Where did you buy them, in this shop?",
-            "C": "Can I try them on before you decide?",
-            "D": "When will you come back to the shop?"
+            "A": "Is Room 3 on the same floor?",
+            "B": "Can we bring our own drums?",
+            "C": "Does Room 3 cost more?",
+            "D": "How long has Room 3 been open?"
           },
-          "key": "A",
-          "rationale_th": "Ben ตอบ An exchange → คำถามให้เลือกคืนเงินหรือเปลี่ยน",
+          "key": "C",
+          "rationale_th": "พนักงานตอบเป็นราคา (200 บาทต่อชั่วโมง) คำถามจึงต้องถามเรื่องค่าห้อง",
           "distractor_notes_th": {
-            "B": "รู้แล้วว่าซื้อที่นี่",
-            "C": "พนักงานไม่ลองหูฟัง",
-            "D": "ไม่ตรงกับคำตอบ"
+            "A": "คำตอบไม่ได้บอกตำแหน่งห้อง",
+            "B": "คำตอบไม่ได้พูดเรื่องอุปกรณ์",
+            "D": "คำตอบไม่ได้บอกว่าห้องเปิดมานานเท่าไร"
           },
-          "trick_th": "คำตอบถัดไปเป็นตัวเลือก → คำถาม A or B",
+          "trick_th": "คำตอบเป็นตัวเลขเงิน → คำถามต้องเกี่ยวกับราคา แม้ไม่มีคำว่า how much",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 5
+          "question": 5
         },
         {
           "item_id": "UA-002-06",
           "n": 6,
           "section": "ls",
           "question_type": "conversation_fill",
-          "difficulty_level": 2,
-          "cefr": "A2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "Sorry, we don't sell headphones.",
-            "B": "No problem.",
-            "C": "I'm afraid it's broken.",
-            "D": "Yes, you can borrow them."
+            "A": "Thanks, but the cheaper slot won't work for us.",
+            "B": "Great, let's move it to four o'clock instead.",
+            "C": "That's too expensive, so please cancel it.",
+            "D": "Half price? Then let's book both rooms."
           },
-          "key": "B",
-          "rationale_th": "ตอบรับการเปลี่ยน แล้วไปหยิบคู่ใหม่",
+          "key": "A",
+          "rationale_th": "เจย์บอกต่อว่าจะคงเวลาหกโมงไว้ เพราะเลิกเรียนห้าโมงครึ่ง จึงปฏิเสธส่วนลดก่อนห้าโมงอย่างสุภาพ",
           "distractor_notes_th": {
-            "A": "ขัดกับการไปหยิบคู่ใหม่",
-            "C": "ไม่เข้ากับบริบท",
-            "D": "ไม่ใช่การยืม"
+            "B": "ขัดกับ We'll keep it at six",
+            "C": "ขัดกับที่พนักงานย้ายการจองให้ต่อ ไม่ได้ยกเลิก",
+            "D": "เจย์ไม่ได้จองสองห้อง พนักงานแค่ย้ายไปห้อง 3"
           },
-          "trick_th": "ประโยคหลังช่อง (I'll get a new pair) → ตอบรับ",
-          "trick_level": "solve",
+          "trick_th": "ประโยคหลังช่อง (keep it at six + เหตุผล) บอกว่าผู้พูดไม่รับข้อเสนอ → เลือกคำปฏิเสธสุภาพ",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "blank": 6
+          "question": 6
         }
       ]
     },
@@ -251,7 +251,7 @@
         {
           "passage_type": "advertisement",
           "title": "",
-          "body": "GREEN CUP CAFÉ – STUDY CORNER\n\nNeed a quiet place to study? Our new Study Corner on the second floor is open to students every day from 8 a.m. to 10 p.m.\n• Free Wi-Fi and power outlets at every table\n• Buy any drink and stay as long as you like\n• Students with a valid ID get 10% off all drinks after 6 p.m.\n\nPlease keep phone calls to the balcony area. Group study rooms can be booked online for up to four people."
+          "body": "MOONLIGHT 10K – RUN FOR THE RIVER\nSaturday 14 March · Start and finish: University Main Gate · 7 p.m.\n\nJoin over 2,000 runners on a floodlit route along the riverbank! All profits go to the Clean River Project, which removes rubbish from the city's canals.\n\n• Entry: 400 baht (students 250 baht with a valid ID). Prices rise by 100 baht for everyone after 28 February.\n• Not ready for 10 km? Choose the 4 km Fun Walk – same night, same riverside route.\n• Every finisher receives a medal made from recycled plastic.\n• Runners under 16 must be accompanied by an adult registered for the same distance.\n\nThere is no bag storage at the start line, so please travel light. Registration closes when places run out – last year, every place was taken within a week."
         }
       ],
       "items": [
@@ -260,108 +260,108 @@
           "n": 7,
           "section": "ra",
           "question_type": "main_idea",
-          "difficulty_level": 2,
+          "difficulty_level": 3,
           "cefr": "A2",
           "domain": "student_life",
           "options": {
-            "A": "A study space in a café",
-            "B": "A new phone shop",
-            "C": "A job for students",
-            "D": "A university library"
+            "A": "To train students for a marathon",
+            "B": "To raise money for cleaning waterways",
+            "C": "To sell medals made from plastic",
+            "D": "To open a new route along the river"
           },
-          "key": "A",
-          "rationale_th": "Study Corner ในคาเฟ่",
+          "key": "B",
+          "rationale_th": "All profits go to the Clean River Project ที่เก็บขยะในคลอง = หาเงินไปทำความสะอาดแหล่งน้ำ",
           "distractor_notes_th": {
-            "B": "โทรศัพท์เป็นกฎ",
-            "C": "ไม่ได้รับสมัครงาน",
-            "D": "เป็นคาเฟ่ ไม่ใช่ห้องสมุด"
+            "A": "เป็นงานวิ่ง 10 กม. ครั้งเดียว ไม่ใช่การฝึกมาราธอน",
+            "C": "เหรียญเป็นของที่ระลึกสำหรับผู้วิ่งจบ ไม่ได้ขาย",
+            "D": "เส้นทางริมแม่น้ำเป็นแค่สถานที่จัด ไม่ใช่เปิดเส้นทางใหม่"
           },
-          "trick_th": "หัวข้อโฆษณา = ชื่อ + ประโยคแรก",
+          "trick_th": "purpose ของงานการกุศล → หาคำว่า profits go to / money goes to",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What is the advertisement mainly about?"
+          "question": "What is the main purpose of the event?"
         },
         {
           "item_id": "UA-002-08",
           "n": 8,
           "section": "ra",
           "question_type": "detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "Show a student ID",
-            "B": "Buy a drink",
-            "C": "Book a table online",
-            "D": "Arrive before 8 a.m."
+            "A": "250 baht",
+            "B": "350 baht",
+            "C": "400 baht",
+            "D": "500 baht"
           },
           "key": "B",
-          "rationale_th": "Buy any drink and stay as long as you like",
+          "rationale_th": "นักศึกษา 250 บาท แต่หลัง 28 ก.พ. ขึ้นราคา 100 บาทสำหรับทุกคน → 250 + 100 = 350",
           "distractor_notes_th": {
-            "A": "บัตรใช้รับส่วนลด",
-            "C": "จองเฉพาะห้องกลุ่ม",
-            "D": "เปิด 8 โมง"
+            "A": "เป็นราคานักศึกษาก่อน 28 ก.พ.",
+            "C": "เป็นราคาบุคคลทั่วไปก่อน 28 ก.พ.",
+            "D": "เป็นราคาบุคคลทั่วไปหลัง 28 ก.พ."
           },
-          "trick_th": "หาเงื่อนไขในรายการ •",
-          "trick_level": "solve",
+          "trick_th": "ข้อมีวันที่ → เช็กเงื่อนไขเวลา (after 28 February ... for everyone) แล้วบวกเพิ่ม",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What must customers do to stay in the Study Corner?"
+          "question": "How much would a student with a valid ID pay to register on 5 March?"
         },
         {
           "item_id": "UA-002-09",
           "n": 9,
           "section": "ra",
-          "question_type": "detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "inference",
+          "difficulty_level": 5,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "In the study rooms",
-            "B": "At the counter",
-            "C": "On the balcony",
-            "D": "On the first floor"
+            "A": "An adult must also enter the 10K and go with them.",
+            "B": "They can only take part in the Fun Walk.",
+            "C": "They must pay the full adult entry price.",
+            "D": "They need a valid student ID to enter."
           },
-          "key": "C",
-          "rationale_th": "keep phone calls to the balcony area",
+          "key": "A",
+          "rationale_th": "Runners under 16 must be accompanied by an adult registered for the same distance → ผู้ใหญ่ต้องสมัครระยะ 10 กม. เหมือนกัน",
           "distractor_notes_th": {
-            "A": "ไม่ได้กล่าวถึง",
-            "B": "ไม่ได้กล่าวถึง",
-            "D": "Study Corner อยู่ชั้น 2"
+            "B": "ไม่มีข้อห้ามวิ่ง 10 กม. แค่ต้องมีผู้ใหญ่",
+            "C": "โฆษณาไม่ได้พูดถึงราคาสำหรับเด็ก",
+            "D": "บัตรนักศึกษาใช้รับส่วนลด ไม่ใช่เงื่อนไขการสมัคร"
           },
-          "trick_th": "phone calls → scan หาคำนี้",
-          "trick_level": "solve",
+          "trick_th": "under 16 → หาเงื่อนไขอายุ แล้วอ่านคำว่า the same distance ให้ครบ",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Where should customers make phone calls?"
+          "question": "What can be inferred about a 14-year-old who wants to run 10 km?"
         },
         {
           "item_id": "UA-002-10",
           "n": 10,
           "section": "ra",
-          "question_type": "detail",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "question_type": "purpose",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "Anyone after 8 a.m.",
-            "B": "Groups of four",
-            "C": "Customers who book online",
-            "D": "Students with ID in the evening"
+            "A": "To show that last year's run was too crowded",
+            "B": "To encourage people to register early",
+            "C": "To explain why prices rise in March",
+            "D": "To warn runners not to bring bags"
           },
-          "key": "D",
-          "rationale_th": "Students with a valid ID get 10% off after 6 p.m. (ตอนเย็น)",
+          "key": "B",
+          "rationale_th": "every place was taken within a week = ที่เต็มเร็วมาก จึงเป็นการกระตุ้นให้รีบสมัคร",
           "distractor_notes_th": {
-            "A": "เวลาเปิด",
-            "B": "ขนาดห้องกลุ่ม",
-            "C": "ไม่ได้ส่วนลด"
+            "A": "ไม่ได้บ่นว่าคนแน่น แต่บอกว่าที่นั่งหมดเร็ว",
+            "C": "การขึ้นราคาเป็นอีกเงื่อนไขหนึ่ง ไม่ได้อธิบายด้วยเรื่องปีที่แล้ว",
+            "D": "เรื่องกระเป๋าอยู่ประโยคก่อนหน้า ไม่เกี่ยวกับปีที่แล้ว"
           },
-          "trick_th": "after 6 p.m. = in the evening (paraphrase)",
+          "trick_th": "ถามว่า why mention → ถามหน้าที่ของข้อมูล ให้ดูว่าผู้เขียนอยากให้ผู้อ่านทำอะไร",
           "trick_level": "meaning",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Who can get a discount?"
+          "question": "Why does the advertisement mention what happened last year?"
         }
       ]
     },
@@ -372,7 +372,7 @@
         {
           "passage_type": "review",
           "title": "",
-          "body": "★★★☆☆ Review of \"Ocean Days\" (film) by Mint_K\n\nI had high hopes for \"Ocean Days\" because the trailer looked amazing, and the underwater scenes really are beautiful. Unfortunately, the story is slow. The first hour is mostly the main character walking on the beach and thinking. The ending, however, is surprising and moving, and the music is excellent throughout. I would recommend it to people who love nature films, but if you want action, choose something else."
+          "body": "★★★☆☆ \"Great location, shame about the walls\" – Lanna Loft Hostel, Chiang Mai. Review by travelling_tam\n\nLet me start with the positives, because there are plenty. Lanna Loft sits five minutes' walk from the Old City gate, the rooftop has the best sunset view I found anywhere in town, and the staff went out of their way to help me rebook a bus I had missed. Breakfast is basic but free, and the coffee is surprisingly good.\n\nThat said, anyone hoping for a decent night's sleep should think twice. The walls are so thin that I could follow my neighbours' entire conversation about their tour plans, and the bar downstairs played music until well past midnight. Earplugs are provided at reception, which tells you the owners know exactly what the problem is.\n\nWould I stay again? Probably – but only for a night or two, and only if I planned to be out exploring most of the day. Light sleepers, look elsewhere."
         }
       ],
       "items": [
@@ -381,108 +381,108 @@
           "n": 11,
           "section": "ra",
           "question_type": "detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 5,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "The ticket price",
-            "B": "The underwater scenes",
-            "C": "The first hour",
-            "D": "The action"
+            "A": "The helpfulness of the staff",
+            "B": "The size of the rooms",
+            "C": "The view from the roof",
+            "D": "The quality of the coffee"
           },
           "key": "B",
-          "rationale_th": "underwater scenes really are beautiful",
+          "rationale_th": "รีวิวไม่ได้พูดถึงขนาดห้องเลย ส่วนอีกสามข้อถูกชมในย่อหน้าแรก",
           "distractor_notes_th": {
-            "A": "ไม่ได้กล่าวถึง",
-            "C": "ช้า (ข้อเสีย)",
-            "D": "ไม่มีแอ็กชัน"
+            "A": "ชมว่า staff went out of their way to help",
+            "C": "ชมว่า rooftop has the best sunset view",
+            "D": "ชมว่า coffee is surprisingly good"
           },
-          "trick_th": "สิ่งที่ชอบ = คำบวก (beautiful, excellent)",
+          "trick_th": "ข้อ NOT → ติ๊กสิ่งที่เจอในบทออกทีละข้อ ตัวที่เหลือคือคำตอบ",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What did the reviewer like about the film?"
+          "question": "Which of the following does the reviewer NOT praise?"
         },
         {
           "item_id": "UA-002-12",
           "n": 12,
           "section": "ra",
-          "question_type": "detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "The story is slow",
-            "B": "The music is too loud",
-            "C": "The ending is boring",
-            "D": "The film is too short"
+            "A": "read the review again",
+            "B": "consider carefully first",
+            "C": "stay for two nights",
+            "D": "ask the staff twice"
           },
-          "key": "A",
-          "rationale_th": "Unfortunately, the story is slow",
+          "key": "B",
+          "rationale_th": "think twice = คิดให้ดีก่อนตัดสินใจ (ก่อนจองที่นี่) เพราะห้องเสียงดัง",
           "distractor_notes_th": {
-            "B": "ดนตรีดีเยี่ยม",
-            "C": "ตอนจบน่าประทับใจ",
-            "D": "ไม่ได้กล่าวถึง"
+            "A": "แปลตามตัวอักษร ไม่ใช่ความหมายของสำนวน",
+            "C": "เล่นคำ twice กับจำนวนคืน",
+            "D": "เล่นคำ twice ไม่เกี่ยวกับพนักงาน"
           },
-          "trick_th": "problem → ประโยคหลัง Unfortunately",
-          "trick_level": "solve",
+          "trick_th": "สำนวน → อย่าแปลทีละคำ ดูบริบท: ประโยคต่อไปเล่าข้อเสียทั้งหมด",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What problem does the reviewer mention?"
+          "question": "The phrase \"think twice\" in paragraph 2 is closest in meaning to"
         },
         {
           "item_id": "UA-002-13",
           "n": 13,
           "section": "ra",
-          "question_type": "vocabulary",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "question_type": "main_idea",
+          "difficulty_level": 7,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "changing places",
-            "B": "traveling",
-            "C": "emotionally touching",
-            "D": "fast"
+            "A": "Fine for a short, busy stay despite the noise",
+            "B": "Excellent value for every kind of traveller",
+            "C": "A disappointing place that nobody should book",
+            "D": "Comfortable, but far from the main sights"
           },
-          "key": "C",
-          "rationale_th": "moving ending = ตอนจบที่ซึ้ง",
+          "key": "A",
+          "rationale_th": "ให้ 3 ดาว ชมทำเลและบริการ แต่บอกว่าจะพักแค่ 1-2 คืนถ้าออกไปเที่ยวทั้งวัน = โอเคสำหรับพักสั้น ๆ แม้มีเสียงดัง",
           "distractor_notes_th": {
-            "A": "ความหมายย้ายที่",
-            "B": "ความหมายเดินทาง",
-            "D": "ไม่เกี่ยว"
+            "B": "ขัดกับ Light sleepers, look elsewhere (ไม่เหมาะกับทุกคน)",
+            "C": "ผู้เขียนบอกว่า Would I stay again? Probably จึงไม่ได้แย่ขนาดนั้น",
+            "D": "กลับด้าน ห้องไม่สบายเพราะเสียงดัง และทำเลใกล้เมืองเก่า"
           },
-          "trick_th": "moving + ending / story = touching",
-          "trick_level": "meaning",
+          "trick_th": "ความเห็นรวม → รวมดาว + ย่อหน้าสุดท้าย ตัดตัวเลือกที่สุดโต่ง (every, nobody)",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "The word \"moving\" in the review is closest in meaning to"
+          "question": "Which statement best sums up the reviewer's overall opinion?"
         },
         {
           "item_id": "UA-002-14",
           "n": 14,
           "section": "ra",
-          "question_type": "inference",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "question_type": "attitude",
+          "difficulty_level": 8,
+          "cefr": "C1",
           "domain": "student_life",
           "options": {
-            "A": "Fans of action films",
-            "B": "Young children",
-            "C": "Students of music",
-            "D": "People who enjoy nature"
+            "A": "openly furious",
+            "B": "warmly approving",
+            "C": "carefully neutral",
+            "D": "dryly critical"
           },
           "key": "D",
-          "rationale_th": "recommend it to people who love nature films",
+          "rationale_th": "ใช้การพูดเกินจริง (ได้ยินบทสนทนาเพื่อนห้องข้าง ๆ ทั้งหมด) และประชด (มีที่อุดหูแจก = เจ้าของรู้ปัญหาดีแต่ไม่แก้) = วิจารณ์แบบประชดเรียบ ๆ",
           "distractor_notes_th": {
-            "A": "บอกให้เลือกเรื่องอื่น",
-            "B": "ไม่ได้กล่าวถึง",
-            "C": "ไม่ได้กล่าวถึง"
+            "A": "ไม่มีคำแรงหรือการด่า ยังใช้ภาษาสุภาพและขำ ๆ",
+            "B": "ย่อหน้านี้เป็นข้อเสียทั้งหมด ไม่ได้ชม",
+            "C": "ผู้เขียนแสดงความเห็นชัดว่าไม่ดี จึงไม่เป็นกลาง"
           },
-          "trick_th": "recommend → ประโยคสุดท้าย",
-          "trick_level": "solve",
+          "trick_th": "tone → ดูประโยคที่พูดอ้อม ๆ (which tells you ...) ถ้าชมแต่ความหมายจริงเป็นติ = ประชด (dry / ironic)",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Who would the reviewer most likely recommend the film to?"
+          "question": "What is the reviewer's tone in paragraph 2?"
         }
       ]
     },
@@ -493,7 +493,7 @@
         {
           "passage_type": "text",
           "title": "",
-          "body": "A survey asked 1,000 university students how they usually get to campus. The results for this year and five years ago are shown below."
+          "body": "In June, a university installed free drinking-water refill stations in three of its four main buildings. The table shows the average number of plastic water bottles sold each week in each building's shop in May (before) and in August (after). The sustainability office announced that the stations had \"more than halved bottle sales on campus\"."
         }
       ],
       "items": [
@@ -502,143 +502,143 @@
           "n": 15,
           "section": "rg",
           "question_type": "graphic_detail",
-          "difficulty_level": 2,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "Bus",
-            "B": "Motorcycle",
-            "C": "Electric scooter",
-            "D": "Car"
+            "A": "Library",
+            "B": "Science",
+            "C": "Arts",
+            "D": "Sports Centre"
           },
           "key": "A",
-          "rationale_th": "This year: Bus 28% สูงสุด",
+          "rationale_th": "ห้องสมุดลดลง 1,200 − 500 = 700 ขวด มากที่สุด",
           "distractor_notes_th": {
-            "B": "25",
-            "C": "20",
-            "D": "15"
+            "B": "ลดลง 450",
+            "C": "ลดลง 240",
+            "D": "ลดลงแค่ 10 และยอดขายยังสูงสุด"
           },
-          "trick_th": "most → ค่ามากสุดในคอลัมน์ที่ถาม (This year)",
+          "trick_th": "largest number → ลบ May − August ทีละแถว แล้วเทียบ",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Which type of transport was used most this year?"
+          "question": "In which building did weekly sales fall by the largest number of bottles?"
         },
         {
           "item_id": "UA-002-16",
           "n": 16,
           "section": "rg",
-          "question_type": "graphic_detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "graphic_calculation",
+          "difficulty_level": 5,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "Bicycle",
-            "B": "Car",
-            "C": "Bus",
-            "D": "Electric scooter"
+            "A": "1,390",
+            "B": "2,600",
+            "C": "4,000",
+            "D": "1,400"
           },
           "key": "D",
-          "rationale_th": "5 ปีก่อน 0% ปีนี้ 20%",
+          "rationale_th": "พฤษภาคมรวม 4,000 สิงหาคมรวม 2,600 → ลดลง 1,400",
           "distractor_notes_th": {
-            "A": "มีมาก่อน (10)",
-            "B": "มีมาก่อน (20)",
-            "C": "มีมาก่อน (40)"
+            "A": "ลืมรวมอาคารกีฬา (700 + 450 + 240)",
+            "B": "เป็นยอดรวมเดือนสิงหาคม ไม่ใช่ส่วนที่ลด",
+            "C": "เป็นยอดรวมเดือนพฤษภาคม"
           },
-          "trick_th": "new → ค่าเดิมเป็น 0",
-          "trick_level": "solve",
+          "trick_th": "all four → อย่าลืมแถวที่ไม่มีสถานีเติมน้ำ",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Which type of transport is new compared with five years ago?"
+          "question": "How many fewer bottles were sold per week in August than in May across all four buildings?"
         },
         {
           "item_id": "UA-002-17",
           "n": 17,
           "section": "rg",
-          "question_type": "graphic_calculation",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "question_type": "graphic_detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "8",
-            "B": "12",
-            "C": "28",
-            "D": "40"
+            "A": "Library",
+            "B": "Arts",
+            "C": "Science",
+            "D": "Sports Centre"
           },
-          "key": "B",
-          "rationale_th": "40 − 28 = 12",
+          "key": "C",
+          "rationale_th": "อาคารวิทยาศาสตร์ 900 → 450 = ลดลงครึ่งหนึ่งพอดี",
           "distractor_notes_th": {
-            "A": "คิดผิด",
-            "C": "ค่าปีนี้",
-            "D": "ค่าเดิม"
+            "A": "ลดลง 700 จาก 1,200 = ประมาณ 58% (มากกว่าครึ่ง)",
+            "B": "ลดลง 240 จาก 600 = 40%",
+            "D": "แทบไม่ลดเลย"
           },
-          "trick_th": "fall by → ลบค่าเก่า − ค่าใหม่",
-          "trick_level": "narrow",
+          "trick_th": "half → ค่าหลัง × 2 = ค่าก่อน เช็กเร็วกว่าคิดเปอร์เซ็นต์",
+          "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "By how many percentage points did bus use fall?"
+          "question": "In which building were sales cut by exactly half?"
         },
         {
           "item_id": "UA-002-18",
           "n": 18,
           "section": "rg",
           "question_type": "graphic_inference",
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "difficulty_level": 7,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "More students drive cars now.",
-            "B": "Motorcycles are now the most popular.",
-            "C": "Bicycle use increased slightly.",
-            "D": "Scooters replaced all buses."
+            "A": "Sales rose in the building without a station.",
+            "B": "The library now sells fewer bottles than arts.",
+            "C": "Total sales fell by only about a third.",
+            "D": "Sales fell most in the Sports Centre."
           },
           "key": "C",
-          "rationale_th": "จักรยาน 10 → 12 = เพิ่มเล็กน้อย",
+          "rationale_th": "คำกล่าวอ้างว่า 'ลดลงเกินครึ่งทั้งแคมปัส' แต่รวมแล้วลดจาก 4,000 เหลือ 2,600 = ลด 35% ประมาณหนึ่งในสาม",
           "distractor_notes_th": {
-            "A": "รถยนต์ลดลง 20 → 15",
-            "B": "รถเมล์ยังมากสุด",
-            "D": "รถเมล์ยังเหลือ 28%"
+            "A": "อาคารกีฬายอดลดลงเล็กน้อย (1,300 → 1,290) ไม่ได้เพิ่ม",
+            "B": "ห้องสมุด 500 ยังมากกว่าศิลปะ 360",
+            "D": "อาคารกีฬาลดน้อยที่สุด"
           },
-          "trick_th": "supported by the table → ตรวจทุกตัวกับตัวเลข ระวังคำว่า all / most",
+          "trick_th": "ข้อจับผิดคำกล่าวอ้าง → คำนวณตัวเลขรวมก่อน แล้วเทียบกับคำว่า more than halved",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "Which statement is supported by the table?"
+          "question": "Why is the sustainability office's claim misleading?"
         }
       ],
       "graphic": {
         "type": "table",
-        "title": "How Students Travel to Campus (%)",
+        "title": "Plastic water bottles sold per week",
         "columns": [
-          "Transport",
-          "5 years ago",
-          "This year"
+          "Building",
+          "Refill station",
+          "May",
+          "August"
         ],
         "rows": [
           [
-            "Bus",
-            "40",
-            "28"
+            "Library",
+            "Yes",
+            "1,200",
+            "500"
           ],
           [
-            "Motorcycle",
-            "30",
-            "25"
+            "Science",
+            "Yes",
+            "900",
+            "450"
           ],
           [
-            "Bicycle",
-            "10",
-            "12"
+            "Arts",
+            "Yes",
+            "600",
+            "360"
           ],
           [
-            "Electric scooter",
-            "0",
-            "20"
-          ],
-          [
-            "Car",
-            "20",
-            "15"
+            "Sports Centre",
+            "No",
+            "1,300",
+            "1,290"
           ]
         ]
       }
@@ -649,8 +649,8 @@
       "passages": [
         {
           "passage_type": "article",
-          "title": "Why Some Teenagers Can't Wake Up",
-          "body": "[1] Parents often complain that teenagers stay up late and then cannot get out of bed in the morning. Many assume this is simply a sign of laziness or too much time on smartphones. However, scientists say the real reason is mostly biological.\n\n[2] During the teenage years, the body releases melatonin, the hormone that makes us feel sleepy, about two hours later than it does in children or adults. As a result, most teenagers do not feel tired until around 11 p.m., even if they try to sleep earlier. At the same time, they still need eight to ten hours of sleep each night to stay healthy.\n\n[3] This creates a problem when schools start early. A student who falls asleep at 11 p.m. and wakes up at 6 a.m. gets only seven hours of sleep. Over a week, the missing hours add up, and tired students find it harder to concentrate, remember lessons, and control their emotions.\n\n[4] Some schools have tried starting classes later. In one study in the United States, students at schools that moved their start time from 7:30 to 8:30 a.m. slept about 34 minutes longer each night, and their grades and attendance improved. Of course, screens still matter: experts recommend turning off phones an hour before bed. But the evidence suggests that adults should stop blaming teenagers and start adjusting the timetable."
+          "title": "Nobody is watching (as much as you think)",
+          "body": "[1] Imagine walking into a lecture hall late, wearing a T-shirt with a large cartoon face on the front. The shirt has been chosen precisely because it is a little embarrassing. Most people would expect half the room to notice and remember it. In a well-known series of experiments, psychologists asked students to do almost exactly this, and then asked them to guess how many of their classmates had noticed the shirt. The students' estimates were roughly double the real figure. Only about a quarter of the people in the room could later say what the shirt showed.\n\n[2] Researchers call this tendency the \"spotlight effect\": the belief that others pay far more attention to our appearance and behaviour than they actually do. It appears in many situations. People who stumble over a word during a presentation assume the audience has registered the mistake, when most listeners have not. A student with an unfortunate haircut may spend a whole day convinced that the class is discussing it. Players who miss an easy shot in a team game imagine that everyone is replaying it in their heads, while their teammates have already moved on to the next point.\n\n[3] The reason lies less in vanity than in the way attention works. Each of us experiences the world from the inside, and our own actions, worries and embarrassments are constantly in view. Our own inner world is simply too loud to ignore. It is therefore difficult to remember that other people are in exactly the same position – busy with their own concerns and standing in their own imagined spotlights. When we try to guess what an observer has noticed, we start from our own experience and adjust away from it, but the adjustment is rarely large enough.\n\n[4] The effect has a cost. Because people overestimate how closely, and how harshly, they will be judged, they may avoid speaking up in class, asking a question in a meeting, or trying a new activity in public. Over a school year or a career, these small acts of avoidance can add up to a long list of missed opportunities. The same research, however, suggests that observers are also kinder than we expect. When participants were asked to imagine a classmate making an embarrassing mistake, they judged that person far less severely than people in the same situation judged themselves.\n\n[5] Simply knowing about the spotlight effect appears to weaken it. In one study, students who were told about the research before giving a speech felt less anxious and were rated as better speakers than those who were not. This does not mean that nobody ever notices anything; a truly unusual act will still attract attention. But for the everyday slips that keep many of us awake at night, the audience is smaller, and more forgiving, than it seems. The light that feels so bright is, for the most part, one we are shining on ourselves."
         }
       ],
       "items": [
@@ -659,23 +659,23 @@
           "n": 19,
           "section": "rl",
           "question_type": "main_idea_purpose",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "Teenagers' late sleep is mainly caused by their biology.",
-            "B": "Smartphones are the main cause of teenage tiredness.",
-            "C": "Schools in the US start later than others.",
-            "D": "Melatonin is harmful to teenagers."
+            "A": "Unusual clothes are a good way to get noticed.",
+            "B": "Students who arrive late are judged harshly.",
+            "C": "Most people watch their classmates closely.",
+            "D": "People overestimate how much others notice them."
           },
-          "key": "A",
-          "rationale_th": "ย่อหน้าแรกบอกว่าสาเหตุหลักคือชีววิทยา ทั้งบทอธิบายเรื่องนี้",
+          "key": "D",
+          "rationale_th": "ทั้งบทอธิบาย spotlight effect = เราคิดว่าคนอื่นสังเกตเรามากกว่าความจริง (ย่อหน้า 2 นิยาม ย่อหน้า 5 สรุป)",
           "distractor_notes_th": {
-            "B": "บทความแย้งความเชื่อนี้",
-            "C": "เป็นแค่ตัวอย่าง",
-            "D": "ไม่ได้บอกว่าเป็นอันตราย"
+            "A": "เสื้อตัวการ์ตูนเป็นแค่ตัวอย่างการทดลอง และคนสังเกตเห็นน้อยกว่าที่คิด",
+            "B": "ขัดกับบทความที่บอกว่าคนอื่นตัดสินเราใจดีกว่าที่คิด",
+            "C": "กลับด้าน บทความบอกว่าคนอื่นสนใจเราน้อย"
           },
-          "trick_th": "main idea → ประโยคหลัง However ในย่อหน้าแรก + ย่อหน้าสุดท้าย",
+          "trick_th": "main idea → ดูนิยามในย่อหน้า 2 + ข้อสรุปย่อหน้าสุดท้าย ระวังตัวเลือกที่เป็นแค่ตัวอย่าง",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
@@ -686,81 +686,81 @@
           "n": 20,
           "section": "rl",
           "question_type": "detail",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 7,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "Around 9 p.m.",
-            "B": "Around 11 p.m.",
-            "C": "Two hours after school",
-            "D": "At 6 a.m."
+            "A": "Most people care mainly about their own looks.",
+            "B": "Observers hide what they have really noticed.",
+            "C": "We start from our own view and adjust too little.",
+            "D": "People recall others' mistakes better than their own."
           },
-          "key": "B",
-          "rationale_th": "do not feel tired until around 11 p.m.",
+          "key": "C",
+          "rationale_th": "ย่อหน้า 3: we start from our own experience and adjust away from it, but the adjustment is rarely large enough",
           "distractor_notes_th": {
-            "A": "ไม่ได้กล่าวถึง",
-            "C": "เล่นคำ two hours",
-            "D": "เวลาตื่น"
+            "A": "บทบอกชัดว่า less in vanity (ไม่ใช่เพราะหลงตัวเอง)",
+            "B": "ไม่ได้กล่าวว่าผู้สังเกตปิดบัง",
+            "D": "บทบอกว่าคนอื่นมักไม่เห็นความผิดพลาดของเราด้วยซ้ำ"
           },
-          "trick_th": "ข้อที่ระบุย่อหน้า → อ่านเฉพาะย่อหน้านั้น",
-          "trick_level": "solve",
+          "trick_th": "The reason lies less in X than in Y → คำตอบคือ Y ส่วน X เป็นตัวลวง",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "According to paragraph 2, when do most teenagers start to feel tired?"
+          "question": "According to paragraph 3, why does the spotlight effect happen?"
         },
         {
           "item_id": "UA-002-21",
           "n": 21,
           "section": "rl",
-          "question_type": "detail",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "Students used phones less.",
-            "B": "Teachers worked fewer hours.",
-            "C": "Students slept longer and did better.",
-            "D": "Classes became shorter."
+            "A": "A teacher notices that one student is always late.",
+            "B": "A singer forgets a line and thinks everyone noticed.",
+            "C": "A driver fails to see a cyclist at a crossing.",
+            "D": "A student forgets his best friend's birthday."
           },
-          "key": "C",
-          "rationale_th": "slept about 34 minutes longer + grades and attendance improved",
+          "key": "B",
+          "rationale_th": "ตรงกับนิยาม: คนพลาดเล็กน้อยแล้วคิดว่าทุกคนเห็น เหมือนตัวอย่างคนพูดติดขัดในย่อหน้า 2",
           "distractor_notes_th": {
-            "A": "คำแนะนำเรื่องโทรศัพท์ไม่ใช่ผลการศึกษา",
-            "B": "ไม่ได้กล่าวถึง",
-            "D": "ไม่ได้กล่าวถึง"
+            "A": "เป็นการสังเกตคนอื่นจริง ๆ ไม่ใช่การคิดว่าคนอื่นมองเรา",
+            "C": "เป็นเรื่องไม่เห็นสิ่งรอบตัว ไม่เกี่ยวกับการคิดว่าถูกจับตามอง",
+            "D": "เป็นความขี้ลืม ไม่มีเรื่องคิดว่าคนอื่นมอง"
           },
-          "trick_th": "did better = grades improved (paraphrase)",
-          "trick_level": "meaning",
+          "trick_th": "ข้อประยุกต์ → สรุปนิยามสั้น ๆ (ฉันพลาด + คิดว่าคนอื่นเห็นหมด) แล้วหาตัวเลือกที่มีครบทั้งสองส่วน",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What happened at the schools that started at 8:30 a.m.?"
+          "question": "Which situation would be another example of the spotlight effect?"
         },
         {
           "item_id": "UA-002-22",
           "n": 22,
           "section": "rl",
-          "question_type": "attitude",
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "question_type": "inference",
+          "difficulty_level": 8,
+          "cefr": "C1",
           "domain": "student_life",
           "options": {
-            "A": "The writer agrees with it.",
-            "B": "The writer is unsure.",
-            "C": "The writer finds it funny.",
-            "D": "The writer thinks it is mostly unfair."
+            "A": "Being seen in public always makes people anxious.",
+            "B": "Most of the pressure we feel comes from ourselves.",
+            "C": "Others judge us more harshly than we judge ourselves.",
+            "D": "Most people secretly enjoy attention from others."
           },
-          "key": "D",
-          "rationale_th": "adults should stop blaming teenagers = มองว่าไม่ยุติธรรม",
+          "key": "B",
+          "rationale_th": "the light ... is one we are shining on ourselves = สปอตไลต์ (ความกดดัน) ส่วนใหญ่เราสร้างขึ้นเอง",
           "distractor_notes_th": {
-            "A": "ขัดกับประโยคสุดท้าย",
-            "B": "ผู้เขียนสรุปชัด",
-            "C": "ไม่มีน้ำเสียงขบขัน"
+            "A": "บทบอกว่าคนอื่นไม่ค่อยสังเกตเรา ความกังวลจึงไม่จำเป็นเสมอไป",
+            "C": "กลับด้านกับย่อหน้า 4 ที่บอกว่าคนอื่นใจดีกว่าที่เราตัดสินตัวเอง",
+            "D": "บทไม่ได้พูดว่าคนชอบเป็นจุดสนใจ"
           },
-          "trick_th": "ทัศนคติผู้เขียน → ประโยคสุดท้ายของบท (should stop...)",
-          "trick_level": "narrow",
+          "trick_th": "ประโยคเปรียบเทียบตอนจบ → แปลภาพเปรียบเป็นความหมายตรง (light = การถูกจับตามอง, ourselves = ต้นเหตุคือตัวเรา)",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_alevel",
-          "question": "What is the writer's attitude toward blaming teenagers for sleeping late?"
+          "question": "What does the writer suggest in the final sentence of the article?"
         }
       ]
     },
@@ -771,7 +771,7 @@
         {
           "passage_type": "article",
           "title": "",
-          "body": "Floating markets were once the main places where people in central Thailand [23] goods. Before roads were built, farmers [24] fruit and vegetables along the canals in small wooden boats. Today, most people shop in supermarkets, [25] some floating markets have become popular with tourists. Visitors enjoy eating noodles [26] directly on the boats. However, some local people worry that the markets now exist [27] for tourists than for the community."
+          "body": "In a vertical farm, crops such as lettuce and herbs are grown indoors on shelves [23] on top of one another, under LED lights instead of sunlight. Supporters say the method uses up to 95 percent less water than ordinary farming and [24] the need for pesticides altogether. [25], vertical farms can be built in the middle of cities, so food travels only a few kilometres to reach shoppers. The main obstacle is energy: replacing the sun with electric light is expensive, [26] many early vertical farms have gone out of business. For now, the method works best for small, valuable crops; growing rice or wheat this way would cost far more than it [27] earn."
         }
       ],
       "items": [
@@ -780,23 +780,23 @@
           "n": 23,
           "section": "wt",
           "question_type": "text_completion",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "bought and sold",
-            "B": "buys and sells",
-            "C": "were bought",
-            "D": "buying"
+            "A": "stacked",
+            "B": "stack",
+            "C": "are stacked",
+            "D": "stacks"
           },
           "key": "A",
-          "rationale_th": "were once = อดีต + คนซื้อขายเอง → bought and sold",
+          "rationale_th": "shelves (which are) stacked on top of one another = ชั้นที่ถูกวางซ้อนกัน ใช้ V3 ขยายคำนาม",
           "distractor_notes_th": {
-            "B": "ปัจจุบัน",
-            "C": "passive ความหมายผิด",
-            "D": "ไม่ใช่กริยาแท้"
+            "B": "เป็นกริยาแท้ ประโยคมีกริยาแท้ are grown แล้ว",
+            "C": "ไม่มี which นำหน้า จึงใส่กริยาแท้ไม่ได้",
+            "D": "กริยาแท้และไม่เข้ากับประธานพหูพจน์ shelves"
           },
-          "trick_th": "were once → อดีต",
+          "trick_th": "ประโยคมีกริยาแท้แล้ว + คำนามถูกกระทำ → V3 ขยายคำนาม (ลดรูป which are)",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
@@ -807,24 +807,24 @@
           "n": 24,
           "section": "wt",
           "question_type": "text_completion",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "transport",
-            "B": "transported",
-            "C": "are transported",
-            "D": "transporting"
+            "A": "raises",
+            "B": "depends on",
+            "C": "removes",
+            "D": "makes up"
           },
-          "key": "B",
-          "rationale_th": "Before roads were built = อดีต ชาวนาขนส่งเอง",
+          "key": "C",
+          "rationale_th": "altogether = ทั้งหมดเลย ใช้กับการตัดออกไปทั้งหมด: removes the need for pesticides = ไม่ต้องใช้ยาฆ่าแมลงเลย และเป็นข้อดีตามที่ supporters พูด",
           "distractor_notes_th": {
-            "A": "ปัจจุบัน",
-            "C": "passive และปัจจุบัน",
-            "D": "ไม่ใช่กริยาแท้"
+            "A": "เพิ่มความต้องการยาฆ่าแมลง เป็นข้อเสีย ขัดกับผู้สนับสนุน",
+            "B": "พึ่งพายาฆ่าแมลง ความหมายกลับด้าน",
+            "D": "make up = ประกอบเป็น / ชดเชย ไม่เข้ากับ the need for"
           },
-          "trick_th": "Before ... were built → V2",
-          "trick_level": "solve",
+          "trick_th": "ดูคำบอกทิศทาง (Supporters say = ข้อดี) + คำท้ายประโยค (altogether)",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_alevel",
           "blank": 24
@@ -834,24 +834,24 @@
           "n": 25,
           "section": "wt",
           "question_type": "text_completion",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 7,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "because",
-            "B": "so",
-            "C": "but",
-            "D": "unless"
+            "A": "Even so",
+            "B": "Otherwise",
+            "C": "What is more",
+            "D": "In contrast"
           },
           "key": "C",
-          "rationale_th": "คนส่วนใหญ่ไปซูเปอร์ แต่ตลาดน้ำบางแห่งนิยมในหมู่นักท่องเที่ยว",
+          "rationale_th": "ประโยคนี้เพิ่มข้อดีอีกข้อ (สร้างกลางเมืองได้ ขนส่งใกล้) ต่อจากข้อดีเรื่องน้ำและยา → What is more = ยิ่งไปกว่านั้น",
           "distractor_notes_th": {
-            "A": "ไม่ใช่เหตุผล",
-            "B": "ไม่ใช่ผลลัพธ์",
-            "D": "ถ้าไม่"
+            "A": "ใช้แย้งประโยคก่อน แต่ทั้งสองประโยคเป็นข้อดีเหมือนกัน",
+            "B": "แปลว่า มิฉะนั้น ใช้บอกผลถ้าไม่ทำตาม ไม่เข้าบริบท",
+            "D": "ใช้เทียบสิ่งที่ต่างกัน แต่ที่นี่เป็นข้อดีต่อเนื่อง"
           },
-          "trick_th": "สองประโยคขัดกัน → but",
-          "trick_level": "solve",
+          "trick_th": "คำเชื่อม → ดูความสัมพันธ์สองประโยค: บวก + บวก = เพิ่มเติม (What is more, Moreover)",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
           "blank": 25
@@ -861,23 +861,23 @@
           "n": 26,
           "section": "wt",
           "question_type": "text_completion",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 8,
+          "cefr": "C1",
           "domain": "student_life",
           "options": {
-            "A": "cooking",
-            "B": "cooks",
-            "C": "to cook",
-            "D": "cooked"
+            "A": "in spite of which",
+            "B": "as a result of whom",
+            "C": "by which time",
+            "D": "which is partly why"
           },
           "key": "D",
-          "rationale_th": "บะหมี่ถูกทำ → V3 ขยายคำนาม",
+          "rationale_th": "ค่าไฟแพง จึงเป็นส่วนหนึ่งของเหตุผลที่ฟาร์มแนวตั้งยุคแรกเจ๊ง → which is partly why (ซึ่งเป็นเหตุผลส่วนหนึ่งที่...)",
           "distractor_notes_th": {
-            "A": "บะหมี่ทำอาหารเองไม่ได้",
-            "B": "กริยาแท้ซ้อน",
-            "C": "ความหมายผิด"
+            "A": "แปลว่า ทั้ง ๆ ที่ ความหมายกลับด้าน ค่าใช้จ่ายสูงเป็นเหตุ ไม่ใช่สิ่งที่ขัด",
+            "B": "whom ใช้แทนคน แต่สิ่งที่อ้างถึงคือค่าไฟแพง",
+            "C": "บอกเวลา (ถึงตอนนั้น) ไม่ได้บอกเหตุผล"
           },
-          "trick_th": "คำนาม + ___ (ถูกกระทำ) → V3",
+          "trick_th": "which อ้างถึงทั้งอนุประโยคก่อนหน้า → ดูว่าความสัมพันธ์เป็นเหตุ-ผล (which is why) หรือขัดแย้ง (in spite of which)",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
@@ -892,19 +892,19 @@
           "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "more",
-            "B": "most",
-            "C": "much",
-            "D": "many"
+            "A": "has ever",
+            "B": "could ever",
+            "C": "should never",
+            "D": "is able"
           },
-          "key": "A",
-          "rationale_th": "มี than ตามหลัง → ขั้นกว่า more",
+          "key": "B",
+          "rationale_th": "cost far more than it could ever earn = ต้นทุนสูงกว่ารายได้ที่จะทำได้เสียอีก ต้องใช้ modal + V1 (earn)",
           "distractor_notes_th": {
-            "B": "ขั้นสุดใช้กับ than ไม่ได้",
-            "C": "ไม่ใช่ขั้นกว่า",
-            "D": "ไม่ใช่ขั้นกว่า"
+            "A": "has ต้องตามด้วย V3 (earned) แต่ในประโยคเป็น earn",
+            "C": "ความหมายผิด: ไม่ใช่เรื่องว่าไม่ควรทำรายได้",
+            "D": "is able ต้องมี to ก่อน earn"
           },
-          "trick_th": "than → more / -er",
+          "trick_th": "ดูคำหลังช่อง (earn = V1) → ช่องต้องเป็น modal เช่น can / could / would",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
@@ -919,7 +919,7 @@
         {
           "passage_type": "paragraph",
           "title": "",
-          "body": "(1) Then, add the noodles and cook for three minutes.\n(2) Making instant noodles healthier is easy.\n(3) Finally, add an egg and some vegetables before serving.\n(4) First, boil 500 ml of water in a pot."
+          "body": "(1) Today, the collection has grown to more than 300 items, from drills to camping tents.\n(2) Our city library has started lending more than just books.\n(3) As a result, many residents no longer buy things they will use only once.\n(4) It began last year, when local residents donated twenty tools."
         }
       ],
       "items": [
@@ -928,23 +928,23 @@
           "n": 28,
           "section": "wp",
           "question_type": "paragraph_organisation",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "student_life",
           "options": {
-            "A": "4-2-1-3",
-            "B": "2-4-1-3",
-            "C": "2-1-4-3",
+            "A": "2-1-4-3",
+            "B": "4-2-1-3",
+            "C": "2-4-1-3",
             "D": "2-4-3-1"
           },
-          "key": "B",
-          "rationale_th": "(2) หัวข้อ → (4) First → (1) Then → (3) Finally",
+          "key": "C",
+          "rationale_th": "ลำดับที่ถูกคือ (2) → (4) → (1) → (3): (2) หัวข้อ → (4) It began last year จุดเริ่มต้น → (1) Today ปัจจุบัน → (3) As a result ผลที่ตามมา",
           "distractor_notes_th": {
-            "A": "หัวข้อต้องมาก่อน",
-            "C": "Then มาก่อน First ไม่ได้",
-            "D": "Finally ต้องอยู่ท้าย"
+            "A": "Today (1) ต้องมาหลังเรื่องที่เริ่มเมื่อปีที่แล้ว (4)",
+            "B": "It (4) ต้องมีสิ่งที่อ้างถึงก่อน คือบริการให้ยืมใน (2)",
+            "D": "As a result (3) เป็นผลของคลังของที่ใหญ่ขึ้น ควรอยู่ท้ายสุด"
           },
-          "trick_th": "หาประโยคหัวข้อ แล้วเรียงตาม First / Then / Finally",
+          "trick_th": "หาประโยคหัวข้อ แล้วเรียงตามเวลา (last year → Today) และให้ As a result อยู่ท้าย",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_alevel",
@@ -959,7 +959,7 @@
         {
           "passage_type": "paragraph",
           "title": "",
-          "body": "(1) As a result, the club now has over 200 members.\n(2) Our school's photography club started with only five students in 2020.\n(3) The next year, members began posting their photos online.\n(4) Their pictures became popular, and many new students wanted to join."
+          "body": "(1) Yet the evidence for these benefits is surprisingly weak.\n(2) Standing desks have become a common sight in modern offices.\n(3) Their supporters claim they burn calories and protect workers from back pain.\n(4) Most studies, for example, find that standing burns only a few more calories per hour than sitting."
         }
       ],
       "items": [
@@ -968,23 +968,23 @@
           "n": 29,
           "section": "wp",
           "question_type": "paragraph_organisation",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
-            "A": "2-4-3-1",
-            "B": "3-2-4-1",
-            "C": "2-3-4-1",
-            "D": "2-3-1-4"
+            "A": "2-3-1-4",
+            "B": "2-1-3-4",
+            "C": "3-2-1-4",
+            "D": "2-3-4-1"
           },
-          "key": "C",
-          "rationale_th": "(2) เริ่มต้น 2020 → (3) ปีถัดมา → (4) รูปดัง → (1) ผลลัพธ์",
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (2) → (3) → (1) → (4): (2) หัวข้อ → (3) Their supporters claim ข้ออ้าง → (1) Yet ... these benefits แย้ง → (4) for example หลักฐานสนับสนุนข้อแย้ง",
           "distractor_notes_th": {
-            "A": "Their pictures ต้องมาหลังการโพสต์",
-            "B": "The next year ต้องมีปีก่อนหน้า",
-            "D": "As a result ต้องอยู่ท้าย"
+            "B": "these benefits (1) ต้องอ้างถึงประโยชน์ที่กล่าวไปแล้วใน (3)",
+            "C": "Their (3) ต้องมีคำนามพหูพจน์ก่อนหน้า คือ standing desks ใน (2)",
+            "D": "for example (4) เป็นตัวอย่างของหลักฐานที่อ่อน ต้องตามหลัง (1)"
           },
-          "trick_th": "ลำดับเวลา + As a result อยู่ท้าย",
+          "trick_th": "ตามคำอ้างอิง (Their, these) และคำเชื่อม (Yet, for example) จับคู่ที่ชัดที่สุดก่อน",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",
@@ -999,7 +999,7 @@
         {
           "passage_type": "paragraph",
           "title": "",
-          "body": "(1) However, it is also important to rest between study sessions.\n(2) Many students study for hours without a break before exams.\n(3) This is because the brain needs time to store new information.\n(4) They believe more time always means better results."
+          "body": "(1) This is because honey contains very little water, so bacteria cannot survive in it.\n(2) Archaeologists exploring ancient Egyptian tombs have found pots of honey that were thousands of years old.\n(3) Bees also add an enzyme that produces small amounts of hydrogen peroxide, which offers further protection.\n(4) Remarkably, the honey was still safe to eat."
         }
       ],
       "items": [
@@ -1008,23 +1008,23 @@
           "n": 30,
           "section": "wp",
           "question_type": "paragraph_organisation",
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "student_life",
           "options": {
             "A": "2-1-4-3",
-            "B": "2-4-3-1",
-            "C": "4-2-1-3",
+            "B": "4-2-1-3",
+            "C": "2-4-3-1",
             "D": "2-4-1-3"
           },
           "key": "D",
-          "rationale_th": "(2) ปัญหา → (4) They = students → (1) However แย้ง → (3) This is because อธิบายเหตุผลของ (1)",
+          "rationale_th": "ลำดับที่ถูกคือ (2) → (4) → (1) → (3): (2) การค้นพบ → (4) Remarkably ข้อเท็จจริงน่าทึ่ง → (1) This is because อธิบายเหตุ → (3) also เหตุผลที่สอง",
           "distractor_notes_th": {
-            "A": "However ต้องตามหลังความเชื่อที่ถูกแย้ง",
-            "B": "This is because ต้องอธิบายประโยคก่อนหน้า (1)",
-            "C": "They ต้องมีคำนามก่อนหน้า"
+            "A": "This is because (1) ต้องอธิบายข้อเท็จจริงที่น่าแปลกใจใน (4) ซึ่งต้องมาก่อน",
+            "B": "the honey (4) ต้องมีน้ำผึ้งที่กล่าวถึงก่อนใน (2)",
+            "C": "also (3) เป็นเหตุผลเพิ่มเติม ต้องตามหลังเหตุผลแรกใน (1)"
           },
-          "trick_th": "ตามคำอ้างอิง (They, This) และคำเชื่อม (However)",
+          "trick_th": "This is because ต้องตามหลังสิ่งที่ต้องอธิบาย และ also ต้องมาหลังเหตุผลแรกเสมอ",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_alevel",

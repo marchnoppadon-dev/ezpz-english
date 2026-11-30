@@ -49,4 +49,4 @@ GitHub สร้างเว็บใหม่ให้เองภายใน 
 - ห้ามคัดลอกไฟล์จาก `player/` ขึ้นโดเมนตรงๆ เพราะในนั้นมีข้อมูลคอร์สทั้งหมด
 
 ## ตอนเปิดคอร์ส (เฟส 2)
-- ลบบรรทัด `window.EZPZ_TEST_ONLY = true` ออกจาก `tools/build_site.py` และให้สคริปต์คัดลอกไฟล์คอร์สด้วย หรือให้ Claude สร้างโหมดเฟส 2 ให้
+- โค้ดเฟส 2 ทำไว้แล้ว (สร้างด้วย `tools/build_site_phase2.py` ขึ้น Cloudflare Pages) ดู `DEPLOY-PHASE2.md` · ห้ามแก้ `tools/build_site.py` ให้ส่งไฟล์คอร์ส

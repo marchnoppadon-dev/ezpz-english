@@ -1,9 +1,9 @@
 {
   "set_id": "UT-001",
   "exam": "tcas_tgat1_english_style",
-  "version": 1,
+  "version": 2,
   "created": "2026-11-27",
-  "note": "EZPZ original 30-item short test in the style of TGAT1 (mytcas blueprint 91). Not an official TCAS paper.",
+  "note": "EZPZ original 30-item short test in the style of TGAT1 (mytcas blueprint 91). Not an official TCAS paper. Version 2 (2026-12-01): all items rewritten and recalibrated to the real TGAT1 difficulty (national mean about 40%; mix A2 3 / B1 15 / B2 10 / C1 2, average level about 5.0).",
   "minutes": 30,
   "pass_items": null,
   "sections": [
@@ -27,7 +27,7 @@
   "meta": {
     "title": "TGAT1 ภาษาอังกฤษ แบบสั้น",
     "bar": "TGAT1 แบบสั้น 30 ข้อ · แนะนำ: ถาม-ตอบ + บทสนทนา 12 นาที เติมข้อความ + อ่าน 18 นาที",
-    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามโครงสร้าง TGAT1 การสื่อสารภาษาอังกฤษ (ครึ่งหนึ่งของข้อสอบจริง) ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. คะแนนที่ได้เป็นค่าประมาณ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามโครงสร้าง TGAT1 การสื่อสารภาษาอังกฤษ (ครึ่งหนึ่งของข้อสอบจริง) ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. ปรับความยากให้ใกล้ข้อสอบจริงแล้ว (ค่าเฉลี่ยระดับประเทศราว 40%) จึงเทียบกับค่าเฉลี่ยประเทศได้คร่าว ๆ คะแนนที่ได้เป็นค่าประมาณ",
     "scale": 100,
     "national_mean": 40.17,
     "mean_year": "2569",
@@ -46,26 +46,26 @@
       "n": 1,
       "question_type": "question_response",
       "rule": null,
-      "difficulty_level": 2,
+      "difficulty_level": 3,
       "cefr": "A2",
       "options": {
-        "A": "Yes, it's just around the corner.",
-        "B": "No, I don't like reading.",
-        "C": "It opens at nine.",
-        "D": "I go there too often."
+        "A": "In about twenty minutes, I think.",
+        "B": "It takes about an hour.",
+        "C": "From the stop over there.",
+        "D": "Yes, I could tell you."
       },
       "key": "A",
-      "rationale_th": "Is this the way to...? ถามทาง ตอบ Yes/No แล้วบอกทาง",
+      "rationale_th": "Could you tell me what time...? ใจจริงถามเวลารถออก จึงตอบเวลา (อีกราว 20 นาที)",
       "distractor_notes_th": {
-        "B": "ตอบเรื่องชอบอ่านหนังสือ ไม่ได้ตอบเรื่องทาง",
-        "C": "ตอบเวลาเปิด ไม่ได้ถาม",
-        "D": "ทวนคำ go ไม่ได้ตอบคำถาม"
+        "B": "บอกระยะเวลาเดินทาง (How long) ไม่ใช่เวลาที่รถออก",
+        "C": "บอกที่ขึ้นรถ (Where) ไม่ได้บอกเวลา",
+        "D": "ตอบ Yes ตามรูป Could you แต่ไม่ให้ข้อมูลที่ถามเลย"
       },
-      "trick_th": "Is this the way to...? → Yes/No + ทาง ตัดคำตอบเรื่องเวลาและตัวที่ทวนคำ",
+      "trick_th": "คำถามซ้อน Could you tell me + what time → ตอบเวลา ตัดตัวที่ตอบ how long / where และตัวที่ตอบแค่ Yes",
       "trick_level": "solve",
       "status": "draft",
       "pool": "free_tgat_diag",
-      "stem": "A: Excuse me, is this the way to the library?\nB: ______",
+      "stem": "A: Could you tell me what time the next bus to the airport leaves?\nB: ______",
       "section": "qr"
     },
     {
@@ -73,26 +73,26 @@
       "n": 2,
       "question_type": "question_response",
       "rule": null,
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "difficulty_level": 4,
+      "cefr": "B1",
       "options": {
-        "A": "Same to you. Good luck.",
-        "B": "Never mind. It's fine.",
-        "C": "Thanks. I practised a lot.",
-        "D": "You're welcome. Any time."
+        "A": "It's my pleasure.",
+        "B": "Don't worry about it.",
+        "C": "I'm glad you enjoyed it.",
+        "D": "That's very kind of you."
       },
-      "key": "C",
-      "rationale_th": "A แสดงความยินดี B ตอบขอบคุณ",
+      "key": "B",
+      "rationale_th": "A ขอโทษที่ทำหนังสือเปื้อน ประโยคหลังบอกว่าเป็นเล่มเก่าอยู่แล้ว B จึงบอกว่าไม่เป็นไร",
       "distractor_notes_th": {
-        "A": "ใช้ตอบคำอวยพรที่ใช้กับทั้งคู่ แต่ A ไม่ได้ชนะ",
-        "B": "ใช้ตอบคำขอโทษ",
-        "D": "ใช้ตอบคำขอบคุณ"
+        "A": "ใช้ตอบคำขอบคุณ ไม่ใช่ตอบคำขอโทษ",
+        "C": "ตอบเหมือน A ชมหนังสือ แต่ A กำลังขอโทษ",
+        "D": "ใช้ตอบเมื่ออีกฝ่ายมีน้ำใจหรือเสนอช่วย แต่ A ทำของเสียหาย"
       },
-      "trick_th": "Congratulations → Thanks / Thank you ตัด You're welcome (ตอบคำขอบคุณ) และ Never mind (ตอบคำขอโทษ)",
+      "trick_th": "I'm sorry + ประโยคหลังไม่ถือสา (old copy anyway) → Don't worry / Never mind ตัดคำตอบของ Thank you",
       "trick_level": "solve",
       "status": "draft",
       "pool": "free_tgat_diag",
-      "stem": "A: Congratulations on winning the speech contest!\nB: ______",
+      "stem": "A: I'm really sorry, but I spilled coffee on the book you lent me.\nB: ______ It was an old copy anyway.",
       "section": "qr"
     },
     {
@@ -100,26 +100,26 @@
       "n": 3,
       "question_type": "question_response",
       "rule": null,
-      "difficulty_level": 4,
+      "difficulty_level": 5,
       "cefr": "B1",
       "options": {
-        "A": "Yes, I mind.",
-        "B": "Not at all.",
-        "C": "Yes, please don't.",
-        "D": "I'm afraid I do."
+        "A": "Good idea, let's.",
+        "B": "Yes, it's raining.",
+        "C": "I'd rather not.",
+        "D": "I'd love to come."
       },
-      "key": "B",
-      "rationale_th": "Do you mind...? ประโยคหลังบอกว่าจะเอาสมุดมาให้ แปลว่ายอม จึงตอบ Not at all",
+      "key": "C",
+      "rationale_th": "B เสนอขึ้นรถไฟฟ้าแทนเพราะรถติด จึงปฏิเสธข้อเสนอเรื่องแท็กซี่อย่างสุภาพ",
       "distractor_notes_th": {
-        "A": "Yes = รังเกียจ ขัดกับประโยคหลัง",
-        "C": "Yes + ห้ามทำ ขัดกับประโยคหลัง",
-        "D": "I do = รังเกียจ ขัดกับประโยคหลัง"
+        "A": "ตกลงขึ้นแท็กซี่ ขัดกับ Let's take the Skytrain",
+        "B": "ตอบเรื่องฝนตามคำในโจทย์ ไม่ได้ตอบข้อเสนอ",
+        "D": "ใช้ตอบคำชวนไปงาน แต่ทั้งคู่จะไปอยู่แล้ว A ถามแค่วิธีเดินทาง"
       },
-      "trick_th": "Do you mind → ยอม = No / Not at all ตัดทุกตัวที่แปลว่ารังเกียจ (Yes, I do)",
+      "trick_th": "Shall we...? = ข้อเสนอ → ดูประโยคหลัง: เสนอทางอื่น (Let's take the Skytrain) = ปฏิเสธ → I'd rather not",
       "trick_level": "solve",
       "status": "draft",
       "pool": "free_tgat_diag",
-      "stem": "A: Do you mind if I borrow your notes from yesterday's class?\nB: ______ I'll bring them tomorrow.",
+      "stem": "A: Shall we take a taxi to the concert? It's starting to rain.\nB: ______ The traffic downtown is terrible on Friday nights. Let's take the Skytrain.",
       "section": "qr"
     },
     {
@@ -127,26 +127,26 @@
       "n": 4,
       "question_type": "question_response",
       "rule": null,
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "difficulty_level": 6,
+      "cefr": "B2",
       "options": {
-        "A": "For two hours.",
-        "B": "Next to the canteen.",
-        "C": "With my friends.",
-        "D": "About twice a week."
+        "A": "I'm sure he won't mind.",
+        "B": "Yes, he's very easygoing.",
+        "C": "He's already handed it in.",
+        "D": "I wouldn't count on it."
       },
       "key": "D",
-      "rationale_th": "How often = บ่อยแค่ไหน ตอบด้วยความถี่",
+      "rationale_th": "count on = หวังพึ่ง / มั่นใจว่าจะเกิด I wouldn't count on it = อย่าหวังเลย ตรงกับประโยคหลังที่ว่าครูไม่เคยรับงานส่งช้า",
       "distractor_notes_th": {
-        "A": "ตอบระยะเวลา (How long)",
-        "B": "ตอบสถานที่ (Where)",
-        "C": "ตอบว่ากับใคร (Who with)"
+        "A": "บอกว่าครูไม่ว่าอะไร ขัดกับ never accepted late work",
+        "B": "easygoing = ใจดี ผ่อนปรน ขัดกับประโยคหลัง",
+        "C": "สลับคนส่งงาน ครูไม่ได้เป็นคนส่งรายงาน"
       },
-      "trick_th": "ฟังคำแรก How often → ความถี่ (twice a week / every day) ตัดคำตอบของ How long / Where / Who",
-      "trick_level": "solve",
+      "trick_th": "ประโยคหลังช่อง (never accepted... not even when sick) = ไม่มีทาง → เลือกสำนวนแปลว่าอย่าหวัง ตัดทุกตัวที่แปลว่าครูยอม",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "free_tgat_diag",
-      "stem": "A: How often do you go to the school library?\nB: ______",
+      "stem": "A: Do you think Mr. Somchai will let us hand in the report late?\nB: ______ He's never accepted late work from anyone, not even when students were sick.",
       "section": "qr"
     },
     {
@@ -154,26 +154,26 @@
       "n": 5,
       "question_type": "question_response",
       "rule": null,
-      "difficulty_level": 4,
-      "cefr": "B1",
+      "difficulty_level": 8,
+      "cefr": "C1",
       "options": {
-        "A": "Don't worry.",
-        "B": "Congratulations!",
-        "C": "Help yourself.",
-        "D": "That's a good idea."
+        "A": "I'll believe it when I see it.",
+        "B": "She's always been a quick learner.",
+        "C": "That's the spirit!",
+        "D": "So that's why she looks so tired."
       },
       "key": "A",
-      "rationale_th": "A บอกปัญหา B ปลอบและบอกทางแก้",
+      "rationale_th": "I'll believe it when I see it = ไม่เชื่อจนกว่าจะเห็นกับตา (สงสัย) ตรงกับประโยคหลังที่ว่ามุกยังไม่เปิดหนังสือเลย",
       "distractor_notes_th": {
-        "B": "ใช้กับข่าวดี",
-        "C": "ใช้เชิญหยิบอาหาร",
-        "D": "ใช้ตอบคำแนะนำ แต่ A ไม่ได้แนะนำอะไร"
+        "B": "สนับสนุนว่ามุกทำได้ ขัดกับน้ำเสียงไม่เชื่อใน hasn't even",
+        "C": "That's the spirit = ให้กำลังใจ ใช้ตอบคนตรงหน้าที่มีความตั้งใจ ไม่เข้ากับการสงสัย",
+        "D": "แปลว่ามุกอ่านหนักจนเหนื่อย ขัดกับที่ยังไม่เปิดหนังสือ"
       },
-      "trick_th": "A บอกปัญหา + ประโยคหลังช่องบอกทางแก้ → ปลอบใจ (Don't worry) ตัดคำตอบข่าวดีและคำเชิญ",
-      "trick_level": "solve",
+      "trick_th": "even ในประโยคหลัง = น้ำเสียงไม่เชื่อ → เลือกสำนวนแสดงความสงสัย ตัดตัวที่ชมหรือให้กำลังใจ",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "free_tgat_diag",
-      "stem": "A: I've lost my student ID card.\nB: ______ You can get a new one at the registration office.",
+      "stem": "A: Mook says she can learn all twelve chapters in the two nights before the final.\nB: ______ She hasn't even opened the textbook yet.",
       "section": "qr"
     }
   ],
@@ -185,7 +185,7 @@
         {
           "passage_type": "dialogue",
           "title": "",
-          "body": "Student: Excuse me, Ms. Linda. Do you have a minute?\nTeacher: Sure, [6]\nStudent: It's about the science project. I was sick last week, so I couldn't finish it on time.\nTeacher: [7] Are you feeling better now?\nStudent: Yes, much better, thank you. [8]\nTeacher: Let me see... You can hand it in next Monday, but not later than that.\nStudent: [9] I'll work on it this weekend.\nTeacher: Good. And if you need help with the experiment, [10]\nStudent: Thank you so much, Ms. Linda."
+          "body": "Clerk: Good afternoon. [6]\nStudent: Hi. I booked a train ticket to Chiang Mai for the 14th, but I've just found out my exam has been moved to that day.\nClerk: [7] Do you have your booking reference?\nStudent: Yes, here it is. Is it possible to travel on the 16th instead?\nClerk: Let me check... [8] There are only upper berths left.\nStudent: That's fine. [9]\nClerk: There's a 50-baht fee for changing the date, because it's more than 24 hours before departure.\nStudent: [10] Here you are.\nClerk: Thank you. Here's your new ticket. Good luck with your exam."
         }
       ],
       "items": [
@@ -194,22 +194,22 @@
           "n": 6,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 2,
+          "difficulty_level": 3,
           "cefr": "A2",
           "options": {
-            "A": "I'm busy.",
-            "B": "what can I do for you?",
-            "C": "see you later.",
-            "D": "it's my pleasure."
+            "A": "Have a nice trip.",
+            "B": "How can I help you?",
+            "C": "Here's your new ticket.",
+            "D": "You're welcome."
           },
           "key": "B",
-          "rationale_th": "Sure ตอบรับว่ามีเวลา แล้วถามต่อว่าให้ช่วยอะไร",
+          "rationale_th": "พนักงานทักลูกค้าแล้วถามว่าให้ช่วยอะไร นักศึกษาจึงเล่าธุระ",
           "distractor_notes_th": {
-            "A": "ขัดกับ Sure ที่ตอบรับไปแล้ว",
-            "C": "ใช้ตอนลา",
-            "D": "ใช้ตอบคำขอบคุณ"
+            "A": "ใช้ตอนลูกค้ากำลังจะไป ไม่ใช่ตอนเพิ่งมาถึง",
+            "C": "ยังไม่ได้เปลี่ยนตั๋วเลย จะยื่นตั๋วใหม่ไม่ได้",
+            "D": "ใช้ตอบคำขอบคุณ แต่ยังไม่มีใครขอบคุณ"
           },
-          "trick_th": "Do you have a minute? + Sure → ถามต่อว่าต้องการอะไร (What can I do for you?)",
+          "trick_th": "ต้นบทสนทนาฝั่งพนักงาน → ถามว่าให้ช่วยอะไร (How can I help you?) ตัดคำพูดตอนจบ",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -221,22 +221,22 @@
           "n": 7,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "options": {
-            "A": "Congratulations.",
-            "B": "That's a great idea.",
-            "C": "I'm sorry to hear that.",
-            "D": "You're welcome."
+            "A": "Good luck with your exam.",
+            "B": "Sorry, tickets can't be changed.",
+            "C": "Let's see what we can do.",
+            "D": "Chiang Mai is lovely in winter."
           },
           "key": "C",
-          "rationale_th": "นักเรียนบอกว่าป่วย ครูแสดงความเห็นใจ",
+          "rationale_th": "นักศึกษาเล่าปัญหา พนักงานรับเรื่องว่าจะช่วยหาทาง แล้วขอเลขการจอง",
           "distractor_notes_th": {
-            "A": "ใช้กับข่าวดี",
-            "B": "ใช้ตอบข้อเสนอ",
-            "D": "ใช้ตอบคำขอบคุณ"
+            "A": "เป็นคำอวยพรตอนจบ ยังไม่ได้ช่วยแก้ปัญหา",
+            "B": "ขัดกับที่พนักงานขอเลขการจองแล้วเปลี่ยนตั๋วให้จริง",
+            "D": "ไม่เกี่ยวกับปัญหาที่นักศึกษาเล่า"
           },
-          "trick_th": "ข่าวร้าย (I was sick) → I'm sorry to hear that ประโยคหลังช่องถามว่าดีขึ้นไหม ยืนยันว่าเป็นเรื่องป่วย",
+          "trick_th": "ลูกค้าเล่าปัญหา + ประโยคหลังขอข้อมูล (booking reference) → พนักงานตอบรับว่าจะช่วย ตัดตัวที่ปฏิเสธ",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -248,23 +248,23 @@
           "n": 8,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 4,
+          "difficulty_level": 5,
           "cefr": "B1",
           "options": {
-            "A": "How are you feeling today, Ms. Linda?",
-            "B": "Did you finish marking our projects?",
-            "C": "I don't really like science very much.",
-            "D": "Could I have a few more days to finish it?"
+            "A": "I'm afraid it's fully booked.",
+            "B": "Yes, the 14th is still free.",
+            "C": "Sorry, there's no train that day.",
+            "D": "Yes, but it's almost full."
           },
           "key": "D",
-          "rationale_th": "ครูตอบว่าส่งได้วันจันทร์หน้า แปลว่านักเรียนขอเวลาเพิ่ม",
+          "rationale_th": "เหลือแค่เตียงชั้นบน แปลว่าวันที่ 16 ยังมีที่แต่ใกล้เต็ม",
           "distractor_notes_th": {
-            "A": "ครูเพิ่งถามเรื่องนี้ไป และคำตอบของครูไม่เข้ากัน",
-            "B": "นักเรียนเป็นคนทำงาน จะถามครูไม่ได้",
-            "C": "ไม่เกี่ยวกับคำตอบของครู"
+            "A": "เต็มแล้วจะเหลือเตียงชั้นบนไม่ได้",
+            "B": "นักศึกษาถามวันที่ 16 ไม่ใช่วันที่ 14 ซึ่งเป็นวันสอบ",
+            "C": "ถ้าไม่มีรถไฟ จะเหลือเตียงชั้นบนไม่ได้"
           },
-          "trick_th": "ช่องว่างอยู่ก่อนคำตอบของครู → ดูคำตอบ (You can hand it in next Monday) แล้วหาคำขอที่ตอบแบบนั้นได้",
-          "trick_level": "solve",
+          "trick_th": "ประโยคหลังช่อง (only upper berths left) = มีที่แต่น้อย → Yes, but ตัดตัวที่บอกว่าไม่มีที่",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 8,
@@ -275,23 +275,23 @@
           "n": 9,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "That's very kind of you.",
-            "B": "No, I can't.",
-            "C": "Monday is too late.",
-            "D": "Never mind."
+            "A": "Will there be any extra charge?",
+            "B": "How long does the journey take?",
+            "C": "Can I have a lower berth, then?",
+            "D": "Could I get a full refund instead?"
           },
           "key": "A",
-          "rationale_th": "ครูให้เวลาเพิ่ม นักเรียนขอบคุณ และบอกว่าจะทำช่วงสุดสัปดาห์",
+          "rationale_th": "พนักงานตอบเรื่องค่าธรรมเนียมเปลี่ยนวัน คำถามจึงต้องถามว่าต้องจ่ายเพิ่มไหม",
           "distractor_notes_th": {
-            "B": "ขัดกับ I'll work on it this weekend",
-            "C": "นักเรียนเป็นคนขอเวลาเพิ่มเอง",
-            "D": "ใช้ตอบคำขอโทษ"
+            "B": "คำตอบไม่ได้บอกระยะเวลาเดินทาง",
+            "C": "พนักงานเพิ่งบอกว่าเหลือแต่ชั้นบน และนักศึกษาตอบ That's fine ไปแล้ว",
+            "D": "นักศึกษาตัดสินใจเปลี่ยนวันแล้ว และคำตอบพูดถึงค่าเปลี่ยนวัน ไม่ใช่การคืนเงิน"
           },
-          "trick_th": "ได้รับความช่วยเหลือ → ขอบคุณ (That's very kind of you) ประโยคหลังช่องยืนยันว่ารับข้อเสนอ",
-          "trick_level": "solve",
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → อ่านคำตอบ (a 50-baht fee) แล้วหาคำถามที่ตรง (extra charge)",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 9,
@@ -302,22 +302,22 @@
           "n": 10,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 5,
+          "difficulty_level": 4,
           "cefr": "B1",
           "options": {
-            "A": "you must do it alone.",
-            "B": "I'm not here.",
-            "C": "just come and see me.",
-            "D": "don't ask anyone."
+            "A": "Sorry, I can't pay that.",
+            "B": "OK, that's fine.",
+            "C": "Oh, is it free, then?",
+            "D": "I'll pay it next week."
           },
-          "key": "C",
-          "rationale_th": "if you need help ... ครูเสนอความช่วยเหลือ และนักเรียนขอบคุณ",
+          "key": "B",
+          "rationale_th": "นักศึกษายอมจ่ายค่าธรรมเนียม แล้วยื่นเงิน (Here you are)",
           "distractor_notes_th": {
-            "A": "ขัดกับ if you need help",
-            "B": "ไม่สมเหตุผล",
-            "D": "ขัดกับ if you need help และนักเรียนคงไม่ขอบคุณ"
+            "A": "ขัดกับ Here you are ที่ยื่นเงินให้ทันที",
+            "C": "พนักงานเพิ่งบอกว่ามีค่าธรรมเนียม 50 บาท",
+            "D": "ขัดกับที่ยื่นเงินให้ตอนนี้"
           },
-          "trick_th": "if you need help, ___ → ส่วนหลังต้องเป็นการเสนอช่วย ประโยคถัดไปมี Thank you so much ยืนยัน",
+          "trick_th": "ประโยคหลังช่อง Here you are = ยื่นของ/จ่ายเงิน → ยอมรับ ตัดทุกตัวที่ไม่จ่ายตอนนี้",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -333,7 +333,7 @@
         {
           "passage_type": "dialogue",
           "title": "",
-          "body": "Nok: Hi, Tom. Are you free this Saturday?\nTom: [11] Why?\nNok: Some of us are going to Khao Yai. Would you like to come?\nTom: That sounds fun! [12]\nNok: We'll take the 7 a.m. train and come back on Sunday evening.\nTom: Hmm, I have a part-time job on Sunday afternoon. [13]\nNok: No problem. There's a bus back on Sunday morning. You can take that one.\nTom: Great. [14]\nNok: About 800 baht, including the train ticket and the room.\nTom: OK. [15]\nNok: Sure. I'll send you the details tonight."
+          "body": "Beam: Have you looked at the group slides yet? Our presentation is on Thursday.\nNan: [11] I finished my part last night. What about Kit's section?\nBeam: That's the problem. He hasn't sent anything, and he isn't answering his messages.\nNan: [12] He did the same thing last term.\nBeam: Should we tell Ms. Ratana?\nNan: [13] Let's give him until tomorrow evening first. Maybe something has happened at home.\nBeam: Fair enough. But if he doesn't reply by then, [14]\nNan: Agreed. We can split his part between us. It's only four slides.\nBeam: [15] I'll message him one more time tonight."
         }
       ],
       "items": [
@@ -342,22 +342,22 @@
           "n": 11,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "options": {
-            "A": "I think so.",
-            "B": "Yes, I was.",
-            "C": "It's Saturday.",
-            "D": "I'm not sure why."
+            "A": "No, I haven't started my part.",
+            "B": "Yes, I'll look on Thursday.",
+            "C": "Just quickly this morning.",
+            "D": "Sorry, what presentation?"
           },
-          "key": "A",
-          "rationale_th": "ตอบคำถาม Are you free...? ว่าน่าจะว่าง แล้วถามกลับว่าทำไม",
+          "key": "C",
+          "rationale_th": "น่านตอบว่าดูแล้ว (เมื่อเช้า) และบอกว่าทำส่วนของตัวเองเสร็จแล้ว",
           "distractor_notes_th": {
-            "B": "was เป็นอดีต แต่คำถามถามถึงเสาร์นี้",
-            "C": "ทวนคำ Saturday ไม่ได้ตอบว่าว่างไหม",
-            "D": "ตามด้วย Why? ซ้ำกันเอง"
+            "A": "ขัดกับ I finished my part last night",
+            "B": "Have you...yet? ถามสิ่งที่ทำแล้ว ตอบ Yes แต่ใช้อนาคต ขัดกันเอง และวันพฤหัสคือวันนำเสนอ",
+            "D": "ขัดกับที่น่านทำส่วนของตัวเองเสร็จแล้ว"
           },
-          "trick_th": "Are you...? → ตอบ Yes/No หรือ I think so ต้องตรงเวลา (are ไม่ใช่ was)",
+          "trick_th": "Have you...yet? → ตอบว่าทำแล้ว/ยัง และต้องเข้ากับประโยคหลัง (finished my part)",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -369,23 +369,23 @@
           "n": 12,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 4,
+          "difficulty_level": 5,
           "cefr": "B1",
           "options": {
-            "A": "I went there last year.",
-            "B": "How are you getting there?",
-            "C": "I don't like fun.",
-            "D": "Who is Khao Yai?"
+            "A": "That's not like him at all.",
+            "B": "I'm glad he's so helpful.",
+            "C": "He sent me his part yesterday.",
+            "D": "That doesn't surprise me."
           },
-          "key": "B",
-          "rationale_th": "นกตอบเรื่องการเดินทาง (นั่งรถไฟ 7 โมง) คำถามก่อนหน้าจึงถามว่าไปอย่างไร",
+          "key": "D",
+          "rationale_th": "ประโยคหลังบอกว่าคิทเคยทำแบบนี้เมื่อเทอมก่อน น่านจึงไม่แปลกใจ",
           "distractor_notes_th": {
-            "A": "ไม่เข้ากับคำตอบของนกที่บอกวิธีเดินทาง",
-            "C": "ขัดกับ That sounds fun",
-            "D": "เขาใหญ่เป็นสถานที่ ไม่ใช่คน"
+            "A": "= ไม่ใช่นิสัยเขาเลย ขัดกับ did the same thing last term",
+            "B": "ขัดกับที่คิทไม่ส่งงานและไม่ตอบข้อความ",
+            "C": "น่านเพิ่งถามว่าส่วนของคิทเป็นยังไง แปลว่ายังไม่ได้รับ"
           },
-          "trick_th": "ช่องว่างอยู่ก่อนคำตอบของอีกฝ่าย → ดูคำตอบ (take the train) แล้วหาคำถามที่ได้คำตอบนั้น (How...getting there?)",
-          "trick_level": "solve",
+          "trick_th": "ประโยคหลังช่อง (did the same thing last term) = เคยเป็นแบบนี้ → ไม่แปลกใจ ตัดตัวที่แปลว่าผิดปกติ",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 12,
@@ -396,23 +396,23 @@
           "n": 13,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "I'll stay with you until Sunday evening.",
-            "B": "I don't have a job.",
-            "C": "Can you take the train?",
-            "D": "Can I come back earlier?"
+            "A": "Let's hold off on that.",
+            "B": "Yes, let's email her now.",
+            "C": "We told her last week.",
+            "D": "She already knows about it."
           },
-          "key": "D",
-          "rationale_th": "ทอมทำงานบ่ายวันอาทิตย์ และนกตอบว่ามีรถกลับเช้าวันอาทิตย์ จึงเป็นการขอกลับก่อน",
+          "key": "A",
+          "rationale_th": "hold off = เลื่อนไว้ก่อน ตรงกับประโยคหลังที่ให้เวลาคิทถึงพรุ่งนี้เย็นก่อน (first)",
           "distractor_notes_th": {
-            "A": "ขัดกับที่ต้องทำงานบ่ายวันอาทิตย์",
-            "B": "ขัดกับประโยคก่อนหน้าที่บอกว่ามีงาน",
-            "C": "นกบอกแล้วว่าจะนั่งรถไฟ"
+            "B": "ขัดกับ Let's give him until tomorrow evening first",
+            "C": "ถ้าบอกไปแล้ว บีมคงไม่ถามว่าควรบอกไหม",
+            "D": "ถ้าครูรู้แล้ว ไม่ต้องรอให้เวลาคิทก่อนแล้วค่อยบอก"
           },
-          "trick_th": "ดูทั้งประโยคก่อน (มีงานบ่ายวันอาทิตย์) และหลัง (มีรถกลับเช้า) → ขอกลับเร็ว",
-          "trick_level": "solve",
+          "trick_th": "ประโยคหลังช่องมี first = ทำอย่างอื่นก่อน → ยังไม่บอกครู ตัดตัวที่แปลว่าบอกแล้วหรือจะบอกเดี๋ยวนี้",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 13,
@@ -423,23 +423,23 @@
           "n": 14,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "When does the train leave?",
-            "B": "Who's coming?",
-            "C": "How much will it cost?",
-            "D": "What time is it?"
+            "A": "we should wait another week.",
+            "B": "we'll have to do it ourselves.",
+            "C": "he'll probably finish it in time.",
+            "D": "we'd better cancel the talk."
           },
-          "key": "C",
-          "rationale_th": "นกตอบเป็นราคา (About 800 baht) คำถามจึงเป็น How much",
+          "key": "B",
+          "rationale_th": "น่านตอบ Agreed แล้วเสนอแบ่งงานของคิทกันทำเอง บีมจึงพูดว่าถ้าคิทไม่ตอบ ต้องทำเอง",
           "distractor_notes_th": {
-            "A": "นกบอกเวลารถไฟไปแล้ว และคำตอบเป็นราคา",
-            "B": "คำตอบไม่ใช่ชื่อคน",
-            "D": "คำตอบไม่ใช่เวลา"
+            "A": "นำเสนอวันพฤหัส รออีกสัปดาห์ไม่ได้ และขัดกับการแบ่งงาน",
+            "C": "if he doesn't reply แล้วจะเสร็จทันได้อย่างไร ขัดกันเอง",
+            "D": "น่านตอบ Agreed แล้วเสนอแบ่งสไลด์ แปลว่ายังจะนำเสนอ"
           },
-          "trick_th": "คำตอบถัดไปเป็นราคา (800 baht) → How much ไม่ต้องแปลประโยคอื่น",
-          "trick_level": "solve",
+          "trick_th": "ช่องถูกตัดสินด้วยคำตอบถัดไป (Agreed + split his part) → ทำส่วนของคิทเอง",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 14,
@@ -450,22 +450,22 @@
           "n": 15,
           "question_type": "conversation_fill",
           "rule": null,
-          "difficulty_level": 5,
+          "difficulty_level": 4,
           "cefr": "B1",
           "options": {
-            "A": "Can you add me to the group chat?",
-            "B": "I can't come.",
-            "C": "800 baht is too cheap.",
-            "D": "See you on Monday."
+            "A": "Four slides is far too many.",
+            "B": "No, let's wait until Friday.",
+            "C": "Sounds like a plan.",
+            "D": "Then let's tell Ms. Ratana now."
           },
-          "key": "A",
-          "rationale_th": "นกตอบ Sure และจะส่งรายละเอียดให้คืนนี้ ทอมจึงขอให้เพิ่มเข้ากลุ่มแชต",
+          "key": "C",
+          "rationale_th": "บีมเห็นด้วยกับแผนแบ่งงาน และจะส่งข้อความหาคิทอีกครั้งตามที่ตกลงกันไว้",
           "distractor_notes_th": {
-            "B": "ขัดกับ OK ที่ตอบรับ",
-            "C": "ไม่มีใครบ่นว่าถูกเกินไป และนกจะไม่ตอบ Sure",
-            "D": "จะเจอกันวันเสาร์ ไม่ใช่วันจันทร์"
+            "A": "ขัดกับ It's only four slides",
+            "B": "นำเสนอวันพฤหัส และขัดกับที่จะส่งข้อความคืนนี้",
+            "D": "ตกลงกันแล้วว่าจะให้เวลาคิทก่อน และบีมจะส่งข้อความหาคิทคืนนี้"
           },
-          "trick_th": "ช่องว่างก่อน Sure → ต้องเป็นคำขอ (Can you...?) ตัดประโยคบอกเล่าที่ตอบ Sure ไม่ได้",
+          "trick_th": "อีกฝ่ายเสนอแผน + ประโยคหลังลงมือตามแผน → เห็นด้วย (Sounds like a plan / Good idea)",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -481,7 +481,7 @@
         {
           "passage_type": "article",
           "title": "",
-          "body": "Many Thai students now use their phones to study. [16] apps can be very useful, they can also be a distraction. A recent survey of 1,200 high school students [17] that more than half of them check social media while doing homework. Students who did this [18] lower scores on their tests than those who kept their phones in another room.\n\nExperts suggest a simple method. First, decide how long you want to study, [19] 25 minutes. Then put your phone out of reach and focus only on your work. After that, take a short [20] before you start again. This method, [21] is often called the Pomodoro Technique, helps students stay focused for longer.\n\nOf course, phones are not the [22] problem. Getting enough sleep is also important. Students who sleep less than six hours a night often find it [23] to remember what they have learned."
+          "body": "Along much of Thailand's coastline, thick forests of mangrove trees grow where the land meets the sea. For a long time, many people [16] these forests as useless swamps. Between the 1960s and the 1990s, large areas [17] to make way for shrimp farms and tourist resorts.\n\nScientists now understand that this was a costly mistake. Mangrove roots hold the soil in place and reduce the force of waves, [18] protects villages from storms and erosion. They also provide a safe place for young fish and crabs to grow, [19] many fishing communities depend on them for their income. [20], mangroves store far more carbon per square metre than most land forests, which makes them important in the fight against climate change.\n\nIn recent years, local groups have planted thousands of young trees. Planting, however, is only the first step. Young mangroves need the right amount of salt water and mud, and many of them [21] if they are planted in the wrong place. Experts therefore recommend studying how water moves along a coast [22] deciding where to plant. If communities had followed this advice from the start, far fewer seedlings [23]."
         }
       ],
       "items": [
@@ -489,23 +489,23 @@
           "item_id": "UT-001-16",
           "n": 16,
           "question_type": "text_completion",
-          "rule": "connector",
-          "difficulty_level": 4,
+          "rule": "collocation",
+          "difficulty_level": 5,
           "cefr": "B1",
           "options": {
-            "A": "Because",
-            "B": "So",
-            "C": "Although",
-            "D": "Unless"
+            "A": "thought",
+            "B": "called",
+            "C": "looked",
+            "D": "saw"
           },
-          "key": "C",
-          "rationale_th": "apps มีประโยชน์ แต่ก็ทำให้เสียสมาธิ สองส่วนขัดกัน จึงใช้ Although",
+          "key": "D",
+          "rationale_th": "see A as B = มอง A ว่าเป็น B (เล่าอดีตจึงใช้ saw) หลังช่องมี these forests as useless swamps",
           "distractor_notes_th": {
-            "A": "Because บอกเหตุผล แต่สองส่วนขัดกัน",
-            "B": "So ไม่ใช้ขึ้นต้นประโยคย่อยแบบนี้ และบอกผล",
-            "D": "Unless = ถ้าไม่ ความหมายไม่เข้า"
+            "A": "think ต้องเป็น thought of A as B ขาด of",
+            "B": "call A B ไม่ต้องมี as (called them useless swamps)",
+            "C": "look ใช้ look at / look on A as ไม่ตามด้วยกรรมตรง ๆ"
           },
-          "trick_th": "ดูความสัมพันธ์ 2 ส่วน: useful ↔ distraction (ขัดกัน) → Although / While",
+          "trick_th": "ดูคำหลังช่อง: ___ + กรรม + as → see / regard A as B ตัดกริยาที่ต้องมีบุพบทหรือไม่ใช้ as",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -516,23 +516,23 @@
           "item_id": "UT-001-17",
           "n": 17,
           "question_type": "text_completion",
-          "rule": "tense",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "rule": "passive",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "find",
-            "B": "found",
-            "C": "finding",
-            "D": "has find"
+            "A": "were cleared",
+            "B": "cleared",
+            "C": "have been cleared",
+            "D": "were clearing"
           },
-          "key": "B",
-          "rationale_th": "survey ทำไปแล้ว (recent) และ Students who did this เป็นอดีต จึงใช้ found",
+          "key": "A",
+          "rationale_th": "พื้นที่ป่า (large areas) ถูกถาง จึงเป็น passive และ Between the 1960s and the 1990s เป็นช่วงเวลาที่จบไปแล้ว ใช้ past simple",
           "distractor_notes_th": {
-            "A": "ประธาน survey เอกพจน์ต้องเติม s และเรื่องนี้เป็นอดีต",
-            "C": "V-ing เป็นกริยาแท้ไม่ได้",
-            "D": "has ต้องตามด้วย V3 (found) ไม่ใช่ find"
+            "B": "active = พื้นที่ถางเอง ผิดความหมาย",
+            "C": "present perfect ใช้กับช่วงเวลาที่จบแล้ว (1960s–1990s) ไม่ได้",
+            "D": "active progressive = พื้นที่กำลังถางอะไรบางอย่าง ผิดความหมาย"
           },
-          "trick_th": "ช่องว่างคือกริยาแท้ของ A recent survey → ตัด V-ing และรูปผิด (has find) ย่อหน้าเล่าเป็นอดีต (did) → found",
+          "trick_th": "ประธานเป็นสิ่งที่ถูกกระทำ (areas) + ช่วงเวลาในอดีตที่จบแล้ว → was/were + V3",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -543,23 +543,23 @@
           "item_id": "UT-001-18",
           "n": 18,
           "question_type": "text_completion",
-          "rule": "tense",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "rule": "relative",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "get",
-            "B": "getting",
-            "C": "gets",
-            "D": "got"
+            "A": "that",
+            "B": "which",
+            "C": "what",
+            "D": "it"
           },
-          "key": "D",
-          "rationale_th": "Students who did this เป็นเรื่องที่เกิดแล้วในการสำรวจ จึงใช้อดีต got",
+          "key": "B",
+          "rationale_th": ", which ขยายทั้งประโยคก่อนหน้า (การที่รากยึดดินและลดแรงคลื่น) และทำหน้าที่ประธานของ protects",
           "distractor_notes_th": {
-            "A": "ปัจจุบัน ไม่เข้ากับ did ในประโยคเดียวกัน",
-            "B": "V-ing เป็นกริยาแท้ไม่ได้",
-            "C": "เติม s ใช้กับประธานเอกพจน์ แต่ Students เป็นพหูพจน์"
+            "A": "that ใช้หลังเครื่องหมายจุลภาคเพื่อขยายทั้งประโยคไม่ได้",
+            "C": "what ไม่ใช้ขยายสิ่งที่พูดไปแล้ว (= the thing that)",
+            "D": "it + protects ทำให้เป็นสองประโยคต่อกันด้วยจุลภาค (comma splice)"
           },
-          "trick_th": "ประโยคเดียวกันมี did (อดีต) → กริยาแท้ก็อดีต (got)",
+          "trick_th": "ประโยคสมบูรณ์ + , ___ + กริยา → , which (ขยายทั้งประโยค) ตัด that หลังจุลภาค",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -574,19 +574,19 @@
           "difficulty_level": 4,
           "cefr": "B1",
           "options": {
-            "A": "for example",
-            "B": "however",
-            "C": "in addition",
-            "D": "as a result"
+            "A": "but",
+            "B": "although",
+            "C": "so",
+            "D": "because"
           },
-          "key": "A",
-          "rationale_th": "25 minutes เป็นตัวอย่างของระยะเวลาที่ตั้งไว้ จึงใช้ for example",
+          "key": "C",
+          "rationale_th": "ปลาและปูได้ที่เติบโต จึงเป็นเหตุให้ชุมชนประมงพึ่งพาป่าโกงกาง ส่วนหลังเป็นผล จึงใช้ so",
           "distractor_notes_th": {
-            "B": "however บอกความขัดแย้ง",
-            "C": "in addition = นอกจากนี้ เพิ่มเรื่องใหม่",
-            "D": "as a result บอกผลลัพธ์"
+            "A": "but ใช้กับสองส่วนที่ขัดกัน แต่สองส่วนนี้สอดคล้องกัน",
+            "B": "although ใช้กับความขัดแย้ง",
+            "D": "because กลับเหตุกับผล ชุมชนพึ่งป่าไม่ได้ทำให้ปลามีที่เติบโต"
           },
-          "trick_th": "หลังช่องเป็นตัวอย่างสั้น ๆ (25 minutes) ของสิ่งก่อนหน้า (how long) → for example / such as",
+          "trick_th": "ส่วนแรก = เหตุ ส่วนหลัง = ผล → so ตัดคำเชื่อมขัดแย้งและ because ที่กลับทิศ",
           "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -597,24 +597,24 @@
           "item_id": "UT-001-20",
           "n": 20,
           "question_type": "text_completion",
-          "rule": "vocabulary",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "rule": "connector",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "work",
-            "B": "test",
-            "C": "break",
-            "D": "class"
+            "A": "As a result",
+            "B": "On the contrary",
+            "C": "For instance",
+            "D": "What is more"
           },
-          "key": "C",
-          "rationale_th": "take a short break = พักสั้น ๆ ก่อนเริ่มใหม่",
+          "key": "D",
+          "rationale_th": "ย่อหน้านี้ไล่ประโยชน์ของป่าโกงกางทีละข้อ เรื่องเก็บคาร์บอนเป็นประโยชน์ข้อใหม่ จึงใช้ What is more (= นอกจากนี้)",
           "distractor_notes_th": {
-            "A": "take a short work ไม่ใช่สำนวน",
-            "B": "สอบไม่ใช่สิ่งที่ทำระหว่างช่วงอ่านหนังสือ",
-            "D": "take a class = ลงเรียน ไม่เข้ากับ before you start again"
+            "A": "การเก็บคาร์บอนไม่ใช่ผลของการที่ปลามีที่อยู่",
+            "B": "ไม่มีการแย้งความเดิม ทุกประโยคพูดถึงข้อดี",
+            "C": "คาร์บอนไม่ใช่ตัวอย่างของเรื่องปลาและปูในประโยคก่อน"
           },
-          "trick_th": "take a short ___ before you start again → พัก (break) คู่คำ take a break",
-          "trick_level": "meaning",
+          "trick_th": "ประโยชน์ข้อ 1, 2 แล้วต่อด้วยข้อ 3 → คำเชื่อมเพิ่มเติม (What is more / In addition / Moreover)",
+          "trick_level": "narrow",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 20,
@@ -624,23 +624,23 @@
           "item_id": "UT-001-21",
           "n": 21,
           "question_type": "text_completion",
-          "rule": "relative",
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "rule": "tense",
+          "difficulty_level": 3,
+          "cefr": "A2",
           "options": {
-            "A": "who",
-            "B": "which",
-            "C": "where",
-            "D": "whose"
+            "A": "die",
+            "B": "dies",
+            "C": "died",
+            "D": "dying"
           },
-          "key": "B",
-          "rationale_th": "This method เป็นสิ่งของ และอยู่ในเครื่องหมายจุลภาค ช่องว่างตามด้วยกริยา is จึงใช้ which",
+          "key": "A",
+          "rationale_th": "ประธาน many of them เป็นพหูพจน์ และเป็นความจริงทั่วไปคู่กับ if they are planted จึงใช้ die",
           "distractor_notes_th": {
-            "A": "who ใช้กับคน",
-            "C": "where ต้องตามด้วยประโยคครบ",
-            "D": "whose ต้องตามด้วยคำนาม"
+            "B": "เติม s ใช้กับประธานเอกพจน์",
+            "C": "เป็นอดีต ไม่เข้ากับ are planted ที่เป็นปัจจุบัน",
+            "D": "V-ing เป็นกริยาแท้เองไม่ได้"
           },
-          "trick_th": "คำนามสิ่งของ + , ___ + กริยา → which",
+          "trick_th": "ช่องคือกริยาแท้ของ many of them (พหูพจน์) + ประโยค if เป็นปัจจุบัน → กริยาช่อง 1 ไม่เติม s",
           "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -651,23 +651,23 @@
           "item_id": "UT-001-22",
           "n": 22,
           "question_type": "text_completion",
-          "rule": "vocabulary",
+          "rule": "preposition",
           "difficulty_level": 5,
           "cefr": "B1",
           "options": {
-            "A": "only",
-            "B": "alone",
-            "C": "single",
-            "D": "lonely"
+            "A": "after",
+            "B": "before",
+            "C": "instead of",
+            "D": "unless"
           },
-          "key": "A",
-          "rationale_th": "the only problem = ปัญหาเดียว ประโยคถัดไปบอกปัญหาอีกเรื่อง (การนอน)",
+          "key": "B",
+          "rationale_th": "ต้องศึกษาการไหลของน้ำก่อนเลือกที่ปลูก (ข้อความก่อนหน้าบอกว่าปลูกผิดที่แล้วตาย)",
           "distractor_notes_th": {
-            "B": "alone = ลำพัง ไม่ใช้หน้าคำนามแบบนี้",
-            "C": "the single problem ไม่ใช่สำนวนที่ใช้ในความหมายนี้",
-            "D": "lonely = เหงา ใช้กับคน"
+            "A": "ศึกษาหลังจากเลือกที่ไปแล้วไม่ช่วยอะไร",
+            "C": "instead of = แทนที่จะ แต่ยังต้องเลือกที่ปลูกอยู่ดี",
+            "D": "unless เป็นคำเชื่อมเงื่อนไข ไม่ตามด้วย deciding แบบนี้ และความหมายไม่เข้า"
           },
-          "trick_th": "the ___ problem + ประโยคถัดไป also important → ไม่ใช่ปัญหาเดียว = the only",
+          "trick_th": "ลำดับเหตุการณ์: ศึกษา → เลือกที่ปลูก → before + V-ing",
           "trick_level": "meaning",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -678,24 +678,24 @@
           "item_id": "UT-001-23",
           "n": 23,
           "question_type": "text_completion",
-          "rule": "word_form",
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "rule": "conditional",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "easy",
-            "B": "difficulty",
-            "C": "difficultly",
-            "D": "difficult"
+            "A": "would die",
+            "B": "will have died",
+            "C": "would have died",
+            "D": "had died"
           },
-          "key": "D",
-          "rationale_th": "find it + คำคุณศัพท์ และนอนน้อยทำให้จำยาก จึงใช้ difficult",
+          "key": "C",
+          "rationale_th": "If + had + V3 = เงื่อนไขในอดีตที่ไม่ได้เกิดจริง (third conditional) ส่วนผลต้องเป็น would have + V3",
           "distractor_notes_th": {
-            "A": "รูปถูก แต่นอนน้อยไม่ได้ทำให้จำง่าย",
-            "B": "คำนาม ใช้หลัง find it ไม่ได้",
-            "C": "ไม่มีคำนี้ใช้ในภาษาอังกฤษ"
+            "A": "would + V1 ใช้คู่กับ If + past simple (เรื่องสมมติปัจจุบัน)",
+            "B": "will have + V3 ไม่ใช้ในประโยคเงื่อนไขสมมติ",
+            "D": "had + V3 ใช้ในส่วน if ไม่ใช่ส่วนผล"
           },
-          "trick_th": "find it + ___ + to V → คำคุณศัพท์ ตัดคำนามและรูปผิด แล้วดูความหมาย (นอนน้อย → จำยาก)",
-          "trick_level": "narrow",
+          "trick_th": "If ... had followed → ส่วนผล would have + V3 ตัดทันทีโดยไม่ต้องแปล",
+          "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
           "blank": 23,
@@ -710,7 +710,7 @@
         {
           "passage_type": "article",
           "title": "",
-          "body": "When Pim Sirisuk was in Grade 11, she noticed that the food stalls near her school threw away large amounts of unsold food every evening. At the same time, she knew that many families in her neighborhood could not afford enough to eat. So she and two classmates created a simple LINE group called \"Leftover Heroes\".\n\nThe idea was easy. Before closing, stall owners posted photos of food they had not sold. Group members could reserve it and pick it up for free or for a small price. The money collected was used to buy containers so that people did not need to use plastic bags.\n\nAt first, only five stalls joined. Many owners worried that customers would stop buying food at the normal price and wait for the free food instead. However, this did not happen, because the leftover food was only available after 8 p.m. Within a year, more than forty stalls had joined, and the group had about 900 members.\n\nPim, who is now studying environmental science at university, says the project taught her that small ideas can solve real problems. \"You don't need a big budget,\" she says. \"You need to notice what is around you.\""
+          "body": "Three years ago, the town council of Ban Rai, a small riverside town in northern Thailand, made an unusual decision: every Sunday from 7 a.m. to 2 p.m., cars and motorbikes would be banned from the four streets around the old market.\n\nNot everyone welcomed the idea. Shop owners feared that customers who could not park nearby would simply drive to the shopping mall on the highway instead. Some older residents complained that they would have to walk too far to the temple.\n\nThe first few weekends seemed to prove the critics right. Several shops reported fewer sales, and the streets looked half empty. Then, slowly, things began to change. Families started cycling in from nearby villages, street musicians appeared, and a group of teenagers set up a weekly second-hand book stall. The council also added a free electric shuttle for elderly residents.\n\nToday, Sunday sales in the market area are about thirty percent higher than before the ban, according to a survey by the local business association. Mrs. Wanida, who has sold rice noodles on the same corner for twenty years, admits she was one of the loudest opponents. \"I was wrong,\" she says, laughing. \"But don't tell the council I said so.\""
         }
       ],
       "items": [
@@ -719,22 +719,22 @@
           "n": 24,
           "question_type": "main_idea_purpose",
           "rule": null,
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "options": {
-            "A": "Why food stalls close early",
-            "B": "A student project that reduces food waste",
-            "C": "How to use LINE groups",
-            "D": "Environmental science at university"
+            "A": "Why older people dislike walking to temples",
+            "B": "The history of Ban Rai's old market",
+            "C": "How to start a second-hand book stall",
+            "D": "How a town's car-free Sundays became a success"
           },
-          "key": "B",
-          "rationale_th": "ทั้งบทความเล่าโครงการของนักเรียนที่นำอาหารเหลือไปให้คนอื่น ลดอาหารเหลือทิ้ง",
+          "key": "D",
+          "rationale_th": "บทความเล่าตั้งแต่ตัดสินใจห้ามรถ มีคนค้าน แล้วสุดท้ายยอดขายเพิ่ม 30% คือเรื่องนโยบายถนนปลอดรถที่ประสบผลสำเร็จ",
           "distractor_notes_th": {
-            "A": "ไม่ได้พูดถึงการปิดร้านเร็ว",
-            "C": "LINE เป็นแค่เครื่องมือของโครงการ",
-            "D": "เป็นแค่รายละเอียดว่าตอนนี้พิมเรียนอะไร"
+            "A": "เป็นแค่ข้อกังวลหนึ่งในย่อหน้า 2",
+            "B": "ไม่ได้เล่าประวัติตลาด",
+            "C": "แผงหนังสือเป็นรายละเอียดเล็ก ๆ ในย่อหน้า 3"
           },
-          "trick_th": "ข้อใจความหลัก: อ่านย่อหน้าแรกและประโยคสรุปท้ายบทความ ตัดตัวเลือกที่เป็นแค่รายละเอียด",
+          "trick_th": "ใจความหลัก: อ่านย่อหน้าแรกและย่อหน้าสุดท้าย ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "free_tgat_diag",
@@ -746,26 +746,26 @@
           "n": 25,
           "question_type": "detail",
           "rule": null,
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "options": {
-            "A": "Her teacher asked her to do it for a class grade.",
-            "B": "She wanted to open her own food stall at the market.",
-            "C": "She needed to save money for her university fees.",
-            "D": "She saw food being wasted while some families needed food."
+            "A": "They expected to lose customers to the mall.",
+            "B": "They had to walk too far to the temple.",
+            "C": "They thought the shuttle would cost too much.",
+            "D": "They did not want musicians near their shops."
           },
-          "key": "D",
-          "rationale_th": "ย่อหน้าแรก: ร้านทิ้งอาหารทุกเย็น ในขณะที่หลายครอบครัวไม่มีเงินซื้ออาหาร",
+          "key": "A",
+          "rationale_th": "ย่อหน้า 2: เจ้าของร้านกลัวลูกค้าที่จอดรถไม่ได้จะขับไปห้างริมทางหลวงแทน",
           "distractor_notes_th": {
-            "A": "ไม่ได้พูดถึงครู",
-            "B": "เธอไม่ได้อยากเปิดร้าน",
-            "C": "ไม่ได้พูดถึงค่าเรียน"
+            "B": "เป็นข้อบ่นของผู้สูงอายุ ไม่ใช่เจ้าของร้าน",
+            "C": "รถรับส่งเพิ่มมาทีหลัง และบทความไม่ได้พูดถึงค่าใช้จ่าย",
+            "D": "นักดนตรีมาทีหลังและไม่มีใครค้าน"
           },
-          "trick_th": "คำถาม Why...start → ดูย่อหน้าแรกก่อนคำว่า So (So she and two classmates created...)",
+          "trick_th": "scan หา Shop owners แล้วอ่านประโยคนั้น: feared that customers... drive to the shopping mall",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "Why did Pim start the project?",
+          "question": "Why were shop owners against the plan at first?",
           "section": "rc"
         },
         {
@@ -776,131 +776,131 @@
           "difficulty_level": 4,
           "cefr": "B1",
           "options": {
-            "A": "the unsold food",
-            "B": "the photo",
-            "C": "the price",
-            "D": "the stall"
+            "A": "shop owners",
+            "B": "some older residents",
+            "C": "customers",
+            "D": "the town council"
           },
-          "key": "A",
-          "rationale_th": "สมาชิกจองอาหารที่ขายไม่หมด แล้วไปรับ it จึงหมายถึงอาหาร",
+          "key": "B",
+          "rationale_th": "Some older residents complained that they... ประธานของประโยคคือผู้สูงอายุ they จึงหมายถึงกลุ่มนี้",
           "distractor_notes_th": {
-            "B": "จองรูปแล้วไปรับไม่ได้",
-            "C": "ราคาอยู่หลัง it และไปรับราคาไม่ได้",
-            "D": "จองร้านแล้วไปรับไม่ได้"
+            "A": "เจ้าของร้านอยู่ในประโยคก่อนหน้า และกังวลเรื่องลูกค้า ไม่ใช่การเดิน",
+            "C": "ลูกค้าอยู่ในประโยคก่อนหน้า ไม่ใช่คนที่บ่นในประโยคนี้",
+            "D": "สภาเมืองเป็นคนออกนโยบาย ไม่ได้บ่นว่าต้องเดินไกล"
           },
-          "trick_th": "คำอ้างอิง: เอาตัวเลือกใส่แทน it ในประโยค (reserve the unsold food and pick it up) ตัวที่ความหมายเข้าคือคำตอบ",
-          "trick_level": "narrow",
+          "trick_th": "สรรพนามในประโยค complained that they... มักหมายถึงประธานของประโยคเดียวกัน (Some older residents)",
+          "trick_level": "solve",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "In paragraph 2, the word \"it\" in \"reserve it\" refers to",
+          "question": "In paragraph 2, the word \"they\" in \"they would have to walk too far\" refers to",
           "section": "rc"
         },
         {
           "item_id": "UT-001-27",
           "n": 27,
-          "question_type": "detail",
+          "question_type": "vocabulary",
           "rule": null,
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "Paying the stall owners",
-            "B": "Buying food for members",
-            "C": "Buying containers",
-            "D": "Advertising the group"
+            "A": "people who sell food in markets",
+            "B": "people who compete in a sport",
+            "C": "people who were against the plan",
+            "D": "people who make a lot of noise"
           },
           "key": "C",
-          "rationale_th": "The money collected was used to buy containers",
+          "rationale_th": "ย่อหน้า 2 บอกว่าหลายคนไม่เห็นด้วย และวนิดายอมรับว่า I was wrong แปลว่าเธอเคยค้านนโยบายอย่างหนัก opponent ในที่นี้ = ผู้คัดค้าน",
           "distractor_notes_th": {
-            "A": "ไม่ได้บอกว่าจ่ายให้เจ้าของร้าน",
-            "B": "อาหารมาจากร้าน ไม่ได้ซื้อ",
-            "D": "ไม่ได้พูดถึงโฆษณา"
+            "A": "วนิดาขายก๋วยเตี๋ยวจริง แต่เป็นข้อมูลของเธอ ไม่ใช่ความหมายของคำ",
+            "B": "เป็นความหมายของ opponent ในบริบทกีฬา ไม่เข้ากับบทความ",
+            "D": "หลอกจากคำว่า loudest ที่ใช้ขยาย ไม่ใช่ความหมายของ opponents"
           },
-          "trick_th": "scan หา money แล้วอ่านประโยคนั้น",
-          "trick_level": "strategy",
+          "trick_th": "คำศัพท์ในบริบท: ดูประโยครอบ ๆ (I was wrong) → เคยไม่เห็นด้วย ระวังตัวที่เป็นความหมายอื่นของคำเดียวกัน",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "What was the money used for?",
+          "question": "In paragraph 4, the word \"opponents\" is closest in meaning to",
           "section": "rc"
         },
         {
           "item_id": "UT-001-28",
           "n": 28,
-          "question_type": "detail",
+          "question_type": "inference",
           "rule": null,
-          "difficulty_level": 4,
-          "cefr": "B1",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "options": {
-            "A": "They thought the food would go bad.",
-            "B": "They thought customers would wait for cheaper food.",
-            "C": "They did not know how to use LINE.",
-            "D": "They had to stay open after 8 p.m."
+            "A": "It was the main reason sales went up.",
+            "B": "It was planned before the ban started.",
+            "C": "It replaced the shop owners' cars.",
+            "D": "It answered a complaint from older residents."
           },
-          "key": "B",
-          "rationale_th": "Many owners worried that customers would stop buying food at the normal price and wait for the free food instead",
+          "key": "D",
+          "rationale_th": "ผู้สูงอายุบ่นว่าต้องเดินไกล (ย่อหน้า 2) แล้วสภาเพิ่มรถรับส่งสำหรับผู้สูงอายุ (ย่อหน้า 3) จึงเป็นการแก้ข้อร้องเรียนนั้น",
           "distractor_notes_th": {
-            "A": "ไม่ได้พูดถึงอาหารเสีย",
-            "C": "ไม่ได้พูดถึงการใช้ LINE ไม่เป็น",
-            "D": "8 p.m. คือเวลาที่อาหารเหลือเริ่มมีให้ ไม่ได้บอกว่าต้องเปิดร้านถึงดึก"
+            "A": "บทความบอกหลายสาเหตุและไม่ได้บอกว่ารถรับส่งเป็นสาเหตุหลัก",
+            "B": "ใช้คำว่า also added หลังเหตุการณ์ช่วงแรก แปลว่าเพิ่มทีหลัง",
+            "C": "รถรับส่งทำไว้สำหรับผู้สูงอายุ ไม่ได้เกี่ยวกับรถของเจ้าของร้าน"
           },
-          "trick_th": "scan หา worried แล้วเทียบคำ: wait for the free food = wait for cheaper food",
+          "trick_th": "อนุมาน: จับคู่ปัญหา (ย่อหน้า 2) กับทางแก้ (ย่อหน้า 3) ตัดตัวที่พูดเกินกว่าบทความ (main reason)",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "Why were some stall owners worried at first?",
+          "question": "Which statement about the free electric shuttle is best supported by the passage?",
           "section": "rc"
         },
         {
           "item_id": "UT-001-29",
           "n": 29,
-          "question_type": "inference",
+          "question_type": "detail",
           "rule": null,
           "difficulty_level": 5,
           "cefr": "B1",
           "options": {
-            "A": "The owners lowered their normal prices.",
-            "B": "Customers did not like leftover food.",
-            "C": "The group had only five members.",
-            "D": "The leftover food was available only after 8 p.m."
+            "A": "The council moved the market to the highway.",
+            "B": "Families cycled into town from nearby villages.",
+            "C": "Teenagers started selling used books.",
+            "D": "Musicians began performing in the streets."
           },
-          "key": "D",
-          "rationale_th": "However, this did not happen, because the leftover food was only available after 8 p.m. ลูกค้าที่อยากกินมื้อเย็นจึงยังซื้อตามปกติ",
+          "key": "A",
+          "rationale_th": "บทความไม่ได้บอกว่าย้ายตลาด ห้างริมทางหลวงเป็นแค่สิ่งที่เจ้าของร้านกลัวว่าลูกค้าจะไป",
           "distractor_notes_th": {
-            "A": "ไม่ได้บอกว่าลดราคา",
-            "B": "ไม่ได้บอกว่าลูกค้าไม่ชอบ",
-            "C": "5 คือจำนวนร้านตอนแรก ไม่ใช่สมาชิก"
+            "B": "ย่อหน้า 3: Families started cycling in from nearby villages",
+            "C": "ย่อหน้า 3: teenagers set up a weekly second-hand book stall (used = second-hand)",
+            "D": "ย่อหน้า 3: street musicians appeared"
           },
-          "trick_th": "คำถามถามเหตุผล → scan หา because ประโยคเดียวกับ this did not happen",
+          "trick_th": "คำถาม NOT → เช็กทีละตัวกับย่อหน้า 3 ตัวที่หาในบทความไม่เจอคือคำตอบ ระวังคำที่ยกมาจากส่วนอื่น (highway)",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "Why did the owners' worry not come true?",
+          "question": "According to the passage, which of these did NOT happen after the ban?",
           "section": "rc"
         },
         {
           "item_id": "UT-001-30",
           "n": 30,
-          "question_type": "word_in_context",
+          "question_type": "inference",
           "rule": null,
-          "difficulty_level": 5,
-          "cefr": "B1",
+          "difficulty_level": 8,
+          "cefr": "C1",
           "options": {
-            "A": "find",
-            "B": "cook",
-            "C": "have enough money for",
-            "D": "share"
+            "A": "still believes the ban is a bad idea.",
+            "B": "is admitting her mistake in a light-hearted way.",
+            "C": "is afraid the council will punish her.",
+            "D": "wants the council to end car-free Sundays."
           },
-          "key": "C",
-          "rationale_th": "could not afford enough to eat = ไม่มีเงินพอซื้ออาหาร",
+          "key": "B",
+          "rationale_th": "เธอพูดว่า I was wrong พร้อมหัวเราะ ประโยคสุดท้ายจึงเป็นการพูดเล่น ยอมรับว่าผิดแต่ไม่อยากเสียหน้าต่อสภา",
           "distractor_notes_th": {
-            "A": "find = หา",
-            "B": "cook = ทำอาหาร",
-            "D": "share = แบ่งปัน"
+            "A": "ขัดกับ I was wrong",
+            "C": "แปลตรงตัวเกินไป เธอพูดขณะหัวเราะ ไม่ได้กลัวจริง",
+            "D": "ขัดกับที่เธอยอมรับว่าเคยคิดผิด และยอดขายเพิ่มขึ้น"
           },
-          "trick_th": "ใส่ตัวเลือกแทนในประโยค 'could not have enough money for enough to eat' และบริบท families ที่ต้องการอาหาร → ไม่มีเงิน",
+          "trick_th": "น้ำเสียงผู้พูด: ดูคำบรรยายรอบคำพูด (laughing) + I was wrong → พูดเล่น ไม่ใช่ความหมายตรงตัว",
           "trick_level": "meaning",
           "status": "draft",
           "pool": "free_tgat_diag",
-          "question": "In paragraph 1, the word \"afford\" is closest in meaning to",
+          "question": "Mrs. Wanida's final words (\"But don't tell the council I said so\") suggest that she",
           "section": "rc"
         }
       ]

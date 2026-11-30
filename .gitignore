@@ -4,8 +4,14 @@ pilot/replies-*
 pilot/*responses*
 .env
 
-# Old separate deploy clone (replaced by docs/ in this repo); safe to delete locally
+# Phase 2 build output (tools/build_site_phase2.py): never commit. site-private/ = member-only lessons
 site/
+site-private/
+
+# Phase 2 local tooling (wrangler)
+node_modules/
+.wrangler/
+.dev.vars
 
 # Python / OS
 __pycache__/

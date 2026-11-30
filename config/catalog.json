@@ -1,0 +1,15 @@
+{
+  "_note": "Phase 2 course catalog. price = baht per course (null = not on sale yet: pages show 'สมัครสมาชิก · เร็วๆ นี้' and /api/checkout refuses). access_days = null means lifetime access (owner to decide). bundles = player/*.json files of the course; the public part (lesson list + free lessons) goes to site/course/, the rest to site-private/ and is served by /api/content/<bundle> to members only.",
+  "currency": "THB",
+  "courses": [
+    { "id": "toeic-foundation", "title_th": "TOEIC Foundation", "hash": "#map", "bundles": ["course", "mock"], "price": null, "access_days": null },
+    { "id": "toeic-starter", "title_th": "EZPZ Starter (ก่อน TOEIC)", "hash": "#starter", "bundles": ["starter"], "price": null, "access_days": null },
+    { "id": "toeic-booster", "title_th": "TOEIC Booster 550 → 750+", "hash": "#booster", "bundles": ["booster", "bmock"], "price": null, "access_days": null },
+    { "id": "gov-english", "title_th": "ภาษาอังกฤษสอบราชการ (ก.พ.)", "hash": "#gov", "bundles": ["gov"], "price": null, "access_days": null },
+    { "id": "uni-english", "title_th": "TGAT1 + A-Level", "hash": "#uni", "bundles": ["uni"], "price": null, "access_days": null },
+    { "id": "kru-english", "title_th": "ครูผู้ช่วย วิชาเอกอังกฤษ", "hash": "#kru", "bundles": ["kru-course"], "price": null, "access_days": null },
+    { "id": "job-english", "title_th": "Job Ready English", "hash": "#job", "bundles": ["job"], "price": null, "access_days": null },
+    { "id": "abroad-english", "title_th": "ไปเรียนต่อ (แนว IELTS)", "hash": "#abroad", "bundles": ["abroad", "abmock"], "price": null, "access_days": null },
+    { "id": "grammar-zero", "title_th": "Grammar Zero (ไวยากรณ์จากศูนย์)", "hash": "#grammar", "bundles": ["grammar"], "price": null, "access_days": null }
+  ]
+}

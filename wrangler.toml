@@ -1,0 +1,21 @@
+# Cloudflare Pages project for EZPZ English phase 2 (site/ + functions/). See DEPLOY-PHASE2.md.
+# All ids below are PLACEHOLDERS. Secrets (SESSION_SECRET, provider keys) are NOT kept here:
+#   npx wrangler pages secret put SESSION_SECRET      (and the keys of the chosen login / payment provider)
+# Never put DEV_MODE here: it belongs only in .dev.vars on your own computer.
+name = "ezpz-english"
+pages_build_output_dir = "site"
+compatibility_date = "2025-06-01"
+
+[vars]
+PUBLIC_ORIGIN = "https://ezpzenglish.xyz"
+AUTH_PROVIDERS = ""   # e.g. "email,line" once their keys are set
+PAY_PROVIDER = ""     # "omise" or "stripe" once its keys are set
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ezpz"
+database_id = "00000000-0000-0000-0000-000000000000"   # placeholder: replace with the id from `npx wrangler d1 create ezpz`
+
+[[r2_buckets]]
+binding = "CONTENT"
+bucket_name = "ezpz-private"   # member lessons (site-private/), uploaded by tools/upload_private.py

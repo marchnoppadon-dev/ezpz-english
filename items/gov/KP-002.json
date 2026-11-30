@@ -1,9 +1,10 @@
 {
   "set_id": "KP-002",
   "exam": "ocsc_pak_kor_english_style",
-  "version": 1,
+  "version": 2,
   "created": "2026-11-27",
-  "note": "EZPZ original mock in the style of the ก.พ. ภาค ก English paper; used in GOV-ENG G12. Not an official OCSC paper.",
+  "updated": "2026-12-01",
+  "note": "EZPZ original mock in the style of the ก.พ. ภาค ก English paper; used in GOV-ENG G12. Not an official OCSC paper. Recalibrated on 2026-12-01 to the real paper's level (owner decision): A2 6, B1 14, B2 5 items, average difficulty level about 4.4; B1 grammar, formal notices and letters, office and government-service vocabulary.",
   "pass_items": 13,
   "minutes": 30,
   "items": [
@@ -15,21 +16,21 @@
       "difficulty_level": 3,
       "cefr": "A2",
       "domain": "civil_service",
-      "stem": "A: Excuse me, could you tell me where the toilet is?\nB: ______",
+      "stem": "A: Excuse me. Could you tell me where I can renew my driving licence?\nB: ______",
       "options": {
-        "A": "Yes, I could tell you that.",
-        "B": "Sure. It's at the end of the corridor.",
-        "C": "I'm sorry to hear that, sir.",
-        "D": "You're welcome. Any time."
+        "A": "Yes, I could renew it for you.",
+        "B": "Sure. It's Counter 4, upstairs.",
+        "C": "It usually takes two years.",
+        "D": "I'm sorry to hear about that."
       },
       "key": "B",
-      "rationale_th": "Could you tell me...? เป็นการขอร้อง ตอบรับและบอกทาง",
+      "rationale_th": "Could you tell me where...? ถามสถานที่ จึงตอบรับ (Sure) แล้วบอกว่าอยู่ช่อง 4 ชั้นบน",
       "distractor_notes_th": {
-        "A": "ตอบ could ตรงตัว ไม่ได้บอกทาง",
-        "C": "ใช้กับข่าวร้าย",
-        "D": "ใช้ตอบคำขอบคุณ"
+        "A": "ตอบ could ตรงตัวและทวนคำ renew แต่ A ถามว่าต้องไปที่ไหน",
+        "C": "ตอบเรื่องระยะเวลา ไม่ได้บอกสถานที่ที่ A ถาม",
+        "D": "ใช้ตอบข่าวร้าย แต่ A กำลังขอให้ช่วยบอกทาง"
       },
-      "trick_th": "Could you...? = ขอร้อง → Sure + ข้อมูลที่ขอ ตัด Yes, I could",
+      "trick_th": "Could you tell me where...? → Sure + สถานที่ ตัดตัวที่ตอบ Yes, I could ตรงตัว",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -39,25 +40,25 @@
       "item_id": "KP-002-02",
       "section": "conversation",
       "question_type": "function",
-      "rule": "C2",
+      "rule": "C1",
       "difficulty_level": 3,
       "cefr": "A2",
       "domain": "civil_service",
-      "stem": "A: I'm sorry, I spilled coffee on your report.\nB: ______ I can print another copy.",
+      "stem": "A: Thank you for helping me fill in the tax form.\nB: ______",
       "options": {
-        "A": "You're welcome.",
-        "B": "Congratulations.",
-        "C": "Yes, you are sorry.",
-        "D": "Don't worry about it."
+        "A": "That's all right. It wasn't your fault.",
+        "B": "Help yourself to the forms.",
+        "C": "Same to you.",
+        "D": "Don't mention it."
       },
       "key": "D",
-      "rationale_th": "A ขอโทษ และประโยคหลังบอกว่าพิมพ์ใหม่ได้ จึงตอบ Don't worry about it",
+      "rationale_th": "ตอบคำขอบคุณใช้ Don't mention it / You're welcome",
       "distractor_notes_th": {
-        "A": "ตอบคำขอบคุณ",
-        "B": "แสดงความยินดี",
-        "C": "ทวนคำ sorry และไม่สุภาพ"
+        "A": "ใช้ตอบคำขอโทษ แต่ A กำลังขอบคุณ",
+        "B": "ใช้เชิญให้หยิบของเอง ไม่ได้ตอบคำขอบคุณ",
+        "C": "ใช้ตอบคำอวยพร เช่น Have a nice day ไม่ใช่คำขอบคุณ"
       },
-      "trick_th": "I'm sorry → Don't worry / That's all right ตัดตัวที่ทวนคำ sorry",
+      "trick_th": "Thank you → You're welcome / Don't mention it / My pleasure",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -67,25 +68,25 @@
       "item_id": "KP-002-03",
       "section": "conversation",
       "question_type": "function",
-      "rule": "C5",
-      "difficulty_level": 4,
-      "cefr": "B1",
+      "rule": "C4",
+      "difficulty_level": 3,
+      "cefr": "A2",
       "domain": "civil_service",
-      "stem": "A: Would you mind if I left the meeting a little early?\nB: ______ Just let the chairperson know.",
+      "stem": "A: May I use your stapler for a moment?\nB: ______",
       "options": {
-        "A": "No, not at all.",
-        "B": "Yes, I would.",
-        "C": "Yes, please leave.",
-        "D": "I mind it."
+        "A": "No, thanks. I've got one.",
+        "B": "Yes, you may be right.",
+        "C": "Sure, go ahead.",
+        "D": "It was nice to meet you."
       },
-      "key": "A",
-      "rationale_th": "ประโยคหลังบอกให้แจ้งประธาน แปลว่ายอมให้กลับก่อน จึงตอบ No, not at all",
+      "key": "C",
+      "rationale_th": "May I...? เป็นการขออนุญาต ตอบให้ยืมได้ด้วย Sure, go ahead",
       "distractor_notes_th": {
-        "B": "Yes = รังเกียจ ขัดกับประโยคหลัง",
-        "C": "Yes ต่อ Would you mind = รังเกียจ แต่เชิญให้ไป ขัดกันเอง",
-        "D": "รังเกียจ และไม่ใช่สำนวน"
+        "A": "ใช้ปฏิเสธเมื่ออีกฝ่ายเสนอของให้ แต่ A เป็นฝ่ายขอยืม",
+        "B": "ทวนคำ may แต่ may be right แปลว่า 'อาจจะถูก' ไม่ใช่การอนุญาต",
+        "D": "ใช้ตอนลากันหลังพบกันครั้งแรก ไม่เกี่ยวกับการขอยืม"
       },
-      "trick_th": "Would you mind → ยอม = No / Not at all ตัด Yes ทั้งหมด",
+      "trick_th": "May I / Can I...? → Sure / Go ahead / Of course",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -95,26 +96,26 @@
       "item_id": "KP-002-04",
       "section": "conversation",
       "question_type": "function",
-      "rule": "C8",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "rule": "C7",
+      "difficulty_level": 5,
+      "cefr": "B1",
       "domain": "civil_service",
-      "stem": "A: Hello, Land Office. How may I help you?\nB: ______",
+      "stem": "A: Planning Division, Somsak speaking.\nB: Hello. Could I speak to Ms. Ladda, please?\nA: ______ Would you like to leave a message?",
       "options": {
-        "A": "Fine, thank you. And you?",
-        "B": "I'm helping you right now.",
-        "C": "I'd like to ask about paying my tax.",
-        "D": "Hold on, please. I'll check."
+        "A": "I'm afraid she's out of the office today.",
+        "B": "Speaking. What can I do for you?",
+        "C": "Yes, I'll put you through right away.",
+        "D": "Sorry, I can't speak English well."
       },
-      "key": "C",
-      "rationale_th": "เจ้าหน้าที่ถามว่าให้ช่วยอะไร ผู้โทรตอบเรื่องที่ต้องการ",
+      "key": "A",
+      "rationale_th": "A ถามต่อว่าจะฝากข้อความไหม แปลว่าคุณลัดดาไม่อยู่ จึงตอบ I'm afraid she's out...",
       "distractor_notes_th": {
-        "A": "ตอบ How are you?",
-        "B": "ทวนคำ help และความหมายผิด",
-        "D": "เป็นคำของผู้รับสาย"
+        "B": "Speaking ใช้เมื่อผู้รับสายคือคนที่ถูกขอพูดด้วย แต่ผู้รับสายคือสมศักดิ์ ไม่ใช่ลัดดา",
+        "C": "ถ้าโอนสายได้ก็ไม่ต้องถามว่าจะฝากข้อความไหม จึงขัดกับประโยคหลัง",
+        "D": "Could I speak to...? แปลว่าขอพูดกับ... ไม่ได้ถามว่าพูดภาษาได้ไหม"
       },
-      "trick_th": "How may I help you? → I'd like to... + เรื่องที่ต้องการ ตัดตัวที่ทวนคำ help",
-      "trick_level": "solve",
+      "trick_th": "ประโยคหลังช่อง leave a message → คนที่ถูกขอสายไม่อยู่ ตัดตัวที่โอนสายได้",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
       "n": 4
@@ -124,25 +125,25 @@
       "section": "conversation",
       "question_type": "function",
       "rule": "C6",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "difficulty_level": 4,
+      "cefr": "B1",
       "domain": "civil_service",
-      "stem": "A: Good luck with your interview tomorrow!\nB: ______",
+      "stem": "A: We're collecting money for the staff who lost their homes in the flood.\nB: ______ How much do people usually give?",
       "options": {
-        "A": "Same to you!",
-        "B": "Thanks. I'll do my best.",
-        "C": "Never mind.",
-        "D": "Yes, I have."
+        "A": "That's none of my business.",
+        "B": "I'd be glad to help.",
+        "C": "It wasn't my fault at all.",
+        "D": "No, I haven't lost anything."
       },
       "key": "B",
-      "rationale_th": "A อวยพรให้ B โชคดีในการสัมภาษณ์ของ B เอง จึงตอบขอบคุณ",
+      "rationale_th": "B ถามต่อว่าคนอื่นบริจาคเท่าไร แปลว่า B ยินดีร่วมบริจาค",
       "distractor_notes_th": {
-        "A": "Same to you ใช้เมื่อคำอวยพรใช้กับทั้งคู่ แต่ A ไม่ได้ไปสัมภาษณ์",
-        "C": "ตอบคำขอโทษ",
-        "D": "แปลตรงตัว"
+        "A": "ปฏิเสธแบบไม่สุภาพ และขัดกับคำถามต่อว่าคนอื่นให้เท่าไร",
+        "C": "ใช้แก้ตัวเมื่อถูกกล่าวหา ไม่มีใครกล่าวหา B",
+        "D": "ทวนคำ lost แต่ A ไม่ได้ถามว่า B ทำของหาย"
       },
-      "trick_th": "Good luck with YOUR... (เรื่องของ B คนเดียว) → Thanks ส่วน Same to you ใช้เมื่อทั้งคู่ทำเรื่องเดียวกัน เช่น Have a nice weekend",
-      "trick_level": "solve",
+      "trick_th": "คำถามหลังช่อง (How much do people usually give?) บอกว่า B ตอบรับ → เลือกคำตอบรับ",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
       "n": 5
@@ -151,25 +152,25 @@
       "item_id": "KP-002-06",
       "section": "grammar",
       "question_type": "agreement_passive",
-      "rule": "PV2",
+      "rule": "SV1",
       "difficulty_level": 3,
       "cefr": "A2",
       "domain": "civil_service",
-      "stem": "The new staff members ______ to the director last Monday.",
+      "stem": "The list of successful candidates ______ on the notice board every Friday.",
       "options": {
-        "A": "introduce",
-        "B": "have introduced",
-        "C": "were introduced",
-        "D": "are introducing"
+        "A": "is posted",
+        "B": "are posted",
+        "C": "posts",
+        "D": "post"
       },
-      "key": "C",
-      "rationale_th": "พนักงานใหม่ถูกแนะนำต่อผู้อำนวยการ และ last Monday เป็นอดีต: were introduced",
+      "key": "A",
+      "rationale_th": "ตัดวลี of successful candidates ออก ประธานจริงคือ The list (เอกพจน์) และรายชื่อถูกติดประกาศ จึงใช้ is posted",
       "distractor_notes_th": {
-        "A": "active ปัจจุบัน",
-        "B": "active และใช้กับ last ไม่ได้",
-        "D": "active continuous"
+        "B": "ประธานจริงคือ The list (เอกพจน์) ไม่ใช่ candidates จึงใช้ are ไม่ได้",
+        "C": "active: รายชื่อไม่ได้ติดประกาศเอง ต้องเป็นผู้ถูกกระทำ",
+        "D": "active และเป็นรูปพหูพจน์ ผิดทั้งความหมายและการผันตามประธาน"
       },
-      "trick_th": "หลังช่องไม่มีกรรม (to the director ไม่ใช่กรรม) → passive + last → were + V3",
+      "trick_th": "ตัด of + นาม ออกแล้วหาประธานจริง + หลังช่องไม่มีกรรม → is/are + V3",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -178,26 +179,26 @@
     {
       "item_id": "KP-002-07",
       "section": "grammar",
-      "question_type": "agreement_passive",
-      "rule": "SV3",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "question_type": "passive",
+      "rule": "PV3",
+      "difficulty_level": 4,
+      "cefr": "B1",
       "domain": "civil_service",
-      "stem": "Each of the new officers ______ a desk near the window.",
+      "stem": "All complaints must ______ in writing within 30 days of the incident.",
       "options": {
-        "A": "has",
-        "B": "have",
-        "C": "are having",
-        "D": "were"
+        "A": "submit",
+        "B": "submitted",
+        "C": "be submitted",
+        "D": "be submitting"
       },
-      "key": "A",
-      "rationale_th": "Each of + พหูพจน์ ยังเป็นเอกพจน์: has",
+      "key": "C",
+      "rationale_th": "complaints ถูกยื่น จึงเป็น passive และหลัง must ใช้ be + V3: must be submitted",
       "distractor_notes_th": {
-        "B": "ผันตาม applicants",
-        "C": "are เป็นพหูพจน์",
-        "D": "อดีตและเป็นพหูพจน์"
+        "A": "active: เรื่องร้องเรียนไม่ได้ยื่นเอง ต้องเป็นผู้ถูกยื่น",
+        "B": "หลัง must ต้องเป็น V1 ใส่ V3 ตรง ๆ ไม่ได้ ต้องมี be",
+        "D": "เป็น continuous แบบ active ยังแปลว่าเรื่องร้องเรียนเป็นผู้ยื่นเอง"
       },
-      "trick_th": "Each (of) → เอกพจน์เสมอ ตัด have / are / were",
+      "trick_th": "modal + passive → must / should / will + be + V3",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -206,26 +207,26 @@
     {
       "item_id": "KP-002-08",
       "section": "grammar",
-      "question_type": "conditional_modal_relative",
-      "rule": "IF1",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 4,
+      "cefr": "B1",
       "domain": "civil_service",
-      "stem": "If the weather ______ good tomorrow, the ceremony will be held outside.",
+      "stem": "By the time the inspectors arrived, the staff ______ all the files.",
       "options": {
-        "A": "will be",
-        "B": "would be",
-        "C": "was",
-        "D": "is"
+        "A": "have prepared",
+        "B": "prepare",
+        "C": "will prepare",
+        "D": "had prepared"
       },
       "key": "D",
-      "rationale_th": "ประโยคหลักใช้ will จึงเป็น if แบบที่ 1 ประโยค if ใช้ present: is",
+      "rationale_th": "เตรียมแฟ้มเสร็จก่อนผู้ตรวจมาถึง (อดีตที่เกิดก่อนอีกอดีต) ใช้ past perfect: had prepared",
       "distractor_notes_th": {
-        "A": "ห้ามใช้ will ในประโยค if",
-        "B": "would ไม่ใช้ในประโยค if",
-        "C": "อดีตใช้คู่กับ would"
+        "A": "present perfect ผูกกับปัจจุบัน แต่เหตุการณ์ในประโยคนี้จบในอดีตแล้ว (arrived)",
+        "B": "present simple ใช้กับนิสัยหรือความจริง ไม่ตรงกับเรื่องในอดีต",
+        "C": "future ใช้กับอนาคต แต่ arrived เป็นอดีต"
       },
-      "trick_th": "อีกประโยคมี will → if + present แม้มี tomorrow",
+      "trick_th": "By the time + past simple → อีกประโยคใช้ had + V3",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -234,27 +235,27 @@
     {
       "item_id": "KP-002-09",
       "section": "grammar",
-      "question_type": "tense",
-      "rule": "T4",
+      "question_type": "connector",
+      "rule": "CX",
       "difficulty_level": 4,
       "cefr": "B1",
       "domain": "civil_service",
-      "stem": "The city ______ a new bus route since January.",
+      "stem": "The new online service saves time; ______, some older residents still prefer to visit the office in person.",
       "options": {
-        "A": "launched",
-        "B": "has launched",
-        "C": "launches",
-        "D": "is launch"
+        "A": "therefore",
+        "B": "however",
+        "C": "moreover",
+        "D": "because"
       },
       "key": "B",
-      "rationale_th": "since January ใช้ present perfect",
+      "rationale_th": "ประโยคแรกบอกข้อดีของบริการออนไลน์ ประโยคหลังบอกว่าบางคนยังชอบมาเอง (still) เป็นความขัดแย้ง จึงใช้ however",
       "distractor_notes_th": {
-        "A": "อดีตใช้กับ since ไม่ได้",
-        "C": "ปัจจุบันใช้กับ since ไม่ได้",
-        "D": "ผิดไวยากรณ์"
+        "A": "therefore = ดังนั้น บอกผลลัพธ์ แต่ประโยคหลังขัดกับประโยคแรก",
+        "C": "moreover = นอกจากนี้ ใช้เพิ่มข้อมูลไปทางเดียวกัน แต่ประโยคหลังขัดกัน",
+        "D": "because เป็นคำเชื่อมประโยคโดยตรง ไม่ใช้หลัง ; และตามด้วยจุลภาค"
       },
-      "trick_th": "since → has/have + V3",
-      "trick_level": "solve",
+      "trick_th": "; ____ , → คำเชื่อมกลุ่ม however / therefore / moreover ดูว่าขัดกัน (however) หรือเป็นผล (therefore)",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
       "n": 9
@@ -262,26 +263,26 @@
     {
       "item_id": "KP-002-10",
       "section": "grammar",
-      "question_type": "conditional_modal_relative",
-      "rule": "RC",
+      "question_type": "conditional",
+      "rule": "IF2",
       "difficulty_level": 5,
       "cefr": "B1",
       "domain": "civil_service",
-      "stem": "The officer ______ car was damaged in the flood received compensation.",
+      "stem": "If the department ______ more staff, it could process applications much faster.",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whose",
-        "D": "whom"
+        "A": "had",
+        "B": "has",
+        "C": "would have",
+        "D": "will have"
       },
-      "key": "C",
-      "rationale_th": "หลังช่องเป็นคำนาม car (รถของเจ้าหน้าที่) จึงใช้ whose",
+      "key": "A",
+      "rationale_th": "ประโยคหลังใช้ could + V1 = สมมติสิ่งที่ไม่จริงตอนนี้ (if แบบที่ 2) ประโยค if ใช้ past: had",
       "distractor_notes_th": {
-        "A": "who ตามด้วยกริยา",
-        "B": "which ใช้กับสิ่งของ",
-        "D": "whom ตามด้วยประธาน+กริยา"
+        "B": "has เป็น if แบบที่ 1 ประโยคหลักต้องใช้ will แต่ประโยคนี้ใช้ could",
+        "C": "ห้ามใช้ would ในประโยค if ใช้ได้เฉพาะประโยคหลัก",
+        "D": "ห้ามใช้ will ในประโยค if และไม่เข้ากับ could ในประโยคหลัก"
       },
-      "trick_th": "หลังช่องเป็นคำนาม → whose",
+      "trick_th": "ประโยคหลัง would / could + V1 → ประโยค if ใช้ V2 (were / had)",
       "trick_level": "solve",
       "status": "draft",
       "pool": "course",
@@ -290,26 +291,26 @@
     {
       "item_id": "KP-002-11",
       "section": "vocabulary",
-      "question_type": "vocabulary",
-      "rule": "V2",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "question_type": "context",
+      "rule": "V4",
+      "difficulty_level": 5,
+      "cefr": "B1",
       "domain": "civil_service",
-      "stem": "The district office will distribute free masks to residents.\nThe word \"distribute\" is closest in meaning to ______.",
+      "stem": "Mr. Prasert will ______ next September, when he reaches the age of 60.",
       "options": {
-        "A": "hand out",
-        "B": "sell",
-        "C": "collect",
-        "D": "produce"
+        "A": "resign",
+        "B": "recruit",
+        "C": "remain",
+        "D": "retire"
       },
-      "key": "A",
-      "rationale_th": "distribute = แจกจ่าย ตรงกับ hand out",
+      "key": "D",
+      "rationale_th": "reaches the age of 60 = อายุครบเกษียณ จึงใช้ retire (เกษียณอายุ)",
       "distractor_notes_th": {
-        "B": "ขาย ขัดกับ free",
-        "C": "เก็บรวบรวม ทิศตรงข้าม",
-        "D": "ผลิต"
+        "A": "resign = ลาออกเอง ไม่ได้เกิดเพราะอายุครบ 60",
+        "B": "recruit = รับคนเข้าทำงาน เป็นสิ่งที่หน่วยงานทำ ไม่ใช่สิ่งที่คนอายุครบ 60 ทำ",
+        "C": "remain = อยู่ต่อ ขัดกับเหตุผลเรื่องอายุครบ 60"
       },
-      "trick_th": "distribute ... to residents (ให้ประชาชน) + free → hand out ตัด sell ที่ขัดกับ free",
+      "trick_th": "เบาะแสในประโยค (age of 60) ชี้ความหมาย ระวัง resign / retire ที่สะกดคล้ายกัน",
       "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
@@ -318,26 +319,26 @@
     {
       "item_id": "KP-002-12",
       "section": "vocabulary",
-      "question_type": "vocabulary",
-      "rule": "V4",
-      "difficulty_level": 4,
-      "cefr": "B1",
+      "question_type": "synonym",
+      "rule": "V2",
+      "difficulty_level": 6,
+      "cefr": "B2",
       "domain": "civil_service",
-      "stem": "Applicants must have at least two years of relevant experience.\nThe word \"relevant\" is closest in meaning to ______.",
+      "stem": "The ministry will scrutinise every budget request before approving it.\nThe word \"scrutinise\" is closest in meaning to ______.",
       "options": {
-        "A": "recent",
-        "B": "long",
-        "C": "paid",
-        "D": "related"
+        "A": "sign quickly",
+        "B": "examine carefully",
+        "C": "turn down",
+        "D": "send back"
       },
-      "key": "D",
-      "rationale_th": "relevant experience = ประสบการณ์ที่เกี่ยวข้อง",
+      "key": "B",
+      "rationale_th": "scrutinise = ตรวจพิจารณาอย่างละเอียด ตรงกับ examine carefully",
       "distractor_notes_th": {
-        "A": "ล่าสุด",
-        "B": "ยาวนาน ซ้ำกับ two years",
-        "C": "ได้รับเงิน"
+        "A": "ตรงข้ามกับความหมาย scrutinise คือดูอย่างละเอียด ไม่ใช่รีบเซ็น",
+        "C": "turn down = ปฏิเสธ แต่ประโยคบอกว่าจะตรวจก่อนอนุมัติ ไม่ใช่ปฏิเสธ",
+        "D": "send back = ส่งคืน ไม่ได้บอกเรื่องการตรวจ"
       },
-      "trick_th": "relevant = related (เกี่ยวข้อง) พบบ่อยในประกาศรับสมัครงาน",
+      "trick_th": "before approving it = ทำก่อนอนุมัติ → การตรวจ ตัดตัวที่เป็นผลลัพธ์ (ปฏิเสธ ส่งคืน)",
       "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
@@ -346,27 +347,27 @@
     {
       "item_id": "KP-002-13",
       "section": "vocabulary",
-      "question_type": "vocabulary",
-      "rule": "V6",
-      "difficulty_level": 4,
-      "cefr": "B1",
+      "question_type": "synonym",
+      "rule": "V4",
+      "difficulty_level": 6,
+      "cefr": "B2",
       "domain": "civil_service",
-      "stem": "The new bridge will be beneficial to local farmers.\nWhich word is OPPOSITE in meaning to \"beneficial\"? ______",
+      "stem": "Several staff members were reluctant to transfer to the new provincial office.\nThe word \"reluctant\" is closest in meaning to ______.",
       "options": {
-        "A": "useful",
-        "B": "harmful",
-        "C": "expensive",
-        "D": "helpful"
+        "A": "unwilling",
+        "B": "eager",
+        "C": "unable",
+        "D": "invited"
       },
-      "key": "B",
-      "rationale_th": "beneficial = เป็นประโยชน์ ตรงข้ามคือ harmful = เป็นอันตราย",
+      "key": "A",
+      "rationale_th": "reluctant = ไม่เต็มใจ ลังเล ตรงกับ unwilling",
       "distractor_notes_th": {
-        "A": "ความหมายเหมือน",
-        "C": "แพง ไม่ใช่คำตรงข้าม",
-        "D": "ความหมายเหมือน"
+        "B": "eager = กระตือรือร้นอยากทำ ความหมายตรงข้าม",
+        "C": "unable = ทำไม่ได้ แต่ reluctant คือทำได้แต่ไม่อยากทำ",
+        "D": "invited = ได้รับเชิญ ไม่ได้บอกความรู้สึก"
       },
-      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน 2 ตัว (useful, helpful) ก่อน",
-      "trick_level": "narrow",
+      "trick_th": "ระวังคู่ unwilling (ไม่อยาก) กับ unable (ไม่สามารถ)",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
       "n": 13
@@ -374,27 +375,27 @@
     {
       "item_id": "KP-002-14",
       "section": "vocabulary",
-      "question_type": "vocabulary",
-      "rule": "V5",
-      "difficulty_level": 3,
-      "cefr": "A2",
+      "question_type": "antonym",
+      "rule": "V6",
+      "difficulty_level": 6,
+      "cefr": "B2",
       "domain": "civil_service",
-      "stem": "Please ______ the document carefully before you sign it.",
+      "stem": "Wearing a safety helmet is mandatory for all workers on the site.\nWhich word is OPPOSITE in meaning to \"mandatory\"? ______",
       "options": {
-        "A": "look",
-        "B": "see",
-        "C": "read",
-        "D": "watch"
+        "A": "compulsory",
+        "B": "official",
+        "C": "optional",
+        "D": "dangerous"
       },
       "key": "C",
-      "rationale_th": "อ่านเอกสาร = read the document",
+      "rationale_th": "mandatory = บังคับ ตรงข้ามคือ optional = เลือกได้ ไม่บังคับ",
       "distractor_notes_th": {
-        "A": "look ต้องมี at",
-        "B": "see = เห็น ไม่ใช่อ่านอย่างตั้งใจ",
-        "D": "watch ใช้กับสิ่งที่เคลื่อนไหว"
+        "A": "compulsory = บังคับ ความหมายเหมือน mandatory ไม่ใช่ตรงข้าม",
+        "B": "official = เป็นทางการ ไม่ได้ตรงข้ามกับคำว่าบังคับ",
+        "D": "dangerous = อันตราย ไม่เกี่ยวกับการบังคับหรือไม่บังคับ"
       },
-      "trick_th": "เอกสารคู่กับ read ส่วน look ต้องมี at ตามหลัง",
-      "trick_level": "solve",
+      "trick_th": "ข้อ OPPOSITE: ตัวเลือกที่ความหมายเหมือน (compulsory) คือกับดักอันดับหนึ่ง",
+      "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
       "n": 14
@@ -402,26 +403,26 @@
     {
       "item_id": "KP-002-15",
       "section": "vocabulary",
-      "question_type": "vocabulary",
-      "rule": "V6",
+      "question_type": "phrasal_verb",
+      "rule": "PH",
       "difficulty_level": 5,
       "cefr": "B1",
       "domain": "civil_service",
-      "stem": "The mayor gave a brief speech at the opening ceremony.\nThe word \"brief\" is closest in meaning to ______.",
+      "stem": "Because of the storm warning, the district has ______ the boat race planned for Sunday.",
       "options": {
-        "A": "short",
-        "B": "long",
-        "C": "formal",
-        "D": "funny"
+        "A": "called on",
+        "B": "put on",
+        "C": "looked into",
+        "D": "called off"
       },
-      "key": "A",
-      "rationale_th": "brief = สั้น กระชับ",
+      "key": "D",
+      "rationale_th": "มีพายุจึงต้องยกเลิกงาน call off = cancel",
       "distractor_notes_th": {
-        "B": "ความหมายตรงข้าม",
-        "C": "เป็นทางการ",
-        "D": "ตลก"
+        "A": "call on = ไปเยี่ยม หรือขอให้ใครทำ ไม่ใช่การยกเลิกงาน",
+        "B": "put on = จัดงานขึ้น ขัดกับเหตุผลเรื่องพายุ",
+        "C": "look into = ตรวจสอบ สืบหา ไม่เข้ากับงานแข่งเรือ"
       },
-      "trick_th": "brief = short ตัดคำตรงข้าม (long) ก่อน",
+      "trick_th": "phrasal verb = กริยาคำเดียว: call off = cancel · look into = investigate",
       "trick_level": "meaning",
       "status": "draft",
       "pool": "course",
@@ -436,33 +437,33 @@
         {
           "passage_type": "notice",
           "title": "",
-          "body": "SUMMER READING PROGRAM FOR CHILDREN\n\nNakhon City Public Library invites children aged 7 to 12 to join its free Summer Reading Program from 1 April to 31 May. Children who read ten books will get a certificate and a small gift. Parents can sign up their children at the front desk or on the library's Facebook page.\n\nEvery Saturday at 10:00 a.m., there is a storytelling session in the children's room. Places are limited to 25 children per session, so please come early. The library will be closed from 13 to 15 April for Songkran.\n\nFor more information, call 042-511-200."
+          "body": "NA SAI MUNICIPAL WATERWORKS\nNotice of Temporary Water Supply Interruption\n\nPlease be informed that the water supply to Moo 2, Moo 5 and Moo 7 of Tambon Na Sai will be interrupted from 9:00 p.m. on Tuesday, 14 April, until 5:00 a.m. on Wednesday, 15 April. The interruption is necessary so that a damaged main pipe beside Route 211 can be replaced. The work has been scheduled overnight in order to minimise inconvenience to households and businesses.\n\nCustomers are advised to store enough water for at least one night before the interruption begins. When the supply is restored, the water may look cloudy for a short period. This is not harmful, but customers should let the tap run for a few minutes before use.\n\nIf the supply has not returned by 7:00 a.m. on 15 April, please contact the waterworks office on 042-810-330 or report the problem through the office's LINE account. We apologise for any inconvenience caused."
         }
       ],
       "items": [
         {
           "item_id": "KP-002-16",
           "section": "reading",
-          "question_type": "main_idea_purpose",
+          "question_type": "purpose",
           "rule": "S1",
           "difficulty_level": 3,
           "cefr": "A2",
           "domain": "civil_service",
-          "question": "What is the main purpose of the notice?",
+          "question": "What is the purpose of this notice?",
           "options": {
-            "A": "To invite children to join a reading program",
-            "B": "To announce that the library is closing",
-            "C": "To ask parents to donate books",
-            "D": "To advertise jobs at the library"
+            "A": "To ask customers to pay their water bills",
+            "B": "To announce a new way to report problems",
+            "C": "To warn users that water will be cut off for repairs",
+            "D": "To explain why water prices will rise"
           },
-          "key": "A",
-          "rationale_th": "หัวเรื่องและประโยคแรก: invites children ... to join its free Summer Reading Program",
+          "key": "C",
+          "rationale_th": "ประกาศแจ้งว่าน้ำจะหยุดไหลชั่วคราวเพื่อเปลี่ยนท่อที่ชำรุด",
           "distractor_notes_th": {
-            "B": "ปิดแค่ช่วงสงกรานต์ เป็นรายละเอียด",
-            "C": "ไม่ได้ขอบริจาคหนังสือ",
-            "D": "ไม่ได้รับสมัครงาน"
+            "A": "ประกาศไม่ได้พูดถึงการชำระค่าน้ำ",
+            "B": "LINE เป็นช่องทางแจ้งปัญหาท้ายประกาศ ไม่ใช่เรื่องหลัก",
+            "D": "ประกาศไม่ได้พูดถึงราคาน้ำ"
           },
-          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_th": "หัวเรื่อง (Temporary Water Supply Interruption) บอกจุดประสงค์ ตัดตัวที่เป็นรายละเอียดท้ายประกาศ",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
@@ -476,21 +477,21 @@
           "difficulty_level": 3,
           "cefr": "A2",
           "domain": "civil_service",
-          "question": "What must children do to receive a certificate?",
+          "question": "How long will the water supply be interrupted?",
           "options": {
-            "A": "Attend every storytelling session",
-            "B": "Register on Facebook",
-            "C": "Read ten books during the program",
-            "D": "Visit the library every Saturday"
+            "A": "About eight hours",
+            "B": "About two hours",
+            "C": "One full day",
+            "D": "Two days"
           },
-          "key": "C",
-          "rationale_th": "Children who read ten books during the program will receive a certificate",
+          "key": "A",
+          "rationale_th": "21.00 น. ถึง 05.00 น. = 8 ชั่วโมง",
           "distractor_notes_th": {
-            "A": "ไม่ได้บังคับเข้าทุกครั้ง",
-            "B": "Facebook เป็นแค่ช่องทางลงทะเบียน",
-            "D": "วันเสาร์คือวันเล่านิทาน ไม่ใช่เงื่อนไข"
+            "B": "ตัวเลข 2 มาจาก Moo 2 ไม่ใช่จำนวนชั่วโมง",
+            "C": "เริ่ม 3 ทุ่มถึงตี 5 ไม่ถึงหนึ่งวัน",
+            "D": "วันที่ 14–15 เม.ย. เป็นคืนเดียวต่อเนื่อง ไม่ใช่สองวันเต็ม"
           },
-          "trick_th": "scan หา certificate แล้วอ่านประโยคนั้นทั้งประโยค",
+          "trick_th": "ข้อเวลา: นับจากเวลาเริ่มถึงเวลาสิ้นสุด อย่าดูแค่วันที่",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
@@ -499,27 +500,27 @@
         {
           "item_id": "KP-002-18",
           "section": "reading",
-          "question_type": "word_in_context",
-          "rule": "S4",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "civil_service",
-          "question": "In paragraph 2, \"Places are limited to 25 children per session\" means",
+          "question": "Why will the work be done at night?",
           "options": {
-            "A": "Each session lasts 25 minutes.",
-            "B": "Only 25 children can join each session.",
-            "C": "25 children have already joined.",
-            "D": "Each child can join 25 sessions."
+            "A": "Because the road is closed during the day",
+            "B": "To cause fewer problems for water users",
+            "C": "Because the pipe gets too hot in the day",
+            "D": "To save electricity for the office"
           },
           "key": "B",
-          "rationale_th": "limited to 25 children per session = แต่ละรอบรับได้ไม่เกิน 25 คน",
+          "rationale_th": "in order to minimise inconvenience to households and businesses = เพื่อให้ผู้ใช้น้ำเดือดร้อนน้อยที่สุด",
           "distractor_notes_th": {
-            "A": "25 คือจำนวนเด็ก ไม่ใช่นาที",
-            "C": "ไม่ได้บอกว่ามีคนสมัครแล้ว 25 คน",
-            "D": "สลับความหมาย: 25 คือจำนวนเด็กต่อรอบ ไม่ใช่จำนวนรอบ"
+            "A": "ประกาศไม่ได้บอกว่าถนนปิดตอนกลางวัน",
+            "C": "ประกาศไม่ได้พูดถึงอุณหภูมิของท่อ",
+            "D": "ประกาศไม่ได้พูดถึงการประหยัดไฟ"
           },
-          "trick_th": "limited to + ตัวเลข = ไม่เกินเท่านั้น ระวังตัวเลือกที่เอาตัวเลขไปใช้กับสิ่งอื่น (นาที, จำนวนรอบ)",
-          "trick_level": "meaning",
+          "trick_th": "paraphrase: minimise inconvenience = cause fewer problems · households and businesses = water users",
+          "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
           "n": 18
@@ -527,27 +528,27 @@
         {
           "item_id": "KP-002-19",
           "section": "reading",
-          "question_type": "inference",
-          "rule": "N2",
+          "question_type": "word_in_context",
+          "rule": "N3",
           "difficulty_level": 5,
           "cefr": "B1",
           "domain": "civil_service",
-          "question": "What can be inferred about the storytelling sessions?",
+          "question": "The word \"restored\" in paragraph 2 is closest in meaning to ______.",
           "options": {
-            "A": "They are only for parents.",
-            "B": "They last all day.",
-            "C": "They cost 25 baht.",
-            "D": "They may become full."
+            "A": "cleaned",
+            "B": "increased",
+            "C": "checked",
+            "D": "brought back"
           },
           "key": "D",
-          "rationale_th": "ที่นั่งจำกัด 25 คนและแนะนำให้มาเร็ว แปลว่าอาจเต็ม",
+          "rationale_th": "When the supply is restored = เมื่อน้ำกลับมาไหลตามเดิม restore = นำกลับคืน",
           "distractor_notes_th": {
-            "A": "จัดในห้องเด็ก สำหรับเด็ก",
-            "B": "เริ่ม 10 โมง ไม่ได้บอกว่าทั้งวัน",
-            "C": "25 คือจำนวนที่นั่ง ไม่ใช่ราคา"
+            "A": "น้ำที่กลับมาอาจยังขุ่น จึงไม่ได้แปลว่าทำให้สะอาด",
+            "B": "increased = เพิ่มขึ้น แต่ประโยคหมายถึงน้ำกลับมาไหลอีกครั้ง",
+            "C": "checked = ตรวจสอบ ไม่ได้แปลว่ากลับมาใช้ได้"
           },
-          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ limited + arrive early = อาจเต็ม ระวังตัวเลข 25 ที่ถูกเปลี่ยนเป็นราคา",
-          "trick_level": "strategy",
+          "trick_th": "re- = กลับมาอีกครั้ง แล้วลองแทนในประโยค: When the supply is brought back",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "course",
           "n": 19
@@ -555,26 +556,26 @@
         {
           "item_id": "KP-002-20",
           "section": "reading",
-          "question_type": "detail",
-          "rule": "S2",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "civil_service",
-          "question": "When is the library closed?",
+          "question": "What should a customer most likely do if the water looks cloudy at 6:00 a.m. on 15 April?",
           "options": {
-            "A": "Every Saturday",
-            "B": "On 1 April",
-            "C": "On 31 May",
-            "D": "On 14 April"
+            "A": "Let the tap run for a few minutes",
+            "B": "Call the waterworks office at once",
+            "C": "Store more water for another night",
+            "D": "Stop using the water for a whole day"
           },
-          "key": "D",
-          "rationale_th": "the library will be closed from 13 to 15 April ซึ่งรวมวันที่ 14 เมษายน",
+          "key": "A",
+          "rationale_th": "6 โมงเช้าน้ำกลับมาแล้ว (หลังตี 5) และประกาศบอกว่าน้ำขุ่นไม่อันตราย ให้เปิดก๊อกทิ้งไว้ไม่กี่นาที",
           "distractor_notes_th": {
-            "A": "วันเสาร์มีเล่านิทาน ห้องสมุดเปิด",
-            "B": "วันเริ่มโครงการ",
-            "C": "วันจบโครงการ"
+            "B": "ให้โทรแจ้งเมื่อน้ำยังไม่มาถึง 7 โมง แต่ตอนนี้น้ำมาแล้ว แค่ขุ่น",
+            "C": "การเก็บน้ำต้องทำก่อนน้ำหยุดไหล ไม่ใช่หลังน้ำกลับมา",
+            "D": "ประกาศบอกว่าน้ำขุ่นไม่เป็นอันตราย แค่เปิดทิ้งไว้สักครู่"
           },
-          "trick_th": "scan หา closed ระวังวันที่อื่นในบทความ (1 April, 31 May = ช่วงโครงการ)",
+          "trick_th": "อนุมาน: ใส่สถานการณ์ในคำถามลงในเงื่อนไขของบทความ (น้ำมาแล้ว + ขุ่น) แล้วหาประโยคที่ตรงเงื่อนไขนั้น",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
@@ -587,9 +588,9 @@
       "section": "reading",
       "passages": [
         {
-          "passage_type": "email",
+          "passage_type": "article",
           "title": "",
-          "body": "To: All department heads\nFrom: Provincial Governor's Office\nSubject: Energy-saving measures\n\nOur electricity bill went up by 18 percent last year. To save money, these rules will start on 1 June. Air conditioners must be set at 26°C or higher and turned off during lunch, from 12:00 to 1:00 p.m. Lights in meeting rooms must be switched off when nobody is using them. Staff are also encouraged to use the stairs instead of the lift for one or two floors.\n\nEach department should choose one officer to check that the rules are followed and send a report to this office every month. The department that saves the most energy by December will get a certificate from the governor."
+          "body": "Provincial hospital widens video consultation service\n\nPatients with long-term illnesses at Thung Sai Provincial Hospital will soon be able to see their doctors by video call instead of travelling to the hospital for every check-up, the hospital director announced on Monday.\n\nThe service, which was tested with 300 diabetes patients last year, will be extended to patients with high blood pressure and heart disease from 1 July. According to the hospital, patients in the trial saved an average of 450 baht per visit on transport and did not have to take a day off work. Medicines prescribed during a video call are sent to the patient's nearest sub-district health centre, where they can be collected free of charge.\n\nHowever, the director stressed that video calls are not suitable for every patient. Those who need blood tests, or whose condition has become worse, must still attend in person. Patients who wish to join should register with a nurse at their next appointment and must have a smartphone with an internet connection.\n\nThe hospital hopes the scheme will cut waiting times at its outpatient department, where about 1,200 patients are seen each day."
         }
       ],
       "items": [
@@ -598,24 +599,24 @@
           "section": "reading",
           "question_type": "main_idea_purpose",
           "rule": "S1",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "civil_service",
-          "question": "What is the email mainly about?",
+          "question": "What is the article mainly about?",
           "options": {
-            "A": "A new air-conditioning system",
-            "B": "A plan to hire more officers",
-            "C": "Ways to reduce electricity use",
-            "D": "The governor's visit in December"
+            "A": "A new hospital being built in the province",
+            "B": "A hospital widening its online doctor service",
+            "C": "A shortage of doctors at the hospital",
+            "D": "A rise in the number of diabetes patients"
           },
-          "key": "C",
-          "rationale_th": "ทั้งอีเมลพูดถึงมาตรการประหยัดไฟ (Energy-saving measures)",
+          "key": "B",
+          "rationale_th": "หัวข่าวและย่อหน้าแรกบอกว่าโรงพยาบาลขยายบริการพบแพทย์ทางวิดีโอ",
           "distractor_notes_th": {
-            "A": "แอร์เป็นแค่ส่วนหนึ่งของมาตรการ ไม่มีระบบใหม่",
-            "B": "ให้เลือกเจ้าหน้าที่ที่มีอยู่ ไม่ได้จ้างเพิ่ม",
-            "D": "ธันวาคมคือเวลาประกาศหน่วยงานที่ประหยัดที่สุด"
+            "A": "บทความพูดถึงบริการของโรงพยาบาลเดิม ไม่มีการสร้างโรงพยาบาลใหม่",
+            "C": "บทความไม่ได้บอกว่าหมอขาดแคลน",
+            "D": "ผู้ป่วยเบาหวาน 300 คนเป็นกลุ่มทดลอง ไม่ใช่ข่าวว่าผู้ป่วยเพิ่มขึ้น"
           },
-          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_th": "ข่าว: หัวข่าว + ย่อหน้าแรกคือใจความหลัก ตัวเลขในย่อหน้าต่อมาเป็นรายละเอียด",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
@@ -624,26 +625,26 @@
         {
           "item_id": "KP-002-22",
           "section": "reading",
-          "question_type": "inference",
-          "rule": "N2",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 4,
+          "cefr": "B1",
           "domain": "civil_service",
-          "question": "Why are these measures being introduced?",
+          "question": "Who could use the service before 1 July?",
           "options": {
-            "A": "Because electricity costs have gone up",
-            "B": "Because the lifts are broken",
-            "C": "Because staff work too late",
-            "D": "Because the governor received a certificate"
+            "A": "All patients with heart disease",
+            "B": "Anyone who owns a smartphone",
+            "C": "Diabetes patients in the trial",
+            "D": "Patients with high blood pressure"
           },
-          "key": "A",
-          "rationale_th": "ประโยคแรก: ค่าไฟขึ้น 18% ตามด้วย To save money",
+          "key": "C",
+          "rationale_th": "บริการนี้ทดลองกับผู้ป่วยเบาหวาน 300 คนเมื่อปีที่แล้ว และจะขยายไปกลุ่มอื่นตั้งแต่ 1 ก.ค.",
           "distractor_notes_th": {
-            "B": "ไม่ได้บอกว่าลิฟต์เสีย",
-            "C": "ไม่ได้พูดถึงการทำงานดึก",
-            "D": "ใบประกาศเป็นรางวัลให้หน่วยงาน ไม่ใช่เหตุผล"
+            "A": "ผู้ป่วยโรคหัวใจจะเริ่มใช้ได้ตั้งแต่ 1 ก.ค. ไม่ใช่ก่อนหน้านั้น",
+            "B": "สมาร์ตโฟนเป็นเงื่อนไขหนึ่ง แต่ไม่ได้แปลว่าใครก็ใช้ได้",
+            "D": "ผู้ป่วยความดันสูงจะเริ่มใช้ได้ตั้งแต่ 1 ก.ค."
           },
-          "trick_th": "คำถาม Why → หา To + กริยา / because ในบทความ (To save money) แล้วดูประโยคก่อนหน้า",
+          "trick_th": "คำถามมีวันที่ (before 1 July) → scan หาวันที่นั้น แล้วดูว่ากลุ่มไหนอยู่ก่อนหรือหลัง",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
@@ -654,25 +655,25 @@
           "section": "reading",
           "question_type": "not_true",
           "rule": "N1",
-          "difficulty_level": 5,
+          "difficulty_level": 4,
           "cefr": "B1",
           "domain": "civil_service",
-          "question": "Which of the following is NOT a required measure?",
+          "question": "Which is NOT mentioned as a benefit for patients in the trial?",
           "options": {
-            "A": "Setting air conditioners at 26°C or higher",
-            "B": "Turning off air conditioners at lunchtime",
-            "C": "Switching off lights in empty meeting rooms",
-            "D": "Using the stairs instead of the lift"
+            "A": "Saving money on transport",
+            "B": "Not having to take a day off",
+            "C": "Collecting medicine nearby",
+            "D": "Having blood tests at home"
           },
           "key": "D",
-          "rationale_th": "ข้อ A, B, C ใช้คำว่า must (บังคับ) ส่วนการใช้บันไดใช้ encouraged (สนับสนุน ไม่บังคับ)",
+          "rationale_th": "บทความบอกว่าผู้ที่ต้องตรวจเลือดยังต้องมาโรงพยาบาล จึงไม่มีการตรวจเลือดที่บ้าน",
           "distractor_notes_th": {
-            "A": "บังคับ: must be set at 26°C",
-            "B": "บังคับ: turned off during the lunch break",
-            "C": "บังคับ: must be switched off"
+            "A": "บทความบอกว่าประหยัดค่าเดินทางเฉลี่ย 450 บาทต่อครั้ง",
+            "B": "บทความบอกว่าไม่ต้องลางาน (did not have to take a day off work)",
+            "C": "บทความบอกว่ารับยาได้ที่ รพ.สต. ใกล้บ้านโดยไม่เสียเงิน"
           },
-          "trick_th": "ข้อ NOT ข้อนี้ทุกตัวมีในบทความ ต้องดูระดับ: must (บังคับ) ต่างจาก encouraged (สนับสนุน) คำถามถามเฉพาะ required",
-          "trick_level": "narrow",
+          "trick_th": "ข้อ NOT: หาทีละตัวในบทความแล้วตัด ตัวที่บทความบอกตรงข้าม (ต้องมาตรวจเลือดเอง) คือคำตอบ",
+          "trick_level": "strategy",
           "status": "draft",
           "pool": "course",
           "n": 23
@@ -681,26 +682,26 @@
           "item_id": "KP-002-24",
           "section": "reading",
           "question_type": "word_in_context",
-          "rule": "S4",
-          "difficulty_level": 4,
+          "rule": "N3",
+          "difficulty_level": 5,
           "cefr": "B1",
           "domain": "civil_service",
-          "question": "In paragraph 2, the word \"followed\" is closest in meaning to",
+          "question": "The word \"stressed\" in paragraph 3 is closest in meaning to ______.",
           "options": {
-            "A": "chased",
-            "B": "obeyed",
-            "C": "written",
-            "D": "announced"
+            "A": "emphasised",
+            "B": "worried",
+            "C": "denied",
+            "D": "suggested"
           },
-          "key": "B",
-          "rationale_th": "check that the measures are followed = ตรวจว่ามีการปฏิบัติตามมาตรการ",
+          "key": "A",
+          "rationale_th": "the director stressed that... = ผู้อำนวยการย้ำว่า... stress ในที่นี้ = emphasise",
           "distractor_notes_th": {
-            "A": "ไล่ตาม ความหมายที่คุ้นของ follow แต่ไม่เข้าประโยค",
-            "C": "เขียน",
-            "D": "ประกาศ"
+            "B": "stressed ที่แปลว่า 'เครียด' ใช้กับความรู้สึก แต่ในประโยคนี้ตามด้วย that + ข้อความที่พูด",
+            "C": "denied = ปฏิเสธว่าไม่จริง แต่ผู้อำนวยการยืนยันข้อความนั้น",
+            "D": "suggested = เสนอแนะ เบากว่า ไม่ได้มีความหมายว่าย้ำ"
           },
-          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
-          "trick_level": "narrow",
+          "trick_th": "stress + that + ข้อความ = ย้ำ ไม่ใช่เครียด ข้อสอบชอบใช้ความหมายที่สองของคำ",
+          "trick_level": "meaning",
           "status": "draft",
           "pool": "course",
           "n": 24
@@ -708,26 +709,26 @@
         {
           "item_id": "KP-002-25",
           "section": "reading",
-          "question_type": "detail",
-          "rule": "S2",
-          "difficulty_level": 3,
-          "cefr": "A2",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 6,
+          "cefr": "B2",
           "domain": "civil_service",
-          "question": "What will the department that saves the most energy receive?",
+          "question": "Which patient would most likely be asked to come to the hospital in person?",
           "options": {
-            "A": "Extra budget",
-            "B": "A new air conditioner",
-            "C": "A certificate from the governor",
-            "D": "A day off"
+            "A": "A diabetes patient whose condition is stable",
+            "B": "A patient who lives far from the hospital",
+            "C": "A heart patient whose symptoms are worse",
+            "D": "A patient who works on weekdays"
           },
           "key": "C",
-          "rationale_th": "will receive a certificate from the governor",
+          "rationale_th": "ผู้ที่อาการแย่ลง (whose condition has become worse) ต้องมาพบแพทย์ที่โรงพยาบาล",
           "distractor_notes_th": {
-            "A": "ไม่ได้พูดถึงงบเพิ่ม",
-            "B": "ไม่ได้พูดถึงแอร์ใหม่",
-            "D": "ไม่ได้พูดถึงวันหยุด"
+            "A": "อาการคงที่จึงใช้วิดีโอคอลได้ตามปกติ",
+            "B": "คนบ้านไกลคือกลุ่มที่บริการนี้ช่วยประหยัดค่าเดินทาง",
+            "D": "บริการนี้ช่วยให้ไม่ต้องลางาน คนทำงานจึงเหมาะกับวิดีโอคอล"
           },
-          "trick_th": "scan หา receive แล้วอ่านประโยคนั้น",
+          "trick_th": "อนุมาน: จับคู่ตัวเลือกกับเงื่อนไข must still attend in person (ตรวจเลือด / อาการแย่ลง)",
           "trick_level": "strategy",
           "status": "draft",
           "pool": "course",

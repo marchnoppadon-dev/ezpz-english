@@ -1,0 +1,868 @@
+"""KR-001 (30-item free diagnostic) + KR-002 (50-item mock, lesson K10), version 2.
+
+Recalibrated 2026-12-01 to the owner-approved ครูผู้ช่วย ภาค ข mix (review/exam-difficulty-2026-12.md section 4):
+B1 15% / B2 55% / C1 30%, average difficulty about 6.6 (4-5 = B1, 6-7 = B2, 8-9 = C1).
+About a third of each set is linguistics + teaching-methodology content (sections ph, tm), and both reading
+passages are on applied-linguistics topics. Same set_ids, item_ids, section layout and reading groups as version 1.
+
+Row (key-first): (section, rule, qtype, level, cefr, stem_or_question, [key, d1, d2, d3], rationale_th,
+                  [note_d1, note_d2, note_d3], trick_th, trick_level)
+Key letters come from a fixed seeded plan, so the output is reproducible.
+Run:  py -3.12 -X utf8 tools/generators/make_kr_v2.py   then rerun tools/apply_patches.py and the pipeline.
+"""
+import json
+import random
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+L = "ABCD"
+SECTIONS = [["gr", "ไวยากรณ์ขั้นสูง"], ["vc", "คำศัพท์และ collocation"], ["ph", "สัทศาสตร์และภาษาศาสตร์"],
+            ["tm", "วิธีสอนและการวัดผล"], ["pr", "บทสนทนาและการใช้ภาษา"], ["rd", "การอ่านเชิงวิชาการ"]]
+LESSONS = {"gr": "K02, K03, K04", "vc": "K05", "ph": "K06", "tm": "K07, K08", "pr": "K05", "rd": "K09"}
+CEFR_OF = {4: "B1", 5: "B1", 6: "B2", 7: "B2", 8: "C1", 9: "C1"}
+RECAL = ("Version 2 (2026-12-01): recalibrated to the real ภาค ข level approved by the owner "
+         "(B1 15% / B2 55% / C1 30%, average difficulty about 6.6; linguistics + methodology about a third of the set; "
+         "see review/exam-difficulty-2026-12.md section 4). Generator: tools/generators/make_kr_v2.py.")
+
+# =====================================================================================================  KR-001
+KR1 = [
+ # ---------------------------------------------------------------- gr 1-8 (C1 x3, B2 x5)
+ ("gr", "IV1", "inversion_only_after", 8, "C1",
+  "Only after the results had been checked twice ______ to release them to parents.",
+  ["did the committee agree", "the committee agreed", "had agreed the committee", "the committee did agree"],
+  "Only after + อนุประโยค ขึ้นต้นประโยค ส่วนประโยคหลักต้องสลับกริยาช่วยไว้หน้าประธาน จึงเป็น did the committee agree",
+  ["ไม่ได้สลับกริยาช่วยกับประธาน ใช้ได้เมื่อ Only after ... ไม่ได้ขึ้นต้นประโยค",
+   "สลับผิดที่ ต้องย้ายแค่ had ไปหน้าประธาน (had the committee agreed) ไม่ใช่ย้ายประธานไปท้าย",
+   "did อยู่หลังประธาน เป็นรูปเน้นย้ำของประโยคธรรมดา ยังไม่ได้สลับ"],
+  "Only after / Only when / Not until ขึ้นต้นประโยค → ประโยคหลักใช้ กริยาช่วย + ประธาน", "solve"),
+ ("gr", "IF1", "mixed_conditional", 8, "C1",
+  "If she ______ the scholarship in 2020, she would be working as a lecturer in Australia now.",
+  ["had accepted", "accepted", "would have accepted", "has accepted"],
+  "เงื่อนไขเป็นอดีต (in 2020) แต่ผลเป็นปัจจุบัน (would be working ... now) คือ mixed conditional: If + had V3 → would + V1",
+  ["past simple ใช้กับ If แบบที่ 2 ซึ่งสมมติเรื่องปัจจุบัน แต่ in 2020 เป็นอดีต",
+   "would ไม่อยู่ในส่วน If ต้องอยู่ในส่วนผลเท่านั้น",
+   "present perfect ไม่ใช้สมมติสิ่งที่ไม่จริงในอดีต และไม่เข้ากับ in 2020"],
+  "If อดีต + ผล now → If had V3 แล้วผลใช้ would V1", "solve"),
+ ("gr", "RC3", "participle_clause", 8, "C1",
+  "______ in a rural district for over a decade, Mr. Somchai understands the challenges of multi-grade classrooms.",
+  ["Having taught", "Being taught", "Taught", "To teach"],
+  "ประธานคือ Mr. Somchai เป็นผู้สอน และการสอนเกิดก่อนและต่อเนื่องมา (for over a decade) จึงใช้ Having + V3",
+  ["Being taught เป็นรูปถูกกระทำ แปลว่าถูกสอน แต่ Mr. Somchai เป็นคนสอน",
+   "Taught ขึ้นต้นประโยคมีความหมายถูกกระทำ (ถูกสอน) เช่นกัน",
+   "To teach บอกจุดประสงค์ (เพื่อจะสอน) ไม่เข้ากับ for over a decade ที่บอกว่าสอนมาแล้ว"],
+  "ประธานทำเอง + ทำมาก่อน → Having V3", "solve"),
+ ("gr", "SJ2", "its_high_time", 7, "B2",
+  "It's high time the ministry ______ the outdated textbook list.",
+  ["revised", "revises", "will revise", "has revised"],
+  "It's (high) time + ประธาน + V2 แปลว่าถึงเวลาที่ควรทำแล้ว (แต่ยังไม่ได้ทำ) แม้ความหมายเป็นปัจจุบัน",
+  ["V1 เติม s เป็นปัจจุบันธรรมดา โครงสร้างนี้ต้องใช้ V2",
+   "will ไม่ใช้หลัง It's high time",
+   "has revised แปลว่าทำไปแล้ว ขัดกับความหมายว่ายังไม่ได้ทำ"],
+  "It's time / It's high time / would rather + ประธานอื่น → V2", "solve"),
+ ("gr", "PV3", "passive_reporting", 6, "B2",
+  "The former minister ______ to have introduced the policy without consulting teachers.",
+  ["is believed", "believes", "is believing", "has believed"],
+  "โครงสร้าง passive รายงาน: ประธาน + is believed/said + to have V3 (เชื่อกันว่าเขาได้ทำ) คนอื่นเป็นผู้เชื่อ ไม่ใช่รัฐมนตรี",
+  ["believes เป็นรูปผู้กระทำ ต้องตามด้วย that หรือ himself to have V3 ไม่ตามด้วย to have V3 ตรง ๆ",
+   "believe เป็นกริยาแสดงความคิด ไม่ใช้รูป -ing และยังไม่ใช่รูปถูกกระทำ",
+   "has believed เป็นรูปผู้กระทำเช่นกัน และ believe ไม่ตามด้วย to have V3"],
+  "เห็น ___ to have V3 → is said / is believed / is thought", "solve"),
+ ("gr", "AG2", "agreement_number_of", 6, "B2",
+  "The number of applicants for teaching posts in the north ______ steadily since 2022.",
+  ["has risen", "have risen", "were rising", "rise"],
+  "The number of ... ประธานคือ number (เอกพจน์) และ since 2022 ต้องใช้ present perfect จึงเป็น has risen",
+  ["have ผันตาม applicants แต่ประธานจริงคือ the number",
+   "were เป็นพหูพจน์ และ past continuous ไม่ใช้กับ since",
+   "V1 ไม่เติม s ผิดทั้งการผันและกาล (since ต้องใช้ perfect)"],
+  "The number of → เอกพจน์ / A number of → พหูพจน์; เห็น since → have/has V3", "solve"),
+ ("gr", "VP2", "remember_ing", 7, "B2",
+  "I clearly remember ______ the exam room door before I left, so someone else must have opened it.",
+  ["locking", "to lock", "lock", "locked"],
+  "remember + V-ing = จำได้ว่าได้ทำไปแล้ว ผู้พูดจำได้ว่าล็อกประตูก่อนออกไป จึงสรุปว่าคนอื่นเปิด",
+  ["remember to V = อย่าลืมทำ (สิ่งที่ยังต้องทำ) ไม่เข้ากับการเล่าว่าทำไปแล้ว",
+   "remember ไม่ตามด้วย V1 เปล่า",
+   "remember ไม่ตามด้วย V2 ต้องเป็น V-ing หรือ to V"],
+  "remember/forget/regret + V-ing = ทำไปแล้ว · + to V = ยังต้องทำ", "meaning"),
+ ("gr", "RS2", "reported_question", 6, "B2",
+  "The inspector asked the teachers ______ the new reading programme.",
+  ["how long they had been using", "how long had they been using", "how long have they been using", "how long did they use"],
+  "คำถามแบบรายงาน (asked ...) ใช้ลำดับประโยคบอกเล่า ประธานก่อนกริยา และถอยกาลตาม asked",
+  ["สลับ had ไว้หน้าประธาน ซึ่งเป็นลำดับคำถามตรง ใช้ในคำถามรายงานไม่ได้",
+   "ลำดับคำถามตรงและไม่ถอยกาล",
+   "ใช้ did แบบคำถามตรง คำถามรายงานไม่ใช้ do/did"],
+  "asked + wh- → wh- + ประธาน + กริยา (ไม่สลับ)", "solve"),
+ # ---------------------------------------------------------------- vc 9-13 (C1 x2, B2 x3)
+ ("vc", "CO1", "collocation_verb_noun", 6, "B2",
+  "Before changing the curriculum, the committee decided to ______ a needs analysis with teachers and parents.",
+  ["conduct", "carry", "raise", "commit"],
+  "conduct + analysis / research / survey เป็นคู่คำที่ใช้กันในงานวิชาการ แปลว่า ดำเนินการ",
+  ["carry ต้องมี out (carry out an analysis) ถ้าไม่มี out ความหมายคือ ถือ",
+   "raise ใช้กับ a question / funds / awareness ไม่ใช้กับ analysis",
+   "commit ใช้กับ a crime / an error ความหมายเชิงลบ ไม่ใช้กับ analysis"],
+  "analysis / research / survey / interview → conduct หรือ carry out", "meaning"),
+ ("vc", "CO2", "adjective_preposition", 8, "C1",
+  "The success of the project was largely ______ to the dedication of the volunteer tutors.",
+  ["attributable", "responsible", "accountable", "grateful"],
+  "be attributable to = เป็นผลมาจาก ความสำเร็จเกิดจากความทุ่มเทของอาสาสมัคร",
+  ["responsible ใช้กับ for (be responsible for) และประธานต้องเป็นผู้ทำให้เกิด ไม่ใช่ผลที่เกิด",
+   "accountable to = ต้องรับผิดชอบต่อใครบางคน ใช้กับคน ไม่ใช้กับความสำเร็จ",
+   "grateful to = รู้สึกขอบคุณ ใช้กับคนที่มีความรู้สึก ไม่ใช้กับ success"],
+  "ผล + be attributable to + สาเหตุ (= be due to)", "meaning"),
+ ("vc", "CO4", "education_term", 6, "B2",
+  "Exit tickets and quick quizzes that a teacher uses during a unit to adjust the next lesson are examples of ______ assessment.",
+  ["formative", "summative", "standardised", "proficiency"],
+  "formative assessment ใช้ระหว่างเรียนเพื่อดูความเข้าใจแล้วปรับการสอนครั้งต่อไป (assessment for learning)",
+  ["summative ใช้ตอนจบหน่วยหรือภาคเพื่อสรุปผลและให้เกรด ไม่ได้ใช้ปรับบทเรียนถัดไป",
+   "standardised คือแบบทดสอบมาตรฐานที่ใช้เหมือนกันกับผู้สอบจำนวนมาก ไม่ใช่ quiz สั้น ๆ ในห้อง",
+   "proficiency วัดความสามารถทางภาษาโดยรวม ไม่ผูกกับหน่วยการเรียน"],
+  "during a unit + adjust teaching → formative · end of unit + grade → summative", "narrow"),
+ ("vc", "CO4", "vocabulary_confusables", 8, "C1",
+  "Her argument was so ______ that even colleagues who had opposed the plan were persuaded.",
+  ["compelling", "compulsory", "complacent", "compliant"],
+  "compelling = น่าเชื่อถือ มีพลังโน้มน้าว เข้ากับ even colleagues who had opposed ... were persuaded",
+  ["compulsory = บังคับ (เช่น compulsory subject) ใช้กับกฎหรือวิชา ไม่ใช้กับข้อโต้แย้ง",
+   "complacent = ชะล่าใจ พอใจในตัวเองจนประมาท ไม่ทำให้ใครเชื่อ",
+   "compliant = ยอมทำตาม ใช้กับคนหรือระบบที่ทำตามกฎ ไม่ใช่ข้อโต้แย้ง"],
+  "persuaded → ข้อโต้แย้งต้อง 'มีพลังโน้มน้าว' = compelling / convincing", "meaning"),
+ ("vc", "CO1", "collocation_verb_noun", 6, "B2",
+  "After weeks of debate, the staff finally ______ a compromise on the homework policy.",
+  ["struck", "hit", "beat", "won"],
+  "strike a compromise / strike a deal = ตกลงกันได้ เป็นคู่คำตายตัว",
+  ["hit ใช้กับ a target / a problem ไม่ใช้กับ compromise",
+   "beat = เอาชนะ ใช้กับคู่แข่ง ไม่ใช้กับข้อตกลง",
+   "won ใช้กับ a prize / an argument ข้อตกลงร่วมกันไม่มีฝ่ายชนะ"],
+  "compromise / deal / balance → strike หรือ reach", "meaning"),
+ # ---------------------------------------------------------------- ph 14-17 (B1, B2 x2, C1)
+ ("ph", "PH2", "s_ending_sound", 5, "B1",
+  "In which word is the final -s pronounced /ɪz/?",
+  ["judges", "books", "plays", "months"],
+  "judge ลงท้ายด้วยเสียง /dʒ/ ซึ่งเป็นเสียงเสียดแทรก เมื่อเติม -s จึงออกเสียง /ɪz/",
+  ["book ลงท้าย /k/ ไม่ก้อง -s จึงออกเสียง /s/",
+   "play ลงท้ายด้วยสระ (ก้อง) -s จึงออกเสียง /z/",
+   "month ลงท้าย /θ/ ไม่ก้อง -s จึงออกเสียง /s/ ไม่เพิ่มพยางค์"],
+  "ท้ายคำเป็นเสียง s z ʃ ʒ tʃ dʒ → -s/-es = /ɪz/ (เพิ่ม 1 พยางค์)", "solve"),
+ ("ph", "MO1", "derivational_morpheme", 6, "B2",
+  "Which word contains a derivational suffix?",
+  ["kindness", "books", "walked", "taller"],
+  "-ness เปลี่ยนคุณศัพท์ kind เป็นคำนาม kindness คือหน่วยคำเติมที่สร้างคำใหม่ (derivational)",
+  ["-s ในพหูพจน์เป็น inflectional เปลี่ยนแค่จำนวน ไม่เปลี่ยนชนิดคำ",
+   "-ed บอกอดีต เป็น inflectional ยังเป็นกริยาเหมือนเดิม",
+   "-er ขั้นกว่าของคุณศัพท์เป็น inflectional (tall ยังเป็นคุณศัพท์) ต่างจาก -er ใน teacher"],
+  "derivational = เปลี่ยนชนิดคำหรือความหมาย · inflectional ภาษาอังกฤษมีแค่ 8 ตัว (-s, -ed, -ing, -er, -est ...)", "narrow"),
+ ("ph", "PH3", "word_stress_noun_verb", 6, "B2",
+  "Which word changes its stress when used as a verb rather than a noun?",
+  ["record", "promise", "visit", "answer"],
+  "record คำนามเน้นพยางค์แรก (REcord) กริยาเน้นพยางค์หลัง (reCORD)",
+  ["promise เน้นพยางค์แรกทั้งคำนามและกริยา",
+   "visit เน้นพยางค์แรกทั้งคำนามและกริยา",
+   "answer เน้นพยางค์แรกทั้งคำนามและกริยา"],
+  "คู่คำนาม-กริยา เช่น record, present, object, increase → คำนามหนักหน้า กริยาหนักหลัง", "narrow"),
+ ("ph", "LI1", "structural_ambiguity", 8, "C1",
+  "\"Old men and women were seated at the front of the hall.\" This sentence has two possible meanings. "
+  "This is an example of ______ ambiguity.",
+  ["structural", "lexical", "phonological", "pragmatic"],
+  "old ขยายแค่ men หรือขยายทั้ง men and women ก็ได้ ความกำกวมเกิดจากการจัดกลุ่มคำในโครงสร้าง จึงเป็น structural (syntactic) ambiguity",
+  ["lexical ambiguity คือคำเดียวมีหลายความหมาย เช่น bank แต่ทุกคำในประโยคนี้มีความหมายเดียว",
+   "phonological ambiguity เกิดจากเสียงพูดที่ฟังได้สองแบบ เช่น an ice man / a nice man ไม่ใช่กรณีนี้",
+   "pragmatic ambiguity ขึ้นกับบริบทและเจตนาผู้พูด แต่ที่นี่กำกวมจากตัวประโยคเอง"],
+  "ถามว่าคำขยายครอบคลุมแค่ไหน → structural · คำเดียวสองความหมาย → lexical", "narrow"),
+ # ---------------------------------------------------------------- tm 18-23 (B1, B2 x4, C1)
+ ("tm", "AS1", "assessment_type", 5, "B1",
+  "A test given at the start of a course to find out what students already know and what they still need to learn is a ______ test.",
+  ["diagnostic", "achievement", "proficiency", "summative"],
+  "diagnostic test ใช้ก่อนเรียนเพื่อหาจุดแข็งจุดอ่อน แล้ววางแผนการสอน",
+  ["achievement test วัดสิ่งที่เรียนไปแล้วหลังจบบทหรือรายวิชา ไม่ได้วัดตอนเริ่ม",
+   "proficiency test วัดความสามารถทางภาษาทั่วไป ไม่ผูกกับรายวิชาใด",
+   "summative ใช้ตอนจบเพื่อสรุปผล ตรงข้ามกับ at the start"],
+  "at the start + what they need → diagnostic", "narrow"),
+ ("tm", "TM6", "tblt_framework", 6, "B2",
+  "In Willis's framework for Task-Based Language Teaching, which stage comes FIRST?",
+  ["Pre-task: introducing the topic and task", "Language focus: analysing forms from the task",
+   "Report: groups present their results", "Controlled drill of a target structure"],
+  "กรอบของ Willis มี 3 ขั้น: pre-task (แนะนำหัวข้อและงาน) → task cycle (task, planning, report) → language focus",
+  ["language focus อยู่ขั้นสุดท้าย หลังทำงานเสร็จ ไม่ใช่ขั้นแรก",
+   "report อยู่ท้าย task cycle หลังผู้เรียนทำงานและวางแผนการรายงานแล้ว",
+   "drill แบบควบคุมเป็นขั้น Practice ของ PPP ไม่ใช่ขั้นในกรอบ TBLT"],
+  "TBLT = งานก่อน รูปภาษาทีหลัง (ตรงข้ามกับ PPP)", "narrow"),
+ ("tm", "AS4", "error_correction_type", 7, "B2",
+  "Student: \"She don't like spicy food.\"\nTeacher: \"She DON'T?\" (repeating the error with rising intonation)\n"
+  "Which type of corrective feedback is the teacher using?",
+  ["repetition", "recast", "clarification request", "explicit correction"],
+  "ครูพูดส่วนที่ผิดซ้ำและขึ้นเสียงสูงเพื่อให้นักเรียนรู้ตัวและแก้เอง ตามการแบ่งของ Lyster & Ranta เรียกว่า repetition",
+  ["recast คือครูพูดประโยคที่ถูกให้ฟังทันที (She doesn't like ...) แต่ครูพูดคำที่ผิดซ้ำ",
+   "clarification request คือถามว่าไม่เข้าใจ เช่น Pardon? / What do you mean? ไม่ได้ชี้ที่คำผิด",
+   "explicit correction คือบอกตรง ๆ ว่าผิดและให้รูปที่ถูก ซึ่งครูไม่ได้ให้รูปที่ถูก"],
+  "ครูพูดคำผิดซ้ำ = repetition · ครูพูดรูปถูกแทน = recast · ครูบอกว่าผิด + ให้รูปถูก = explicit", "narrow"),
+ ("tm", "TM8", "sla_krashen", 6, "B2",
+  "According to Krashen's Input Hypothesis, learners acquire language best when they receive input that is ______.",
+  ["slightly beyond their current level", "exactly at their current level",
+   "far beyond their current level", "corrected by the teacher at once"],
+  "Krashen เสนอ i+1 คือ input ที่เข้าใจได้แต่สูงกว่าระดับปัจจุบันเล็กน้อย",
+  ["ระดับเดียวกันพอดีคือ i ไม่มี +1 ผู้เรียนจึงไม่ได้เรียนรู้สิ่งใหม่",
+   "ยากเกินไปจนไม่เข้าใจ ไม่เป็น comprehensible input",
+   "Krashen ให้ความสำคัญกับการรับ input ที่เข้าใจได้ ไม่ใช่การแก้ข้อผิดทันที"],
+  "Krashen = i+1 + comprehensible input + affective filter", "solve"),
+ ("tm", "AS2", "test_reliability", 6, "B2",
+  "Two trained raters mark the same speaking recording and give very different scores. "
+  "The test has a problem with ______.",
+  ["inter-rater reliability", "content validity", "washback", "practicality"],
+  "ผู้ตรวจสองคนให้คะแนนงานเดียวกันไม่ตรงกัน แสดงว่าความเที่ยงระหว่างผู้ตรวจ (inter-rater reliability) ต่ำ",
+  ["content validity ถามว่าข้อสอบครอบคลุมเนื้อหาที่ควรวัดหรือไม่ ไม่เกี่ยวกับคะแนนไม่ตรงกัน",
+   "washback คือผลของข้อสอบต่อการสอนและการเรียน ไม่ใช่ความคงที่ของคะแนน",
+   "practicality คือความสะดวกเรื่องเวลา งบ และคน ไม่ใช่คะแนนที่ไม่ตรงกัน"],
+  "คะแนนไม่คงที่ → reliability · วัดไม่ตรงสิ่งที่ต้องการ → validity", "narrow"),
+ ("tm", "TM8", "sla_fossilization", 8, "C1",
+  "A learner has lived abroad for fifteen years and speaks fluently, but still says \"He go\" in almost every "
+  "conversation despite frequent correction. This persistent error is best described as ______.",
+  ["fossilization", "overgeneralization", "a performance mistake", "the silent period"],
+  "ข้อผิดที่ฝังแน่นไม่หายไปแม้เรียนและถูกแก้มานาน เรียกว่า fossilization ของ interlanguage",
+  ["overgeneralization คือใช้กฎกว้างเกินไป เช่น goed หรือ childs แต่ he go คือขาด -s ไม่ใช่การขยายกฎ",
+   "mistake คือพลั้งเผลอที่ผู้เรียนแก้เองได้และเกิดเป็นครั้งคราว แต่ข้อนี้ผิดเกือบทุกครั้ง",
+   "silent period คือช่วงแรกที่ผู้เรียนฟังแต่ยังไม่พูด แต่ผู้เรียนคนนี้พูดคล่องแล้ว"],
+  "ผิดซ้ำนานหลายปีแม้ถูกแก้ → fossilization", "narrow"),
+ # ---------------------------------------------------------------- pr 24-26 (B1, B2 x2)
+ ("pr", "PR2", "declining_politely", 5, "B1",
+  "A: Could you possibly cover my Friday class? I have a medical appointment.\nB: ______ I've got a workshop all afternoon.",
+  ["I'm afraid I can't.", "Sure, no problem.", "Yes, I'd love to.", "I'm sure you can."],
+  "ประโยคหลังช่อง (มีอบรมทั้งบ่าย) บอกว่า B ไม่ว่าง จึงต้องปฏิเสธอย่างสุภาพ I'm afraid I can't.",
+  ["รับปากว่าได้ ขัดกับประโยคหลังที่บอกว่าติดอบรม",
+   "ตอบรับยินดี ขัดกับประโยคหลังเช่นกัน",
+   "ตอบไม่ตรง A ขอให้ B สอนแทน ไม่ได้ถามว่า A ทำได้หรือไม่"],
+  "ดูประโยคหลังช่องก่อน → บอกว่าตอบรับหรือปฏิเสธ", "narrow"),
+ ("pr", "PR3", "implicature", 6, "B2",
+  "A: Did the new teacher's first lesson go well?\nB: Well, at least the projector worked.\nWhat does B imply?",
+  ["Most of the lesson went badly.", "The lesson was a great success.", "B did not see the lesson.",
+   "The projector had been broken before."],
+  "at least + เรื่องเล็กน้อย บอกเป็นนัยว่าส่วนอื่นไม่ดี สิ่งเดียวที่ดีคือโปรเจกเตอร์",
+  ["ขัดกับ at least ซึ่งใช้เมื่อหาข้อดีจากเรื่องที่ไม่ดี",
+   "B รู้ว่าโปรเจกเตอร์ใช้ได้ แสดงว่า B เห็นหรือรู้เรื่องในคาบนั้น",
+   "B ไม่ได้พูดถึงอดีตของโปรเจกเตอร์ เป็นการอ่านเกินคำพูด"],
+  "at least + เรื่องเล็ก = ส่วนใหญ่แย่", "meaning"),
+ ("pr", "PR2", "register_parent", 6, "B2",
+  "Which reply is the most appropriate way for a teacher to decline a parent's request to raise a grade?",
+  ["I understand, but it follows the rubric.", "Sorry, that's not your business.",
+   "OK, I'll change it to keep you happy.", "Ask your child why it's so low."],
+  "ยอมรับความรู้สึกผู้ปกครองก่อน (I understand) แล้วให้เหตุผลตามเกณฑ์ เป็นการปฏิเสธที่สุภาพและเป็นมืออาชีพ",
+  ["หยาบและปัดความรับผิดชอบ ผู้ปกครองมีสิทธิ์ถามเรื่องคะแนนลูก",
+   "ไม่ได้ปฏิเสธตามโจทย์ และเปลี่ยนคะแนนตามใจผู้ปกครองไม่เป็นธรรม",
+   "โยนความผิดให้เด็กและไม่ได้อธิบายเกณฑ์ ไม่สุภาพ"],
+  "ปฏิเสธสุภาพ = รับรู้ความรู้สึก + but + เหตุผล", "strategy"),
+]
+
+KR1_PASSAGE = (
+    "Washback refers to the influence that a test has on teaching and learning. When a high-stakes examination "
+    "rewards only the recognition of grammatical forms, teachers may understandably narrow their lessons to "
+    "multiple-choice drills, even if the curriculum explicitly calls for speaking and writing. In such cases the "
+    "washback is said to be negative: the test, rather than the curriculum, quietly becomes the syllabus.\n\n"
+    "Washback is not inevitably harmful, however. Several studies have found that adding an oral component to a "
+    "national examination prompted teachers to devote more class time to speaking. Yet the same studies caution that "
+    "the change was often superficial. Teachers adopted the format of the new tasks, rehearsing model answers with "
+    "their classes, without necessarily adopting the communicative principles the reform was meant to promote.\n\n"
+    "This gap between format and philosophy suggests that redesigning a test is a necessary but insufficient "
+    "condition for changing classroom practice. Without sustained professional development, and without assessment "
+    "literacy among teachers, even a well-designed examination may simply produce a new set of drills. Policy makers "
+    "who expect a test alone to transform teaching are therefore likely to be disappointed.")
+
+KR1_READ = [
+ ("rd", "RD1", "main_idea", 8, "C1",
+  "What is the writer's main point?",
+  ["Changing a test alone rarely changes how teachers teach.", "High-stakes tests should be removed from all schools.",
+   "Oral tests always improve students' speaking skills.", "Teachers resist every kind of curriculum reform."],
+  "ย่อหน้าสุดท้ายสรุปว่าการออกแบบข้อสอบใหม่จำเป็นแต่ไม่พอ (necessary but insufficient) ต้องมีการพัฒนาครูด้วย",
+  ["ผู้เขียนไม่ได้เสนอให้ยกเลิกข้อสอบ แต่บอกว่าข้อสอบอย่างเดียวไม่พอ",
+   "always เกินจริง บทความบอกว่าการเปลี่ยนแปลงมักเป็นแค่ผิวเผิน",
+   "every เกินจริง ครูปรับตามรูปแบบข้อสอบใหม่ ไม่ได้ต่อต้านทุกอย่าง"],
+  "main idea อยู่ในย่อหน้าสรุป (suggests that ... / therefore) และตัดตัวเลือกที่มี always / every", "strategy"),
+ ("rd", "RD2", "detail", 5, "B1",
+  "According to the passage, what may teachers do when a test rewards only grammar recognition?",
+  ["Focus their lessons on multiple-choice practice", "Spend more time on speaking and writing",
+   "Ask the ministry to change the curriculum", "Stop preparing students for the examination"],
+  "ประโยคที่ 2 บอกว่า teachers may ... narrow their lessons to multiple-choice drills",
+  ["ตรงข้าม บทความบอกว่าครูสอนแคบลงแม้หลักสูตรให้สอนพูดและเขียน",
+   "บทความไม่ได้พูดถึงการขอให้กระทรวงเปลี่ยนหลักสูตร",
+   "ตรงข้าม ครูเตรียมนักเรียนสอบมากขึ้น ไม่ได้หยุด"],
+  "หา paraphrase ของ narrow their lessons to multiple-choice drills", "narrow"),
+ ("rd", "RD4", "phrase_meaning", 8, "C1",
+  "The phrase \"the test ... quietly becomes the syllabus\" suggests that ______.",
+  ["the exam, not the official plan, decides what is taught", "teachers secretly write the national examination",
+   "a new official syllabus replaces the curriculum", "students prepare quietly for the test at home"],
+  "rather than the curriculum บอกว่าข้อสอบมาแทนที่หลักสูตรโดยไม่มีใครประกาศ ครูสอนตามข้อสอบ",
+  ["บทความไม่ได้บอกว่าครูเป็นคนออกข้อสอบ",
+   "ไม่มีเอกสารทางการฉบับใหม่ quietly หมายถึงเกิดขึ้นเองโดยไม่ประกาศ",
+   "quietly ไม่ได้แปลว่านักเรียนอ่านหนังสือเงียบ ๆ เป็นการตีความตามตัวอักษร"],
+  "อ่านประโยคเต็ม: the test, rather than the curriculum → ข้อสอบมาแทนหลักสูตร", "meaning"),
+ ("rd", "RD3", "purpose_of_example", 7, "B2",
+  "Why does the writer mention teachers \"rehearsing model answers\"?",
+  ["To show the change was only on the surface", "To praise teachers for preparing students well",
+   "To prove that oral tests are badly designed", "To explain why speaking time decreased"],
+  "ตัวอย่างนี้ตามหลัง the change was often superficial ครูเปลี่ยนแค่รูปแบบ ไม่ได้เปลี่ยนหลักการสอนเพื่อการสื่อสาร",
+  ["ผู้เขียนไม่ได้ชม ใช้เป็นหลักฐานว่าเปลี่ยนแค่ผิวเผิน",
+   "บทความไม่ได้บอกว่าข้อสอบพูดออกแบบไม่ดี ปัญหาอยู่ที่การนำไปใช้",
+   "ขัดกับบทความที่บอกว่าครูใช้เวลาฝึกพูดมากขึ้น"],
+  "ถามว่าทำไมยกตัวอย่าง → ดูประโยคก่อนหน้า (Yet ... superficial)", "strategy"),
+]
+
+KR1_META = {
+    "mode": "pass", "title": "ครูผู้ช่วย วิชาเอกภาษาอังกฤษ · แบบวัดพื้นฐาน", "src": "kru", "goal": "สอบครูผู้ช่วย",
+    "bar": "ครูผู้ช่วย ภาค ข วิชาเอกอังกฤษ · 30 ข้อ 40 นาที · เป้าหมาย 18 ข้อ (60%)",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามแนวข้อสอบภาค ข วิชาเอกภาษาอังกฤษที่พบบ่อย ไม่ใช่ข้อสอบจริง "
+            "ปรับความยากให้ใกล้ข้อสอบจริงแล้ว (ธ.ค. 2569) ขอบเขตเนื้อหาจริงของแต่ละปีขึ้นกับประกาศรับสมัคร",
+    "pass_head": "ถึงเกณฑ์ 60% แล้ว",
+    "pass_advice": "พื้นฐานวิชาเอกพร้อมแล้ว ฝึกข้อสอบเต็มชุดเพื่อรักษาความเร็ว และทวนหมวดที่ได้ % ต่ำสุดในตาราง",
+    "near_head": "ใกล้ถึงเกณฑ์แล้ว",
+    "near_advice": "ทวนหมวดที่ได้ % ต่ำสุดในตารางด้านล่าง โดยเฉพาะไวยากรณ์ขั้นสูงและวิธีสอน แล้วทำใหม่",
+    "low_head": "ควรปูพื้นฐานวิชาเอกก่อน",
+    "low_advice": "เริ่มจากไวยากรณ์ขั้นสูง (กลุ่มที่ตอบได้จากโครงสร้าง) และศัพท์วิธีสอน ซึ่งเก็บคะแนนได้เร็วที่สุด",
+    "near_from": 14,
+    "error_note": "ข้อสอบ 30 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ ใช้ดูความพร้อมคร่าว ๆ",
+    "lessons": LESSONS,
+}
+
+# =====================================================================================================  KR-002
+KR2 = [
+ # ---------------------------------------------------------------- gr 1-12 (C1 x5, B2 x6, B1)
+ ("gr", "IV1", "inversion_negative", 9, "C1",
+  "Under no circumstances ______ to leave the examination room during the first hour.",
+  ["are candidates permitted", "candidates are permitted", "candidates permitted", "do candidates permitted"],
+  "Under no circumstances (คำปฏิเสธ) ขึ้นต้นประโยค ต้องสลับ be ไว้หน้าประธาน: are candidates permitted",
+  ["ไม่ได้สลับกริยาช่วยกับประธาน",
+   "ขาด be ทำให้ไม่มีกริยาแท้ และรูปถูกกระทำต้องมี be + V3",
+   "do ใช้กับกริยาแท้ V1 แต่ permitted เป็น V3 ของรูปถูกกระทำ ต้องใช้ are"],
+  "Under no circumstances / On no account / Never ขึ้นต้น → กริยาช่วย + ประธาน", "solve"),
+ ("gr", "IF2", "inverted_conditional", 8, "C1",
+  "______ the training budget not been cut, the school could have sent more teachers to the conference.",
+  ["Had", "If", "Were", "Should"],
+  "Had + ประธาน + (not) V3 = If + ประธาน + had (not) V3 เป็น If แบบที่ 3 ที่ตัด If แล้วสลับ had",
+  ["If ต้องตามด้วย had (If the budget had not been cut) ไม่มี had ประโยคจึงผิด",
+   "Were ใช้กลับประโยค If แบบที่ 2 แต่ been ต้องตามหลัง had",
+   "Should ใช้กลับประโยค If แบบที่ 1 ตามด้วย V1 ไม่ใช่ been"],
+  "ผลเป็น could/would have V3 + มี been ในช่อง If → Had", "solve"),
+ ("gr", "RC1", "preposition_whom", 8, "C1",
+  "The mentor ______ I owe most of my classroom skills retired last year.",
+  ["to whom", "whom", "to who", "for which"],
+  "owe something to someone ต้องมี to และหลังบุพบทใช้ whom แทนคน: to whom I owe ...",
+  ["ขาด to ซึ่งต้องมีตาม owe ... to someone",
+   "หลังบุพบทต้องใช้ whom ไม่ใช้ who",
+   "which ใช้กับสิ่งของ และ owe ใช้กับ to ไม่ใช่ for"],
+  "ดูกริยาในอนุประโยคว่าต้องใช้บุพบทอะไร แล้วยกบุพบทมาไว้หน้า whom/which", "solve"),
+ ("gr", "IV2", "so_adjective_inversion", 8, "C1",
+  "So ______ that several parents wrote to thank the school.",
+  ["moving was the ceremony", "the ceremony was moving", "was the ceremony moving", "moving the ceremony was"],
+  "So + คุณศัพท์ ขึ้นต้นประโยค ต้องสลับ: So + adj + be + ประธาน + that ...",
+  ["ไม่ได้สลับ ใช้ได้ในรูป The ceremony was so moving that ...",
+   "วางคุณศัพท์ผิดที่ ต้องอยู่ติด So",
+   "สลับไม่ครบ be ต้องอยู่หน้าประธาน"],
+  "So + adj ขึ้นต้น → So adj + be + ประธาน", "solve"),
+ ("gr", "SJ2", "would_rather_past", 8, "C1",
+  "I would rather the students ______ their phones during group discussions.",
+  ["didn't use", "don't use", "won't use", "haven't used"],
+  "would rather + ประธานอื่น + V2 ใช้แสดงความต้องการต่อการกระทำของคนอื่นในปัจจุบัน/อนาคต",
+  ["V1 ปัจจุบันไม่ใช้หลัง would rather + ประธานอื่น",
+   "will ไม่ใช้หลัง would rather",
+   "present perfect บอกว่าทำไปแล้ว ไม่ใช่ความต้องการต่อสิ่งที่จะเกิด"],
+  "would rather + ประธานคนเดียวกัน → V1 · + ประธานอื่น → V2", "solve"),
+ ("gr", "TA3", "past_perfect_continuous", 7, "B2",
+  "The students were exhausted because they ______ for the national test since early morning.",
+  ["had been revising", "have been revising", "were revised", "revise"],
+  "เหตุการณ์ทำต่อเนื่องมาจนถึงจุดหนึ่งในอดีต (were exhausted) ใช้ past perfect continuous",
+  ["present perfect continuous ต่อเนื่องถึงปัจจุบัน แต่เรื่องนี้เล่าในอดีต (were)",
+   "รูปถูกกระทำ แปลว่านักเรียนถูกทบทวน ไม่มีความหมาย",
+   "ปัจจุบันธรรมดาไม่เข้ากับ since และเรื่องในอดีต"],
+  "อดีต + since/for ต่อเนื่องถึงจุดนั้น → had been V-ing", "solve"),
+ ("gr", "AG3", "agreement_together_with", 6, "B2",
+  "The head of department, together with two senior teachers, ______ to observe the lesson tomorrow.",
+  ["is going", "are going", "were going", "have gone"],
+  "together with ... ไม่นับรวมในประธาน ประธานคือ The head (เอกพจน์) และ tomorrow เป็นอนาคต",
+  ["are ผันตาม teachers ที่อยู่ในวลีแทรก",
+   "were เป็นพหูพจน์และอดีต ไม่เข้ากับ tomorrow",
+   "have gone เป็นพหูพจน์และบอกว่าไปแล้ว ขัดกับ tomorrow"],
+  "ตัดวลี together with / along with / as well as ออกก่อน แล้วผันตามประธานตัวแรก", "solve"),
+ ("gr", "PV2", "causative_have", 6, "B2",
+  "We need to have the language lab ______ before the new term starts.",
+  ["rewired", "rewire", "rewiring", "to rewire"],
+  "have + สิ่งของ + V3 (causative) ให้คนอื่นทำให้ ห้องแล็บถูกเดินสายใหม่",
+  ["have + ผู้ทำ + V1 ใช้เมื่อกรรมเป็นคนที่ลงมือทำ ห้องแล็บเดินสายเองไม่ได้",
+   "V-ing ไม่ใช้กับ have + สิ่งของ ในความหมายให้คนอื่นทำ",
+   "have ในโครงสร้างนี้ไม่ตามด้วย to V"],
+  "have/get + สิ่งของ → V3", "solve"),
+ ("gr", "VP2", "regret_to", 7, "B2",
+  "I regret ______ you that your application has been unsuccessful.",
+  ["to inform", "informing", "inform", "to have informed"],
+  "regret to + inform / tell / say = เสียใจที่ต้องแจ้ง (กำลังจะแจ้งตอนนี้) เป็นภาษาจดหมายทางการ",
+  ["regret + V-ing = เสียใจที่ได้ทำไปแล้ว ไม่ใช่การแจ้งข่าวตอนนี้",
+   "regret ไม่ตามด้วย V1 เปล่า",
+   "to have informed บอกว่าแจ้งไปแล้วในอดีต แต่ผู้เขียนกำลังแจ้งในจดหมายนี้"],
+  "regret to inform = ขอแจ้งด้วยความเสียใจ (ข่าวร้ายในจดหมาย)", "meaning"),
+ ("gr", "RS1", "reported_speech_will", 6, "B2",
+  "\"I will mark your essays tonight,\" the teacher said.\n→ The teacher said that she ______ our essays that night.",
+  ["would mark", "will mark", "had marked", "marks"],
+  "กริยาเล่า said เป็นอดีต จึงถอย will เป็น would และ tonight เปลี่ยนเป็น that night",
+  ["ไม่ถอยกาล ขัดกับ that night ที่เปลี่ยนแล้ว",
+   "had marked บอกว่าตรวจไปแล้ว แต่ประโยคเดิมเป็นอนาคต",
+   "ปัจจุบันธรรมดาไม่ถอยกาลและไม่ได้บอกอนาคต"],
+  "will → would · tonight → that night", "solve"),
+ ("gr", "RC3", "reduced_relative_passive", 6, "B2",
+  "Most of the books ______ to the school library last year were in English.",
+  ["donated", "donating", "were donated", "which donated"],
+  "ลดรูป which were donated → donated (V3) เพราะหนังสือถูกบริจาค",
+  ["V-ing ใช้ลดรูปเมื่อเป็นผู้กระทำ แต่หนังสือบริจาคเองไม่ได้",
+   "ทำให้ประโยคมีกริยาแท้สองตัว (were donated ... were) โดยไม่มีคำเชื่อม",
+   "which donated เป็นรูปผู้กระทำ ต้องเป็น which were donated"],
+  "คำนามถูกกระทำ → ลดรูปเป็น V3 · ทำเอง → V-ing", "solve"),
+ ("gr", "IF1", "first_conditional_passive", 4, "B1",
+  "If it rains heavily tomorrow, the sports day ______ postponed.",
+  ["will be", "would be", "is", "was"],
+  "If + V1 (rains) เป็น If แบบที่ 1 ผลใช้ will + V1 และวันกีฬาถูกเลื่อน จึงเป็น will be postponed",
+  ["would ใช้กับ If แบบที่ 2 (If it rained)",
+   "ส่วนผลของ If แบบที่ 1 ต้องมี will ไม่ใช่ปัจจุบันธรรมดา",
+   "อดีตขัดกับ tomorrow"],
+  "If + V1 → will + V1", "solve"),
+ # ---------------------------------------------------------------- vc 13-20 (B1, B2 x4, C1 x3)
+ ("vc", "CO3", "phrasal_verb_school", 5, "B1",
+  "Please ______ your homework by Friday; late work will not be accepted.",
+  ["hand in", "hand out", "give up", "put off"],
+  "hand in = ส่งงาน เข้ากับ by Friday และ late work",
+  ["hand out = แจกให้คนอื่น เป็นสิ่งที่ครูทำ ไม่ใช่นักเรียนส่งงาน",
+   "give up = ยอมแพ้ เลิกทำ ไม่เข้ากับกำหนดส่ง",
+   "put off = เลื่อนออกไป ขัดกับ late work will not be accepted"],
+  "by + วันกำหนด + homework → hand in", "meaning"),
+ ("vc", "CO2", "adjective_preposition", 6, "B2",
+  "Many teachers are slow to change their methods because they are not familiar ______ digital tools.",
+  ["with", "to", "about", "for"],
+  "คน + be familiar with + สิ่งที่รู้จัก ครูไม่คุ้นเคยกับเครื่องมือดิจิทัล",
+  ["familiar to ใช้เมื่อประธานเป็นสิ่งที่คนรู้จัก (The tools are familiar to teachers) กลับทิศ",
+   "familiar ไม่ใช้กับ about",
+   "familiar ไม่ใช้กับ for"],
+  "คน + familiar with + สิ่ง · สิ่ง + familiar to + คน", "solve"),
+ ("vc", "CO1", "vocabulary_confusables", 7, "B2",
+  "The school has decided to strictly ______ the rule that bans phones during lessons.",
+  ["enforce", "enhance", "endure", "enrol"],
+  "enforce a rule / law = บังคับใช้กฎอย่างจริงจัง เข้ากับ strictly",
+  ["enhance = ทำให้ดีขึ้น ใช้กับคุณภาพหรือทักษะ ไม่ใช้กับกฎ",
+   "endure = อดทนต่อสิ่งที่ยาก ไม่ใช่การบังคับใช้กฎ",
+   "enrol = ลงทะเบียนเรียน ไม่ใช้กับกฎ"],
+  "rule / law / ban → enforce", "meaning"),
+ ("vc", "CO3", "phrasal_verb_policy", 7, "B2",
+  "The ministry plans to ______ paper textbooks gradually and replace them with tablets.",
+  ["phase out", "phase in", "carry on", "look into"],
+  "phase out = ค่อย ๆ เลิกใช้ทีละขั้น เข้ากับ gradually และ replace them",
+  ["phase in = ค่อย ๆ นำเข้ามาใช้ ตรงข้ามกับการแทนที่หนังสือ",
+   "carry on = ทำต่อไป ขัดกับ replace them",
+   "look into = ตรวจสอบ ศึกษา ไม่ได้บอกว่าเลิกใช้"],
+  "gradually + replace → phase out (เลิก) / phase in (เริ่ม)", "meaning"),
+ ("vc", "CO4", "vocabulary_advanced", 8, "C1",
+  "The principal's speech was full of ______ promises that nobody expected her to keep.",
+  ["hollow", "hearty", "humble", "hostile"],
+  "hollow promises = คำสัญญาลม ๆ แล้ง ๆ ไม่มีใครคาดว่าจะทำจริง",
+  ["hearty = อบอุ่นจริงใจ (hearty welcome) ขัดกับ nobody expected her to keep",
+   "humble = ถ่อมตน ไม่ได้บอกว่าคำสัญญาไม่จริง",
+   "hostile = เป็นศัตรู ไม่ใช้บรรยายคำสัญญา"],
+  "nobody expected her to keep → คำสัญญาว่างเปล่า = hollow / empty", "meaning"),
+ ("vc", "CO4", "idiom", 8, "C1",
+  "After months of planning, the exchange programme finally got off the ______ in May.",
+  ["ground", "floor", "track", "mark"],
+  "get off the ground = เริ่มต้นได้สำเร็จ (สำนวน) โครงการเริ่มได้จริงหลังวางแผนนาน",
+  ["ไม่มีสำนวน get off the floor ในความหมายนี้ แปลตรงตัวว่าลุกจากพื้น",
+   "off track = ออกนอกทาง ใช้กับ go/get off track ความหมายเชิงลบ",
+   "off the mark = ผิดเป้า (wide of the mark) ไม่ได้แปลว่าเริ่มต้น"],
+  "โครงการ + finally + got off the ___ → ground (เริ่มได้)", "meaning"),
+ ("vc", "CO1", "vocabulary_teaching", 8, "C1",
+  "Rather than lecturing, she prefers to ______ discussion by asking open questions and then stepping back.",
+  ["facilitate", "dominate", "terminate", "discourage"],
+  "facilitate = อำนวยความสะดวก ช่วยให้การอภิปรายเกิดขึ้น เข้ากับ open questions และ stepping back",
+  ["dominate = ครอบงำ ขัดกับ stepping back และ rather than lecturing",
+   "terminate = ยุติ ขัดกับการถามคำถามปลายเปิดเพื่อให้คุยต่อ",
+   "discourage = ทำให้ไม่อยากทำ ขัดกับจุดประสงค์ของคำถามปลายเปิด"],
+  "rather than + ตรงข้าม → ครูเป็นผู้อำนวยความสะดวก (facilitator)", "meaning"),
+ ("vc", "CO1", "collocation_verb_noun", 6, "B2",
+  "Before the exam, teachers should ______ students' attention to the instructions on the cover page.",
+  ["draw", "pull", "take", "make"],
+  "draw someone's attention to something = ชี้ให้สนใจ เป็นคู่คำตายตัว",
+  ["pull ไม่ใช้กับ attention ในความหมายนี้",
+   "take attention ไม่ใช้ (ใช้ pay attention)",
+   "make attention ไม่ใช้"],
+  "attention คู่กับ draw / attract / pay / catch", "meaning"),
+ # ---------------------------------------------------------------- ph 21-26 (B1, B2 x4, C1)
+ ("ph", "PH1", "ed_ending_sound", 5, "B1",
+  "In which word is the -ed ending pronounced /d/?",
+  ["played", "watched", "needed", "laughed"],
+  "play ลงท้ายด้วยสระ (เสียงก้อง) -ed จึงออกเสียง /d/",
+  ["watch ลงท้าย /tʃ/ ไม่ก้อง -ed จึงออกเสียง /t/",
+   "need ลงท้าย /d/ -ed จึงออกเสียง /ɪd/ เพิ่มพยางค์",
+   "laugh ลงท้าย /f/ ไม่ก้อง -ed จึงออกเสียง /t/"],
+  "ท้าย t/d → /ɪd/ · ท้ายไม่ก้อง → /t/ · ท้ายก้องหรือสระ → /d/", "solve"),
+ ("ph", "PH4", "minimal_pair", 6, "B2",
+  "Which pair of words is a minimal pair?",
+  ["light – right", "cough – rough", "pin – pins", "know – no"],
+  "light /laɪt/ กับ right /raɪt/ ต่างกันเสียงเดียว (/l/ กับ /r/) ในตำแหน่งเดียวกัน",
+  ["cough /kɒf/ กับ rough /rʌf/ ต่างกันสองเสียง (พยัญชนะต้นและสระ)",
+   "pins มีเสียง /z/ เพิ่ม จำนวนเสียงไม่เท่ากัน",
+   "know กับ no ออกเสียงเหมือนกันทุกเสียง เป็น homophones"],
+  "minimal pair = จำนวนเสียงเท่ากัน ต่างกันเสียงเดียว (ดูเสียง ไม่ดูตัวสะกด)", "narrow"),
+ ("ph", "LI1", "branch_of_linguistics", 6, "B2",
+  "The study of how context and the speaker's intention affect meaning is called ______.",
+  ["pragmatics", "semantics", "syntax", "morphology"],
+  "pragmatics ศึกษาความหมายตามบริบทและเจตนาผู้พูด เช่น Can you pass the salt? เป็นคำขอ ไม่ใช่คำถามความสามารถ",
+  ["semantics ศึกษาความหมายของคำและประโยคโดยตัวมันเอง ไม่ขึ้นกับบริบทการพูด",
+   "syntax ศึกษาการเรียงคำเป็นประโยค",
+   "morphology ศึกษาโครงสร้างของคำและหน่วยคำ"],
+  "context + intention → pragmatics · ความหมายตามตัว → semantics", "narrow"),
+ ("ph", "MO1", "morpheme_count", 7, "B2",
+  "How many morphemes are there in the word \"unbelievably\"?",
+  ["four", "three", "five", "two"],
+  "un- + believe + -able + -ly = 4 หน่วยคำ",
+  ["นับขาดไปหนึ่ง มักลืม -able หรือ -ly",
+   "นับเกิน believe เป็นหน่วยคำเดียว แบ่งย่อยไม่ได้",
+   "นับขาด un- และ -ly ก็เป็นหน่วยคำแยกกัน"],
+  "แยกอุปสรรค + รากศัพท์ + ปัจจัยทีละตัว: un | believe | able | ly", "solve"),
+ ("ph", "PH3", "word_stress", 6, "B2",
+  "Which word has its main stress on the second syllable?",
+  ["develop", "family", "teacher", "difficult"],
+  "develop ออกเสียง de-VEL-op เน้นพยางค์ที่สอง",
+  ["family เน้นพยางค์แรก FAM-i-ly",
+   "teacher เน้นพยางค์แรก TEA-cher",
+   "difficult เน้นพยางค์แรก DIF-fi-cult"],
+  "ออกเสียงแต่ละคำในใจโดยเน้นแต่ละพยางค์ แบบไหนเป็นธรรมชาติคือคำตอบ", "narrow"),
+ ("ph", "PH4", "allophone", 8, "C1",
+  "In English, /p/ is aspirated in \"pin\" but not in \"spin\". The sounds [pʰ] and [p] are therefore ______ of the same phoneme.",
+  ["allophones", "minimal pairs", "morphemes", "diphthongs"],
+  "[pʰ] กับ [p] เป็นเสียงย่อยของหน่วยเสียง /p/ ตัวเดียวกัน ขึ้นกับตำแหน่งในคำ และไม่ทำให้ความหมายเปลี่ยน จึงเป็น allophones",
+  ["minimal pair เป็นคู่คำ ไม่ใช่คู่เสียง และใช้แสดงว่าเสียงเป็นคนละหน่วยเสียง",
+   "morpheme เป็นหน่วยคำที่มีความหมาย ไม่ใช่เสียง",
+   "diphthong คือสระประสม เช่น /aɪ/ ไม่ใช่พยัญชนะ /p/"],
+  "เสียงต่างกันแต่เป็นหน่วยเสียงเดียว ไม่เปลี่ยนความหมาย → allophone", "narrow"),
+ # ---------------------------------------------------------------- tm 27-36 (B1 x2, B2 x6, C1 x2)
+ ("tm", "TM1", "method_identification", 5, "B1",
+  "Which method focuses mainly on translating texts and memorising grammar rules?",
+  ["Grammar-Translation Method", "Direct Method", "Audio-Lingual Method", "Total Physical Response"],
+  "Grammar-Translation เน้นการแปล ท่องกฎไวยากรณ์ และการอ่านเขียน",
+  ["Direct Method ห้ามแปล ใช้แต่ภาษาเป้าหมาย",
+   "Audio-Lingual เน้นการฟังพูดซ้ำ (drill) ไม่ใช่การแปล",
+   "TPR ใช้คำสั่งและท่าทาง ไม่ใช้การแปลหรือท่องกฎ"],
+  "translate + rules → Grammar-Translation", "narrow"),
+ ("tm", "AS1", "alternative_assessment", 5, "B1",
+  "A teacher keeps a collection of each student's writing across the term to show progress over time. This is a ______.",
+  ["portfolio", "rubric", "cloze test", "placement test"],
+  "portfolio = แฟ้มสะสมงานของผู้เรียนตลอดภาค แสดงพัฒนาการ",
+  ["rubric เป็นเกณฑ์ให้คะแนน ไม่ใช่ที่เก็บงาน",
+   "cloze test คือข้อสอบเติมคำที่ลบออกจากบทอ่าน",
+   "placement test ใช้จัดระดับผู้เรียนครั้งเดียวตอนเริ่ม ไม่ได้ดูพัฒนาการ"],
+  "collection of work + progress → portfolio", "narrow"),
+ ("tm", "TM5", "information_gap", 6, "B2",
+  "Which activity is an information-gap task?",
+  ["Pairs ask questions to complete two halves of a timetable.", "Students repeat sentences after the teacher in chorus.",
+   "Students translate a short paragraph into Thai.", "Students fill blanks with the correct verb form."],
+  "information gap: แต่ละคนมีข้อมูลไม่ครบ ต้องสื่อสารเพื่อเติมข้อมูลที่ขาด เป็นกิจกรรมแบบ CLT",
+  ["การพูดตามครูเป็น drill ไม่มีข้อมูลที่ต้องแลกกัน",
+   "การแปลเป็นกิจกรรมแบบ Grammar-Translation ไม่มีการสื่อสารระหว่างผู้เรียน",
+   "เติมคำเป็นแบบฝึกรูปภาษา ทำคนเดียวได้ ไม่มีช่องว่างข้อมูล"],
+  "information gap = แต่ละคนรู้คนละครึ่ง ต้องคุยจึงทำเสร็จ", "narrow"),
+ ("tm", "TM3", "method_identification", 6, "B2",
+  "Substitution drills, memorising dialogues and immediate correction of errors are typical of the ______.",
+  ["Audio-Lingual Method", "Silent Way", "Task-Based approach", "Natural Approach"],
+  "Audio-Lingual มาจากทฤษฎีพฤติกรรมนิยม สร้างนิสัยด้วย drill ท่องบทสนทนา และแก้ข้อผิดทันที",
+  ["Silent Way ครูพูดน้อยมาก ใช้แท่งสี (Cuisenaire rods) ให้ผู้เรียนค้นพบเอง",
+   "TBLT เน้นทำงานที่มีเป้าหมาย ไม่เน้น drill",
+   "Natural Approach เน้น comprehensible input และไม่บังคับพูดหรือแก้ผิดทันที"],
+  "drill + memorise + correct at once → Audio-Lingual (behaviourism)", "narrow"),
+ ("tm", "TM8", "sla_vygotsky", 6, "B2",
+  "The gap between what a learner can do alone and what he or she can do with help is called the ______.",
+  ["zone of proximal development", "affective filter hypothesis", "critical period hypothesis", "interlanguage fossilization"],
+  "Vygotsky เรียกช่องว่างระหว่างสิ่งที่ทำได้เองกับสิ่งที่ทำได้เมื่อมีคนช่วยว่า ZPD ซึ่งเป็นที่มาของ scaffolding",
+  ["affective filter (Krashen) คือความกังวลหรืออารมณ์ที่กั้นการรับภาษา",
+   "critical period คือช่วงอายุที่เชื่อว่าเรียนภาษาได้ง่ายที่สุด",
+   "fossilization คือข้อผิดที่ฝังแน่นไม่พัฒนาต่อ ไม่ใช่ช่องว่างระหว่างทำเองกับมีคนช่วย"],
+  "alone vs with help → ZPD (Vygotsky)", "solve"),
+ ("tm", "AS2", "test_validity", 7, "B2",
+  "A reading test asks students to write long essays about the texts, so weak writers get low scores even when "
+  "they understood the texts well. This mainly threatens the test's ______.",
+  ["construct validity", "reliability", "practicality", "authenticity"],
+  "ข้อสอบตั้งใจวัดการอ่าน แต่คะแนนกลับขึ้นกับทักษะการเขียน จึงวัดไม่ตรงโครงสร้างที่ต้องการ (construct validity)",
+  ["reliability คือความคงที่ของคะแนน แต่ปัญหาคือวัดผิดทักษะ แม้ตรวจตรงกันทุกครั้งก็ยังวัดผิด",
+   "practicality เกี่ยวกับเวลา งบ และความสะดวก ไม่ใช่วัดผิดทักษะ",
+   "authenticity คือความเหมือนการใช้ภาษาจริง ไม่ใช่ปัญหาหลักของโจทย์"],
+  "วัดผิดทักษะ (อยากวัด A แต่วัด B) → validity", "narrow"),
+ ("tm", "AS3", "norm_criterion", 6, "B2",
+  "A test that reports each student's result by comparing it with the scores of other students is ______.",
+  ["norm-referenced", "criterion-referenced", "formative", "diagnostic"],
+  "norm-referenced เทียบผู้สอบกับคนอื่น เช่น บอกเปอร์เซ็นไทล์",
+  ["criterion-referenced เทียบกับเกณฑ์ที่กำหนด ไม่ได้เทียบกับคนอื่น",
+   "formative บอกจุดประสงค์ (ใช้ระหว่างเรียนเพื่อปรับการสอน) ไม่ใช่วิธีแปลผลคะแนน",
+   "diagnostic ใช้หาจุดอ่อน ไม่ได้บอกว่าเทียบกับใคร"],
+  "เทียบกับคนอื่น → norm · เทียบกับเกณฑ์ → criterion", "narrow"),
+ ("tm", "AS4", "error_correction_type", 7, "B2",
+  "Student: \"Yesterday I buyed a new bag.\"\nTeacher: \"Oh, you bought a new bag? What colour is it?\"\n"
+  "The teacher's feedback is an example of a(n) ______.",
+  ["recast", "metalinguistic clue", "explicit correction", "clarification request"],
+  "ครูพูดรูปที่ถูก (bought) แทรกในการสนทนาโดยไม่บอกว่าผิด แล้วคุยต่อ เรียกว่า recast",
+  ["metalinguistic clue คือให้ข้อมูลกฎ เช่น Buy is irregular. แต่ครูไม่ได้พูดถึงกฎ",
+   "explicit correction ต้องบอกชัดว่าผิด เช่น No, not buyed. แต่ครูไม่ได้บอก",
+   "clarification request คือบอกว่าไม่เข้าใจ (Sorry?) แต่ครูเข้าใจและคุยต่อ"],
+  "ครูพูดรูปถูกแบบเนียน ๆ แล้วคุยต่อ → recast", "narrow"),
+ ("tm", "TM6", "focus_on_form", 8, "C1",
+  "In SLA research, \"focus on form\" (as distinct from \"focus on forms\") refers to ______.",
+  ["drawing brief attention to language during meaningful tasks", "teaching a fixed list of structures one by one",
+   "avoiding any attention to grammar at all", "correcting every error as soon as it appears"],
+  "focus on form (Long) คือดึงความสนใจไปที่รูปภาษาสั้น ๆ ขณะผู้เรียนทำกิจกรรมที่เน้นความหมาย",
+  ["สอนโครงสร้างตามรายการทีละข้อคือ focus on formS (เช่น PPP)",
+   "ไม่สนใจไวยากรณ์เลยคือ focus on meaning ล้วน ๆ",
+   "แก้ทุกข้อผิดทันทีเป็นแนว Audio-Lingual ไม่ใช่การดึงความสนใจสั้น ๆ ในงาน"],
+  "form (ไม่มี s) = แทรกสั้น ๆ ในงาน · forms = สอนเป็นรายการ", "narrow"),
+ ("tm", "CU2", "backward_design", 8, "C1",
+  "A teacher first decides what evidence will show that students have met the learning goal, and only then "
+  "plans the activities. This planning approach is known as ______.",
+  ["backward design", "the PPP model", "the Natural Approach", "deductive teaching"],
+  "backward design (Wiggins & McTighe): ตั้งเป้าหมาย → กำหนดหลักฐานการประเมิน → แล้วจึงวางกิจกรรม",
+  ["PPP คือลำดับการสอน Presentation-Practice-Production ไม่ได้เริ่มจากหลักฐานการประเมิน",
+   "Natural Approach เป็นแนวการสอนที่เน้น input ไม่ใช่วิธีวางแผนหน่วยการเรียน",
+   "deductive teaching คือสอนกฎก่อนแล้วให้ตัวอย่าง เป็นวิธีสอนไวยากรณ์ ไม่ใช่การวางแผน"],
+  "evidence/assessment ก่อน activities → backward design", "narrow"),
+ # ---------------------------------------------------------------- pr 37-42 (B1, B2 x4, C1)
+ ("pr", "PR1", "responding_congratulations", 5, "B1",
+  "A: Congratulations on being chosen as teacher of the year!\nB: ______",
+  ["Thank you, I'm really honoured.", "Never mind, it's fine.", "Same to you, I hope.", "You're welcome, anytime."],
+  "ตอบคำแสดงความยินดีด้วยการขอบคุณ เป็นการตอบที่ตรงหน้าที่",
+  ["Never mind ใช้ตอบคำขอโทษ ไม่ใช่คำแสดงความยินดี",
+   "Same to you ใช้ตอบคำอวยพร เช่น Have a nice weekend แต่ A ไม่ได้ได้รางวัล",
+   "You're welcome ใช้ตอบคำขอบคุณ ไม่ใช่คำแสดงความยินดี"],
+  "Congratulations → Thank you · Thank you → You're welcome · Sorry → Never mind", "narrow"),
+ ("pr", "PR3", "implicature", 6, "B2",
+  "A: Are you joining the staff party on Saturday?\nB: I've got 120 exam papers to mark by Monday.\nWhat does B mean?",
+  ["B probably won't go to the party.", "B has already finished the marking.", "B wants A to help plan the party.",
+   "B will mark the papers at the party."],
+  "B ไม่ตอบ yes/no ตรง ๆ แต่บอกว่ามีงานตรวจมาก เป็นการปฏิเสธอ้อม ๆ",
+  ["ขัดกับ to mark by Monday ซึ่งแปลว่ายังไม่ได้ตรวจ",
+   "B ไม่ได้ขอให้ A ช่วยเรื่องงานเลี้ยง",
+   "ตีความเกินคำพูด B ไม่ได้บอกว่าจะเอางานไปตรวจที่งาน"],
+  "ตอบด้วยข้ออ้างว่ายุ่ง = ปฏิเสธอ้อม ๆ", "meaning"),
+ ("pr", "PR2", "polite_request", 6, "B2",
+  "Which sentence is the most polite request to a senior colleague?",
+  ["Would you mind looking over my report?", "Look over my report, will you?", "You should look over my report.",
+   "I want you to look over my report."],
+  "Would you mind + V-ing ...? เป็นคำขอที่อ้อมและสุภาพที่สุด เหมาะกับผู้อาวุโส",
+  ["เป็นคำสั่ง (imperative) ที่เติม tag ยังฟังเหมือนสั่ง",
+   "should เป็นการแนะนำหรือสั่ง ไม่ใช่การขอร้อง",
+   "I want you to ... ตรงเกินไป ฟังเหมือนสั่ง"],
+  "ยิ่งอ้อมยิ่งสุภาพ: Would you mind / Could you possibly", "narrow"),
+ ("pr", "PR2", "interrupting_politely", 6, "B2",
+  "In a meeting, you want to add a point without sounding rude. Which expression is best?",
+  ["If I could just add something here...", "Stop talking, I have a point.", "Wait, you're missing the point.",
+   "Let me finish first, OK?"],
+  "If I could just ... เป็นการขอพูดแทรกแบบอ้อมและนุ่มนวล",
+  ["สั่งให้หยุดพูด ไม่สุภาพ",
+   "ตำหนิอีกฝ่ายว่าไม่เข้าใจ ไม่สุภาพ",
+   "ใช้เมื่อตัวเองถูกขัด ไม่ใช่การขอพูดแทรก"],
+  "แทรกสุภาพ = If I could just / Sorry to interrupt, but", "narrow"),
+ ("pr", "PR3", "responding_apology", 6, "B2",
+  "A: I'm sorry I missed your demonstration lesson.\nB: ______ There'll be another one next month.",
+  ["Don't worry about it.", "Yes, you should be.", "I'm sorry too.", "It was nothing."],
+  "Don't worry about it. ตอบคำขอโทษอย่างให้อภัย และเข้ากับประโยคหลังที่บอกว่ามีรอบใหม่",
+  ["ตอกย้ำความผิด ไม่สุภาพ และขัดกับน้ำเสียงประโยคหลัง",
+   "B ไม่ได้ทำผิด จึงไม่ต้องขอโทษตอบ",
+   "It was nothing ใช้ตอบคำขอบคุณ ไม่ใช่คำขอโทษ"],
+  "ดูประโยคหลังช่อง: น้ำเสียงให้กำลังใจ → Don't worry about it.", "narrow"),
+ ("pr", "PR3", "figurative_language", 8, "C1",
+  "After a lesson in which almost nothing went to plan, a teacher sighs and says, \"Well, that went brilliantly.\" "
+  "The speaker is using ______.",
+  ["verbal irony", "a simile", "alliteration", "a euphemism"],
+  "พูดตรงข้ามกับความจริง (บทเรียนแย่แต่พูดว่า brilliantly) เพื่อประชด คือ verbal irony",
+  ["simile คือการเปรียบเทียบด้วย like/as ไม่มีในประโยค",
+   "alliteration คือคำที่ขึ้นต้นด้วยเสียงเดียวกันติดกัน ไม่ใช่กรณีนี้",
+   "euphemism คือใช้คำนุ่มนวลแทนเรื่องไม่ดี (เช่น pass away) แต่ brilliantly ตรงข้ามความจริง ไม่ใช่คำนุ่มนวล"],
+  "พูดตรงข้ามกับสถานการณ์ → irony", "narrow"),
+]
+
+KR2_RD = [
+ ("article", "Is Earlier Always Better?",
+  "The belief that children learn languages more easily than adults has shaped education policy in many countries, "
+  "including decisions to introduce English in the first year of primary school. This belief draws on the Critical "
+  "Period Hypothesis, which proposes that the ability to acquire a language to native-like levels declines sharply "
+  "after a certain age, often placed around puberty.\n\n"
+  "The evidence, however, is more nuanced than policy makers sometimes assume. Studies of immigrants who are immersed "
+  "in a new language do suggest that those who arrive as young children usually reach higher levels of pronunciation "
+  "than those who arrive as adults. Classroom learners, by contrast, receive only a few hours of instruction a week, "
+  "and several comparisons have found that older beginners progress faster in the early stages, largely because they "
+  "can draw on literacy skills and analytical thinking.\n\n"
+  "Starting early, then, is not a guarantee of success. What appears to matter more in school settings is the total "
+  "amount of meaningful exposure, the quality of teaching and the continuity of instruction from one level to the "
+  "next. An early start that is followed by poorly planned lessons may yield few lasting advantages.",
+  [
+   ("rd", "RD1", "main_idea", 6, "B2",
+    "What is the passage mainly about?",
+    ["Whether starting English young really helps classroom learners", "How immigrants learn to pronounce a new language",
+     "Why adults cannot learn foreign languages well", "The history of English in Thai primary schools"],
+    "ทั้งบทความตั้งคำถามว่าการเริ่มเรียนเร็วช่วยผู้เรียนในห้องเรียนจริงหรือไม่ และสรุปว่าไม่ได้รับประกันความสำเร็จ",
+    ["ผู้อพยพเป็นแค่หลักฐานส่วนหนึ่งในย่อหน้าที่ 2 ไม่ใช่ใจความหลัก",
+     "ขัดกับบทความที่บอกว่าผู้เริ่มเรียนตอนโตก้าวหน้าเร็วกว่าในช่วงแรก",
+     "บทความไม่ได้พูดถึงประวัติการสอนภาษาอังกฤษในไทย"],
+    "ใจความหลักต้องครอบคลุมทุกย่อหน้า ตัวเลือกที่พูดถึงย่อหน้าเดียวคือตัวลวง", "strategy"),
+   ("rd", "RD2", "detail", 5, "B1",
+    "According to the passage, immigrants who arrive as young children usually ______.",
+    ["develop better pronunciation than adult arrivals", "learn grammar faster than adult arrivals",
+     "receive more hours of formal teaching", "forget their first language completely"],
+    "ย่อหน้าที่ 2 บอกว่า those who arrive as young children usually reach higher levels of pronunciation",
+    ["บทความพูดถึงการออกเสียง ไม่ได้พูดถึงไวยากรณ์",
+     "จำนวนชั่วโมงเรียนพูดถึงผู้เรียนในห้องเรียน ไม่ใช่ผู้อพยพ",
+     "บทความไม่ได้พูดถึงการลืมภาษาแม่"],
+    "หาคำว่า young children ในบทความ แล้วอ่านส่วนท้ายประโยคนั้น", "narrow"),
+   ("rd", "RD3", "purpose_of_detail", 8, "C1",
+    "Why does the writer mention that older beginners \"can draw on literacy skills and analytical thinking\"?",
+    ["To explain why they may progress faster at first", "To show that the Critical Period Hypothesis is correct",
+     "To argue that children should not learn English", "To describe how immigrants are taught at school"],
+    "ข้อความนี้ตามหลัง largely because จึงเป็นเหตุผลที่ผู้เริ่มเรียนตอนโตก้าวหน้าเร็วกว่าในช่วงแรก",
+    ["ข้อมูลนี้กลับทำให้สมมติฐานดูไม่ครบถ้วน ไม่ได้ยืนยันว่าถูก",
+     "ผู้เขียนไม่ได้ค้านการเรียนของเด็ก แค่บอกว่าเริ่มเร็วไม่รับประกันความสำเร็จ",
+     "ข้อความนี้พูดถึงผู้เรียนในห้องเรียน ไม่ใช่ผู้อพยพ"],
+    "เห็น because อยู่หน้าข้อความที่ถาม → หน้าที่ของมันคืออธิบายเหตุผล", "strategy"),
+   ("rd", "RD4", "vocab_in_context", 8, "C1",
+    "The word \"nuanced\" in the second paragraph is closest in meaning to ______.",
+    ["more complex", "more obvious", "more recent", "more widely known"],
+    "nuanced = มีรายละเอียดซับซ้อน ไม่ขาวดำ ประโยคหลังแสดงว่าหลักฐานมีทั้งสองด้าน (ผู้อพยพ vs ผู้เรียนในห้อง)",
+    ["ตรงข้าม หลักฐานไม่ได้ชัดเจนตรงไปตรงมาอย่างที่ผู้วางนโยบายคิด",
+     "บทความไม่ได้พูดถึงความใหม่ของหลักฐาน",
+     "บทความไม่ได้พูดว่าหลักฐานเป็นที่รู้จักแค่ไหน"],
+    "ดู however + ประโยคต่อไป: หลักฐานมีหลายด้าน → ซับซ้อน", "meaning"),
+  ]),
+ ("article", "Peer Assessment: Promise and Pitfalls",
+  "Peer assessment, in which students evaluate one another's work against agreed criteria, is increasingly "
+  "recommended as a form of assessment for learning. Its advocates point out that judging a classmate's essay forces "
+  "students to engage closely with the criteria, which in turn helps them recognise strengths and weaknesses in their "
+  "own writing. Seen this way, the main value of peer assessment lies less in the marks it produces than in the "
+  "thinking it provokes.\n\n"
+  "Teachers who try it, however, frequently encounter resistance. Students may doubt that a classmate is qualified to "
+  "judge them, and in cultures where maintaining harmony is highly valued, reviewers may hesitate to point out "
+  "problems at all, offering only vague praise. Feedback of this kind is pleasant to receive but of little practical "
+  "use.\n\n"
+  "Such problems are not insurmountable. Training students with model texts, giving them a simple checklist linked to "
+  "the criteria, and allowing comments to be anonymous have all been reported to make peer feedback more honest and "
+  "more specific. Crucially, the teacher should present peer assessment as practice in giving feedback rather than "
+  "as a replacement for the teacher's own grading.",
+  [
+   ("rd", "RD3", "writer_view", 8, "C1",
+    "According to the writer, the main benefit of peer assessment is that it ______.",
+    ["makes students think carefully about the criteria", "produces more accurate marks than teachers do",
+     "reduces the amount of marking teachers do", "helps students avoid conflict with classmates"],
+    "ประโยค Seen this way ... lies less in the marks than in the thinking it provokes บอกว่าประโยชน์หลักคือการคิดเรื่องเกณฑ์",
+    ["ผู้เขียนบอกว่าคุณค่าไม่ได้อยู่ที่คะแนน (less in the marks)",
+     "บทความไม่ได้พูดถึงการลดภาระตรวจงานของครู และยังบอกว่าไม่ควรแทนการให้คะแนนของครู",
+     "การรักษาความกลมเกลียวเป็นสาเหตุของปัญหา ไม่ใช่ประโยชน์"],
+    "less A than B → ผู้เขียนให้ความสำคัญกับ B", "strategy"),
+   ("rd", "RD2", "detail", 6, "B2",
+    "Which problem with peer assessment does the passage mention?",
+    ["Reviewers may give only general praise.", "Students refuse to read their own work.",
+     "Teachers lose control of final grades.", "Checklists make feedback too negative."],
+    "ย่อหน้าที่ 2 บอกว่า reviewers may hesitate to point out problems ... offering only vague praise",
+    ["บทความไม่ได้พูดว่านักเรียนไม่อ่านงานตัวเอง",
+     "บทความไม่ได้พูดถึงครูเสียอำนาจการให้คะแนน",
+     "checklist เป็นวิธีแก้ปัญหาให้ feedback ชัดขึ้น ไม่ได้ทำให้ติมากเกินไป"],
+    "vague praise = general praise (paraphrase)", "narrow"),
+   ("rd", "RD4", "vocab_in_context", 7, "B2",
+    "The word \"insurmountable\" in the third paragraph is closest in meaning to ______.",
+    ["impossible to overcome", "easy to notice", "rarely discussed", "expensive to fix"],
+    "insurmountable = เอาชนะไม่ได้ ประโยคต่อมาให้วิธีแก้ จึงแปลว่าปัญหาไม่ได้แก้ไม่ได้",
+    ["ไม่เข้ากับประโยคต่อมาที่เสนอวิธีแก้ปัญหา",
+     "บทความไม่ได้พูดว่ามีคนพูดถึงปัญหานี้บ่อยแค่ไหน",
+     "บทความไม่ได้พูดถึงค่าใช้จ่าย"],
+    "in- (ไม่) + surmount (ข้าม/เอาชนะ) + -able → เอาชนะไม่ได้", "meaning"),
+   ("rd", "RD3", "inference_advice", 6, "B2",
+    "What would the writer most likely advise a teacher who is starting peer assessment?",
+    ["Train students first and present it as feedback practice.", "Let peer marks replace the teacher's own grades.",
+     "Ask students to sign their names on all comments.", "Avoid using criteria so that students feel free."],
+    "ย่อหน้าสุดท้ายแนะนำให้ฝึกนักเรียนด้วยตัวอย่างงาน และให้มองว่าเป็นการฝึกให้ feedback",
+    ["ขัดกับ rather than as a replacement for the teacher's own grading",
+     "ขัดกับ allowing comments to be anonymous",
+     "ขัดกับ checklist linked to the criteria ซึ่งเป็นหัวใจของวิธีนี้"],
+    "คำถาม advise → ย่อหน้าสุดท้าย (should / Crucially)", "strategy"),
+  ]),
+]
+
+KR2_META = {
+    "mode": "pass", "title": "Mock ครูผู้ช่วย วิชาเอก 50 ข้อ", "src": "kru-mock", "goal": "สอบครูผู้ช่วย",
+    "bar": "Mock ครูผู้ช่วย ภาค ข วิชาเอกอังกฤษ · 50 ข้อ 60 นาที · เป้าหมาย 30 ข้อ (60%)",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท ปรับความยากให้ใกล้ข้อสอบจริงแล้ว (ธ.ค. 2569) "
+            "จำนวนข้อจริงแต่ละเขตต่างกัน ใช้ดูความพร้อมโดยรวม",
+    "pass_head": "ถึงเกณฑ์ 60% แล้ว", "pass_advice": "รักษาระดับด้วยการทวนหมวดที่ได้ % ต่ำสุด และทำ Mock ซ้ำแบบจับเวลาเข้มขึ้น 10%",
+    "near_head": "ใกล้ถึงเกณฑ์แล้ว", "near_advice": "ทวนบทของ 2 หมวดที่ได้ % ต่ำสุด แล้วทำ Mock ใหม่ภายใน 3 วัน",
+    "low_head": "ยังห่างจากเกณฑ์", "low_advice": "กลับไปทำแบบฝึกบท K02–K08 ให้ถูก 10/12 ก่อน หมวดเหล่านี้เก็บคะแนนได้เร็วที่สุด",
+    "near_from": 25, "error_note": "ข้อสอบ 50 ข้อคลาดเคลื่อนได้ประมาณ ±4 ข้อ",
+    "lessons": LESSONS,
+}
+
+
+# =====================================================================================================  build
+def key_plan(n, seed):
+    ks = [L[i % 4] for i in range(n)]
+    random.Random(seed).shuffle(ks)
+    return ks
+
+
+def make_item(set_id, n, row, key_letter, pool):
+    sec, rule, qt, lvl, cefr, text, opts, rat, notes, trick, tl = row
+    assert CEFR_OF[lvl] == cefr, (set_id, n, lvl, cefr)
+    assert len(opts) == 4 and len(set(opts)) == 4 and len(notes) == 3 and all(x.strip() for x in notes), (set_id, n)
+    ki = L.index(key_letter)
+    letters, dn, j = {}, {}, 1
+    for i, letter in enumerate(L):
+        if i == ki:
+            letters[letter] = opts[0]
+        else:
+            letters[letter] = opts[j]
+            dn[letter] = notes[j - 1]
+            j += 1
+    return {"item_id": f"{set_id}-{n:02d}", "n": n, "section": sec, "question_type": qt, "rule": rule,
+            "difficulty_level": lvl, "cefr": cefr, "domain": "education", "options": letters, "key": key_letter,
+            "rationale_th": rat, "distractor_notes_th": dn, "trick_th": trick, "trick_level": tl,
+            "status": "draft", "pool": pool}
+
+
+def build(set_id, rows, groups, seed, pool, head):
+    total = len(rows) + sum(len(g[3]) for g in groups)
+    ks = key_plan(total, seed)
+    items, sets, n = [], [], 0
+    for row in rows:
+        n += 1
+        d = make_item(set_id, n, row, ks[n - 1], pool)
+        d["stem"] = row[5]
+        items.append(d)
+    for gi, (ptype, title, body, qs) in enumerate(groups):
+        its = []
+        for row in qs:
+            n += 1
+            d = make_item(set_id, n, row, ks[n - 1], pool)
+            d["question"] = row[5]
+            its.append(d)
+        sets.append({"group_id": f"{set_id}-RD{gi + 1}", "section": "rd",
+                     "passages": [{"passage_type": ptype, "title": title, "body": body}], "items": its})
+    s = dict(head)
+    s.update({"items": items, "sets": sets})
+    every = items + [q for g in sets for q in g["items"]]
+    keys = Counter(q["key"] for q in every)
+    cefr = Counter(q["cefr"] for q in every)
+    secs = Counter(q["section"] for q in every)
+    avg = sum(q["difficulty_level"] for q in every) / len(every)
+    assert max(keys.values()) / len(every) <= 0.45, keys
+    print(f"{set_id}: {len(every)} items · keys {dict(sorted(keys.items()))} · CEFR {dict(sorted(cefr.items()))} · "
+          f"avg {avg:.2f} · sections {dict(secs)} · ph+tm {(secs['ph'] + secs['tm']) / len(every):.0%}")
+    out = ROOT / "items" / "kru" / f"{set_id}.json"
+    out.write_text(json.dumps(s, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return every
+
+
+def main():
+    head1 = {"set_id": "KR-001", "exam": "kru_assistant_english_major_style", "version": 2, "created": "2026-11-28",
+             "note": "EZPZ original 30-item diagnostic in the style of ครูผู้ช่วย ภาค ข วิชาเอกภาษาอังกฤษ (official scope not "
+                     "yet confirmed). Page route #kru. Draft, not linked from the homepage. " + RECAL,
+             "minutes": 40, "pass_items": 18, "sections": SECTIONS, "meta": KR1_META}
+    e1 = build("KR-001", KR1, [("article", "Washback: When Tests Shape Teaching", KR1_PASSAGE, KR1_READ)],
+               1001, "free_kru", head1)
+    assert len(e1) == 30
+    head2 = {"set_id": "KR-002", "exam": "kru_assistant_english_major_style", "version": 2, "created": "2026-11-28",
+             "note": "EZPZ original 50-item mock for ครูผู้ช่วย ภาค ข วิชาเอกภาษาอังกฤษ (lesson K10). Not an official paper. " + RECAL,
+             "minutes": 60, "pass_items": 30, "sections": SECTIONS, "meta": KR2_META}
+    e2 = build("KR-002", KR2, KR2_RD, 2002, "course_mock", head2)
+    assert len(e2) == 50
+
+
+if __name__ == "__main__":
+    main()
