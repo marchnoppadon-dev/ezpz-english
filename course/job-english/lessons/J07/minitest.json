@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J07-M",
+  "lesson": "J07",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J07-M01",
+      "section": "workplace",
+      "question_type": "phone_from",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "from",
+        "B": "by",
+        "C": "to",
+        "D": "for"
+      },
+      "key": "A",
+      "rationale_th": "This is [ชื่อ] from [หน่วยงาน]",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "this is ... from",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Hello, this is Mai ______ the HR department."
+    },
+    {
+      "item_id": "JOB-J07-M02",
+      "section": "workplace",
+      "question_type": "whos_calling",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "call",
+        "B": "calling",
+        "C": "called",
+        "D": "to call"
+      },
+      "key": "B",
+      "rationale_th": "who's calling = ใครโทรมา (is + V-ing)",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น V-ing",
+        "C": "ไม่ใช่ passive",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "who's calling",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Can I ask who's ______, please?"
+    },
+    {
+      "item_id": "JOB-J07-M03",
+      "section": "workplace",
+      "question_type": "leave_message",
+      "rule": "WP1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "massage",
+        "B": "messenger",
+        "C": "mess",
+        "D": "message"
+      },
+      "key": "D",
+      "rationale_th": "leave a message = ฝากข้อความ",
+      "distractor_notes_th": {
+        "A": "นวด",
+        "B": "ผู้ส่งสาร",
+        "C": "ความรก"
+      },
+      "trick_th": "leave a message",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "He's not at his desk at the moment. Would you like to leave a ______?"
+    },
+    {
+      "item_id": "JOB-J07-M04",
+      "section": "workplace",
+      "question_type": "sum_up",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "down",
+        "B": "out",
+        "C": "off",
+        "D": "up"
+      },
+      "key": "D",
+      "rationale_th": "to sum up = สรุป",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "to sum up",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "To sum ______, we agree to launch the campaign in March."
+    },
+    {
+      "item_id": "JOB-J07-M05",
+      "section": "workplace",
+      "question_type": "welcome",
+      "rule": "WP3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Nice to meet you too. Welcome to the team!",
+        "B": "Me too. I'm the new accountant too.",
+        "C": "Yes, I am too. Nice, nice.",
+        "D": "OK. Bye for now, see you later."
+      },
+      "key": "A",
+      "rationale_th": "ตอบรับ + ต้อนรับ",
+      "distractor_notes_th": {
+        "B": "ไม่ได้ความหมาย",
+        "C": "ไม่ได้ความหมาย",
+        "D": "ไม่เป็นมิตร"
+      },
+      "trick_th": "Nice to meet you → too + welcome",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Nice to meet you. I'm the new accountant.\" Which reply is best?"
+    },
+    {
+      "item_id": "JOB-J07-M06",
+      "section": "workplace",
+      "question_type": "follow",
+      "rule": "WP2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "follows",
+        "B": "following",
+        "C": "follow",
+        "D": "followed"
+      },
+      "key": "C",
+      "rationale_th": "I'm not sure I follow = ไม่แน่ใจว่าเข้าใจ (I + V1)",
+      "distractor_notes_th": {
+        "A": "ผิดพจน์",
+        "B": "ขาด am",
+        "D": "ผิดกาล"
+      },
+      "trick_th": "I follow = I understand",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm not sure I ______. Could you explain it again?"
+    },
+    {
+      "item_id": "JOB-J07-M07",
+      "section": "workplace",
+      "question_type": "break",
+      "rule": "WP2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "brake",
+        "B": "broke",
+        "C": "break",
+        "D": "breaking"
+      },
+      "key": "C",
+      "rationale_th": "take a break = พัก",
+      "distractor_notes_th": {
+        "A": "เบรกรถ",
+        "B": "V2",
+        "D": "V-ing"
+      },
+      "trick_th": "take a break",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Let's take a short ______ and come back at 3:15."
+    },
+    {
+      "item_id": "JOB-J07-M08",
+      "section": "workplace",
+      "question_type": "disagree_politely",
+      "rule": "WP4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "No, that's just wrong and it won't work.",
+        "B": "I see what you mean, but I have a different idea.",
+        "C": "You don't understand anything about this.",
+        "D": "That's a terrible plan; let's forget it."
+      },
+      "key": "B",
+      "rationale_th": "ยอมรับก่อน + but + ความเห็นของตน",
+      "distractor_notes_th": {
+        "A": "ตรงเกินไป",
+        "C": "ดูถูก",
+        "D": "หยาบ"
+      },
+      "trick_th": "I see what you mean, but...",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Your manager suggests a plan that you think won't work. What is the best reply?"
+    }
+  ]
+}

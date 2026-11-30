@@ -1,0 +1,355 @@
+{
+  "set_id": "ABR-A11-P",
+  "lesson": "A11",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A11-P01",
+      "section": "speaking",
+      "question_type": "part1",
+      "rule": "SP1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Yes, especially Thai curries, because cooking helps me relax after work.",
+        "B": "Yes, I do. I like cooking. I cook. Cooking is good.",
+        "C": "No. I never do it, and I don't want to talk about it.",
+        "D": "Cooking is a way of preparing food by using heat."
+      },
+      "key": "A",
+      "rationale_th": "ตอบ + เจาะจง + เหตุผล",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ ไม่ขยาย",
+        "C": "ปิดบทสนทนา",
+        "D": "นิยาม ไม่ได้ตอบเรื่องตัวเอง"
+      },
+      "trick_th": "Part 1 = ตอบ + เหตุผล",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Examiner: \"Do you enjoy cooking?\" Which answer is best for Part 1?"
+    },
+    {
+      "item_id": "ABR-A11-P02",
+      "section": "speaking",
+      "question_type": "buy_time",
+      "rule": "SP4",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Ummm... ummm... ummm... ummm...",
+        "B": "I don't know. Next question, please.",
+        "C": "That's an interesting question. Let me think.",
+        "D": "Why are you asking me that?"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคซื้อเวลาอย่างเป็นธรรมชาติ",
+      "distractor_notes_th": {
+        "A": "เสียงเติมมากเกินไป",
+        "B": "ปฏิเสธการตอบ",
+        "D": "ไม่สุภาพ"
+      },
+      "trick_th": "ซื้อเวลา = That's an interesting question",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which phrase gives you time to think politely?"
+    },
+    {
+      "item_id": "ABR-A11-P03",
+      "section": "speaking",
+      "question_type": "part2",
+      "rule": "SP2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "stop and wait for the examiner",
+        "B": "ask the examiner a question",
+        "C": "describe details and explain why it matters",
+        "D": "repeat the cue card word for word"
+      },
+      "key": "C",
+      "rationale_th": "Part 2 = แนะนำ → รายละเอียด → ความสำคัญ",
+      "distractor_notes_th": {
+        "A": "ต้องพูดต่อจนครบ 2 นาที",
+        "B": "ไม่ใช่ส่วนถามผู้สอบ",
+        "D": "ไม่ได้คะแนน"
+      },
+      "trick_th": "พูดให้ครบโครง 3 ส่วน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In Part 2, after introducing the topic, you should ______."
+    },
+    {
+      "item_id": "ABR-A11-P04",
+      "section": "speaking",
+      "question_type": "opinion",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Public transport. Yes. That's all I can say.",
+        "B": "You are completely wrong about transport, I think.",
+        "C": "I'd say public transport is the best solution, because it is cheaper.",
+        "D": "I have no opinion about anything like that."
+      },
+      "key": "C",
+      "rationale_th": "I'd say + เหตุผล",
+      "distractor_notes_th": {
+        "A": "ไม่ขยาย",
+        "B": "ไม่สุภาพ",
+        "D": "ไม่ตอบ"
+      },
+      "trick_th": "opinion + because",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best way to give an opinion in Part 3?"
+    },
+    {
+      "item_id": "ABR-A11-P05",
+      "section": "speaking",
+      "question_type": "paraphrase",
+      "rule": "SP4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "stop speaking completely",
+        "B": "describe it, e.g. 'the thing you use to...'",
+        "C": "switch to speaking Thai",
+        "D": "say 'next question, please'"
+      },
+      "key": "B",
+      "rationale_th": "อธิบายแทนคำที่ลืม (paraphrase) ทำให้พูดต่อได้",
+      "distractor_notes_th": {
+        "A": "เสียคะแนนความคล่อง",
+        "C": "เสียคะแนน",
+        "D": "ไม่ตอบคำถาม"
+      },
+      "trick_th": "ลืมคำ → อธิบายแทน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If you forget a word while speaking, the best strategy is to ______."
+    },
+    {
+      "item_id": "ABR-A11-P06",
+      "section": "speaking",
+      "question_type": "whether",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "if or",
+        "B": "that",
+        "C": "what",
+        "D": "whether"
+      },
+      "key": "D",
+      "rationale_th": "depends on whether ... or ...",
+      "distractor_notes_th": {
+        "A": "ผิดโครงสร้าง",
+        "B": "ไม่ใช้ตรงนี้",
+        "C": "ไม่ใช้กับ or"
+      },
+      "trick_th": "whether ... or",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"It depends on ______ you live in a city or in the countryside.\""
+    },
+    {
+      "item_id": "ABR-A11-P07",
+      "section": "speaking",
+      "question_type": "likely",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "like",
+        "B": "likely",
+        "C": "likelihood",
+        "D": "likes"
+      },
+      "key": "B",
+      "rationale_th": "It's + adj + that",
+      "distractor_notes_th": {
+        "A": "บุพบท/กริยา",
+        "C": "คำนาม",
+        "D": "กริยา"
+      },
+      "trick_th": "It's ___ that → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the future, it's ______ that more people will work from home."
+    },
+    {
+      "item_id": "ABR-A11-P08",
+      "section": "speaking",
+      "question_type": "part2_opening",
+      "rule": "SP2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "I'd like to talk about a novel I read last year.",
+        "B": "The book. It was good, I think, maybe.",
+        "C": "I don't really read books, sorry about that.",
+        "D": "Books are made of paper and many pages."
+      },
+      "key": "A",
+      "rationale_th": "แนะนำหัวข้อชัดเจน",
+      "distractor_notes_th": {
+        "B": "ไม่ชัดเจน",
+        "C": "ไม่ตอบหัวข้อ",
+        "D": "ไม่ตอบหัวข้อ"
+      },
+      "trick_th": "Part 2 เปิด = I'd like to talk about...",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Cue card: \"Describe a book you enjoyed.\" Which opening is best?"
+    },
+    {
+      "item_id": "ABR-A11-P09",
+      "section": "speaking",
+      "question_type": "past_tense",
+      "rule": "SP1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "visit",
+        "B": "have visited",
+        "C": "was visit",
+        "D": "visited"
+      },
+      "key": "D",
+      "rationale_th": "last weekend → V2",
+      "distractor_notes_th": {
+        "A": "ไม่ผันกาล",
+        "B": "ใช้กับ last weekend ไม่ได้",
+        "C": "ผิดโครงสร้าง"
+      },
+      "trick_th": "คำถาม did → ตอบ V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"What did you do last weekend?\" \"I ______ my grandparents in Chiang Mai.\""
+    },
+    {
+      "item_id": "ABR-A11-P10",
+      "section": "speaking",
+      "question_type": "clarify",
+      "rule": "SP4",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "What?",
+        "B": "Sorry, do you mean...?",
+        "C": "Huh?",
+        "D": "Again."
+      },
+      "key": "B",
+      "rationale_th": "Sorry, do you mean...? = ขอความชัดเจนอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ห้วน",
+        "C": "ไม่สุภาพ",
+        "D": "ห้วน"
+      },
+      "trick_th": "clarify = Sorry, do you mean",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which response politely checks that you understood the question?"
+    },
+    {
+      "item_id": "ABR-A11-P11",
+      "section": "speaking",
+      "question_type": "used_to",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "used to",
+        "B": "use to",
+        "C": "are used to",
+        "D": "were used"
+      },
+      "key": "A",
+      "rationale_th": "used to + V1 = เคยทำในอดีต",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "= คุ้นเคย + V-ing",
+        "D": "passive"
+      },
+      "trick_th": "อดีต vs ปัจจุบัน → used to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "People ______ write letters, but now they mostly send messages."
+    },
+    {
+      "item_id": "ABR-A11-P12",
+      "section": "speaking",
+      "question_type": "organise",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "In the cue card it says ...",
+        "B": "Next question, please ...",
+        "C": "Like I said before, you know ...",
+        "D": "On the one hand ... on the other hand ..."
+      },
+      "key": "D",
+      "rationale_th": "แสดงสองมุมมองอย่างเป็นระบบ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ Part 3",
+        "B": "ไม่ตอบ",
+        "C": "ภาษาพูดซ้ำ"
+      },
+      "trick_th": "balanced → On the one hand",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which phrase helps organise a balanced Part 3 answer?"
+    }
+  ]
+}

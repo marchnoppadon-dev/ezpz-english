@@ -1,0 +1,403 @@
+{
+  "set_id": "ABR-A08-M",
+  "lesson": "A08",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed like IELTS Listening: 8 s to read the questions, the recording plays once, 8 s per question; pass 7/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "ABR-A08-MC01",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "So, Nok, how is your dissertation going?"
+        },
+        {
+          "speaker": "W",
+          "text": "Slowly. I've collected the survey data, but I'm not sure how to analyse it."
+        },
+        {
+          "speaker": "M",
+          "text": "Have you thought about a statistics workshop? The library runs one every Tuesday afternoon."
+        },
+        {
+          "speaker": "W",
+          "text": "I didn't know that. Do I need to register?"
+        },
+        {
+          "speaker": "M",
+          "text": "Yes, online, at least two days before. And please send me your first chapter by the end of the month."
+        },
+        {
+          "speaker": "W",
+          "text": "Will do. Thank you."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-MC01-1",
+          "section": "listening",
+          "question_type": "problem",
+          "rule": "LD1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "She hasn't collected any data.",
+            "B": "She has lost her survey.",
+            "C": "She can't find a topic.",
+            "D": "She doesn't know how to analyse her data."
+          },
+          "key": "D",
+          "rationale_th": "I'm not sure how to analyse it",
+          "distractor_notes_th": {
+            "A": "เก็บข้อมูลแล้ว",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "but I'm not sure → ปัญหา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What is the student's problem?"
+        },
+        {
+          "item_id": "ABR-A08-MC01-2",
+          "section": "listening",
+          "question_type": "time",
+          "rule": "LD3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "every Tuesday afternoon",
+            "B": "every Thursday morning",
+            "C": "once a month",
+            "D": "only in the summer"
+          },
+          "key": "A",
+          "rationale_th": "every Tuesday afternoon",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังวันและช่วงเวลา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "When does the library run the workshop?"
+        },
+        {
+          "item_id": "ABR-A08-MC01-3",
+          "section": "listening",
+          "question_type": "task",
+          "rule": "LD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "her survey questions",
+            "B": "her first chapter",
+            "C": "a registration form",
+            "D": "her timetable"
+          },
+          "key": "B",
+          "rationale_th": "send me your first chapter by the end of the month",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ลงทะเบียนออนไลน์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "send me → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What must the student send the tutor?"
+        }
+      ]
+    },
+    {
+      "conv_id": "ABR-A08-MC02",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "The deadline for our group project is next Monday, and we haven't written the conclusion yet."
+        },
+        {
+          "speaker": "M",
+          "text": "I know. I think we should also add a chart to the results section."
+        },
+        {
+          "speaker": "W",
+          "text": "Good idea, but it might take too long. Let's finish the conclusion first."
+        },
+        {
+          "speaker": "M",
+          "text": "Fair enough. If we have time on Sunday, I'll make the chart."
+        },
+        {
+          "speaker": "W",
+          "text": "Perfect. I'll write the conclusion tonight and send it to you."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-MC02-1",
+          "section": "listening",
+          "question_type": "deadline",
+          "rule": "LD3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "this Sunday",
+            "B": "tonight",
+            "C": "next Monday",
+            "D": "next Friday"
+          },
+          "key": "C",
+          "rationale_th": "The deadline for our group project is next Monday",
+          "distractor_notes_th": {
+            "A": "วันที่อาจทำกราฟ",
+            "B": "เวลาที่เขียนบทสรุป",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "deadline → ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "When is the project deadline?"
+        },
+        {
+          "item_id": "ABR-A08-MC02-2",
+          "section": "listening",
+          "question_type": "reason",
+          "rule": "LD2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "It is not allowed.",
+            "B": "It might take too long.",
+            "C": "The man can't make charts.",
+            "D": "The results are wrong."
+          },
+          "key": "B",
+          "rationale_th": "Good idea, but it might take too long",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "เขาจะทำเอง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Good idea, but → เหตุผลที่ลังเล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "Why does the woman hesitate about the chart?"
+        },
+        {
+          "item_id": "ABR-A08-MC02-3",
+          "section": "listening",
+          "question_type": "who_does",
+          "rule": "LD1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "write the conclusion",
+            "B": "make the chart",
+            "C": "check the results",
+            "D": "meet the man"
+          },
+          "key": "A",
+          "rationale_th": "I'll write the conclusion tonight",
+          "distractor_notes_th": {
+            "B": "งานของผู้ชาย (ถ้ามีเวลา)",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "I'll ... tonight",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What will the woman do tonight?"
+        }
+      ]
+    },
+    {
+      "conv_id": "ABR-A08-MC03",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Oliver, your presentation was well organised, but you spoke a little too fast."
+        },
+        {
+          "speaker": "M",
+          "text": "I was nervous. I wanted to finish within the time limit."
+        },
+        {
+          "speaker": "W",
+          "text": "That's understandable. Next time, try cutting one or two slides instead of speaking faster."
+        },
+        {
+          "speaker": "M",
+          "text": "That makes sense. Was the content all right?"
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, your examples were excellent. Just make sure you cite your sources on the slides."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-MC03-1",
+          "section": "listening",
+          "question_type": "problem",
+          "rule": "LD2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "It was badly organised.",
+            "B": "It was too short.",
+            "C": "His examples were weak.",
+            "D": "He spoke too fast."
+          },
+          "key": "D",
+          "rationale_th": "you spoke a little too fast",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม well organised",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ตรงข้าม excellent"
+          },
+          "trick_th": "but → ปัญหา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What was the problem with the student's presentation?"
+        },
+        {
+          "item_id": "ABR-A08-MC03-2",
+          "section": "listening",
+          "question_type": "advice",
+          "rule": "LD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "practising with friends",
+            "B": "adding more examples",
+            "C": "using fewer slides",
+            "D": "speaking more loudly"
+          },
+          "key": "C",
+          "rationale_th": "try cutting one or two slides",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ตัวอย่างดีอยู่แล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Next time, try → คำแนะนำ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What does the tutor suggest?"
+        },
+        {
+          "item_id": "ABR-A08-MC03-3",
+          "section": "listening",
+          "question_type": "task",
+          "rule": "LD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "his sources",
+            "B": "more pictures",
+            "C": "a summary",
+            "D": "his contact details"
+          },
+          "key": "A",
+          "rationale_th": "make sure you cite your sources on the slides",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "make sure → สิ่งที่ต้องทำ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What should the student add to his slides?"
+        }
+      ]
+    }
+  ]
+}

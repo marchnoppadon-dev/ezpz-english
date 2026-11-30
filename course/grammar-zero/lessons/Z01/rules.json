@@ -1,0 +1,7 @@
+{
+  "R1": "ประโยคพื้นฐาน = ประธาน (S) + กริยา (V) + กรรม (O) · ภาษาอังกฤษต้องมีกริยาทุกประโยค (I happy ✗ → I am happy ✓)",
+  "R2": "noun = คน สัตว์ สิ่งของ (teacher, phone) · verb = การกระทำ (eat, go) · adjective = ขยายคำนาม (big, happy) · adverb = ขยายกริยา มักลงท้าย -ly (quickly)",
+  "R3": "adjective อยู่หน้าคำนาม (a red car) หรือหลัง be (The car is red) · ภาษาไทยกลับกัน (รถสีแดง)",
+  "R4": "adverb ขยายกริยา: She drives carefully. (ไม่ใช่ careful) · good → well",
+  "R5": "ประธานใช้ I he she we they · กรรมใช้ me him her us them (She loves him. ✓)"
+}

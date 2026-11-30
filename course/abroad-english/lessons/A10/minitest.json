@@ -1,0 +1,247 @@
+{
+  "set_id": "ABR-A10-M",
+  "lesson": "A10",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A10-M01",
+      "section": "writing",
+      "question_type": "intro",
+      "rule": "E1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Children are small people who go to school every day.",
+        "B": "Learning a foreign language at an early age is increasingly common.",
+        "C": "In this essay I am going to write about many things.",
+        "D": "Foreign languages are languages from other countries."
+      },
+      "key": "B",
+      "rationale_th": "เริ่มด้วยบริบทที่เกี่ยวกับคำถาม",
+      "distractor_notes_th": {
+        "A": "ไม่เกี่ยวกับประเด็น",
+        "C": "ไม่บอกอะไร",
+        "D": "นิยามที่ไม่จำเป็น"
+      },
+      "trick_th": "เปิด = บริบทของประเด็น",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best opening for an essay on \"Should children learn a foreign language at primary school?\""
+    },
+    {
+      "item_id": "ABR-A10-M02",
+      "section": "writing",
+      "question_type": "as_a_result",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "However",
+        "B": "For instance",
+        "C": "As a result",
+        "D": "Although"
+      },
+      "key": "C",
+      "rationale_th": "เหตุ → ผล",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "B": "ตัวอย่าง",
+        "D": "ต้องตามด้วยประโยคในประโยคเดียวกัน"
+      },
+      "trick_th": "เหตุ → ผล = As a result",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Cities are becoming more crowded. ______, housing prices are rising."
+    },
+    {
+      "item_id": "ABR-A10-M03",
+      "section": "writing",
+      "question_type": "tone",
+      "rule": "E4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Loads of young people get their news from social media.",
+        "B": "Young people are always on their phones, right?",
+        "C": "I think kids just read news on TikTok.",
+        "D": "A significant number of young people now rely on social media for news."
+      },
+      "key": "D",
+      "rationale_th": "ภาษาวิชาการ ไม่มีสแลงหรือ I think",
+      "distractor_notes_th": {
+        "A": "สแลง (loads of)",
+        "B": "คำถามภาษาพูด",
+        "C": "I think + สแลง"
+      },
+      "trick_th": "academic = significant number / rely on",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is the most academic?"
+    },
+    {
+      "item_id": "ABR-A10-M04",
+      "section": "writing",
+      "question_type": "nevertheless_function",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "a contrasting point",
+        "B": "an example",
+        "C": "a result",
+        "D": "a summary"
+      },
+      "key": "A",
+      "rationale_th": "Nevertheless = อย่างไรก็ตาม (ขัดแย้ง)",
+      "distractor_notes_th": {
+        "B": "For instance",
+        "C": "Therefore",
+        "D": "In conclusion"
+      },
+      "trick_th": "Nevertheless = However",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In an essay, \"Nevertheless\" introduces ______."
+    },
+    {
+      "item_id": "ABR-A10-M05",
+      "section": "writing",
+      "question_type": "example",
+      "rule": "E3",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "In contrast,",
+        "B": "For instance,",
+        "C": "As a result,",
+        "D": "Nevertheless,"
+      },
+      "key": "B",
+      "rationale_th": "For instance = ตัวอย่างเช่น",
+      "distractor_notes_th": {
+        "A": "เปรียบเทียบตรงข้าม",
+        "C": "ผล",
+        "D": "ขัดแย้ง"
+      },
+      "trick_th": "example → For instance / For example",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which phrase introduces an example?"
+    },
+    {
+      "item_id": "ABR-A10-M06",
+      "section": "writing",
+      "question_type": "despite",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Although",
+        "B": "Because of",
+        "C": "Unless",
+        "D": "Despite"
+      },
+      "key": "D",
+      "rationale_th": "Despite + คำนาม + ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "B": "เหตุผล ไม่ใช่ขัดแย้ง",
+        "C": "เงื่อนไข"
+      },
+      "trick_th": "+ คำนาม + ขัดแย้ง → Despite",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ some benefits, social media can harm young people's mental health."
+    },
+    {
+      "item_id": "ABR-A10-M07",
+      "section": "writing",
+      "question_type": "one_idea",
+      "rule": "E2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "three",
+        "B": "five",
+        "C": "one",
+        "D": "no"
+      },
+      "key": "C",
+      "rationale_th": "1 ย่อหน้า 1 ความคิดหลัก",
+      "distractor_notes_th": {
+        "A": "มากเกินไป",
+        "B": "มากเกินไป",
+        "D": "ต้องมีความคิดหลัก"
+      },
+      "trick_th": "one paragraph = one idea",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A body paragraph should usually focus on ______ main idea."
+    },
+    {
+      "item_id": "ABR-A10-M08",
+      "section": "writing",
+      "question_type": "hedging",
+      "rule": "E4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "This may lead to higher unemployment.",
+        "B": "This will definitely destroy every job.",
+        "C": "This is 100 percent going to happen.",
+        "D": "Everyone knows this always happens."
+      },
+      "key": "A",
+      "rationale_th": "may = ไม่ฟันธง เหมาะกับงานวิชาการ",
+      "distractor_notes_th": {
+        "B": "ฟันธงเกินไป",
+        "C": "ฟันธงเกินไป",
+        "D": "เหมารวม"
+      },
+      "trick_th": "hedging = may / might / could",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence uses appropriate hedging?"
+    }
+  ]
+}

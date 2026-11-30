@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S03-M",
+  "lesson": "S03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S03-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A1",
+      "stem": "He is ______ driver.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "these",
+        "D": "many"
+      },
+      "key": "B",
+      "rationale_th": "driver เสียงพยัญชนะ ใช้ a",
+      "distractor_notes_th": {
+        "A": "an ใช้กับเสียงสระ",
+        "C": "these ใช้กับพหูพจน์",
+        "D": "many ใช้กับพหูพจน์"
+      },
+      "trick_th": "เสียงพยัญชนะ → a",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "I have two ______ for you.",
+      "options": {
+        "A": "letter",
+        "B": "a letter",
+        "C": "letteres",
+        "D": "letters"
+      },
+      "key": "D",
+      "rationale_th": "two + พหูพจน์ letters",
+      "distractor_notes_th": {
+        "A": "two ต้องตามด้วยพหูพจน์",
+        "B": "two ใช้กับ a ไม่ได้",
+        "C": "letter เติมแค่ s"
+      },
+      "trick_th": "ตัวเลข 2 ขึ้นไป → คำนามเติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A1",
+      "stem": "Wait ______ minute, please.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "two",
+        "D": "these"
+      },
+      "key": "A",
+      "rationale_th": "minute เสียงพยัญชนะ เอกพจน์ ใช้ a",
+      "distractor_notes_th": {
+        "B": "an ใช้กับเสียงสระ",
+        "C": "two ต้องตามด้วย minutes",
+        "D": "these ใช้กับพหูพจน์"
+      },
+      "trick_th": "Wait a minute เป็นวลีที่ใช้บ่อย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A5",
+      "stem": "______ shoes are very comfortable.",
+      "options": {
+        "A": "This",
+        "B": "That",
+        "C": "These",
+        "D": "A"
+      },
+      "key": "C",
+      "rationale_th": "shoes พหูพจน์ ใช้ These",
+      "distractor_notes_th": {
+        "A": "This ใช้กับเอกพจน์",
+        "B": "That ใช้กับเอกพจน์",
+        "D": "a ใช้กับเอกพจน์"
+      },
+      "trick_th": "คำนาม -s → these / those",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A4",
+      "stem": "Do you have any ______ in your wallet?",
+      "options": {
+        "A": "moneys",
+        "B": "money",
+        "C": "a money",
+        "D": "an money"
+      },
+      "key": "B",
+      "rationale_th": "money นับไม่ได้",
+      "distractor_notes_th": {
+        "A": "money ไม่เติม s",
+        "C": "นามนับไม่ได้ไม่ใช้ a",
+        "D": "นามนับไม่ได้ไม่ใช้ an"
+      },
+      "trick_th": "money นับไม่ได้ (นับเป็นบาทได้ แต่คำว่า money ไม่เติม s)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A2",
+      "stem": "Can you turn off ______ lights? We are leaving.",
+      "options": {
+        "A": "the",
+        "B": "a",
+        "C": "an",
+        "D": "this"
+      },
+      "key": "A",
+      "rationale_th": "ไฟในห้องนี้ ผู้ฟังรู้ว่าดวงไหน และ lights เป็นพหูพจน์ ใช้ the",
+      "distractor_notes_th": {
+        "B": "a ใช้กับเอกพจน์",
+        "C": "an ใช้กับเอกพจน์เสียงสระ",
+        "D": "this ใช้กับเอกพจน์"
+      },
+      "trick_th": "พหูพจน์ที่ผู้ฟังรู้ว่าอันไหน → the",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "There are many ______ on this street.",
+      "options": {
+        "A": "bus",
+        "B": "a bus",
+        "C": "buss",
+        "D": "buses"
+      },
+      "key": "D",
+      "rationale_th": "bus ลงท้าย s เติม es",
+      "distractor_notes_th": {
+        "A": "many ต้องตามด้วยพหูพจน์",
+        "B": "many ใช้กับ a ไม่ได้",
+        "C": "ลงท้าย s ต้องเติม es"
+      },
+      "trick_th": "ลงท้าย s → es (bus → buses)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "The two ______ in the photo are my parents' friends.",
+      "options": {
+        "A": "woman",
+        "B": "womans",
+        "C": "women",
+        "D": "womens"
+      },
+      "key": "C",
+      "rationale_th": "woman พหูพจน์คือ women",
+      "distractor_notes_th": {
+        "A": "two ต้องตามด้วยพหูพจน์",
+        "B": "woman เปลี่ยนรูป ไม่เติม s",
+        "D": "women เป็นพหูพจน์แล้ว"
+      },
+      "trick_th": "woman → women",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

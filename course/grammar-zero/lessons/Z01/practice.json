@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z01-P",
+  "lesson": "Z01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z01-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My mother ______ a nurse.",
+      "options": {
+        "A": "is",
+        "B": "very",
+        "C": "good",
+        "D": "nurse"
+      },
+      "key": "A",
+      "rationale_th": "ประโยคต้องมีกริยา ใช้ is เชื่อมประธานกับคำนาม",
+      "distractor_notes_th": {
+        "B": "very ไม่ใช่กริยา",
+        "C": "good เป็นคำคุณศัพท์ ไม่ใช่กริยา",
+        "D": "ประโยคยังไม่มีกริยา"
+      },
+      "trick_th": "เห็นประธาน + คำนาม แต่ไม่มีกริยา → เติม is / am / are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I drink ______ every morning.",
+      "options": {
+        "A": "drink",
+        "B": "coffee",
+        "C": "quickly",
+        "D": "happy"
+      },
+      "key": "B",
+      "rationale_th": "หลังกริยา drink ต้องเป็นคำนาม (สิ่งที่ดื่ม)",
+      "distractor_notes_th": {
+        "A": "มีกริยา drink แล้ว ต้องการกรรม",
+        "C": "quickly เป็นคำกริยาวิเศษณ์",
+        "D": "happy เป็นคำคุณศัพท์ ดื่มไม่ได้"
+      },
+      "trick_th": "หลังกริยาที่มีกรรม → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She has a ______ bag.",
+      "options": {
+        "A": "newly",
+        "B": "new",
+        "C": "news",
+        "D": "renew"
+      },
+      "key": "B",
+      "rationale_th": "หน้าคำนาม bag ต้องเป็นคำคุณศัพท์ new",
+      "distractor_notes_th": {
+        "A": "newly เป็น adverb ขยายคำนามไม่ได้",
+        "C": "news เป็นคำนาม แปลว่าข่าว",
+        "D": "renew เป็นกริยา"
+      },
+      "trick_th": "a ___ + คำนาม → คำคุณศัพท์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He speaks English very ______.",
+      "options": {
+        "A": "well",
+        "B": "nice",
+        "C": "good",
+        "D": "better"
+      },
+      "key": "A",
+      "rationale_th": "ขยายกริยา speaks ใช้ adverb well",
+      "distractor_notes_th": {
+        "B": "nice เป็นคำคุณศัพท์",
+        "C": "good ขยายคำนาม ใช้ขยายกริยา speaks ไม่ได้",
+        "D": "ไม่มีการเปรียบเทียบ"
+      },
+      "trick_th": "ขยายกริยา → adverb · good เปลี่ยนเป็น well",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Tom is my friend. I see ______ every day.",
+      "options": {
+        "A": "his",
+        "B": "she",
+        "C": "him",
+        "D": "he"
+      },
+      "key": "C",
+      "rationale_th": "หลังกริยา see เป็นตำแหน่งกรรม ใช้ him",
+      "distractor_notes_th": {
+        "A": "his แปลว่า ของเขา ต้องมีคำนามตาม",
+        "B": "Tom เป็นผู้ชาย และ she เป็นประธาน",
+        "D": "he ใช้เป็นประธาน"
+      },
+      "trick_th": "หลังกริยา → me him her us them",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The children ______ in the garden.",
+      "options": {
+        "A": "is play",
+        "B": "playing",
+        "C": "play in",
+        "D": "are playing"
+      },
+      "key": "D",
+      "rationale_th": "the children เป็นพหูพจน์ + กำลังเล่น = are playing",
+      "distractor_notes_th": {
+        "A": "is ใช้กับ V1 ไม่ได้",
+        "B": "ขาด are",
+        "C": "ซ้ำคำ in"
+      },
+      "trick_th": "V-ing ต้องมี am / is / are นำหน้าเสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The ______ of this book is very interesting.",
+      "options": {
+        "A": "story",
+        "B": "tell",
+        "C": "tells",
+        "D": "interesting"
+      },
+      "key": "A",
+      "rationale_th": "หลัง The และหน้า of ต้องเป็นคำนาม story",
+      "distractor_notes_th": {
+        "B": "tell เป็นกริยา",
+        "C": "tells เป็นกริยา",
+        "D": "ซ้ำความหมายและเป็นคำคุณศัพท์"
+      },
+      "trick_th": "The ___ of → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This soup is ______.",
+      "options": {
+        "A": "taste",
+        "B": "delicious",
+        "C": "delicacy",
+        "D": "deliciously"
+      },
+      "key": "B",
+      "rationale_th": "หลัง is ใช้คำคุณศัพท์บอกลักษณะ",
+      "distractor_notes_th": {
+        "A": "taste เป็นกริยาหรือคำนาม ไม่ใช่คำบรรยายรสชาติ",
+        "C": "delicacy เป็นคำนาม แปลว่าอาหารชั้นดี ไม่เข้ากับประโยค",
+        "D": "หลัง is ใช้คำคุณศัพท์ ไม่ใช่ adverb"
+      },
+      "trick_th": "is / am / are + คำคุณศัพท์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Please walk ______. The baby is sleeping.",
+      "options": {
+        "A": "quietly",
+        "B": "quiet",
+        "C": "quite",
+        "D": "quietness"
+      },
+      "key": "A",
+      "rationale_th": "ขยายกริยา walk ใช้ adverb quietly",
+      "distractor_notes_th": {
+        "B": "quiet เป็นคำคุณศัพท์ ขยายกริยา walk ไม่ได้",
+        "C": "quite แปลว่าค่อนข้าง ความหมายไม่เข้า",
+        "D": "เป็นคำนาม"
+      },
+      "trick_th": "ขยายกริยา → adj + ly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My parents gave ______ a new phone for my birthday.",
+      "options": {
+        "A": "mine",
+        "B": "my",
+        "C": "I",
+        "D": "me"
+      },
+      "key": "D",
+      "rationale_th": "gave + คนที่ได้รับ ใช้รูปกรรม me",
+      "distractor_notes_th": {
+        "A": "mine แปลว่าของฉัน ใช้แทนคำนาม",
+        "B": "my ต้องมีคำนามตาม",
+        "C": "I เป็นประธาน"
+      },
+      "trick_th": "หลังกริยา → รูปกรรม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "We stayed in a ______ hotel near the beach.",
+      "options": {
+        "A": "beauty",
+        "B": "beautiful",
+        "C": "beautify",
+        "D": "beautifully"
+      },
+      "key": "B",
+      "rationale_th": "a ___ hotel ต้องเป็นคำคุณศัพท์",
+      "distractor_notes_th": {
+        "A": "beauty เป็นคำนาม",
+        "C": "เป็นกริยา",
+        "D": "adverb ขยายคำนามไม่ได้"
+      },
+      "trick_th": "a + adj + คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She ______ the door and went out.",
+      "options": {
+        "A": "opening",
+        "B": "open",
+        "C": "openly",
+        "D": "opened"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคต้องมีกริยา และต้องเป็นอดีตให้เข้ากับ went",
+      "distractor_notes_th": {
+        "A": "ขาด was และไม่เข้ากับ went",
+        "B": "เรื่องเกิดในอดีต (went) ต้องเป็น opened",
+        "C": "openly เป็น adverb"
+      },
+      "trick_th": "and เชื่อมกริยา 2 ตัว → ใช้ tense เดียวกัน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The bus arrived ______ because of the rain.",
+      "options": {
+        "A": "later",
+        "B": "lately",
+        "C": "late",
+        "D": "lateness"
+      },
+      "key": "C",
+      "rationale_th": "late เป็น adverb ได้เลย แปลว่ามาสาย",
+      "distractor_notes_th": {
+        "A": "later แปลว่าทีหลัง ไม่ได้เปรียบเทียบ",
+        "B": "lately แปลว่า เมื่อเร็วๆ นี้ ไม่ใช่ สาย",
+        "D": "เป็นคำนาม"
+      },
+      "trick_th": "คำพิเศษ: late, fast, hard ใช้เป็น adverb ได้โดยไม่เติม ly",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I ______ hungry. Let's eat.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "have"
+      },
+      "key": "C",
+      "rationale_th": "hungry เป็นคำคุณศัพท์ ต้องมี am",
+      "distractor_notes_th": {
+        "A": "is ใช้กับ he / she / it",
+        "B": "are ใช้กับ you / we / they",
+        "D": "ภาษาอังกฤษใช้ I am hungry ไม่ใช่ I have hungry"
+      },
+      "trick_th": "I + am · ภาษาไทย ฉันหิว แต่ภาษาอังกฤษต้องมี am",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

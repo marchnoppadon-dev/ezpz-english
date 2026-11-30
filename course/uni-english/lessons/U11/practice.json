@@ -1,0 +1,427 @@
+{
+  "set_id": "UNI-U11-P",
+  "lesson": "U11",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U11-AD1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "FITLIFE GYM – STUDENT SPECIAL\n\nGet fit for the new semester! Students aged 15–22 can join FitLife Gym for only 499 baht a month – that's 40% off our regular price.\n• Open 6 a.m.–10 p.m. every day\n• Free group classes: yoga, boxing and dance\n• Personal trainer sessions: 300 baht per hour (not included)\n\nSign up before 31 May and get your first month free! A valid student ID card is required. The offer cannot be combined with other promotions. Members who cancel within the first three months must pay a 500-baht fee.\n\nVisit us at Central Plaza, 3rd floor, or sign up online."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U11-AD1-1",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "A discounted gym membership for students",
+            "B": "A new shopping mall",
+            "C": "Free personal training for everyone",
+            "D": "A job as a yoga teacher"
+          },
+          "key": "A",
+          "rationale_th": "โฆษณาสมาชิกยิมราคาพิเศษสำหรับนักเรียน",
+          "distractor_notes_th": {
+            "B": "ห้างเป็นแค่ที่ตั้ง",
+            "C": "เทรนเนอร์ส่วนตัวต้องจ่ายเพิ่ม",
+            "D": "ไม่ได้รับสมัครงาน"
+          },
+          "trick_th": "หัวโฆษณา + ประโยคแรกบอกสิ่งที่ขาย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is being advertised?"
+        },
+        {
+          "item_id": "UNI-U11-AD1-2",
+          "section": "reading",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "499 baht",
+            "B": "About 830 baht",
+            "C": "300 baht",
+            "D": "500 baht"
+          },
+          "key": "B",
+          "rationale_th": "499 บาทคือราคาที่ลด 40% แล้ว = 60% ของราคาเดิม ราคาเดิมจึงประมาณ 499 ÷ 0.6 ≈ 830 บาท",
+          "distractor_notes_th": {
+            "A": "ราคาหลังลดแล้ว",
+            "C": "ค่าเทรนเนอร์ต่อชั่วโมง",
+            "D": "ค่ายกเลิกสมาชิก"
+          },
+          "trick_th": "40% off = จ่าย 60% ของราคาเดิม ตัวเลขในโฆษณาที่ไม่ได้ตอบคำถามคือตัวลวง (300, 500)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the regular monthly price, approximately?"
+        },
+        {
+          "item_id": "UNI-U11-AD1-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Group yoga classes",
+            "B": "Using the gym at 7 a.m.",
+            "C": "Personal trainer sessions",
+            "D": "Dance classes"
+          },
+          "key": "C",
+          "rationale_th": "Personal trainer sessions: 300 baht per hour (not included)",
+          "distractor_notes_th": {
+            "A": "รวมในคลาสกลุ่มฟรี",
+            "B": "ยิมเปิด 6 โมงเช้า",
+            "D": "รวมในคลาสกลุ่มฟรี"
+          },
+          "trick_th": "ข้อ NOT included: หาคำ not included / extra ในโฆษณา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is NOT included in the membership?"
+        },
+        {
+          "item_id": "UNI-U11-AD1-4",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Join a dance class",
+            "B": "Pay a 500-baht fee",
+            "C": "Bring a friend",
+            "D": "Sign up before 31 May"
+          },
+          "key": "D",
+          "rationale_th": "Sign up before 31 May and get your first month free!",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่เงื่อนไข",
+            "B": "เป็นค่ายกเลิก",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "scan หา free แล้วอ่านทั้งประโยค เงื่อนไขอยู่ประโยคเดียวกัน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What must a student do to get the first month free?"
+        },
+        {
+          "item_id": "UNI-U11-AD1-5",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They will have to pay a fee.",
+            "B": "They will get their money back.",
+            "C": "They will get a free month.",
+            "D": "Nothing will happen."
+          },
+          "key": "A",
+          "rationale_th": "ยกเลิกภายใน 3 เดือนแรกต้องเสีย 500 บาท สองเดือนอยู่ในช่วงนั้น",
+          "distractor_notes_th": {
+            "B": "ไม่มีหลักฐาน",
+            "C": "เดือนฟรีเป็นโปรโมชันตอนสมัคร",
+            "D": "ขัดกับเงื่อนไข"
+          },
+          "trick_th": "โยงตัวเลขในคำถาม (2 เดือน) กับเงื่อนไข (ภายใน 3 เดือน)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What will happen if a member cancels after two months?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U11-RV1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "review",
+          "title": "",
+          "body": "Review: Noodle House on Nimman Road ★★★☆☆\n\nI visited Noodle House last Friday after reading many good comments online. The restaurant is small but beautifully decorated, and the staff were friendly. I ordered the famous boat noodles, which were rich and full of flavour – definitely the best I have had in Chiang Mai.\n\nUnfortunately, the rest of the experience was disappointing. We waited almost 40 minutes for our food, and the drinks arrived after we had finished eating. The prices are also quite high: 120 baht for a small bowl is twice what you pay at most noodle shops.\n\nWould I go back? Maybe, but only on a weekday when it is less busy. If you love boat noodles and do not mind waiting, it is worth a try.\n– Kanya P."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U11-RV1-1",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "A2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Completely positive",
+            "B": "Mixed: the food was great, but the service was slow.",
+            "C": "Completely negative",
+            "D": "She has not decided because she did not eat there."
+          },
+          "key": "B",
+          "rationale_th": "ชมก๋วยเตี๋ยวว่าดีที่สุด แต่บ่นว่ารอนานและแพง และให้ 3 ดาว",
+          "distractor_notes_th": {
+            "A": "ย่อหน้า 2 บ่นหลายเรื่อง",
+            "C": "ชมอาหารและพนักงาน",
+            "D": "เธอไปกินแล้ว"
+          },
+          "trick_th": "รีวิว: ดูดาว (3/5) และคำ Unfortunately / but → ความเห็นผสม",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's overall opinion of the restaurant?"
+        },
+        {
+          "item_id": "UNI-U11-RV1-2",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "A2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "The prices",
+            "B": "The speed of service",
+            "C": "The boat noodles",
+            "D": "The drinks"
+          },
+          "key": "C",
+          "rationale_th": "definitely the best I have had in Chiang Mai",
+          "distractor_notes_th": {
+            "A": "บ่นว่าแพง",
+            "B": "บ่นว่ารอนาน",
+            "D": "เครื่องดื่มมาช้า"
+          },
+          "trick_th": "หาคำชมที่แรงที่สุด (the best)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What did the writer like most?"
+        },
+        {
+          "item_id": "UNI-U11-RV1-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "very exciting",
+            "B": "too expensive",
+            "C": "surprisingly good",
+            "D": "not as good as expected"
+          },
+          "key": "D",
+          "rationale_th": "หลังคำนี้ผู้เขียนบ่นเรื่องรอนานและแพง แปลว่าไม่ดีอย่างที่หวัง",
+          "distractor_notes_th": {
+            "A": "ความหมายตรงข้าม",
+            "B": "เป็นเรื่องหนึ่งที่บ่น ไม่ใช่ความหมายของคำ",
+            "C": "ความหมายตรงข้าม"
+          },
+          "trick_th": "Unfortunately + ___ → คำลบ ประโยคถัดไปอธิบายว่าแย่อย่างไร",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 2, the word \"disappointing\" is closest in meaning to"
+        },
+        {
+          "item_id": "UNI-U11-RV1-4",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "She thinks it will be less crowded then.",
+            "B": "The prices are lower on weekdays.",
+            "C": "It is closed on weekends.",
+            "D": "Her friends work on weekends."
+          },
+          "key": "A",
+          "rationale_th": "only on a weekday when it is less busy",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงราคาวันธรรมดา",
+            "C": "เธอไปวันศุกร์ และไม่ได้บอกว่าปิดวันหยุด",
+            "D": "ไม่ได้พูดถึงเพื่อน"
+          },
+          "trick_th": "scan หา weekday อ่านทั้งประโยค เหตุผลอยู่หลัง when",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why would the writer go back only on a weekday?"
+        },
+        {
+          "item_id": "UNI-U11-RV1-5",
+          "section": "reading",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "120 baht",
+            "B": "About 60 baht",
+            "C": "240 baht",
+            "D": "40 baht"
+          },
+          "key": "B",
+          "rationale_th": "120 baht ... is twice what you pay at most noodle shops = ที่อื่นประมาณ 60 บาท",
+          "distractor_notes_th": {
+            "A": "ราคาที่ร้านนี้",
+            "C": "คิดกลับด้าน",
+            "D": "40 คือนาทีที่รอ"
+          },
+          "trick_th": "twice = สองเท่า ราคาที่อื่นจึงเป็นครึ่งหนึ่ง ระวังตัวเลข 40 ที่เป็นเวลา",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the writer, how much does a small bowl cost at most noodle shops?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U11-NW1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "news",
+          "title": "",
+          "body": "Students' App Cuts Food Waste in School Canteen\n\nNAKHON PATHOM – A mobile app created by three Grade 12 students has helped reduce food waste in their school canteen by about 30 percent, the school announced on Monday.\n\nThe app, called PlateWise, lets students order their lunch the day before, so canteen staff know how much food to prepare. Before the app, the canteen threw away around 50 kilograms of food every day.\n\nThe students developed the app as part of a computer science project. Their teacher said he was surprised by how quickly other students started using it. \"More than 800 students now use it every day,\" he said.\n\nThe provincial education office plans to test the app in ten more schools next semester."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U11-NW1-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "A3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "A new canteen in Nakhon Pathom",
+            "B": "A computer science competition",
+            "C": "A student-made app that reduces food waste",
+            "D": "Problems with school lunches"
+          },
+          "key": "C",
+          "rationale_th": "พาดหัวและย่อหน้าแรก: แอปของนักเรียนลดขยะอาหาร 30%",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่โรงอาหารใหม่",
+            "B": "เป็นโครงงาน ไม่ใช่การแข่งขัน",
+            "D": "ไม่ได้พูดถึงปัญหาอาหาร"
+          },
+          "trick_th": "ข่าว: พาดหัว + ย่อหน้าแรก = ใจความหลัก",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the news mainly about?"
+        },
+        {
+          "item_id": "UNI-U11-NW1-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "By selling leftover food",
+            "B": "By giving away free lunches",
+            "C": "By making the meals smaller",
+            "D": "By letting students order lunch in advance"
+          },
+          "key": "D",
+          "rationale_th": "lets students order their lunch the day before, so canteen staff know how much food to prepare",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "คำถาม How → หา so (เพื่อให้) ในย่อหน้าที่อธิบายแอป",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "How does the app reduce food waste?"
+        },
+        {
+          "item_id": "UNI-U11-NW1-3",
+          "section": "reading",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "50 kilograms",
+            "B": "30 kilograms",
+            "C": "800 kilograms",
+            "D": "10 kilograms"
+          },
+          "key": "A",
+          "rationale_th": "Before the app, the canteen threw away around 50 kilograms of food every day",
+          "distractor_notes_th": {
+            "B": "30 คือเปอร์เซ็นต์ที่ลดได้",
+            "C": "800 คือจำนวนผู้ใช้",
+            "D": "10 คือจำนวนโรงเรียนที่จะทดลอง"
+          },
+          "trick_th": "ข่าวมีตัวเลขหลายตัว อ่านหน่วยให้ตรงคำถาม (kilograms)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "About how much food did the canteen throw away each day before the app?"
+        },
+        {
+          "item_id": "UNI-U11-NW1-4",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "It will be sold to restaurants.",
+            "B": "It may soon be used in other schools.",
+            "C": "It will stop being used.",
+            "D": "It will replace the canteen staff."
+          },
+          "key": "B",
+          "rationale_th": "สำนักงานการศึกษาจะทดลองในอีก 10 โรงเรียนเทอมหน้า",
+          "distractor_notes_th": {
+            "A": "ไม่มีหลักฐาน",
+            "C": "ขัดกับที่จะขยาย",
+            "D": "ไม่มีหลักฐาน"
+          },
+          "trick_th": "ย่อหน้าท้ายของข่าวมักบอกสิ่งที่จะเกิดต่อ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about the app's future?"
+        }
+      ]
+    }
+  ]
+}

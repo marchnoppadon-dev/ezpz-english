@@ -1,0 +1,196 @@
+{
+  "set_id": "P4-002",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_directions": 2.0,
+    "after_intro": 1.0,
+    "between_chunks": 0.25,
+    "after_talk": 1.5,
+    "after_question": 8,
+    "after_graphic_question": 12
+  },
+  "exam_file": "P4-002_exam.mp3",
+  "exam_duration_sec": 211.8,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 20.64
+    },
+    {
+      "segment": "P4-002-T01:intro",
+      "start": 22.64,
+      "end": 27.49
+    },
+    {
+      "segment": "P4-002-T01:chunk0",
+      "start": 28.49,
+      "end": 33.79
+    },
+    {
+      "segment": "P4-002-T01:chunk1",
+      "start": 34.04,
+      "end": 45.87
+    },
+    {
+      "segment": "P4-002-T01:chunk2",
+      "start": 46.12,
+      "end": 57.88
+    },
+    {
+      "segment": "P4-002-T01:chunk3",
+      "start": 58.13,
+      "end": 66.73
+    },
+    {
+      "segment": "P4-002-T01:chunk4",
+      "start": 66.98,
+      "end": 71.87
+    },
+    {
+      "segment": "P4-002-01:question",
+      "start": 73.37,
+      "end": 78.22,
+      "number": 15
+    },
+    {
+      "segment": "P4-002-02:question",
+      "start": 86.22,
+      "end": 93.16,
+      "number": 16
+    },
+    {
+      "segment": "P4-002-03:question",
+      "start": 101.16,
+      "end": 107.71,
+      "number": 17
+    },
+    {
+      "segment": "P4-002-T02:intro",
+      "start": 115.71,
+      "end": 121.44
+    },
+    {
+      "segment": "P4-002-T02:chunk0",
+      "start": 122.44,
+      "end": 130.82
+    },
+    {
+      "segment": "P4-002-T02:chunk1",
+      "start": 131.07,
+      "end": 141.49
+    },
+    {
+      "segment": "P4-002-T02:chunk2",
+      "start": 141.74,
+      "end": 150.54
+    },
+    {
+      "segment": "P4-002-T02:chunk3",
+      "start": 150.79,
+      "end": 156.48
+    },
+    {
+      "segment": "P4-002-T02:chunk4",
+      "start": 156.73,
+      "end": 164.56
+    },
+    {
+      "segment": "P4-002-04:question",
+      "start": 166.06,
+      "end": 170.62,
+      "number": 18
+    },
+    {
+      "segment": "P4-002-05:question",
+      "start": 178.62,
+      "end": 186.61,
+      "number": 19
+    },
+    {
+      "segment": "P4-002-06:question",
+      "start": 198.61,
+      "end": 203.79,
+      "number": 20
+    }
+  ],
+  "talks": [
+    {
+      "talk_id": "P4-002-T01",
+      "talk_type": "announcement",
+      "practice_file": "talks/P4-002-T01.mp3",
+      "voice": "en-US-AndrewNeural",
+      "numbers": [
+        15,
+        16,
+        17
+      ],
+      "practice_timeline": [
+        {
+          "segment": "P4-002-T01:chunk0",
+          "start": 0.0,
+          "end": 5.3
+        },
+        {
+          "segment": "P4-002-T01:chunk1",
+          "start": 5.55,
+          "end": 17.39
+        },
+        {
+          "segment": "P4-002-T01:chunk2",
+          "start": 17.64,
+          "end": 29.4
+        },
+        {
+          "segment": "P4-002-T01:chunk3",
+          "start": 29.65,
+          "end": 38.24
+        },
+        {
+          "segment": "P4-002-T01:chunk4",
+          "start": 38.49,
+          "end": 43.38
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-002-T02",
+      "talk_type": "telephone_message",
+      "practice_file": "talks/P4-002-T02.mp3",
+      "voice": "en-GB-SoniaNeural",
+      "numbers": [
+        18,
+        19,
+        20
+      ],
+      "practice_timeline": [
+        {
+          "segment": "P4-002-T02:chunk0",
+          "start": 0.0,
+          "end": 8.38
+        },
+        {
+          "segment": "P4-002-T02:chunk1",
+          "start": 8.63,
+          "end": 19.04
+        },
+        {
+          "segment": "P4-002-T02:chunk2",
+          "start": 19.29,
+          "end": 28.1
+        },
+        {
+          "segment": "P4-002-T02:chunk3",
+          "start": 28.35,
+          "end": 34.04
+        },
+        {
+          "segment": "P4-002-T02:chunk4",
+          "start": 34.29,
+          "end": 42.11
+        }
+      ]
+    }
+  ]
+}

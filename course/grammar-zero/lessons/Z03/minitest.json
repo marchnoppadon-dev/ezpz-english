@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z03-M",
+  "lesson": "Z03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z03-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "They ______ football yesterday.",
+      "options": {
+        "A": "play",
+        "B": "plaied",
+        "C": "played",
+        "D": "playing"
+      },
+      "key": "C",
+      "rationale_th": "play → played (สระ + y เติม ed เลย)",
+      "distractor_notes_th": {
+        "A": "yesterday ต้องใช้ V2",
+        "B": "สระ + y ไม่เปลี่ยนเป็น ied",
+        "D": "ขาด were"
+      },
+      "trick_th": "สระ + y → ed",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ my keys at home this morning.",
+      "options": {
+        "A": "left",
+        "B": "lived",
+        "C": "leaved",
+        "D": "leave"
+      },
+      "key": "A",
+      "rationale_th": "leave-left-left",
+      "distractor_notes_th": {
+        "B": "lived แปลว่าอาศัยอยู่",
+        "C": "leave เป็นกริยาไม่ปกติ",
+        "D": "เหตุการณ์จบแล้ว ต้องใช้ V2"
+      },
+      "trick_th": "leave → left",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She ______ a letter to her friend.",
+      "options": {
+        "A": "wrote",
+        "B": "writed",
+        "C": "writes at",
+        "D": "written"
+      },
+      "key": "A",
+      "rationale_th": "write-wrote-written V2 = wrote",
+      "distractor_notes_th": {
+        "B": "ไม่มีรูปนี้",
+        "C": "ผิดรูป",
+        "D": "written เป็น V3 ต้องมี have"
+      },
+      "trick_th": "ไม่มี have → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The ticket ______ 500 baht last year.",
+      "options": {
+        "A": "costed",
+        "B": "costs at",
+        "C": "cost",
+        "D": "costing"
+      },
+      "key": "C",
+      "rationale_th": "cost-cost-cost",
+      "distractor_notes_th": {
+        "A": "cost เป็นกลุ่ม AAA",
+        "B": "ผิดรูป",
+        "D": "ขาด was"
+      },
+      "trick_th": "AAA: cost ไม่เปลี่ยน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Have you ______ your homework?",
+      "options": {
+        "A": "do",
+        "B": "done",
+        "C": "did",
+        "D": "doed"
+      },
+      "key": "B",
+      "rationale_th": "do-did-done",
+      "distractor_notes_th": {
+        "A": "หลัง have ใช้ V3",
+        "C": "หลัง have ใช้ V3",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "have + V3: done",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The bus has ______ late again.",
+      "options": {
+        "A": "comed",
+        "B": "coming at",
+        "C": "came",
+        "D": "come"
+      },
+      "key": "D",
+      "rationale_th": "come-came-come",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้",
+        "B": "ผิดรูป",
+        "C": "หลัง has ใช้ V3"
+      },
+      "trick_th": "ABA: V3 = V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I have never ______ Korean food.",
+      "options": {
+        "A": "ate",
+        "B": "eaten",
+        "C": "eat",
+        "D": "eating"
+      },
+      "key": "B",
+      "rationale_th": "eat-ate-eaten",
+      "distractor_notes_th": {
+        "A": "ate เป็น V2",
+        "C": "หลัง have ใช้ V3",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He has ______ too much coffee today.",
+      "options": {
+        "A": "drinked",
+        "B": "drank",
+        "C": "drink",
+        "D": "drunk"
+      },
+      "key": "D",
+      "rationale_th": "drink-drank-drunk",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้",
+        "B": "drank เป็น V2",
+        "C": "หลัง has ใช้ V3"
+      },
+      "trick_th": "i-a-u: drink drank drunk",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

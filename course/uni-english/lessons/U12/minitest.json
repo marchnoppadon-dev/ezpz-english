@@ -1,0 +1,318 @@
+{
+  "set_id": "UNI-U12-M",
+  "lesson": "U12",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 texts with tables, 8 items, 8 min 0 s total; pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U12-GM1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "text",
+          "title": "",
+          "body": "Nok wants to go to the city library on Sunday afternoon to study, borrow two books and print a 20-page report for school."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U12-GM1-1",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "No, because the library is closed on Sundays.",
+            "B": "Yes, all services are open.",
+            "C": "Yes, but only the reading room.",
+            "D": "Only printing is available."
+          },
+          "key": "A",
+          "rationale_th": "คอลัมน์ Sunday เป็น Closed ทุกแถว",
+          "distractor_notes_th": {
+            "B": "ขัดกับตาราง",
+            "C": "ห้องอ่านหนังสือปิดวันอาทิตย์",
+            "D": "ปิดวันอาทิตย์"
+          },
+          "trick_th": "หาคอลัมน์วันที่ถาม (Sunday) แล้วอ่านลงทั้งคอลัมน์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Can Nok do what she plans on Sunday?"
+        },
+        {
+          "item_id": "UNI-U12-GM1-2",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "20 baht",
+            "B": "40 baht",
+            "C": "2 baht",
+            "D": "10 baht"
+          },
+          "key": "B",
+          "rationale_th": "20 หน้า × 2 บาท = 40 บาท",
+          "distractor_notes_th": {
+            "A": "จำนวนหน้า ไม่ใช่ราคา",
+            "C": "ราคาต่อหน้า",
+            "D": "คิดผิด"
+          },
+          "trick_th": "คำนวณจากตาราง: หาแถวที่ถาม แล้วบวก/ลบ ตัวลวงมักเป็นตัวเลขของแถวเดียวในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How much will it cost Nok to print her report?"
+        },
+        {
+          "item_id": "UNI-U12-GM1-3",
+          "section": "reading",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Borrow books",
+            "B": "Use the reading room",
+            "C": "Print her report",
+            "D": "Study there until 4 p.m."
+          },
+          "key": "C",
+          "rationale_th": "วันเสาร์พิมพ์ได้ถึง 12:00 เท่านั้น",
+          "distractor_notes_th": {
+            "A": "เปิดถึง 17:00",
+            "B": "เปิดถึง 17:00",
+            "D": "ห้องอ่านหนังสือเปิดถึง 17:00"
+          },
+          "trick_th": "แปลงเวลาในคำถาม (1 p.m. = 13:00) แล้วเทียบกับแถวทีละบริการ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "If Nok goes on Saturday at 1 p.m., what can she NOT do?"
+        },
+        {
+          "item_id": "UNI-U12-GM1-4",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Printing is free.",
+            "B": "Book borrowing is open until 20:00 on weekdays.",
+            "C": "The reading room is open on Sundays.",
+            "D": "The computer room is open only on weekdays."
+          },
+          "key": "D",
+          "rationale_th": "ห้องคอมพิวเตอร์ปิดวันเสาร์และอาทิตย์",
+          "distractor_notes_th": {
+            "A": "หน้าละ 2 บาท",
+            "B": "ยืมหนังสือถึง 18:00 (20:00 คือห้องอ่านหนังสือ)",
+            "C": "ปิดวันอาทิตย์"
+          },
+          "trick_th": "ข้อ TRUE: เทียบทุกตัวเลือกกับตาราง ตัวลวงมักกลับคำ more ↔ fewer หรือ most ↔ least ระวังตัวเลขที่ยกมาจากแถวอื่น",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "City Library Services",
+        "columns": [
+          "Service",
+          "Mon–Fri",
+          "Saturday",
+          "Sunday"
+        ],
+        "rows": [
+          [
+            "Reading room",
+            "8:00–20:00",
+            "9:00–17:00",
+            "Closed"
+          ],
+          [
+            "Book borrowing",
+            "8:00–18:00",
+            "9:00–17:00",
+            "Closed"
+          ],
+          [
+            "Printing (2 baht/page)",
+            "9:00–17:00",
+            "9:00–12:00",
+            "Closed"
+          ],
+          [
+            "Computer room",
+            "9:00–19:00",
+            "Closed",
+            "Closed"
+          ]
+        ]
+      }
+    },
+    {
+      "group_id": "UNI-U12-GM2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "survey",
+          "title": "",
+          "body": "A 2026 survey of 1,000 Thai teenagers asked how many hours a day they spend in front of screens. Experts recommend no more than two hours a day of screen time for entertainment, which includes social media, games and videos. Studying online is not counted as entertainment."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U12-GM2-1",
+          "section": "reading",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Social media",
+            "B": "Online games",
+            "C": "Video streaming",
+            "D": "Studying online"
+          },
+          "key": "A",
+          "rationale_th": "Social media 3.2 ชั่วโมง มากที่สุด",
+          "distractor_notes_th": {
+            "B": "1.8 ชั่วโมง",
+            "C": "2.1 ชั่วโมง",
+            "D": "1.4 ชั่วโมง"
+          },
+          "trick_th": "most → หาตัวเลขมากสุด แต่อย่านับแถว Total",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which activity takes the most screen time?"
+        },
+        {
+          "item_id": "UNI-U12-GM2-2",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "2 hours",
+            "B": "7.1 hours",
+            "C": "8.5 hours",
+            "D": "1.4 hours"
+          },
+          "key": "B",
+          "rationale_th": "บันเทิง = social media 3.2 + video 2.1 + games 1.8 = 7.1 (ไม่นับเรียนออนไลน์)",
+          "distractor_notes_th": {
+            "A": "ค่าแนะนำของผู้เชี่ยวชาญ",
+            "C": "รวมเรียนออนไลน์ด้วย",
+            "D": "เวลาเรียนออนไลน์"
+          },
+          "trick_th": "ข้อความบอกว่าอะไรไม่นับ (studying online) → ตัดแถวนั้นก่อนรวม",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "About how many hours a day do teenagers spend on entertainment?"
+        },
+        {
+          "item_id": "UNI-U12-GM2-3",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "About 2 hours",
+            "B": "About 8 hours",
+            "C": "About 5 hours",
+            "D": "About 1 hour"
+          },
+          "key": "C",
+          "rationale_th": "7.1 − 2 = 5.1 ชั่วโมง",
+          "distractor_notes_th": {
+            "A": "ค่าแนะนำ",
+            "B": "ใกล้กับเวลารวม",
+            "D": "คิดผิด"
+          },
+          "trick_th": "ต้องคำนวณ 2 ขั้น: รวมเวลาบันเทิง แล้วลบค่าแนะนำในข้อความ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "About how many more hours of entertainment screen time do teenagers have than experts recommend?"
+        },
+        {
+          "item_id": "UNI-U12-GM2-4",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Video streaming takes more time than social media.",
+            "B": "Teenagers study online for more than two hours.",
+            "C": "Online games take the most time.",
+            "D": "Teenagers spend less time studying online than playing games."
+          },
+          "key": "D",
+          "rationale_th": "เรียนออนไลน์ 1.4 น้อยกว่าเกม 1.8",
+          "distractor_notes_th": {
+            "A": "2.1 น้อยกว่า 3.2",
+            "B": "เรียนออนไลน์ 1.4 ชั่วโมง",
+            "C": "social media มากที่สุด"
+          },
+          "trick_th": "ข้อ TRUE: เทียบทุกตัวเลือกกับตาราง ตัวลวงมักกลับคำ more ↔ fewer หรือ most ↔ least",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Average Daily Screen Time of Thai Teenagers (hours)",
+        "columns": [
+          "Activity",
+          "Hours per day"
+        ],
+        "rows": [
+          [
+            "Social media",
+            "3.2"
+          ],
+          [
+            "Video streaming",
+            "2.1"
+          ],
+          [
+            "Online games",
+            "1.8"
+          ],
+          [
+            "Studying online",
+            "1.4"
+          ],
+          [
+            "Total",
+            "8.5"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+ "set_id": "FND-L10-P",
+ "lesson": "L10",
+ "part": 2,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+ "audio": {
+  "directions": "standard_part2",
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L10-P01",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "yes_no",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "prompt_text": "Is the meeting room free now?",
+   "responses": {
+    "A": "It's free of charge.",
+    "B": "Yes, you can use it.",
+    "C": "In the meeting room."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบ Yes แล้วบอกว่าใช้ได้",
+   "distractor_notes_th": {
+    "A": "free ซ้ำแต่แปลว่าไม่เสียเงิน",
+    "C": "meeting room ซ้ำแต่ตอบสถานที่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P02",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "choice",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "prompt_text": "Do you want soup or salad?",
+   "responses": {
+    "A": "Salad, please.",
+    "B": "Yes, I do.",
+    "C": "The soap is in the bathroom."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "wrong_q_type",
+    "C": "sound_alike"
+   },
+   "rationale_th": "คำถามให้เลือก ตอบเลือกหนึ่งอย่าง",
+   "distractor_notes_th": {
+    "B": "ตอบ Yes กับคำถามให้เลือกไม่ได้",
+    "C": "soap เสียงคล้าย soup"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P03",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "request_offer_suggestion",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "prompt_text": "Could you send me the agenda?",
+   "responses": {
+    "A": "At the end of the day.",
+    "B": "The agent is on the phone.",
+    "C": "Sure, I'll email it now."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "wrong_q_type",
+    "B": "sound_alike"
+   },
+   "rationale_th": "คำขอร้อง ตอบรับ: ได้เลย จะอีเมลให้ตอนนี้",
+   "distractor_notes_th": {
+    "A": "ตอบเวลา ไม่ได้ตอบรับหรือปฏิเสธ",
+    "B": "agent เสียงคล้าย agenda"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P04",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "negative_or_tag",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "prompt_text": "Didn't you book a window seat?",
+   "responses": {
+    "A": "Please close the window.",
+    "B": "The book is on the shelf.",
+    "C": "Yes, I'm in 14A."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "repeated_word"
+   },
+   "rationale_th": "ตอบ Yes แล้วบอกเลขที่นั่ง",
+   "distractor_notes_th": {
+    "A": "window ซ้ำแต่คนละเรื่อง",
+    "B": "book ซ้ำแต่แปลว่าหนังสือ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P05",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "request_offer_suggestion",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "prompt_text": "Would you like me to call a taxi for you?",
+   "responses": {
+    "A": "That would be great, thanks.",
+    "B": "I like taxis.",
+    "C": "He called yesterday."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ข้อเสนอช่วย ตอบรับ: ดีมากเลย ขอบคุณ",
+   "distractor_notes_th": {
+    "B": "like ซ้ำแต่ไม่ได้ตอบข้อเสนอ",
+    "C": "called ซ้ำแต่คนละเรื่อง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P06",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "statement",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "prompt_text": "The printer is out of paper again.",
+   "responses": {
+    "A": "Print five copies, please.",
+    "B": "I'll get some from the supply room.",
+    "C": "It's in the newspaper."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "sound_alike"
+   },
+   "rationale_th": "ประโยคบอกเล่าแจ้งปัญหา ตอบเสนอแก้: จะไปหยิบกระดาษให้",
+   "distractor_notes_th": {
+    "A": "print ล่อจาก printer",
+    "C": "newspaper ล่อจาก paper"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P07",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "yes_no",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "prompt_text": "Has the new manager started yet?",
+   "responses": {
+    "A": "She starts next Monday.",
+    "B": "Start the engine, please.",
+    "C": "Yes, he managed it well."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": true,
+   "key": "A",
+   "distractor_types": {
+    "B": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: เริ่มวันจันทร์หน้า (แปลว่ายังไม่เริ่ม)",
+   "distractor_notes_th": {
+    "B": "start ซ้ำแต่คนละเรื่อง",
+    "C": "managed ล่อจาก manager"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P08",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "choice",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "prompt_text": "Should we ship it by air or by sea?",
+   "responses": {
+    "A": "The ship is very large.",
+    "B": "Yes, we should.",
+    "C": "Which is cheaper?"
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": true,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "ตอบอ้อมด้วยคำถามกลับ: อันไหนถูกกว่า",
+   "distractor_notes_th": {
+    "A": "ship ซ้ำแต่แปลว่าเรือ",
+    "B": "ตอบ Yes กับคำถามให้เลือกไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P09",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "negative_or_tag",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "prompt_text": "The budget meeting is on Thursday, isn't it?",
+   "responses": {
+    "A": "Yes, it's a big budget.",
+    "B": "It was moved to Friday.",
+    "C": "Thirsty? Here's some water."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": true,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "sound_alike"
+   },
+   "rationale_th": "ตอบอ้อม: ถูกเลื่อนไปวันศุกร์แล้ว",
+   "distractor_notes_th": {
+    "A": "budget ซ้ำแต่ไม่ตอบวัน",
+    "C": "thirsty เสียงคล้าย Thursday"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P10",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "request_offer_suggestion",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "prompt_text": "Can you help me set up the projector?",
+   "responses": {
+    "A": "I'm in a meeting until three.",
+    "B": "The project is on schedule.",
+    "C": "Set it on the table."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": true,
+   "key": "A",
+   "distractor_types": {
+    "B": "sound_alike",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: ติดประชุมถึงบ่ายสาม (ยังช่วยตอนนี้ไม่ได้)",
+   "distractor_notes_th": {
+    "B": "project เสียงคล้าย projector",
+    "C": "set ซ้ำแต่คนละความหมาย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P11",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "yes_no",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "prompt_text": "Did the client sign the contract?",
+   "responses": {
+    "A": "Yes, it's on the contact list.",
+    "B": "The sign is outside.",
+    "C": "They want their lawyer to review it first."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": true,
+   "key": "C",
+   "distractor_types": {
+    "A": "sound_alike",
+    "B": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: ลูกค้าขอให้ทนายตรวจก่อน (ยังไม่เซ็น)",
+   "distractor_notes_th": {
+    "A": "contact เสียงคล้าย contract",
+    "B": "sign ซ้ำแต่แปลว่าป้าย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-P12",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "statement",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "prompt_text": "I think the heating isn't working.",
+   "responses": {
+    "A": "Yes, I'm working late.",
+    "B": "I'll call the building manager.",
+    "C": "The meeting is at noon."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "sound_alike"
+   },
+   "rationale_th": "ประโยคบอกเล่าแจ้งปัญหา ตอบเสนอแก้: จะโทรหาผู้จัดการอาคาร",
+   "distractor_notes_th": {
+    "A": "working ซ้ำแต่คนละเรื่อง",
+    "C": "meeting เสียงคล้าย heating"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

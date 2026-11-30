@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z10-M",
+  "lesson": "Z10",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z10-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "We ______ to the cinema last Saturday.",
+      "options": {
+        "A": "have gone",
+        "B": "go",
+        "C": "went",
+        "D": "goes"
+      },
+      "key": "C",
+      "rationale_th": "last → V2",
+      "distractor_notes_th": {
+        "A": "last ใช้ V2",
+        "B": "last Saturday เป็นอดีต",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "last → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Look! The bus ______.",
+      "options": {
+        "A": "came",
+        "B": "is coming",
+        "C": "comes",
+        "D": "has come at"
+      },
+      "key": "B",
+      "rationale_th": "Look! → กำลัง",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "C": "Look! = ตอนนี้",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "Look! → be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I have ______ been to Europe.",
+      "options": {
+        "A": "ever",
+        "B": "ago",
+        "C": "yet",
+        "D": "never"
+      },
+      "key": "D",
+      "rationale_th": "have + never + V3",
+      "distractor_notes_th": {
+        "A": "ever ใช้ในคำถาม",
+        "B": "ago ใช้กับ V2",
+        "C": "yet อยู่ท้ายประโยค"
+      },
+      "trick_th": "ไม่เคย → never",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I will call you when I ______ at the hotel.",
+      "options": {
+        "A": "arrive",
+        "B": "am arrive",
+        "C": "arrived",
+        "D": "will arrive"
+      },
+      "key": "A",
+      "rationale_th": "when + อนาคต → V1",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "เป็นอดีต",
+        "D": "หลัง when ไม่ใส่ will"
+      },
+      "trick_th": "when + V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The train ______ before we got to the station.",
+      "options": {
+        "A": "leaves",
+        "B": "had left",
+        "C": "has left",
+        "D": "will leave"
+      },
+      "key": "B",
+      "rationale_th": "ออกไปก่อนเราไปถึง → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "got เป็นอดีต",
+        "D": "เป็นอนาคต"
+      },
+      "trick_th": "before + V2 → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "It ______ a lot in Bangkok in September.",
+      "options": {
+        "A": "rains",
+        "B": "rain",
+        "C": "is raining",
+        "D": "rained at"
+      },
+      "key": "A",
+      "rationale_th": "ฝนตกบ่อยในเดือนกันยายนทุกปี = ข้อเท็จจริงประจำ",
+      "distractor_notes_th": {
+        "B": "it ต้องเติม s",
+        "C": "พูดถึงเป็นประจำทุกปี",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ความจริงประจำ → Simple",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By 2030, scientists ______ a cure for this disease.",
+      "options": {
+        "A": "will find at",
+        "B": "have found",
+        "C": "found",
+        "D": "will have found"
+      },
+      "key": "D",
+      "rationale_th": "By + อนาคต → will have + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "2030 เป็นอนาคต",
+        "C": "เป็นอดีต"
+      },
+      "trick_th": "By + อนาคต → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "While I was cooking, my husband ______ the table.",
+      "options": {
+        "A": "set at",
+        "B": "sets",
+        "C": "was setting",
+        "D": "is setting"
+      },
+      "key": "C",
+      "rationale_th": "2 เหตุการณ์ยาวพร้อมกันในอดีต",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "เป็นปัจจุบัน",
+        "D": "was cooking เป็นอดีต"
+      },
+      "trick_th": "while + ยาว, ยาว → was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

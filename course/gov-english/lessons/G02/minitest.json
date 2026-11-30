@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G02-M",
+  "lesson": "G02",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace of about 25 items in 20 minutes); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G02-M01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Thanks a lot for the ride home.\nB: ______",
+      "options": {
+        "A": "Same to you.",
+        "B": "That's all right, I'll walk.",
+        "C": "Don't mention it.",
+        "D": "Help yourself."
+      },
+      "key": "C",
+      "rationale_th": "ตอบคำขอบคุณ Don't mention it = ไม่เป็นไร ไม่ต้องขอบคุณ",
+      "distractor_notes_th": {
+        "A": "Same to you ใช้ตอบคำอวยพร",
+        "B": "B เป็นคนขับไปส่งแล้ว จะเดินเองไม่ได้ ขัดกับสถานการณ์",
+        "D": "Help yourself ใช้เชิญหยิบอาหาร"
+      },
+      "trick_th": "Thanks → Don't mention it / You're welcome ตัดสำนวนของสถานการณ์อื่น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M02",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Sorry, I forgot to call you back yesterday.\nB: ______",
+      "options": {
+        "A": "Never mind. Let's talk now.",
+        "B": "You're welcome.",
+        "C": "Yes, call me yesterday.",
+        "D": "I'm sorry to hear that."
+      },
+      "key": "A",
+      "rationale_th": "A ขอโทษที่ลืมโทรกลับ ตอบรับคำขอโทษ Never mind = ไม่เป็นไร",
+      "distractor_notes_th": {
+        "B": "You're welcome ใช้ตอบคำขอบคุณ",
+        "C": "ใช้ yesterday กับคำสั่งไม่ได้ ทวนคำจากประโยค A",
+        "D": "I'm sorry to hear that ใช้กับข่าวร้าย ไม่ใช่ตอบคำขอโทษ"
+      },
+      "trick_th": "Sorry, I... → Never mind / That's all right ระวัง I'm sorry to hear that ที่ใช้กับข่าวร้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M03",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Would you mind waiting here for a moment?\nB: ______",
+      "options": {
+        "A": "Yes, please wait.",
+        "B": "I'm waiting for a moment.",
+        "C": "Yes, I would. Thank you.",
+        "D": "No, not at all."
+      },
+      "key": "D",
+      "rationale_th": "Would you mind...? ถ้ายอมรอต้องตอบปฏิเสธ No, not at all (ไม่รังเกียจเลย)",
+      "distractor_notes_th": {
+        "A": "B เป็นคนถูกขอให้รอ จะสั่งให้ A รอไม่ได้",
+        "B": "ทวนคำ waiting และ for a moment จาก A",
+        "C": "Yes, I would = รังเกียจ แล้วขอบคุณ ขัดกันเอง"
+      },
+      "trick_th": "Would you mind → ยอมต้องตอบ No / Not at all ตัดตัวที่ขึ้นต้น Yes ทั้งหมด",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could I borrow your stapler?\nB: ______",
+      "options": {
+        "A": "Yes, you could borrow.",
+        "B": "Sure, go ahead.",
+        "C": "No, thank you.",
+        "D": "You're welcome."
+      },
+      "key": "B",
+      "rationale_th": "Could I...? เป็นการขออนุญาต ให้ยืมตอบ Sure, go ahead (ได้เลย)",
+      "distractor_notes_th": {
+        "A": "ไม่ตอบขออนุญาตด้วย you could และประโยคไม่ครบ (ขาดกรรม)",
+        "C": "No, thank you ใช้ปฏิเสธเมื่อมีคนเสนอของให้",
+        "D": "You're welcome ใช้ตอบคำขอบคุณ"
+      },
+      "trick_th": "Could I / May I = ขออนุญาต → Sure, go ahead / Of course ตัด No, thank you (ใช้ตอบคำเสนอ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M05",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Would you like to join us for lunch?\nB: ______",
+      "options": {
+        "A": "I'd love to. Thank you.",
+        "B": "Yes, I like lunch.",
+        "C": "Help yourself.",
+        "D": "Same to you."
+      },
+      "key": "A",
+      "rationale_th": "Would you like to...? เป็นการชวน ตอบรับ I'd love to (อยากไปมาก)",
+      "distractor_notes_th": {
+        "B": "ตอบคำถาม Do you like ไม่ใช่ Would you like ตัวลวงทวนคำ like",
+        "C": "Help yourself เป็นคำเชิญของเจ้าบ้าน",
+        "D": "Same to you ใช้ตอบคำอวยพร"
+      },
+      "trick_th": "Would you like to = ชวน → I'd love to / I'm sorry, I can't ตัด I like... ที่ทวนคำ like",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M06",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Can you help me fill in this form?\nB: ______",
+      "options": {
+        "A": "Yes, I can fill. It's easy.",
+        "B": "You're welcome. Have a nice day.",
+        "C": "Of course. Which part is difficult?",
+        "D": "Not at all, thanks. I'm fine."
+      },
+      "key": "C",
+      "rationale_th": "Can you help me...? เป็นการขอร้อง ตอบรับ Of course แล้วถามต่อว่าส่วนไหนยาก",
+      "distractor_notes_th": {
+        "A": "ตอบความสามารถแบบตรงตัว และ fill ต้องมีกรรม",
+        "B": "You're welcome ใช้ตอบคำขอบคุณ",
+        "D": "Not at all ใช้ตอบ Would you mind หรือคำขอบคุณ"
+      },
+      "trick_th": "Can you help...? = ขอร้อง → Sure / Of course ตัด Yes, I can + กริยา ที่ตอบตรงตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M07",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Do you mind if I open the window?\nB: ______ It's quite cold in here.",
+      "options": {
+        "A": "No, not at all.",
+        "B": "Yes, please open it.",
+        "C": "Of course not. Go ahead.",
+        "D": "Actually, I'd rather you didn't."
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังบอกว่าในห้องหนาวอยู่แล้ว จึงไม่อยากให้เปิด I'd rather you didn't = ขออย่าเลย",
+      "distractor_notes_th": {
+        "A": "Not at all = ยอมให้เปิด ขัดกับที่บอกว่าหนาว",
+        "B": "Yes ต่อ Do you mind = รังเกียจ แต่กลับเชิญให้เปิด ขัดกันเอง",
+        "C": "Of course not = ยอม ขัดกับที่บอกว่าหนาว"
+      },
+      "trick_th": "Do you mind + ประโยคหลังช่องบอกเหตุผลไม่เห็นด้วย (cold) → ไม่ยอม: I'd rather you didn't ข้อนี้ No/Not at all กลายเป็นตัวลวง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-M08",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: I've just passed the civil service exam!\nB: ______",
+      "options": {
+        "A": "Same to you!",
+        "B": "Congratulations! Well done.",
+        "C": "Never mind.",
+        "D": "I'm sorry to hear that."
+      },
+      "key": "B",
+      "rationale_th": "A บอกข่าวดีว่าสอบผ่าน จึงแสดงความยินดี Congratulations",
+      "distractor_notes_th": {
+        "A": "Same to you ใช้ตอบคำอวยพร A ไม่ได้อวยพร",
+        "C": "Never mind ใช้ตอบคำขอโทษ",
+        "D": "I'm sorry to hear that ใช้กับข่าวร้าย"
+      },
+      "trick_th": "ข่าวดี (passed, got a promotion) → Congratulations ข่าวร้าย → I'm sorry to hear that",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

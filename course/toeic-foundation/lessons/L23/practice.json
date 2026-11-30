@@ -1,0 +1,630 @@
+{
+ "set_id": "FND-L23-P",
+ "lesson": "L23",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "review: untimed; items you got wrong in earlier lessons come first, then this mixed set",
+ "items": [
+  {
+   "item_id": "FND-L23-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "M1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "The new campaign was ______ successful.",
+   "options": {
+    "A": "extremity",
+    "B": "extreme",
+    "C": "extremely",
+    "D": "extremes"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "หน้าคุณศัพท์ successful ต้องเป็น adverb",
+   "distractor_notes_th": {
+    "A": "คำนาม",
+    "B": "คุณศัพท์ขยายคุณศัพท์ไม่ได้",
+    "D": "คำนามพหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "M2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "The board ______ the proposal last Tuesday.",
+   "options": {
+    "A": "approved",
+    "B": "approves",
+    "C": "will approve",
+    "D": "approving"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "last Tuesday = อดีต ใช้ V2",
+   "distractor_notes_th": {
+    "B": "ปัจจุบัน",
+    "C": "อนาคต",
+    "D": "-ing เป็นกริยาแท้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Each of the applicants ______ an interview next week.",
+   "options": {
+    "A": "are having",
+    "B": "have",
+    "C": "having",
+    "D": "has"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "Each of + พหูพจน์ → กริยาเอกพจน์",
+   "distractor_notes_th": {
+    "A": "are ใช้กับพหูพจน์",
+    "B": "Each ใช้กริยาเอกพจน์",
+    "C": "-ing เป็นกริยาแท้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "M4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "stem": "The museum is closed ______ the holiday.",
+   "options": {
+    "A": "while",
+    "B": "during",
+    "C": "since",
+    "D": "although"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม the holiday ใช้บุพบท during",
+   "distractor_notes_th": {
+    "A": "while ต้องตามด้วยประโยค",
+    "C": "since = ตั้งแต่ ความหมายไม่เข้า",
+    "D": "although ต้องตามด้วยประโยค"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M5",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "stem": "Customers ______ orders exceed $100 receive free shipping.",
+   "options": {
+    "A": "who",
+    "B": "whose",
+    "C": "which",
+    "D": "whom"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม orders แสดงความเป็นเจ้าของ",
+   "distractor_notes_th": {
+    "A": "who ต้องตามด้วยกริยา",
+    "C": "which ใช้กับสิ่งของ",
+    "D": "whom เป็นกรรม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "M6",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The committee will ______ a decision next week.",
+   "options": {
+    "A": "hold",
+    "B": "do",
+    "C": "put",
+    "D": "make"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "C": "meaning"
+   },
+   "rationale_th": "make a decision = ตัดสินใจ",
+   "distractor_notes_th": {
+    "A": "hold ใช้กับ meeting",
+    "B": "do ไม่ใช้กับ decision",
+    "C": "put ไม่ใช้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "M1",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Ms. Ruiz gave a clear ______ of the new software.",
+   "options": {
+    "A": "explanation",
+    "B": "explain",
+    "C": "explained",
+    "D": "explanatory"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "หลัง a clear ต้องเป็นคำนาม",
+   "distractor_notes_th": {
+    "B": "กริยา",
+    "C": "V3",
+    "D": "คุณศัพท์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "M2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "stem": "The new machines ______ next month.",
+   "options": {
+    "A": "installed",
+    "B": "will install",
+    "C": "will be installed",
+    "D": "are installing"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "เครื่องถูกติดตั้ง + next month = will be + V3",
+   "distractor_notes_th": {
+    "A": "อดีต",
+    "B": "active: เครื่องติดตั้งเองไม่ได้",
+    "D": "active ความหมายผิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Mr. Kim asked his assistant to send ______ the invoice.",
+   "options": {
+    "A": "his",
+    "B": "he",
+    "C": "him",
+    "D": "himself"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตำแหน่งกรรมหลัง send ใช้ him",
+   "distractor_notes_th": {
+    "A": "his ต้องตามด้วยคำนาม",
+    "B": "he เป็นประธาน",
+    "D": "himself ใช้เมื่อประธานกับกรรมเป็นคนเดียวกัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "M4",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "stem": "______ the heavy rain, the shipment arrived on time.",
+   "options": {
+    "A": "Despite",
+    "B": "Although",
+    "C": "Because",
+    "D": "Unless"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม + ความหมายขัดแย้ง = Despite",
+   "distractor_notes_th": {
+    "B": "although ต้องตามด้วยประโยค",
+    "C": "ความหมายไม่ใช่เหตุผล",
+    "D": "unless = ถ้าไม่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Mr. Lee is considering ______ a second office.",
+   "options": {
+    "A": "opened",
+    "B": "to open",
+    "C": "open",
+    "D": "opening"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "consider + V-ing",
+   "distractor_notes_th": {
+    "A": "V3 ใช้ไม่ได้",
+    "B": "consider ไม่ตามด้วย to V",
+    "C": "ต้องเป็น V-ing"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "M6",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "housing_property",
+   "stem": "The landlord agreed to ______ the broken heater.",
+   "options": {
+    "A": "rent",
+    "B": "replace",
+    "C": "remind",
+    "D": "refer"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "meaning",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "replace the broken heater = เปลี่ยนเครื่องที่เสีย",
+   "distractor_notes_th": {
+    "A": "rent = เช่า",
+    "C": "remind = เตือน",
+    "D": "refer = อ้างถึง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "M1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "dining_catering",
+   "stem": "The restaurant is known for its ______ service.",
+   "options": {
+    "A": "friendliness",
+    "B": "friend",
+    "C": "friendship",
+    "D": "friendly"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "หน้าคำนาม service ต้องเป็นคุณศัพท์ (friendly ลงท้าย -ly แต่เป็นคุณศัพท์)",
+   "distractor_notes_th": {
+    "A": "คำนาม",
+    "B": "คำนาม",
+    "C": "คำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "M2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "By the end of the year, the company ______ three new branches.",
+   "options": {
+    "A": "opens",
+    "B": "will have opened",
+    "C": "opened",
+    "D": "has opened"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "By the end of the year (อนาคต) = will have + V3",
+   "distractor_notes_th": {
+    "A": "ปัจจุบัน",
+    "C": "อดีต",
+    "D": "ไม่เข้ากับเวลาในอนาคต"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P15",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_facilities",
+   "stem": "Neither the printer nor the scanners ______ working this morning.",
+   "options": {
+    "A": "is",
+    "B": "was",
+    "C": "were",
+    "D": "has"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "neither A nor B ผันตามคำที่ใกล้ (scanners พหูพจน์) + this morning = were",
+   "distractor_notes_th": {
+    "A": "ปัจจุบันและเอกพจน์",
+    "B": "ผันตาม printer ผิด",
+    "D": "has working ผิดรูป"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P16",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "M4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "stem": "Sign up today; ______, the discount will expire.",
+   "options": {
+    "A": "otherwise",
+    "B": "therefore",
+    "C": "moreover",
+    "D": "however"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ถ้าไม่สมัคร ส่วนลดจะหมด = otherwise (มิฉะนั้น)",
+   "distractor_notes_th": {
+    "B": "ไม่ใช่ผล",
+    "C": "ไม่ใช่การเพิ่มเรื่อง",
+    "D": "ไม่ใช่การขัดแย้ง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P17",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "M5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "entertainment_community",
+   "stem": "The concert, ______ was held outdoors, attracted 5,000 people.",
+   "options": {
+    "A": "which",
+    "B": "who",
+    "C": "where",
+    "D": "what"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "แทนสิ่งของเป็นประธาน หลังจุลภาค = which",
+   "distractor_notes_th": {
+    "B": "who ใช้กับคน",
+    "C": "where ต้องตามด้วยประโยคสมบูรณ์",
+    "D": "what ใช้แบบนี้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P18",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "M6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "technology_it",
+   "stem": "Please ______ attention to the safety instructions.",
+   "options": {
+    "A": "take",
+    "B": "put",
+    "C": "pay",
+    "D": "make"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "pay attention = ตั้งใจ ใส่ใจ",
+   "distractor_notes_th": {
+    "A": "ไม่ใช้กับ attention",
+    "B": "ไม่ใช้กับ attention",
+    "D": "ไม่ใช้กับ attention"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P19",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "M1",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "travel_hotels",
+   "stem": "All passengers must show ______ identification.",
+   "options": {
+    "A": "validly",
+    "B": "validate",
+    "C": "validity",
+    "D": "valid"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "หน้าคำนาม identification ต้องเป็นคุณศัพท์",
+   "distractor_notes_th": {
+    "A": "คำวิเศษณ์",
+    "B": "กริยา",
+    "C": "คำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L23-P20",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "M2",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "hr_recruiting",
+   "stem": "The position ______ since Ms. Park retired in March.",
+   "options": {
+    "A": "was vacant",
+    "B": "has been vacant",
+    "C": "is vacant",
+    "D": "will be vacant"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "since + จุดเวลาในอดีต = present perfect",
+   "distractor_notes_th": {
+    "A": "since ใช้กับ present perfect",
+    "C": "since ใช้กับ present perfect",
+    "D": "อนาคต"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

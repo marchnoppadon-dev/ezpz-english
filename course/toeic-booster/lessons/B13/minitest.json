@@ -1,0 +1,246 @@
+{
+  "set_id": "BST-B13-M",
+  "lesson": "B13",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 8 items; pass 6/8",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "BST-B13-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "embedded",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "Q1",
+      "prompt_text": "Do you know what time the bank closes?",
+      "responses": {
+        "A": "Yes, I know the bank.",
+        "B": "It's on Main Street.",
+        "C": "I think it's four thirty."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "what time → เวลา",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ bank",
+        "B": "ตอบสถานที่"
+      },
+      "trick_th": "Do you know what time → เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "tag",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q2",
+      "prompt_text": "This is your first visit to Seoul, isn't it?",
+      "responses": {
+        "A": "No, I was here last year for a conference.",
+        "B": "It's a nice visit, isn't it?",
+        "C": "Yes, I'll see you there tomorrow."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "แก้ข้อมูล: เคยมาแล้ว",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ visit",
+        "C": "Yes แต่ท้ายไม่เกี่ยว"
+      },
+      "trick_th": "tag → แก้ข้อมูลได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q3",
+      "prompt_text": "Do you want the report printed or e-mailed?",
+      "responses": {
+        "A": "Yes, I want it.",
+        "B": "E-mail is fine.",
+        "C": "It's a long report."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "เลือกส่งอีเมล",
+      "distractor_notes_th": {
+        "A": "คำถาม or ห้ามตอบ Yes",
+        "C": "ซ้ำคำ report"
+      },
+      "trick_th": "A or B → เลือกหนึ่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q4",
+      "prompt_text": "Didn't Paul lead the training session last year?",
+      "responses": {
+        "A": "Yes, and he's doing it again this year.",
+        "B": "The session is in Room 2.",
+        "C": "I trained hard."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ใช่ และปีนี้ก็สอนอีก",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ session",
+        "C": "ซ้ำรากคำ train"
+      },
+      "trick_th": "Didn't → ตอบเหมือน Did",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "embedded",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q1",
+      "prompt_text": "Could you tell me who's in charge of the budget?",
+      "responses": {
+        "A": "It's under budget.",
+        "B": "In the finance office.",
+        "C": "That would be Mr. Lin."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "who → คน",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ budget",
+        "B": "ตอบสถานที่"
+      },
+      "trick_th": "who → ชื่อคน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q5",
+      "prompt_text": "Fancy grabbing lunch after the meeting?",
+      "responses": {
+        "A": "The meeting was very fancy.",
+        "B": "Sure, how about the café downstairs?",
+        "C": "I grabbed it on the way in."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Fancy...? = ชวน ตอบรับและเสนอที่",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ fancy ความหมายหรูหรา",
+        "C": "ซ้ำคำ grab"
+      },
+      "trick_th": "Fancy + V-ing? (UK) = Would you like to...?",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q3",
+      "prompt_text": "Are you flying to Tokyo or taking the train?",
+      "responses": {
+        "A": "Flying. It's much faster.",
+        "B": "Yes, I'm flying.",
+        "C": "The train station."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "เลือกบิน",
+      "distractor_notes_th": {
+        "B": "คำถาม or ห้ามตอบ Yes",
+        "C": "ซ้ำคำ train"
+      },
+      "trick_th": "A or B → เลือกหนึ่ง + เหตุผล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "tag",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q2",
+      "prompt_text": "The new printer works faster, doesn't it?",
+      "responses": {
+        "A": "I work much faster now.",
+        "B": "It's printed on both sides.",
+        "C": "Much faster than the old one."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ยืนยันว่าเร็วกว่า",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ work / fast",
+        "B": "ซ้ำรากคำ print"
+      },
+      "trick_th": "tag → ยืนยัน / แย้ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

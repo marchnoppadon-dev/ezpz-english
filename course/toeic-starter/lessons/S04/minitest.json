@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S04-M",
+  "lesson": "S04",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S04-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "He ______ in a bank.",
+      "options": {
+        "A": "work",
+        "B": "working",
+        "C": "works",
+        "D": "are work"
+      },
+      "key": "C",
+      "rationale_th": "He + works",
+      "distractor_notes_th": {
+        "A": "he ต้องเติม s",
+        "B": "ต้องมี is อยู่หน้า",
+        "D": "are ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "he → V-s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P2",
+      "stem": "I ______ eat meat.",
+      "options": {
+        "A": "don't",
+        "B": "doesn't",
+        "C": "am not",
+        "D": "not"
+      },
+      "key": "A",
+      "rationale_th": "I ใช้ don't",
+      "distractor_notes_th": {
+        "B": "doesn't ใช้กับ he / she / it",
+        "C": "am not ใช้คู่กับ V1 ไม่ได้",
+        "D": "ต้องมี don't"
+      },
+      "trick_th": "I + don't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P3",
+      "stem": "______ she live near the office?",
+      "options": {
+        "A": "Do",
+        "B": "Is",
+        "C": "Are",
+        "D": "Does"
+      },
+      "key": "D",
+      "rationale_th": "she + กริยาแท้ live ใช้ Does",
+      "distractor_notes_th": {
+        "A": "Do ใช้กับ I / you / we / they",
+        "B": "Is ใช้คู่กับ V1 ไม่ได้",
+        "C": "Are ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "มีกริยาแท้ → Does / Do",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "The store ______ at 10 a.m. every day.",
+      "options": {
+        "A": "open",
+        "B": "opens",
+        "C": "opening",
+        "D": "to open"
+      },
+      "key": "B",
+      "rationale_th": "the store เอกพจน์ → opens",
+      "distractor_notes_th": {
+        "A": "ต้องเติม s",
+        "C": "ต้องมี is อยู่หน้า",
+        "D": "to open ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "every day + ประธานเอกพจน์ → V-s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P4",
+      "stem": "We ______ have a meeting on Mondays.",
+      "options": {
+        "A": "usually",
+        "B": "are usually",
+        "C": "usually are",
+        "D": "does usually"
+      },
+      "key": "A",
+      "rationale_th": "usually อยู่หน้ากริยาแท้ have",
+      "distractor_notes_th": {
+        "B": "are ใช้คู่กับ V1 ไม่ได้",
+        "C": "are ใช้คู่กับ V1 ไม่ได้",
+        "D": "does ไม่ใช้กับ we"
+      },
+      "trick_th": "คำความถี่ + กริยาแท้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P2",
+      "stem": "The printer ______ work. Can you fix it?",
+      "options": {
+        "A": "don't",
+        "B": "isn't",
+        "C": "doesn't",
+        "D": "not"
+      },
+      "key": "C",
+      "rationale_th": "ต้องซ่อม แปลว่าใช้ไม่ได้ the printer ใช้ doesn't",
+      "distractor_notes_th": {
+        "A": "don't ใช้กับพหูพจน์",
+        "B": "isn't ใช้คู่กับ V1 ไม่ได้",
+        "D": "ต้องมี doesn't"
+      },
+      "trick_th": "ปฏิเสธกริยาแท้ + เอกพจน์ → doesn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P3",
+      "stem": "A: Do your parents live in Bangkok?\nB: No, they ______.",
+      "options": {
+        "A": "doesn't",
+        "B": "aren't",
+        "C": "isn't",
+        "D": "don't"
+      },
+      "key": "D",
+      "rationale_th": "ถาม Do ตอบ No, they don't",
+      "distractor_notes_th": {
+        "A": "doesn't ใช้กับเอกพจน์",
+        "B": "ถาม Do ตอบด้วย aren't ไม่ได้",
+        "C": "ถาม Do ตอบด้วย isn't ไม่ได้"
+      },
+      "trick_th": "Do → don't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "My son ______ his homework after dinner.",
+      "options": {
+        "A": "do",
+        "B": "does",
+        "C": "dos",
+        "D": "doing"
+      },
+      "key": "B",
+      "rationale_th": "do + es → does",
+      "distractor_notes_th": {
+        "A": "ประธานคนเดียวต้องเปลี่ยนรูป",
+        "C": "ลงท้าย o ต้องเติม es",
+        "D": "ต้องมี is อยู่หน้า"
+      },
+      "trick_th": "do → does · go → goes",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

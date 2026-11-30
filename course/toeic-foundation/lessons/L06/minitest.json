@@ -1,0 +1,320 @@
+{
+ "set_id": "FND-L06-M",
+ "lesson": "L06",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "items": [
+  {
+   "item_id": "FND-L06-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "Ms. Garcia called to ______ her appointment for 2 p.m. tomorrow.",
+   "options": {
+    "A": "contain",
+    "B": "conform",
+    "C": "confirm",
+    "D": "consist"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "confirm an appointment = ยืนยันนัด",
+   "distractor_notes_th": {
+    "A": "contain = บรรจุ",
+    "B": "conform = ทำตาม (กฎ)",
+    "D": "consist ต้องมี of"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "stem": "The printer is out of paper, so please ______ the tray.",
+   "options": {
+    "A": "refill",
+    "B": "repeat",
+    "C": "reply",
+    "D": "remind"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "refill the tray = เติมถาดกระดาษ",
+   "distractor_notes_th": {
+    "B": "repeat = ทำซ้ำ",
+    "C": "reply = ตอบกลับ",
+    "D": "remind = เตือน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Please ______ your résumé to the human resources department by email.",
+   "options": {
+    "A": "foreword",
+    "B": "forward",
+    "C": "forget",
+    "D": "form"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "forward = ส่งต่อ",
+   "distractor_notes_th": {
+    "A": "foreword = คำนำหนังสือ",
+    "C": "forget = ลืม",
+    "D": "form = ก่อตั้ง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "The director asked everyone to ______ their phones during the presentation.",
+   "options": {
+    "A": "turn into",
+    "B": "turn up",
+    "C": "turn over",
+    "D": "turn off"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "C": "collocation"
+   },
+   "rationale_th": "turn off = ปิด",
+   "distractor_notes_th": {
+    "A": "turn into = กลายเป็น",
+    "B": "turn up = เพิ่มเสียง/ปรากฏตัว",
+    "C": "turn over = พลิก"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W5",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "We need to ______ more office supplies before the end of the week.",
+   "options": {
+    "A": "order",
+    "B": "make",
+    "C": "take",
+    "D": "do"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "order supplies = สั่งซื้ออุปกรณ์",
+   "distractor_notes_th": {
+    "B": "make supplies = ผลิต",
+    "C": "take supplies = เอาไป",
+    "D": "do ไม่ใช้กับ supplies"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "The ______ for Friday's meeting includes a budget review and a staff update.",
+   "options": {
+    "A": "schedule",
+    "B": "calendar",
+    "C": "agenda",
+    "D": "minutes"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "agenda = วาระการประชุม (สิ่งที่จะคุย)",
+   "distractor_notes_th": {
+    "A": "schedule = ตารางเวลา ไม่บอกหัวข้อ",
+    "B": "calendar = ปฏิทิน",
+    "D": "minutes = บันทึกการประชุมหลังประชุม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W6",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "stem": "Staff members must show their ID ______ to enter the server room.",
+   "options": {
+    "A": "bags",
+    "B": "badges",
+    "C": "bills",
+    "D": "boxes"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "ID badge = บัตรพนักงาน",
+   "distractor_notes_th": {
+    "A": "bags = กระเป๋า",
+    "C": "bills = ใบแจ้งหนี้",
+    "D": "boxes = กล่อง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Applicants should ______ a cover letter with their application.",
+   "options": {
+    "A": "invest",
+    "B": "involve",
+    "C": "invite",
+    "D": "include"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "C": "collocation"
+   },
+   "rationale_th": "include = แนบรวมไว้ด้วย",
+   "distractor_notes_th": {
+    "A": "invest = ลงทุน",
+    "B": "involve = เกี่ยวข้อง",
+    "C": "invite = เชิญ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_meetings",
+   "stem": "Mr. Park will ______ the minutes of the meeting to all participants.",
+   "options": {
+    "A": "distribute",
+    "B": "discuss",
+    "C": "describe",
+    "D": "decide"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "distribute = แจกจ่าย (distribute the minutes)",
+   "distractor_notes_th": {
+    "B": "discuss = อภิปราย ไม่ใช้กับ to all participants",
+    "C": "describe = บรรยาย",
+    "D": "decide = ตัดสินใจ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "finance_budget",
+   "stem": "Please keep all ______ for business expenses so that you can be reimbursed.",
+   "options": {
+    "A": "recipes",
+    "B": "receipts",
+    "C": "receptions",
+    "D": "recipients"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "receipts = ใบเสร็จ (be reimbursed = ได้รับเงินคืน)",
+   "distractor_notes_th": {
+    "A": "recipes = สูตรอาหาร",
+    "C": "receptions = งานเลี้ยงรับรอง",
+    "D": "recipients = ผู้รับ"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

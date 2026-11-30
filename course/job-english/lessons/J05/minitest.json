@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J05-M",
+  "lesson": "J05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J05-M01",
+      "section": "email",
+      "question_type": "confirm",
+      "rule": "EM6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "confirming",
+        "B": "confirmed",
+        "C": "confirm",
+        "D": "confirmation"
+      },
+      "key": "C",
+      "rationale_th": "writing to + V1",
+      "distractor_notes_th": {
+        "A": "V-ing",
+        "B": "V2",
+        "D": "คำนาม"
+      },
+      "trick_th": "to + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am writing to ______ that I have received the contract."
+    },
+    {
+      "item_id": "JOB-J05-M02",
+      "section": "email",
+      "question_type": "would_you_mind",
+      "rule": "EM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "sending",
+        "B": "to send",
+        "C": "send",
+        "D": "sent"
+      },
+      "key": "A",
+      "rationale_th": "Would you mind + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ตามด้วย to V",
+        "C": "ต้องเป็น V-ing",
+        "D": "V2"
+      },
+      "trick_th": "mind → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Would you mind ______ me the updated schedule?"
+    },
+    {
+      "item_id": "JOB-J05-M03",
+      "section": "email",
+      "question_type": "apologise_for",
+      "rule": "EM7",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "of",
+        "B": "with",
+        "C": "for",
+        "D": "to"
+      },
+      "key": "C",
+      "rationale_th": "apologise for + สิ่งที่ผิด",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "apologise to + คน"
+      },
+      "trick_th": "apologise for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "We apologise ______ any inconvenience this may cause."
+    },
+    {
+      "item_id": "JOB-J05-M04",
+      "section": "email",
+      "question_type": "follow_up_timing",
+      "rule": "EM6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "It has been one hour since my interview; any news?",
+        "B": "I haven't heard from you, so I'm quite angry.",
+        "C": "Why haven't you replied to me yet?",
+        "D": "It has been a week since my interview, so I am following up politely."
+      },
+      "key": "D",
+      "rationale_th": "ติดตามหลัง 5–7 วันอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "เร็วเกินไป",
+        "B": "แสดงอารมณ์",
+        "C": "กล่าวหา"
+      },
+      "trick_th": "follow-up = รอพอสมควร + สุภาพ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which follow-up is the most appropriate?"
+    },
+    {
+      "item_id": "JOB-J05-M05",
+      "section": "email",
+      "question_type": "because",
+      "rule": "EM8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "because of",
+        "B": "due to",
+        "C": "despite",
+        "D": "because"
+      },
+      "key": "D",
+      "rationale_th": "because + ประโยค (มีประธาน+กริยา)",
+      "distractor_notes_th": {
+        "A": "ตามด้วยคำนาม",
+        "B": "ตามด้วยคำนาม",
+        "C": "ความหมายตรงข้าม"
+      },
+      "trick_th": "+ ประโยค → because",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am particularly interested in this role ______ it combines marketing and design."
+    },
+    {
+      "item_id": "JOB-J05-M06",
+      "section": "email",
+      "question_type": "if",
+      "rule": "EM5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "unless",
+        "B": "if",
+        "C": "whether or",
+        "D": "that"
+      },
+      "key": "B",
+      "rationale_th": "let me know if = แจ้งหากต้องการ",
+      "distractor_notes_th": {
+        "A": "ความหมายตรงข้าม",
+        "C": "ไม่ครบโครงสร้าง",
+        "D": "ไม่เข้าความหมาย"
+      },
+      "trick_th": "let me know if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please let me know ______ you need any further information."
+    },
+    {
+      "item_id": "JOB-J05-M07",
+      "section": "email",
+      "question_type": "sorry_to_hear",
+      "rule": "EM7",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "sorrow",
+        "B": "sorry",
+        "C": "apologise",
+        "D": "regret"
+      },
+      "key": "B",
+      "rationale_th": "be sorry to hear = เสียใจที่ทราบ",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "C": "กริยา (ไม่ใช้หลัง am)",
+        "D": "กริยา (ไม่ใช้หลัง am)"
+      },
+      "trick_th": "am + adj → sorry",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am ______ to hear that the order arrived damaged."
+    },
+    {
+      "item_id": "JOB-J05-M08",
+      "section": "email",
+      "question_type": "attached_are",
+      "rule": "EM4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "be",
+        "D": "being"
+      },
+      "key": "A",
+      "rationale_th": "ประโยคกลับ ประธานจริง = the documents (พหูพจน์) → are",
+      "distractor_notes_th": {
+        "B": "ผันผิดพจน์",
+        "C": "ไม่ผัน",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "Attached + be + ประธานจริง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Attached ______ the documents you requested."
+    }
+  ]
+}

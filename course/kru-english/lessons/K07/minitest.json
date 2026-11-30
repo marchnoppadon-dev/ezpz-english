@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K07-M",
+  "lesson": "K07",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K07-M01",
+      "section": "teaching",
+      "question_type": "method_gtm",
+      "rule": "TM1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "the Direct Method",
+        "B": "the Natural Approach",
+        "C": "Community Language Learning",
+        "D": "the Grammar-Translation Method"
+      },
+      "key": "D",
+      "rationale_th": "แปล + อธิบายไวยากรณ์ด้วยภาษาแม่ = GTM",
+      "distractor_notes_th": {
+        "A": "Direct Method ไม่ใช้ภาษาแม่",
+        "B": "Natural Approach เน้น input ไม่เน้นกฎ",
+        "C": "CLL เน้นความสัมพันธ์ครู-ผู้เรียนแบบ counselling"
+      },
+      "trick_th": "translate + explain in L1 → GTM",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A teacher asks students to translate a passage from English into Thai and then explains the rules in Thai. This reflects ______."
+    },
+    {
+      "item_id": "KRU-K07-M02",
+      "section": "teaching",
+      "question_type": "drill_type",
+      "rule": "TM3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "role play",
+        "B": "information gap",
+        "C": "substitution drill",
+        "D": "jigsaw reading"
+      },
+      "key": "C",
+      "rationale_th": "เปลี่ยนคำตามคำใบ้ในโครงประโยคเดิม = substitution drill (ALM)",
+      "distractor_notes_th": {
+        "A": "role play ผู้เรียนแสดงบทบาทอย่างอิสระ",
+        "B": "information gap ต้องแลกข้อมูลที่อีกฝ่ายไม่มี",
+        "D": "jigsaw reading แบ่งกันอ่านคนละส่วน"
+      },
+      "trick_th": "เปลี่ยนคำในประโยคแม่แบบ → substitution drill",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Teacher: \"I go to school.\" (cue: She) Student: \"She goes to school.\"\nThis activity is a ______."
+    },
+    {
+      "item_id": "KRU-K07-M03",
+      "section": "teaching",
+      "question_type": "method_cll",
+      "rule": "TM4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "counsellor",
+        "B": "drill leader",
+        "C": "lecturer",
+        "D": "examiner"
+      },
+      "key": "A",
+      "rationale_th": "CLL (Curran) ครูเป็นผู้ให้คำปรึกษา (counsellor)",
+      "distractor_notes_th": {
+        "B": "drill leader เป็นบทบาทใน ALM",
+        "C": "lecturer เป็นบทบาทใน GTM",
+        "D": "ไม่ได้เน้นการสอบ"
+      },
+      "trick_th": "CLL → counsellor",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In Community Language Learning, the teacher acts mainly as a ______."
+    },
+    {
+      "item_id": "KRU-K07-M04",
+      "section": "teaching",
+      "question_type": "fluency_accuracy",
+      "rule": "TM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "a dictation of ten sentences",
+        "B": "a drill of past-tense verb forms",
+        "C": "a free discussion about weekend plans",
+        "D": "a test of spelling rules"
+      },
+      "key": "C",
+      "rationale_th": "การพูดคุยอิสระเน้นความคล่อง (fluency)",
+      "distractor_notes_th": {
+        "A": "dictation เน้นความถูกต้อง",
+        "B": "drill เน้นความถูกต้อง",
+        "D": "ทดสอบการสะกดเน้นความถูกต้อง"
+      },
+      "trick_th": "free / discussion → fluency · drill / test → accuracy",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which activity focuses on fluency rather than accuracy?"
+    },
+    {
+      "item_id": "KRU-K07-M05",
+      "section": "teaching",
+      "question_type": "willis_cycle",
+      "rule": "TM6",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "pre-task, task cycle, language focus",
+        "B": "presentation, practice, production",
+        "C": "warm-up, drill, final test",
+        "D": "input, output, error correction"
+      },
+      "key": "A",
+      "rationale_th": "Willis (1996): pre-task → task cycle (task, planning, report) → language focus",
+      "distractor_notes_th": {
+        "B": "เป็นขั้นของ PPP",
+        "C": "ไม่ใช่กรอบของ Willis",
+        "D": "ไม่ใช่กรอบของ Willis"
+      },
+      "trick_th": "Willis → pre-task / task cycle / language focus",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The three stages of Willis's TBLT framework are ______."
+    },
+    {
+      "item_id": "KRU-K07-M06",
+      "section": "teaching",
+      "question_type": "affective_filter",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "are corrected on every error",
+        "B": "feel relaxed and confident",
+        "C": "memorise long word lists",
+        "D": "study grammar before speaking"
+      },
+      "key": "B",
+      "rationale_th": "affective filter ต่ำ (ไม่กังวล มั่นใจ) ทำให้รับ input ได้ดี",
+      "distractor_notes_th": {
+        "A": "การแก้ทุกจุดเพิ่มความกังวล",
+        "C": "ไม่เกี่ยวกับ affective filter",
+        "D": "ไม่เกี่ยวกับ affective filter"
+      },
+      "trick_th": "affective = อารมณ์ → ผ่อนคลาย มั่นใจ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Krashen's \"affective filter\" hypothesis suggests that learners learn better when they ______."
+    },
+    {
+      "item_id": "KRU-K07-M07",
+      "section": "teaching",
+      "question_type": "method_direct",
+      "rule": "TM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "the Grammar-Translation Method",
+        "B": "the Direct Method",
+        "C": "Suggestopedia",
+        "D": "Community Language Learning"
+      },
+      "key": "B",
+      "rationale_th": "ภาพ + ท่าทาง + ไม่ใช้ภาษาแม่ = Direct Method",
+      "distractor_notes_th": {
+        "A": "GTM ใช้ภาษาแม่และแปล",
+        "C": "Suggestopedia เน้นดนตรีผ่อนคลาย",
+        "D": "CLL ใช้ภาษาแม่ช่วยในระยะแรก"
+      },
+      "trick_th": "no L1 + pictures → Direct Method",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A teacher explains new words with pictures and actions and never uses Thai. This is most typical of ______."
+    },
+    {
+      "item_id": "KRU-K07-M08",
+      "section": "teaching",
+      "question_type": "lexical_approach",
+      "rule": "TM7",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "individual sounds and written letters",
+        "B": "grammar rules and verb tables",
+        "C": "literary texts and famous poems",
+        "D": "chunks such as collocations and fixed phrases"
+      },
+      "key": "D",
+      "rationale_th": "Lexical Approach (Lewis) มองภาษาเป็น chunks",
+      "distractor_notes_th": {
+        "A": "เป็นมุมมองด้านสัทศาสตร์",
+        "B": "เป็นมุมมองแบบเน้นไวยากรณ์",
+        "C": "เป็นมุมมองแบบวรรณกรรม"
+      },
+      "trick_th": "Lexical → chunks",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The Lexical Approach is based on the idea that language consists mainly of ______."
+    }
+  ]
+}

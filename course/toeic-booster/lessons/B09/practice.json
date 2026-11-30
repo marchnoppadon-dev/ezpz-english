@@ -1,0 +1,402 @@
+{
+  "set_id": "BST-B09-P",
+  "lesson": "B09",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 6, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "BST-B09-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "J1",
+      "stem": "You may leave early ______ you finish your report by 3 p.m.",
+      "options": {
+        "A": "provided that",
+        "B": "unless",
+        "C": "despite",
+        "D": "in spite of"
+      },
+      "key": "A",
+      "rationale_th": "กลับก่อนได้ถ้าทำรายงานเสร็จ → provided that",
+      "distractor_notes_th": {
+        "B": "unless = ถ้าไม่ ความหมายกลับ",
+        "C": "despite + คำนาม",
+        "D": "in spite of + คำนาม"
+      },
+      "trick_th": "หลังช่องเป็นประโยค + เงื่อนไข → provided that / as long as",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "J2",
+      "stem": "______ the high cost, the board approved the new equipment.",
+      "options": {
+        "A": "Although",
+        "B": "Notwithstanding",
+        "C": "Unless",
+        "D": "Whereas"
+      },
+      "key": "B",
+      "rationale_th": "คำนาม + ขัดแย้ง → Notwithstanding",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยค",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "notwithstanding = despite (ระดับทางการ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J3",
+      "stem": "Please submit the form by Friday; ______, your request will not be processed.",
+      "options": {
+        "A": "therefore",
+        "B": "meanwhile",
+        "C": "otherwise",
+        "D": "moreover"
+      },
+      "key": "C",
+      "rationale_th": "ถ้าไม่ส่ง คำขอจะไม่ถูกดำเนินการ → otherwise",
+      "distractor_notes_th": {
+        "A": "ผลลัพธ์ ความหมายผิด",
+        "B": "ระหว่างนั้น",
+        "D": "นอกจากนี้"
+      },
+      "trick_th": "คำสั่ง ; ___, ผลเสีย → otherwise",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J4",
+      "stem": "______ arriving at the hotel, guests will receive a welcome drink.",
+      "options": {
+        "A": "Prior",
+        "B": "Following to",
+        "C": "During",
+        "D": "Upon"
+      },
+      "key": "D",
+      "rationale_th": "Upon + V-ing = เมื่อ",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น Prior to",
+        "B": "following ไม่มี to",
+        "C": "during + คำนาม ไม่ใช้กับ V-ing"
+      },
+      "trick_th": "Upon + V-ing = ทันทีที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J5",
+      "stem": "The package can be sent ______ by air or by sea.",
+      "options": {
+        "A": "either",
+        "B": "neither",
+        "C": "nor",
+        "D": "so"
+      },
+      "key": "A",
+      "rationale_th": "either ... or",
+      "distractor_notes_th": {
+        "B": "neither คู่กับ nor",
+        "C": "nor คู่กับ neither",
+        "D": "ไม่ใช่คู่คำเชื่อม"
+      },
+      "trick_th": "เห็น or → either",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J1",
+      "stem": "Bring an umbrella ______ it rains during the outdoor tour.",
+      "options": {
+        "A": "unless",
+        "B": "in case",
+        "C": "provided that",
+        "D": "so"
+      },
+      "key": "B",
+      "rationale_th": "พกร่มเผื่อฝนตก → in case",
+      "distractor_notes_th": {
+        "A": "ถ้าไม่ตก ความหมายผิด",
+        "C": "ถ้าฝนตก (เงื่อนไข) ไม่ใช่เผื่อ",
+        "D": "ดังนั้น"
+      },
+      "trick_th": "เตรียมไว้ก่อน → in case",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J2",
+      "stem": "______ the store was busy, the staff remained friendly and helpful.",
+      "options": {
+        "A": "Despite",
+        "B": "In spite of",
+        "C": "Even though",
+        "D": "Because of"
+      },
+      "key": "C",
+      "rationale_th": "ประโยค + ขัดแย้ง → Even though",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยคำนาม",
+        "B": "ต้องตามด้วยคำนาม",
+        "D": "ต้องตามด้วยคำนาม และความหมายเป็นเหตุผล"
+      },
+      "trick_th": "หลังช่องมีประธาน + กริยา → although / even though",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J3",
+      "stem": "Sales fell in the first quarter. ______, the company hired 20 new employees.",
+      "options": {
+        "A": "Therefore",
+        "B": "Otherwise",
+        "C": "Consequently",
+        "D": "Nevertheless"
+      },
+      "key": "D",
+      "rationale_th": "ยอดขายตก แต่ยังจ้างคนเพิ่ม → ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ผลลัพธ์",
+        "B": "มิฉะนั้น",
+        "C": "ผลลัพธ์"
+      },
+      "trick_th": "เหตุการณ์ไม่สอดคล้องกัน → however / nevertheless",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J4",
+      "stem": "All visitors must sign in at reception ______ entering the laboratory.",
+      "options": {
+        "A": "prior to",
+        "B": "before of",
+        "C": "until",
+        "D": "by"
+      },
+      "key": "A",
+      "rationale_th": "ก่อนเข้า → prior to + V-ing",
+      "distractor_notes_th": {
+        "B": "before ไม่มี of",
+        "C": "until = จนกระทั่ง",
+        "D": "by + V-ing = โดยการ"
+      },
+      "trick_th": "prior to = before (ทางการ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J5",
+      "stem": "The new model is not only lighter ______ more powerful than the old one.",
+      "options": {
+        "A": "and",
+        "B": "but also",
+        "C": "or",
+        "D": "nor"
+      },
+      "key": "B",
+      "rationale_th": "not only ... but also",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่คู่",
+        "C": "คู่กับ either",
+        "D": "คู่กับ neither"
+      },
+      "trick_th": "not only → but also",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J1",
+      "stem": "The discount applies to all orders ______ they are placed before midnight.",
+      "options": {
+        "A": "unless",
+        "B": "whereas",
+        "C": "as long as",
+        "D": "so that"
+      },
+      "key": "C",
+      "rationale_th": "ได้ส่วนลดตราบใดที่สั่งก่อนเที่ยงคืน",
+      "distractor_notes_th": {
+        "A": "ความหมายกลับ",
+        "B": "ในขณะที่ (เปรียบเทียบ)",
+        "D": "เพื่อที่"
+      },
+      "trick_th": "เงื่อนไข → as long as / provided that",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J3",
+      "stem": "The flight was delayed by three hours; ______, Mr. Grant missed his connecting flight.",
+      "options": {
+        "A": "nevertheless",
+        "B": "otherwise",
+        "C": "meanwhile",
+        "D": "consequently"
+      },
+      "key": "D",
+      "rationale_th": "เครื่องบินล่าช้า จึงตกเครื่อง → ผลลัพธ์",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "B": "มิฉะนั้น",
+        "C": "ระหว่างนั้น"
+      },
+      "trick_th": "เหตุ ; ___, ผล → consequently / as a result",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J4",
+      "stem": "______ the merger, the two companies will share one headquarters.",
+      "options": {
+        "A": "Following",
+        "B": "After that",
+        "C": "Afterwards",
+        "D": "Since then"
+      },
+      "key": "A",
+      "rationale_th": "หลังการควบรวม + คำนาม → Following",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยประโยคใหม่ ไม่ตามด้วยคำนาม",
+        "C": "adverb ไม่ตามด้วยคำนาม",
+        "D": "ใช้กับ present perfect"
+      },
+      "trick_th": "___ + คำนาม (the merger) → following / after",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J5",
+      "stem": "Neither the manager ______ her assistant was available to answer the question.",
+      "options": {
+        "A": "or",
+        "B": "nor",
+        "C": "and",
+        "D": "but"
+      },
+      "key": "B",
+      "rationale_th": "neither ... nor",
+      "distractor_notes_th": {
+        "A": "คู่กับ either",
+        "C": "คู่กับ both",
+        "D": "ไม่ใช่คู่"
+      },
+      "trick_th": "neither → nor",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K05-P",
+  "lesson": "K05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K05-P01",
+      "section": "vocabulary",
+      "question_type": "collocation",
+      "rule": "CO1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "made",
+        "B": "raised",
+        "C": "took",
+        "D": "conducted"
+      },
+      "key": "D",
+      "rationale_th": "conduct a survey / research = ทำการสำรวจ/วิจัย",
+      "distractor_notes_th": {
+        "A": "make a survey ไม่ใช่ collocation ที่ใช้",
+        "B": "raise ใช้กับ awareness / money",
+        "C": "take a survey = ตอบแบบสำรวจ ไม่ใช่ผู้วิจัยทำ"
+      },
+      "trick_th": "survey / research / study → conduct / carry out",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The researchers ______ a survey of 500 secondary school teachers."
+    },
+    {
+      "item_id": "KRU-K05-P02",
+      "section": "vocabulary",
+      "question_type": "collocation",
+      "rule": "CO1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "rise",
+        "B": "arise",
+        "C": "grow",
+        "D": "raise"
+      },
+      "key": "D",
+      "rationale_th": "raise awareness = สร้างความตระหนัก (raise มีกรรม)",
+      "distractor_notes_th": {
+        "A": "rise ไม่มีกรรม",
+        "B": "arise ไม่มีกรรม แปลว่าเกิดขึ้น",
+        "C": "grow awareness ไม่ใช่ collocation มาตรฐาน"
+      },
+      "trick_th": "awareness → raise",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The campaign aims to ______ awareness of online safety among students."
+    },
+    {
+      "item_id": "KRU-K05-P03",
+      "section": "vocabulary",
+      "question_type": "collocation",
+      "rule": "CO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "meet",
+        "B": "reach",
+        "C": "fill",
+        "D": "get"
+      },
+      "key": "A",
+      "rationale_th": "meet the needs = ตอบสนองความต้องการ",
+      "distractor_notes_th": {
+        "B": "reach ใช้กับ goal / target",
+        "C": "fill ใช้กับ gap / form",
+        "D": "get the needs ไม่ใช้"
+      },
+      "trick_th": "needs → meet",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A good lesson should ______ the needs of learners with different abilities."
+    },
+    {
+      "item_id": "KRU-K05-P04",
+      "section": "vocabulary",
+      "question_type": "preposition",
+      "rule": "CO2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "of",
+        "B": "to",
+        "C": "for",
+        "D": "with"
+      },
+      "key": "C",
+      "rationale_th": "responsible for = รับผิดชอบ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ responsible of",
+        "B": "responsible to + คน = ต้องรายงานต่อ ไม่ใช่สิ่งที่ดูแล",
+        "D": "ไม่ใช้ responsible with"
+      },
+      "trick_th": "responsible for · in charge of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "As head of department, Mr. Somsak is responsible ______ the English curriculum."
+    },
+    {
+      "item_id": "KRU-K05-P05",
+      "section": "vocabulary",
+      "question_type": "preposition",
+      "rule": "CO2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "on",
+        "B": "with",
+        "C": "of",
+        "D": "at"
+      },
+      "key": "C",
+      "rationale_th": "aware of = ตระหนัก/รับรู้",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ aware on",
+        "B": "ไม่ใช้ aware with",
+        "D": "ไม่ใช้ aware at"
+      },
+      "trick_th": "aware of · afraid of · capable of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Many teachers are not fully aware ______ the new assessment guidelines."
+    },
+    {
+      "item_id": "KRU-K05-P06",
+      "section": "vocabulary",
+      "question_type": "phrasal_verb",
+      "rule": "CO3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "hand in",
+        "B": "hand out",
+        "C": "give up",
+        "D": "take in"
+      },
+      "key": "A",
+      "rationale_th": "hand in = ส่งงาน",
+      "distractor_notes_th": {
+        "B": "hand out = แจก (ครูทำ)",
+        "C": "give up = ยอมแพ้/เลิก",
+        "D": "take in = รับเข้า/เข้าใจ"
+      },
+      "trick_th": "นักเรียนส่งงาน → hand in · ครูแจก → hand out",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "All students must ______ their assignments by Friday afternoon."
+    },
+    {
+      "item_id": "KRU-K05-P07",
+      "section": "vocabulary",
+      "question_type": "phrasal_verb",
+      "rule": "CO3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "put up with",
+        "B": "come up with",
+        "C": "catch up with",
+        "D": "keep off"
+      },
+      "key": "C",
+      "rationale_th": "catch up with = ตามให้ทัน",
+      "distractor_notes_th": {
+        "A": "put up with = อดทนต่อ",
+        "B": "come up with = คิดขึ้นมา",
+        "D": "keep off = อยู่ห่าง"
+      },
+      "trick_th": "miss classes → ตามให้ทัน = catch up with",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students who miss classes often find it hard to ______ the rest of the class."
+    },
+    {
+      "item_id": "KRU-K05-P08",
+      "section": "vocabulary",
+      "question_type": "education_vocab",
+      "rule": "CO4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "plagiarism",
+        "B": "paraphrasing",
+        "C": "citation",
+        "D": "revision"
+      },
+      "key": "A",
+      "rationale_th": "plagiarism = การลอกงานผู้อื่นแล้วอ้างเป็นของตน",
+      "distractor_notes_th": {
+        "B": "paraphrasing = ถอดความด้วยคำของตนเอง",
+        "C": "citation = การอ้างอิงแหล่งที่มา",
+        "D": "revision = การแก้ไข/ทบทวน"
+      },
+      "trick_th": "copy + present as your own → plagiarism",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Copying someone else's work and presenting it as your own is called ______."
+    },
+    {
+      "item_id": "KRU-K05-P09",
+      "section": "vocabulary",
+      "question_type": "education_vocab",
+      "rule": "CO4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "syllabus",
+        "B": "rubric",
+        "C": "transcript",
+        "D": "worksheet"
+      },
+      "key": "B",
+      "rationale_th": "rubric = เกณฑ์การให้คะแนนที่บอกระดับคุณภาพ",
+      "distractor_notes_th": {
+        "A": "syllabus = เค้าโครงรายวิชา",
+        "C": "transcript = ใบแสดงผลการเรียน",
+        "D": "worksheet = ใบงาน"
+      },
+      "trick_th": "scoring guide + criteria → rubric",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A ______ is a scoring guide that describes the criteria for each level of performance."
+    },
+    {
+      "item_id": "KRU-K05-P10",
+      "section": "conversation",
+      "question_type": "response_thanks",
+      "rule": "PR1",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "I hope so.",
+        "B": "Same to you.",
+        "C": "Yes, please.",
+        "D": "It was my pleasure."
+      },
+      "key": "D",
+      "rationale_th": "ตอบคำขอบคุณ: It was my pleasure. / You're welcome.",
+      "distractor_notes_th": {
+        "A": "ใช้ตอบความหวัง",
+        "B": "ใช้ตอบคำอวยพร",
+        "C": "ใช้ตอบรับข้อเสนอ"
+      },
+      "trick_th": "Thank you → my pleasure / you're welcome",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Thank you so much for helping me with the lesson plan.\nB: ______"
+    },
+    {
+      "item_id": "KRU-K05-P11",
+      "section": "conversation",
+      "question_type": "politeness",
+      "rule": "PR2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Help me check all of these papers right now.",
+        "B": "Could you possibly help me check these papers?",
+        "C": "You must check these papers for me today.",
+        "D": "Check these papers for me, won't you?"
+      },
+      "key": "B",
+      "rationale_th": "Could you possibly...? เป็นการขอร้องที่สุภาพที่สุด",
+      "distractor_notes_th": {
+        "A": "เป็นคำสั่ง",
+        "C": "must เป็นการบังคับ",
+        "D": "คำสั่ง + tag ยังเป็นคำสั่ง"
+      },
+      "trick_th": "สุภาพ = Could / Would + possibly / mind",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is the most polite way to ask a colleague for help?"
+    },
+    {
+      "item_id": "KRU-K05-P12",
+      "section": "conversation",
+      "question_type": "implied_meaning",
+      "rule": "PR3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "B will bring exam papers to the party.",
+        "B": "B probably cannot come to the party.",
+        "C": "B enjoys marking exam papers.",
+        "D": "B wants A to mark the papers."
+      },
+      "key": "B",
+      "rationale_th": "ตอบอ้อมว่างานเยอะ = ปฏิเสธคำชวนอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ตีความตามตัวอักษรเกินไป",
+        "C": "ไม่มีข้อมูลว่าชอบ",
+        "D": "ไม่ได้ขอให้ช่วย"
+      },
+      "trick_th": "ตอบอ้อมด้วยเหตุผล = ปฏิเสธ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Are you coming to the staff party tonight?\nB: I have a mountain of exam papers to mark.\nWhat does B mean?"
+    }
+  ]
+}

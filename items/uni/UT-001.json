@@ -1,0 +1,909 @@
+{
+  "set_id": "UT-001",
+  "exam": "tcas_tgat1_english_style",
+  "version": 1,
+  "created": "2026-11-27",
+  "note": "EZPZ original 30-item short test in the style of TGAT1 (mytcas blueprint 91). Not an official TCAS paper.",
+  "minutes": 30,
+  "pass_items": null,
+  "sections": [
+    [
+      "qr",
+      "ถาม-ตอบ"
+    ],
+    [
+      "conv",
+      "บทสนทนา"
+    ],
+    [
+      "tc",
+      "เติมข้อความ"
+    ],
+    [
+      "rc",
+      "อ่านจับใจความ"
+    ]
+  ],
+  "meta": {
+    "title": "TGAT1 ภาษาอังกฤษ แบบสั้น",
+    "bar": "TGAT1 แบบสั้น 30 ข้อ · แนะนำ: ถาม-ตอบ + บทสนทนา 12 นาที เติมข้อความ + อ่าน 18 นาที",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามโครงสร้าง TGAT1 การสื่อสารภาษาอังกฤษ (ครึ่งหนึ่งของข้อสอบจริง) ไม่ใช่ข้อสอบจริงและไม่ได้มาจาก ทปอ. คะแนนที่ได้เป็นค่าประมาณ",
+    "scale": 100,
+    "national_mean": 40.17,
+    "mean_year": "2569",
+    "lessons": {
+      "qr": "U02",
+      "conv": "U03",
+      "tc": "U04, U05",
+      "rc": "U07, U08"
+    },
+    "goal": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)",
+    "src": "tgat"
+  },
+  "items": [
+    {
+      "item_id": "UT-001-01",
+      "n": 1,
+      "question_type": "question_response",
+      "rule": null,
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "options": {
+        "A": "Yes, it's just around the corner.",
+        "B": "No, I don't like reading.",
+        "C": "It opens at nine.",
+        "D": "I go there too often."
+      },
+      "key": "A",
+      "rationale_th": "Is this the way to...? ถามทาง ตอบ Yes/No แล้วบอกทาง",
+      "distractor_notes_th": {
+        "B": "ตอบเรื่องชอบอ่านหนังสือ ไม่ได้ตอบเรื่องทาง",
+        "C": "ตอบเวลาเปิด ไม่ได้ถาม",
+        "D": "ทวนคำ go ไม่ได้ตอบคำถาม"
+      },
+      "trick_th": "Is this the way to...? → Yes/No + ทาง ตัดคำตอบเรื่องเวลาและตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_tgat_diag",
+      "stem": "A: Excuse me, is this the way to the library?\nB: ______",
+      "section": "qr"
+    },
+    {
+      "item_id": "UT-001-02",
+      "n": 2,
+      "question_type": "question_response",
+      "rule": null,
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "options": {
+        "A": "Same to you. Good luck.",
+        "B": "Never mind. It's fine.",
+        "C": "Thanks. I practised a lot.",
+        "D": "You're welcome. Any time."
+      },
+      "key": "C",
+      "rationale_th": "A แสดงความยินดี B ตอบขอบคุณ",
+      "distractor_notes_th": {
+        "A": "ใช้ตอบคำอวยพรที่ใช้กับทั้งคู่ แต่ A ไม่ได้ชนะ",
+        "B": "ใช้ตอบคำขอโทษ",
+        "D": "ใช้ตอบคำขอบคุณ"
+      },
+      "trick_th": "Congratulations → Thanks / Thank you ตัด You're welcome (ตอบคำขอบคุณ) และ Never mind (ตอบคำขอโทษ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_tgat_diag",
+      "stem": "A: Congratulations on winning the speech contest!\nB: ______",
+      "section": "qr"
+    },
+    {
+      "item_id": "UT-001-03",
+      "n": 3,
+      "question_type": "question_response",
+      "rule": null,
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "options": {
+        "A": "Yes, I mind.",
+        "B": "Not at all.",
+        "C": "Yes, please don't.",
+        "D": "I'm afraid I do."
+      },
+      "key": "B",
+      "rationale_th": "Do you mind...? ประโยคหลังบอกว่าจะเอาสมุดมาให้ แปลว่ายอม จึงตอบ Not at all",
+      "distractor_notes_th": {
+        "A": "Yes = รังเกียจ ขัดกับประโยคหลัง",
+        "C": "Yes + ห้ามทำ ขัดกับประโยคหลัง",
+        "D": "I do = รังเกียจ ขัดกับประโยคหลัง"
+      },
+      "trick_th": "Do you mind → ยอม = No / Not at all ตัดทุกตัวที่แปลว่ารังเกียจ (Yes, I do)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_tgat_diag",
+      "stem": "A: Do you mind if I borrow your notes from yesterday's class?\nB: ______ I'll bring them tomorrow.",
+      "section": "qr"
+    },
+    {
+      "item_id": "UT-001-04",
+      "n": 4,
+      "question_type": "question_response",
+      "rule": null,
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "options": {
+        "A": "For two hours.",
+        "B": "Next to the canteen.",
+        "C": "With my friends.",
+        "D": "About twice a week."
+      },
+      "key": "D",
+      "rationale_th": "How often = บ่อยแค่ไหน ตอบด้วยความถี่",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา (How long)",
+        "B": "ตอบสถานที่ (Where)",
+        "C": "ตอบว่ากับใคร (Who with)"
+      },
+      "trick_th": "ฟังคำแรก How often → ความถี่ (twice a week / every day) ตัดคำตอบของ How long / Where / Who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_tgat_diag",
+      "stem": "A: How often do you go to the school library?\nB: ______",
+      "section": "qr"
+    },
+    {
+      "item_id": "UT-001-05",
+      "n": 5,
+      "question_type": "question_response",
+      "rule": null,
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "options": {
+        "A": "Don't worry.",
+        "B": "Congratulations!",
+        "C": "Help yourself.",
+        "D": "That's a good idea."
+      },
+      "key": "A",
+      "rationale_th": "A บอกปัญหา B ปลอบและบอกทางแก้",
+      "distractor_notes_th": {
+        "B": "ใช้กับข่าวดี",
+        "C": "ใช้เชิญหยิบอาหาร",
+        "D": "ใช้ตอบคำแนะนำ แต่ A ไม่ได้แนะนำอะไร"
+      },
+      "trick_th": "A บอกปัญหา + ประโยคหลังช่องบอกทางแก้ → ปลอบใจ (Don't worry) ตัดคำตอบข่าวดีและคำเชิญ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_tgat_diag",
+      "stem": "A: I've lost my student ID card.\nB: ______ You can get a new one at the registration office.",
+      "section": "qr"
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "UT-001-C1",
+      "section": "conv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Student: Excuse me, Ms. Linda. Do you have a minute?\nTeacher: Sure, [6]\nStudent: It's about the science project. I was sick last week, so I couldn't finish it on time.\nTeacher: [7] Are you feeling better now?\nStudent: Yes, much better, thank you. [8]\nTeacher: Let me see... You can hand it in next Monday, but not later than that.\nStudent: [9] I'll work on it this weekend.\nTeacher: Good. And if you need help with the experiment, [10]\nStudent: Thank you so much, Ms. Linda."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-001-06",
+          "n": 6,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "options": {
+            "A": "I'm busy.",
+            "B": "what can I do for you?",
+            "C": "see you later.",
+            "D": "it's my pleasure."
+          },
+          "key": "B",
+          "rationale_th": "Sure ตอบรับว่ามีเวลา แล้วถามต่อว่าให้ช่วยอะไร",
+          "distractor_notes_th": {
+            "A": "ขัดกับ Sure ที่ตอบรับไปแล้ว",
+            "C": "ใช้ตอนลา",
+            "D": "ใช้ตอบคำขอบคุณ"
+          },
+          "trick_th": "Do you have a minute? + Sure → ถามต่อว่าต้องการอะไร (What can I do for you?)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 6,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-07",
+          "n": 7,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "Congratulations.",
+            "B": "That's a great idea.",
+            "C": "I'm sorry to hear that.",
+            "D": "You're welcome."
+          },
+          "key": "C",
+          "rationale_th": "นักเรียนบอกว่าป่วย ครูแสดงความเห็นใจ",
+          "distractor_notes_th": {
+            "A": "ใช้กับข่าวดี",
+            "B": "ใช้ตอบข้อเสนอ",
+            "D": "ใช้ตอบคำขอบคุณ"
+          },
+          "trick_th": "ข่าวร้าย (I was sick) → I'm sorry to hear that ประโยคหลังช่องถามว่าดีขึ้นไหม ยืนยันว่าเป็นเรื่องป่วย",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 7,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-08",
+          "n": 8,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "How are you feeling today, Ms. Linda?",
+            "B": "Did you finish marking our projects?",
+            "C": "I don't really like science very much.",
+            "D": "Could I have a few more days to finish it?"
+          },
+          "key": "D",
+          "rationale_th": "ครูตอบว่าส่งได้วันจันทร์หน้า แปลว่านักเรียนขอเวลาเพิ่ม",
+          "distractor_notes_th": {
+            "A": "ครูเพิ่งถามเรื่องนี้ไป และคำตอบของครูไม่เข้ากัน",
+            "B": "นักเรียนเป็นคนทำงาน จะถามครูไม่ได้",
+            "C": "ไม่เกี่ยวกับคำตอบของครู"
+          },
+          "trick_th": "ช่องว่างอยู่ก่อนคำตอบของครู → ดูคำตอบ (You can hand it in next Monday) แล้วหาคำขอที่ตอบแบบนั้นได้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 8,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-09",
+          "n": 9,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "That's very kind of you.",
+            "B": "No, I can't.",
+            "C": "Monday is too late.",
+            "D": "Never mind."
+          },
+          "key": "A",
+          "rationale_th": "ครูให้เวลาเพิ่ม นักเรียนขอบคุณ และบอกว่าจะทำช่วงสุดสัปดาห์",
+          "distractor_notes_th": {
+            "B": "ขัดกับ I'll work on it this weekend",
+            "C": "นักเรียนเป็นคนขอเวลาเพิ่มเอง",
+            "D": "ใช้ตอบคำขอโทษ"
+          },
+          "trick_th": "ได้รับความช่วยเหลือ → ขอบคุณ (That's very kind of you) ประโยคหลังช่องยืนยันว่ารับข้อเสนอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 9,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-10",
+          "n": 10,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "you must do it alone.",
+            "B": "I'm not here.",
+            "C": "just come and see me.",
+            "D": "don't ask anyone."
+          },
+          "key": "C",
+          "rationale_th": "if you need help ... ครูเสนอความช่วยเหลือ และนักเรียนขอบคุณ",
+          "distractor_notes_th": {
+            "A": "ขัดกับ if you need help",
+            "B": "ไม่สมเหตุผล",
+            "D": "ขัดกับ if you need help และนักเรียนคงไม่ขอบคุณ"
+          },
+          "trick_th": "if you need help, ___ → ส่วนหลังต้องเป็นการเสนอช่วย ประโยคถัดไปมี Thank you so much ยืนยัน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 10,
+          "section": "conv"
+        }
+      ]
+    },
+    {
+      "group_id": "UT-001-C2",
+      "section": "conv",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Nok: Hi, Tom. Are you free this Saturday?\nTom: [11] Why?\nNok: Some of us are going to Khao Yai. Would you like to come?\nTom: That sounds fun! [12]\nNok: We'll take the 7 a.m. train and come back on Sunday evening.\nTom: Hmm, I have a part-time job on Sunday afternoon. [13]\nNok: No problem. There's a bus back on Sunday morning. You can take that one.\nTom: Great. [14]\nNok: About 800 baht, including the train ticket and the room.\nTom: OK. [15]\nNok: Sure. I'll send you the details tonight."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-001-11",
+          "n": 11,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "I think so.",
+            "B": "Yes, I was.",
+            "C": "It's Saturday.",
+            "D": "I'm not sure why."
+          },
+          "key": "A",
+          "rationale_th": "ตอบคำถาม Are you free...? ว่าน่าจะว่าง แล้วถามกลับว่าทำไม",
+          "distractor_notes_th": {
+            "B": "was เป็นอดีต แต่คำถามถามถึงเสาร์นี้",
+            "C": "ทวนคำ Saturday ไม่ได้ตอบว่าว่างไหม",
+            "D": "ตามด้วย Why? ซ้ำกันเอง"
+          },
+          "trick_th": "Are you...? → ตอบ Yes/No หรือ I think so ต้องตรงเวลา (are ไม่ใช่ was)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 11,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-12",
+          "n": 12,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "I went there last year.",
+            "B": "How are you getting there?",
+            "C": "I don't like fun.",
+            "D": "Who is Khao Yai?"
+          },
+          "key": "B",
+          "rationale_th": "นกตอบเรื่องการเดินทาง (นั่งรถไฟ 7 โมง) คำถามก่อนหน้าจึงถามว่าไปอย่างไร",
+          "distractor_notes_th": {
+            "A": "ไม่เข้ากับคำตอบของนกที่บอกวิธีเดินทาง",
+            "C": "ขัดกับ That sounds fun",
+            "D": "เขาใหญ่เป็นสถานที่ ไม่ใช่คน"
+          },
+          "trick_th": "ช่องว่างอยู่ก่อนคำตอบของอีกฝ่าย → ดูคำตอบ (take the train) แล้วหาคำถามที่ได้คำตอบนั้น (How...getting there?)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 12,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-13",
+          "n": 13,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "I'll stay with you until Sunday evening.",
+            "B": "I don't have a job.",
+            "C": "Can you take the train?",
+            "D": "Can I come back earlier?"
+          },
+          "key": "D",
+          "rationale_th": "ทอมทำงานบ่ายวันอาทิตย์ และนกตอบว่ามีรถกลับเช้าวันอาทิตย์ จึงเป็นการขอกลับก่อน",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่ต้องทำงานบ่ายวันอาทิตย์",
+            "B": "ขัดกับประโยคก่อนหน้าที่บอกว่ามีงาน",
+            "C": "นกบอกแล้วว่าจะนั่งรถไฟ"
+          },
+          "trick_th": "ดูทั้งประโยคก่อน (มีงานบ่ายวันอาทิตย์) และหลัง (มีรถกลับเช้า) → ขอกลับเร็ว",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 13,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-14",
+          "n": 14,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "When does the train leave?",
+            "B": "Who's coming?",
+            "C": "How much will it cost?",
+            "D": "What time is it?"
+          },
+          "key": "C",
+          "rationale_th": "นกตอบเป็นราคา (About 800 baht) คำถามจึงเป็น How much",
+          "distractor_notes_th": {
+            "A": "นกบอกเวลารถไฟไปแล้ว และคำตอบเป็นราคา",
+            "B": "คำตอบไม่ใช่ชื่อคน",
+            "D": "คำตอบไม่ใช่เวลา"
+          },
+          "trick_th": "คำตอบถัดไปเป็นราคา (800 baht) → How much ไม่ต้องแปลประโยคอื่น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 14,
+          "section": "conv"
+        },
+        {
+          "item_id": "UT-001-15",
+          "n": 15,
+          "question_type": "conversation_fill",
+          "rule": null,
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "Can you add me to the group chat?",
+            "B": "I can't come.",
+            "C": "800 baht is too cheap.",
+            "D": "See you on Monday."
+          },
+          "key": "A",
+          "rationale_th": "นกตอบ Sure และจะส่งรายละเอียดให้คืนนี้ ทอมจึงขอให้เพิ่มเข้ากลุ่มแชต",
+          "distractor_notes_th": {
+            "B": "ขัดกับ OK ที่ตอบรับ",
+            "C": "ไม่มีใครบ่นว่าถูกเกินไป และนกจะไม่ตอบ Sure",
+            "D": "จะเจอกันวันเสาร์ ไม่ใช่วันจันทร์"
+          },
+          "trick_th": "ช่องว่างก่อน Sure → ต้องเป็นคำขอ (Can you...?) ตัดประโยคบอกเล่าที่ตอบ Sure ไม่ได้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 15,
+          "section": "conv"
+        }
+      ]
+    },
+    {
+      "group_id": "UT-001-T1",
+      "section": "tc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Many Thai students now use their phones to study. [16] apps can be very useful, they can also be a distraction. A recent survey of 1,200 high school students [17] that more than half of them check social media while doing homework. Students who did this [18] lower scores on their tests than those who kept their phones in another room.\n\nExperts suggest a simple method. First, decide how long you want to study, [19] 25 minutes. Then put your phone out of reach and focus only on your work. After that, take a short [20] before you start again. This method, [21] is often called the Pomodoro Technique, helps students stay focused for longer.\n\nOf course, phones are not the [22] problem. Getting enough sleep is also important. Students who sleep less than six hours a night often find it [23] to remember what they have learned."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-001-16",
+          "n": 16,
+          "question_type": "text_completion",
+          "rule": "connector",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "Because",
+            "B": "So",
+            "C": "Although",
+            "D": "Unless"
+          },
+          "key": "C",
+          "rationale_th": "apps มีประโยชน์ แต่ก็ทำให้เสียสมาธิ สองส่วนขัดกัน จึงใช้ Although",
+          "distractor_notes_th": {
+            "A": "Because บอกเหตุผล แต่สองส่วนขัดกัน",
+            "B": "So ไม่ใช้ขึ้นต้นประโยคย่อยแบบนี้ และบอกผล",
+            "D": "Unless = ถ้าไม่ ความหมายไม่เข้า"
+          },
+          "trick_th": "ดูความสัมพันธ์ 2 ส่วน: useful ↔ distraction (ขัดกัน) → Although / While",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 16,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-17",
+          "n": 17,
+          "question_type": "text_completion",
+          "rule": "tense",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "find",
+            "B": "found",
+            "C": "finding",
+            "D": "has find"
+          },
+          "key": "B",
+          "rationale_th": "survey ทำไปแล้ว (recent) และ Students who did this เป็นอดีต จึงใช้ found",
+          "distractor_notes_th": {
+            "A": "ประธาน survey เอกพจน์ต้องเติม s และเรื่องนี้เป็นอดีต",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้",
+            "D": "has ต้องตามด้วย V3 (found) ไม่ใช่ find"
+          },
+          "trick_th": "ช่องว่างคือกริยาแท้ของ A recent survey → ตัด V-ing และรูปผิด (has find) ย่อหน้าเล่าเป็นอดีต (did) → found",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 17,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-18",
+          "n": 18,
+          "question_type": "text_completion",
+          "rule": "tense",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "get",
+            "B": "getting",
+            "C": "gets",
+            "D": "got"
+          },
+          "key": "D",
+          "rationale_th": "Students who did this เป็นเรื่องที่เกิดแล้วในการสำรวจ จึงใช้อดีต got",
+          "distractor_notes_th": {
+            "A": "ปัจจุบัน ไม่เข้ากับ did ในประโยคเดียวกัน",
+            "B": "V-ing เป็นกริยาแท้ไม่ได้",
+            "C": "เติม s ใช้กับประธานเอกพจน์ แต่ Students เป็นพหูพจน์"
+          },
+          "trick_th": "ประโยคเดียวกันมี did (อดีต) → กริยาแท้ก็อดีต (got)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 18,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-19",
+          "n": 19,
+          "question_type": "text_completion",
+          "rule": "connector",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "for example",
+            "B": "however",
+            "C": "in addition",
+            "D": "as a result"
+          },
+          "key": "A",
+          "rationale_th": "25 minutes เป็นตัวอย่างของระยะเวลาที่ตั้งไว้ จึงใช้ for example",
+          "distractor_notes_th": {
+            "B": "however บอกความขัดแย้ง",
+            "C": "in addition = นอกจากนี้ เพิ่มเรื่องใหม่",
+            "D": "as a result บอกผลลัพธ์"
+          },
+          "trick_th": "หลังช่องเป็นตัวอย่างสั้น ๆ (25 minutes) ของสิ่งก่อนหน้า (how long) → for example / such as",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 19,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-20",
+          "n": 20,
+          "question_type": "text_completion",
+          "rule": "vocabulary",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "work",
+            "B": "test",
+            "C": "break",
+            "D": "class"
+          },
+          "key": "C",
+          "rationale_th": "take a short break = พักสั้น ๆ ก่อนเริ่มใหม่",
+          "distractor_notes_th": {
+            "A": "take a short work ไม่ใช่สำนวน",
+            "B": "สอบไม่ใช่สิ่งที่ทำระหว่างช่วงอ่านหนังสือ",
+            "D": "take a class = ลงเรียน ไม่เข้ากับ before you start again"
+          },
+          "trick_th": "take a short ___ before you start again → พัก (break) คู่คำ take a break",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 20,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-21",
+          "n": 21,
+          "question_type": "text_completion",
+          "rule": "relative",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "where",
+            "D": "whose"
+          },
+          "key": "B",
+          "rationale_th": "This method เป็นสิ่งของ และอยู่ในเครื่องหมายจุลภาค ช่องว่างตามด้วยกริยา is จึงใช้ which",
+          "distractor_notes_th": {
+            "A": "who ใช้กับคน",
+            "C": "where ต้องตามด้วยประโยคครบ",
+            "D": "whose ต้องตามด้วยคำนาม"
+          },
+          "trick_th": "คำนามสิ่งของ + , ___ + กริยา → which",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 21,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-22",
+          "n": 22,
+          "question_type": "text_completion",
+          "rule": "vocabulary",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "only",
+            "B": "alone",
+            "C": "single",
+            "D": "lonely"
+          },
+          "key": "A",
+          "rationale_th": "the only problem = ปัญหาเดียว ประโยคถัดไปบอกปัญหาอีกเรื่อง (การนอน)",
+          "distractor_notes_th": {
+            "B": "alone = ลำพัง ไม่ใช้หน้าคำนามแบบนี้",
+            "C": "the single problem ไม่ใช่สำนวนที่ใช้ในความหมายนี้",
+            "D": "lonely = เหงา ใช้กับคน"
+          },
+          "trick_th": "the ___ problem + ประโยคถัดไป also important → ไม่ใช่ปัญหาเดียว = the only",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 22,
+          "section": "tc"
+        },
+        {
+          "item_id": "UT-001-23",
+          "n": 23,
+          "question_type": "text_completion",
+          "rule": "word_form",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "easy",
+            "B": "difficulty",
+            "C": "difficultly",
+            "D": "difficult"
+          },
+          "key": "D",
+          "rationale_th": "find it + คำคุณศัพท์ และนอนน้อยทำให้จำยาก จึงใช้ difficult",
+          "distractor_notes_th": {
+            "A": "รูปถูก แต่นอนน้อยไม่ได้ทำให้จำง่าย",
+            "B": "คำนาม ใช้หลัง find it ไม่ได้",
+            "C": "ไม่มีคำนี้ใช้ในภาษาอังกฤษ"
+          },
+          "trick_th": "find it + ___ + to V → คำคุณศัพท์ ตัดคำนามและรูปผิด แล้วดูความหมาย (นอนน้อย → จำยาก)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "blank": 23,
+          "section": "tc"
+        }
+      ]
+    },
+    {
+      "group_id": "UT-001-R1",
+      "section": "rc",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "When Pim Sirisuk was in Grade 11, she noticed that the food stalls near her school threw away large amounts of unsold food every evening. At the same time, she knew that many families in her neighborhood could not afford enough to eat. So she and two classmates created a simple LINE group called \"Leftover Heroes\".\n\nThe idea was easy. Before closing, stall owners posted photos of food they had not sold. Group members could reserve it and pick it up for free or for a small price. The money collected was used to buy containers so that people did not need to use plastic bags.\n\nAt first, only five stalls joined. Many owners worried that customers would stop buying food at the normal price and wait for the free food instead. However, this did not happen, because the leftover food was only available after 8 p.m. Within a year, more than forty stalls had joined, and the group had about 900 members.\n\nPim, who is now studying environmental science at university, says the project taught her that small ideas can solve real problems. \"You don't need a big budget,\" she says. \"You need to notice what is around you.\""
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UT-001-24",
+          "n": 24,
+          "question_type": "main_idea_purpose",
+          "rule": null,
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "Why food stalls close early",
+            "B": "A student project that reduces food waste",
+            "C": "How to use LINE groups",
+            "D": "Environmental science at university"
+          },
+          "key": "B",
+          "rationale_th": "ทั้งบทความเล่าโครงการของนักเรียนที่นำอาหารเหลือไปให้คนอื่น ลดอาหารเหลือทิ้ง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงการปิดร้านเร็ว",
+            "C": "LINE เป็นแค่เครื่องมือของโครงการ",
+            "D": "เป็นแค่รายละเอียดว่าตอนนี้พิมเรียนอะไร"
+          },
+          "trick_th": "ข้อใจความหลัก: อ่านย่อหน้าแรกและประโยคสรุปท้ายบทความ ตัดตัวเลือกที่เป็นแค่รายละเอียด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "What is the passage mainly about?",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-25",
+          "n": 25,
+          "question_type": "detail",
+          "rule": null,
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "Her teacher asked her to do it for a class grade.",
+            "B": "She wanted to open her own food stall at the market.",
+            "C": "She needed to save money for her university fees.",
+            "D": "She saw food being wasted while some families needed food."
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าแรก: ร้านทิ้งอาหารทุกเย็น ในขณะที่หลายครอบครัวไม่มีเงินซื้ออาหาร",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงครู",
+            "B": "เธอไม่ได้อยากเปิดร้าน",
+            "C": "ไม่ได้พูดถึงค่าเรียน"
+          },
+          "trick_th": "คำถาม Why...start → ดูย่อหน้าแรกก่อนคำว่า So (So she and two classmates created...)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "Why did Pim start the project?",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-26",
+          "n": 26,
+          "question_type": "reference",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "the unsold food",
+            "B": "the photo",
+            "C": "the price",
+            "D": "the stall"
+          },
+          "key": "A",
+          "rationale_th": "สมาชิกจองอาหารที่ขายไม่หมด แล้วไปรับ it จึงหมายถึงอาหาร",
+          "distractor_notes_th": {
+            "B": "จองรูปแล้วไปรับไม่ได้",
+            "C": "ราคาอยู่หลัง it และไปรับราคาไม่ได้",
+            "D": "จองร้านแล้วไปรับไม่ได้"
+          },
+          "trick_th": "คำอ้างอิง: เอาตัวเลือกใส่แทน it ในประโยค (reserve the unsold food and pick it up) ตัวที่ความหมายเข้าคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "In paragraph 2, the word \"it\" in \"reserve it\" refers to",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-27",
+          "n": 27,
+          "question_type": "detail",
+          "rule": null,
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "options": {
+            "A": "Paying the stall owners",
+            "B": "Buying food for members",
+            "C": "Buying containers",
+            "D": "Advertising the group"
+          },
+          "key": "C",
+          "rationale_th": "The money collected was used to buy containers",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าจ่ายให้เจ้าของร้าน",
+            "B": "อาหารมาจากร้าน ไม่ได้ซื้อ",
+            "D": "ไม่ได้พูดถึงโฆษณา"
+          },
+          "trick_th": "scan หา money แล้วอ่านประโยคนั้น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "What was the money used for?",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-28",
+          "n": 28,
+          "question_type": "detail",
+          "rule": null,
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "options": {
+            "A": "They thought the food would go bad.",
+            "B": "They thought customers would wait for cheaper food.",
+            "C": "They did not know how to use LINE.",
+            "D": "They had to stay open after 8 p.m."
+          },
+          "key": "B",
+          "rationale_th": "Many owners worried that customers would stop buying food at the normal price and wait for the free food instead",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงอาหารเสีย",
+            "C": "ไม่ได้พูดถึงการใช้ LINE ไม่เป็น",
+            "D": "8 p.m. คือเวลาที่อาหารเหลือเริ่มมีให้ ไม่ได้บอกว่าต้องเปิดร้านถึงดึก"
+          },
+          "trick_th": "scan หา worried แล้วเทียบคำ: wait for the free food = wait for cheaper food",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "Why were some stall owners worried at first?",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-29",
+          "n": 29,
+          "question_type": "inference",
+          "rule": null,
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "The owners lowered their normal prices.",
+            "B": "Customers did not like leftover food.",
+            "C": "The group had only five members.",
+            "D": "The leftover food was available only after 8 p.m."
+          },
+          "key": "D",
+          "rationale_th": "However, this did not happen, because the leftover food was only available after 8 p.m. ลูกค้าที่อยากกินมื้อเย็นจึงยังซื้อตามปกติ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าลดราคา",
+            "B": "ไม่ได้บอกว่าลูกค้าไม่ชอบ",
+            "C": "5 คือจำนวนร้านตอนแรก ไม่ใช่สมาชิก"
+          },
+          "trick_th": "คำถามถามเหตุผล → scan หา because ประโยคเดียวกับ this did not happen",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "Why did the owners' worry not come true?",
+          "section": "rc"
+        },
+        {
+          "item_id": "UT-001-30",
+          "n": 30,
+          "question_type": "word_in_context",
+          "rule": null,
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "options": {
+            "A": "find",
+            "B": "cook",
+            "C": "have enough money for",
+            "D": "share"
+          },
+          "key": "C",
+          "rationale_th": "could not afford enough to eat = ไม่มีเงินพอซื้ออาหาร",
+          "distractor_notes_th": {
+            "A": "find = หา",
+            "B": "cook = ทำอาหาร",
+            "D": "share = แบ่งปัน"
+          },
+          "trick_th": "ใส่ตัวเลือกแทนในประโยค 'could not have enough money for enough to eat' และบริบท families ที่ต้องการอาหาร → ไม่มีเงิน",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "free_tgat_diag",
+          "question": "In paragraph 1, the word \"afford\" is closest in meaning to",
+          "section": "rc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "set_id": "STR-S10-P",
+  "lesson": "S10",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S10-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R1",
+      "prompt_text": "Can you close the window, please?",
+      "responses": {
+        "A": "Sure, no problem.",
+        "B": "Yes, it's a window.",
+        "C": "I closed my eyes."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ขอร้องให้ปิดหน้าต่าง ตอบรับ Sure",
+      "distractor_notes_th": {
+        "B": "ทวนคำ window ไม่ได้ตอบคำขอ",
+        "C": "ทวนรากคำ close ความหมายไม่เกี่ยว"
+      },
+      "trick_th": "Can you...? = ขอร้อง → Sure / No problem",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R3",
+      "prompt_text": "Would you like some tea?",
+      "responses": {
+        "A": "I like tea very much.",
+        "B": "Yes, please. With milk.",
+        "C": "It's a teacup."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "เสนอชา ตอบรับ Yes, please",
+      "distractor_notes_th": {
+        "A": "ตอบ Do you like...? (ชอบไหม) ไม่ใช่ตอบคำเสนอ",
+        "C": "ทวนคำ tea"
+      },
+      "trick_th": "Would you like...? → Yes, please / No, thanks · ห้ามตอบ I like",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R4",
+      "prompt_text": "Let's have lunch together.",
+      "responses": {
+        "A": "I have it every day.",
+        "B": "Lunch is at noon.",
+        "C": "Good idea. Where?"
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ชวนกินข้าวด้วยกัน ตอบรับ Good idea",
+      "distractor_notes_th": {
+        "A": "ทวนคำ have",
+        "B": "ทวนคำ lunch บอกเวลา ไม่ได้ตอบคำชวน"
+      },
+      "trick_th": "Let's... → Good idea / Sounds good",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "permission",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R2",
+      "prompt_text": "May I use your phone?",
+      "responses": {
+        "A": "Of course. Here you are.",
+        "B": "It's a new phone.",
+        "C": "I phoned him yesterday."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ขออนุญาตใช้โทรศัพท์ ตอบรับ Of course",
+      "distractor_notes_th": {
+        "B": "ทวนคำ phone บอกลักษณะ",
+        "C": "ทวนรากคำ phone"
+      },
+      "trick_th": "May I / Can I...? → Of course / Sure, go ahead",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "arrangement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R5",
+      "prompt_text": "Are you free on Friday afternoon?",
+      "responses": {
+        "A": "It's free.",
+        "B": "Yes, after three o'clock.",
+        "C": "On Friday."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ถามว่าว่างไหม ตอบว่างหลังบ่ายสาม",
+      "distractor_notes_th": {
+        "A": "free ในที่นี้ = ฟรี ไม่ใช่ว่าง",
+        "C": "ทวนคำ Friday ไม่ได้ตอบ"
+      },
+      "trick_th": "Are you free...? = ว่างไหม → Yes / Sorry, I'm busy",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R1",
+      "prompt_text": "Could you help me with this box?",
+      "responses": {
+        "A": "It's a very big, heavy box.",
+        "B": "Yes, I could do that.",
+        "C": "Sure. Where do you want it?"
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ขอให้ช่วย ตอบรับและถามต่อ",
+      "distractor_notes_th": {
+        "A": "ทวนคำ box",
+        "B": "Could you ใช้ขอร้อง ตอบ Yes, I could ไม่เป็นธรรมชาติ"
+      },
+      "trick_th": "Could you...? → Sure ห้ามตอบ Yes, I could",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "invitation",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R3",
+      "prompt_text": "Would you like to join us for dinner?",
+      "responses": {
+        "A": "I'd love to. Thanks.",
+        "B": "I like dinner.",
+        "C": "We joined the club."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ชวนไปกินข้าว ตอบรับ I'd love to",
+      "distractor_notes_th": {
+        "B": "ตอบ Do you like",
+        "C": "ทวนรากคำ join"
+      },
+      "trick_th": "Would you like to + V? = ชวน → I'd love to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R4",
+      "prompt_text": "Shall we take a break?",
+      "responses": {
+        "A": "I broke it last week, sorry.",
+        "B": "Sure, let's stop for ten minutes.",
+        "C": "We take the bus to work."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ชวนพัก ตอบรับและเสนอพัก 10 นาที",
+      "distractor_notes_th": {
+        "A": "เสียงคล้าย break / broke",
+        "C": "ทวนคำ take"
+      },
+      "trick_th": "Shall we...? = ชวน → Sure / Good idea ระวังคำเสียงคล้าย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "permission",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R2",
+      "prompt_text": "Can I sit here?",
+      "responses": {
+        "A": "Yes, it's a chair.",
+        "B": "I sit there every day.",
+        "C": "Sure, go ahead."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ขออนุญาตนั่ง ตอบรับ Sure, go ahead",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ตอบว่าอนุญาตไหม",
+        "B": "ทวนคำ sit"
+      },
+      "trick_th": "Can I...? → Sure, go ahead",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "arrangement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R5",
+      "prompt_text": "How about meeting at 10 tomorrow?",
+      "responses": {
+        "A": "Sorry, I'm busy then. How about 11?",
+        "B": "I met him yesterday at lunch.",
+        "C": "It's ten o'clock in the morning."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ปฏิเสธเวลา 10 โมงอย่างสุภาพ แล้วเสนอ 11 โมง",
+      "distractor_notes_th": {
+        "B": "ทวนรากคำ meet",
+        "C": "ทวนคำ ten บอกเวลาตอนนี้"
+      },
+      "trick_th": "How about...? → ตอบรับ หรือปฏิเสธแล้วเสนอเวลาใหม่ก็ถูก",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R3",
+      "prompt_text": "Would you like another piece of cake?",
+      "responses": {
+        "A": "Yes, I would like.",
+        "B": "No, thanks. I'm full.",
+        "C": "It's a chocolate cake."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ปฏิเสธคำเสนออย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ขาดกรรม ต้องเป็น Yes, please / Yes, I would",
+        "C": "ทวนคำ cake"
+      },
+      "trick_th": "Would you like...? → Yes, please / No, thanks",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R1",
+      "prompt_text": "Can you send me the file today?",
+      "responses": {
+        "A": "It's a very big file, I think.",
+        "B": "Yes, I can send today.",
+        "C": "Sure. I'll do it after lunch."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "รับปากว่าจะส่งหลังพักเที่ยง",
+      "distractor_notes_th": {
+        "A": "ทวนคำ file",
+        "B": "ขาดกรรม ไม่เป็นธรรมชาติ"
+      },
+      "trick_th": "คำตอบที่ดีมักบอกว่าจะทำเมื่อไร (I'll... after lunch)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R4",
+      "prompt_text": "Why don't we go to the beach this weekend?",
+      "responses": {
+        "A": "That sounds great.",
+        "B": "Because it's hot.",
+        "C": "I don't know why."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Why don't we = ชวน ตอบรับ That sounds great",
+      "distractor_notes_th": {
+        "B": "แปล Why ตรงตัวว่าทำไม",
+        "C": "แปล Why ตรงตัว"
+      },
+      "trick_th": "Why don't we...? = ชวน ห้ามตอบ Because",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-P14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "arrangement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R5",
+      "prompt_text": "When are you free this week?",
+      "responses": {
+        "A": "Yes, I'm free.",
+        "B": "Any time on Thursday.",
+        "C": "It's free of charge."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "When ถามเวลา ตอบวันพฤหัส",
+      "distractor_notes_th": {
+        "A": "คำถาม When ตอบ Yes ไม่ได้",
+        "C": "free = ฟรี ไม่ใช่ว่าง"
+      },
+      "trick_th": "When are you free? → วัน / เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

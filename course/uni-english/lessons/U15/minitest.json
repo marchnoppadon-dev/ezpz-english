@@ -1,0 +1,279 @@
+{
+  "set_id": "UNI-U15-M",
+  "lesson": "U15",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 10 items, 7 min 30 s total (45 s per item: faster than TGAT1, for speed); pass 7/10",
+  "items": [
+    {
+      "item_id": "UNI-U15-M01",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "In front of Building 2.",
+        "B": "At 7:30.",
+        "C": "For an hour.",
+        "D": "Yes, we should."
+      },
+      "key": "A",
+      "rationale_th": "Where ถามสถานที่",
+      "distractor_notes_th": {
+        "B": "ตอบเวลา",
+        "C": "ตอบระยะเวลา",
+        "D": "ตอบ Yes กับคำถาม Where ไม่ได้"
+      },
+      "trick_th": "Where → สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Where should we meet before the exam?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U15-M02",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "T1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "studies",
+        "B": "has studied",
+        "C": "studied",
+        "D": "is studying"
+      },
+      "key": "B",
+      "rationale_th": "since ใช้ present perfect",
+      "distractor_notes_th": {
+        "A": "ปัจจุบันใช้กับ since ไม่ได้",
+        "C": "อดีตใช้กับ since ไม่ได้",
+        "D": "continuous ใช้กับ since ไม่ได้ในข้อนี้"
+      },
+      "trick_th": "since → has/have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "She ______ English since she was six years old."
+    },
+    {
+      "item_id": "UNI-U15-M03",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I could lend.",
+        "B": "No, thanks.",
+        "C": "Sure. Here you are.",
+        "D": "I like pencils."
+      },
+      "key": "C",
+      "rationale_th": "ขอยืม ตอบรับและยื่นให้",
+      "distractor_notes_th": {
+        "A": "ตอบ could ตรงตัว",
+        "B": "ใช้ปฏิเสธคำเสนอ",
+        "D": "ทวนคำ pencil ไม่ได้ตอบ"
+      },
+      "trick_th": "Could you...? → Sure / Here you are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Could you lend me a pencil?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U15-M04",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "W1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "solve",
+        "B": "solved",
+        "C": "solvable",
+        "D": "solution"
+      },
+      "key": "D",
+      "rationale_th": "a + ___ ต้องเป็นคำนาม",
+      "distractor_notes_th": {
+        "A": "กริยา",
+        "B": "กริยาช่อง 2/3",
+        "C": "คำคุณศัพท์"
+      },
+      "trick_th": "a / the + ___ + to/of → คำนาม (-tion)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "We need to find a ______ to this problem quickly."
+    },
+    {
+      "item_id": "UNI-U15-M05",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "K2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "because of",
+        "B": "because",
+        "C": "although",
+        "D": "despite"
+      },
+      "key": "A",
+      "rationale_th": "หลังช่องเป็นคำนาม (the storm) และเป็นเหตุผล",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยคและความหมายผิด",
+        "D": "ความหมายผิด (แม้จะมีพายุ)"
+      },
+      "trick_th": "หลังช่องเป็นคำนาม + เหตุผล → because of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The match was cancelled ______ the storm."
+    },
+    {
+      "item_id": "UNI-U15-M06",
+      "section": "vocabulary",
+      "question_type": "mixed_review",
+      "rule": "E1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "admit",
+        "B": "submit",
+        "C": "permit",
+        "D": "commit"
+      },
+      "key": "B",
+      "rationale_th": "submit an application = ยื่นใบสมัคร",
+      "distractor_notes_th": {
+        "A": "admit = ยอมรับ / รับเข้า",
+        "C": "permit = อนุญาต",
+        "D": "commit = กระทำ / ผูกมัด"
+      },
+      "trick_th": "application คู่กับ submit ระวังคำ -mit ที่หน้าตาคล้าย",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students must ______ their applications before 30 June."
+    },
+    {
+      "item_id": "UNI-U15-M07",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "No, I didn't.",
+        "B": "No, it isn't.",
+        "C": "Yes, I did.",
+        "D": "Yes, I'm not."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่าบัตรอยู่ในกระเป๋า แปลว่านำมา ตอบ Yes, I did",
+      "distractor_notes_th": {
+        "A": "ขัดกับ It's in my bag",
+        "B": "ไม่ตรงกริยาช่วยของคำถาม",
+        "D": "ผิดไวยากรณ์"
+      },
+      "trick_th": "Didn't you...? ตอบตามความจริง นำมา = Yes, I did",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Didn't you bring your ID card?\nB: ______ It's in my bag."
+    },
+    {
+      "item_id": "UNI-U15-M08",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "S1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "were",
+        "D": "has"
+      },
+      "key": "D",
+      "rationale_th": "The number of เป็นเอกพจน์ ใช้ has",
+      "distractor_notes_th": {
+        "A": "ผันตาม students",
+        "B": "are ใช้กับ increased ไม่ได้",
+        "C": "อดีตและพหูพจน์"
+      },
+      "trick_th": "The number of → เอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The number of students who passed the test ______ increased this year."
+    },
+    {
+      "item_id": "UNI-U15-M09",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "K1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "However",
+        "B": "Therefore",
+        "C": "Because",
+        "D": "For example"
+      },
+      "key": "A",
+      "rationale_th": "ยาก แต่ส่วนใหญ่ผ่าน ขัดกัน",
+      "distractor_notes_th": {
+        "B": "บอกผล ไม่ขัดกัน",
+        "C": "ใช้ต้นประโยคแบบนี้ไม่ได้",
+        "D": "ไม่ใช่ตัวอย่าง"
+      },
+      "trick_th": "ยาก ↔ ผ่าน (ขัดกัน) + ต้นประโยค → However",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The test was difficult. ______, most students passed."
+    },
+    {
+      "item_id": "UNI-U15-M10",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "G1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "taking",
+        "B": "to take",
+        "C": "take",
+        "D": "took"
+      },
+      "key": "B",
+      "rationale_th": "decide ตามด้วย to V",
+      "distractor_notes_th": {
+        "A": "decide ไม่ตามด้วย V-ing",
+        "C": "ขาด to",
+        "D": "ไม่ใช่รูปหลัง decide"
+      },
+      "trick_th": "decide / plan / want + to V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "We decided ______ the train because the roads were flooded."
+    }
+  ]
+}

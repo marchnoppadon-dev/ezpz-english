@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K06-M",
+  "lesson": "K06",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K06-M01",
+      "section": "linguistics",
+      "question_type": "phonetics_ed",
+      "rule": "PH1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "asked",
+        "B": "finished",
+        "C": "called",
+        "D": "visited"
+      },
+      "key": "D",
+      "rationale_th": "visit ลงท้าย /t/ → /ɪd/",
+      "distractor_notes_th": {
+        "A": "ask ลงท้าย /k/ → /t/",
+        "B": "finish ลงท้าย /ʃ/ → /t/",
+        "C": "call ลงท้าย /l/ → /d/"
+      },
+      "trick_th": "t / d → /ɪd/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The -ed ending is pronounced /ɪd/ in ______."
+    },
+    {
+      "item_id": "KRU-K06-M02",
+      "section": "linguistics",
+      "question_type": "phonetics_s",
+      "rule": "PH2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "plays",
+        "B": "buses",
+        "C": "lamps",
+        "D": "rooms"
+      },
+      "key": "B",
+      "rationale_th": "bus ลงท้าย /s/ → /ɪz/",
+      "distractor_notes_th": {
+        "A": "play ลงท้ายสระ → /z/",
+        "C": "lamp ลงท้าย /p/ → /s/",
+        "D": "room ลงท้าย /m/ → /z/"
+      },
+      "trick_th": "s z ʃ tʃ dʒ → /ɪz/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The final -es is pronounced /ɪz/ in ______."
+    },
+    {
+      "item_id": "KRU-K06-M03",
+      "section": "linguistics",
+      "question_type": "word_stress",
+      "rule": "PH3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "morning",
+        "B": "student",
+        "C": "arrive",
+        "D": "window"
+      },
+      "key": "C",
+      "rationale_th": "a-RRIVE หนักพยางค์หลัง (กริยา)",
+      "distractor_notes_th": {
+        "A": "MOR-ning หนักหน้า",
+        "B": "STU-dent หนักหน้า",
+        "D": "WIN-dow หนักหน้า"
+      },
+      "trick_th": "กริยา 2 พยางค์มักหนักหลัง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which of these words has its main stress on the second syllable?"
+    },
+    {
+      "item_id": "KRU-K06-M04",
+      "section": "linguistics",
+      "question_type": "word_stress",
+      "rule": "PH3",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "first",
+        "B": "second",
+        "C": "third",
+        "D": "fourth"
+      },
+      "key": "B",
+      "rationale_th": "pho-TOG-ra-phy หนักพยางค์ที่สอง",
+      "distractor_notes_th": {
+        "A": "PHO-to-graph หนักพยางค์แรก แต่ photography ย้ายไปพยางค์ที่สอง",
+        "C": "ไม่ใช่พยางค์ที่สาม",
+        "D": "ไม่ใช่พยางค์สุดท้าย"
+      },
+      "trick_th": "-graphy / -ology → หนักพยางค์ก่อน -graphy (3 พยางค์จากท้าย)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In \"photography\", the main stress falls on the ______ syllable."
+    },
+    {
+      "item_id": "KRU-K06-M05",
+      "section": "linguistics",
+      "question_type": "th_sound",
+      "rule": "PH4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "this",
+        "B": "three",
+        "C": "then",
+        "D": "they"
+      },
+      "key": "B",
+      "rationale_th": "think และ three ขึ้นต้น /θ/ (ไม่ก้อง)",
+      "distractor_notes_th": {
+        "A": "this ขึ้นต้น /ð/ (ก้อง)",
+        "C": "then ขึ้นต้น /ð/",
+        "D": "they ขึ้นต้น /ð/"
+      },
+      "trick_th": "คำศัพท์เนื้อหา (think three thank) /θ/ · คำไวยากรณ์ (this then they) /ð/",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word begins with the same sound as \"think\"?"
+    },
+    {
+      "item_id": "KRU-K06-M06",
+      "section": "linguistics",
+      "question_type": "morphology",
+      "rule": "MO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "one",
+        "B": "two",
+        "C": "three",
+        "D": "four"
+      },
+      "key": "C",
+      "rationale_th": "teach + -er + -s = 3",
+      "distractor_notes_th": {
+        "A": "แยกได้มากกว่า 1",
+        "B": "ลืม -er หรือ -s",
+        "D": "นับเกิน"
+      },
+      "trick_th": "แยกราก + คำเติมทีละตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "How many morphemes are there in \"teachers\"?"
+    },
+    {
+      "item_id": "KRU-K06-M07",
+      "section": "linguistics",
+      "question_type": "prefix_meaning",
+      "rule": "MO1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "pre- (as in preview)",
+        "B": "re- (as in rewrite)",
+        "C": "sub- (as in subway)",
+        "D": "im- (as in impossible)"
+      },
+      "key": "D",
+      "rationale_th": "im- / in- / un- / dis- = ไม่",
+      "distractor_notes_th": {
+        "A": "pre- = ก่อน",
+        "B": "re- = อีกครั้ง",
+        "C": "sub- = ใต้"
+      },
+      "trick_th": "un- in- im- il- ir- dis- = ไม่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which prefix means \"not\"?"
+    },
+    {
+      "item_id": "KRU-K06-M08",
+      "section": "linguistics",
+      "question_type": "linguistics_terms",
+      "rule": "LI1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "pragmatics",
+        "B": "phonetics",
+        "C": "syntax",
+        "D": "morphology"
+      },
+      "key": "A",
+      "rationale_th": "pragmatics = ความหมายตามบริบทและเจตนา",
+      "distractor_notes_th": {
+        "B": "phonetics = เสียง",
+        "C": "syntax = โครงสร้างประโยค",
+        "D": "morphology = หน่วยคำ"
+      },
+      "trick_th": "context / implied / politeness → pragmatics",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The branch of linguistics that studies meaning in context, such as implied meaning and politeness, is ______."
+    }
+  ]
+}

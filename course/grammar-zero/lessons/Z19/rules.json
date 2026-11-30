@@ -1,0 +1,7 @@
+{
+  "R1": "ทริคถอย tense 1 ขั้น เมื่อกริยาเล่าเป็นอดีต (said / told): am/is → was · are → were · V1 → V2 · V2 → had V3 · have V3 → had V3 · will → would · can → could · may → might · must → had to",
+  "R2": "say vs tell: say (that) + ประโยค · tell + คน + (that) ประโยค (He told me that ... ✓ · He said me ✗ · He told that ✗)",
+  "R3": "เปลี่ยนคำบอกเวลา/สถานที่: now → then · today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that",
+  "R4": "คำถามรายงาน: asked + if / whether (คำถาม Yes/No) หรือ Wh- + ประโยคบอกเล่า (ไม่สลับ ไม่มี do): She asked where I lived. (ไม่ใช่ where did I live)",
+  "R5": "คำสั่ง / ขอร้อง: told / asked + คน + to V1 · ปฏิเสธ: not to V1 (She told me not to be late.) · เปลี่ยนสรรพนามตามผู้เล่า: I → he/she, my → his/her"
+}

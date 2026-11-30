@@ -1,0 +1,392 @@
+{
+ "set_id": "FND-L20-M",
+ "lesson": "L20",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 10 min 0 s total (about 1 min per item, real Part 7 pace); pass 7/10",
+ "sets": [
+  {
+   "group_id": "FND-L20-MG01",
+   "passage_kind": "single",
+   "domain": "technology_it",
+   "passages": [
+    {
+     "passage_type": "article",
+     "title": "Local Start-Up Wins Design Award",
+     "body": "BAYSIDE (August 12) - Nestwise, a three-year-old company based in Bayside, has won this year's National Product Design Award for its smart thermostat, the Nestwise Home. - [1] - The device learns a household's daily routine and adjusts the temperature automatically, which the company says can lower heating bills by up to 20 percent.\n\nNestwise was founded by engineers Priya Shah and Leo Grant, who met while working at a large electronics company. - [2] - They started the business in Ms. Shah's garage with money from friends and family. Today, the company has 45 employees.\n\nThe award comes with a $50,000 prize. - [3] - Mr. Grant said the money will be used to develop a version of the thermostat for small offices. - [4] - That product is expected to go on sale next year."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-M01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "What is suggested about Ms. Shah and Mr. Grant?",
+     "options": {
+      "A": "They judged the design award.",
+      "B": "They are related to each other.",
+      "C": "They once worked for the same company.",
+      "D": "They still work in a garage."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "D": "contradiction"
+     },
+     "rule": "N2",
+     "rationale_th": "met while working at a large electronics company = เคยทำงานที่เดียวกัน",
+     "distractor_notes_th": {
+      "A": "พวกเขาเป็นผู้ชนะ",
+      "B": "ไม่มีการพูดถึง",
+      "D": "เริ่มในโรงรถ แต่ตอนนี้มีพนักงาน 45 คน"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "What is NOT stated about the Nestwise Home?",
+     "options": {
+      "A": "It learns a household's routine.",
+      "B": "It is sold in other countries.",
+      "C": "It changes the temperature by itself.",
+      "D": "It can reduce heating costs."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "ไม่มีการพูดถึงการขายต่างประเทศ",
+     "distractor_notes_th": {
+      "A": "มี: learns daily routine",
+      "C": "มี: adjusts automatically",
+      "D": "มี: lower heating bills"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "technology_it",
+     "question": "What will Nestwise most likely do next year?",
+     "options": {
+      "A": "Enter another design contest",
+      "B": "Move to a larger office",
+      "C": "Hire 45 more employees",
+      "D": "Release a product for businesses"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "C": "mentioned_not_answer"
+     },
+     "rule": "N2",
+     "rationale_th": "รุ่นสำหรับสำนักงานขนาดเล็กจะวางขายปีหน้า",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "C": "45 คือจำนวนพนักงานตอนนี้"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "sentence_position",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "technology_it",
+     "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"It was chosen from more than 300 entries.\"",
+     "options": {
+      "A": "[1]",
+      "B": "[2]",
+      "C": "[3]",
+      "D": "[4]"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rule": "N3",
+     "rationale_th": "It หมายถึงเครื่อง Nestwise Home ที่ได้รางวัล ต้องอยู่ต่อจากประโยคที่บอกว่าชนะรางวัล = [1]",
+     "distractor_notes_th": {
+      "B": "ช่วงนี้พูดถึงผู้ก่อตั้ง",
+      "C": "ช่วงนี้พูดถึงเงินรางวัล",
+      "D": "ช่วงนี้พูดถึงสินค้าใหม่"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L20-MG02",
+   "passage_kind": "single",
+   "domain": "dining_catering",
+   "passages": [
+    {
+     "passage_type": "text_message_chain",
+     "title": "Text messages",
+     "body": "Amy Chen [4:40 P.M.]\nHi Luis, the bakery just called. They can't deliver the cake for Mr. Hart's retirement party until 6:30.\n\nLuis Moreno [4:42 P.M.]\nThe party starts at 6:00, and he's giving his speech first.\n\nAmy Chen [4:43 P.M.]\nSo it might work. Speeches usually take half an hour.\n\nLuis Moreno [4:45 P.M.]\nTrue. But let's ask the restaurant to keep it in their kitchen until we're ready, so he doesn't see it when it arrives.\n\nAmy Chen [4:46 P.M.]\nGood idea. I'll call them now."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-M05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "writer_intent",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "dining_catering",
+     "question": "At 4:42 P.M., what does Mr. Moreno most likely mean when he writes, \"he's giving his speech first\"?",
+     "options": {
+      "A": "He wants Mr. Hart to give a shorter speech.",
+      "B": "The cake is not needed at the start of the party.",
+      "C": "He would like Ms. Chen to give a speech.",
+      "D": "The party should start later."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "N4",
+     "rationale_th": "งานเริ่ม 6 โมงด้วยสุนทรพจน์ เค้กมา 6:30 จึงยังทันได้ (Ms. Chen ตอบว่า So it might work)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "เวลาไม่ได้เปลี่ยน"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What is suggested about the cake?",
+     "options": {
+      "A": "It has been canceled.",
+      "B": "It is for a birthday.",
+      "C": "It is meant to be a surprise.",
+      "D": "It was made by the restaurant."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "contradiction",
+      "D": "contradiction"
+     },
+     "rule": "N2",
+     "rationale_th": "so he doesn't see it when it arrives = ตั้งใจให้เซอร์ไพรส์",
+     "distractor_notes_th": {
+      "A": "ยังส่งแต่ช้า",
+      "B": "เป็นงานเกษียณ",
+      "D": "ร้านเบเกอรี่เป็นคนทำ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What will Ms. Chen most likely do next?",
+     "options": {
+      "A": "Pick up the cake",
+      "B": "Call the bakery",
+      "C": "Give a speech",
+      "D": "Contact the restaurant"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "C": "association"
+     },
+     "rule": "N2",
+     "rationale_th": "I'll call them now (them = ร้านอาหาร)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ร้านเบเกอรี่โทรมาแล้ว",
+      "C": "Mr. Hart เป็นคนพูด"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L20-MG03",
+   "passage_kind": "single",
+   "domain": "travel_hotels",
+   "passages": [
+    {
+     "passage_type": "web_page",
+     "title": "Pine Lake Lodge: Guest Information",
+     "body": "Check-in begins at 3:00 P.M., and check-out is at 11:00 A.M. Guests arriving after 10:00 P.M. should contact the front desk in advance to receive a door code.\n\nAll rooms include free Wi-Fi, a coffee maker, and a view of the lake. Breakfast is served in the dining room from 7:00 to 10:00 A.M. and is included in the room rate. Kayaks and bicycles can be borrowed free of charge from the equipment shed; life jackets are provided.\n\nPets are welcome in our ground-floor cabins for an additional $20 per night. Please note that the lodge does not accept cash payments."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-M08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What is NOT included in the room rate?",
+     "options": {
+      "A": "Bringing a pet",
+      "B": "Breakfast",
+      "C": "Wi-Fi",
+      "D": "Use of a kayak"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "สัตว์เลี้ยงต้องจ่ายเพิ่ม $20 ต่อคืน",
+     "distractor_notes_th": {
+      "B": "included in the room rate",
+      "C": "free Wi-Fi",
+      "D": "free of charge"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What is suggested about a guest who arrives at 11:00 P.M.?",
+     "options": {
+      "A": "The guest must pay an extra fee.",
+      "B": "The guest will miss breakfast.",
+      "C": "The guest will need a code to enter.",
+      "D": "The guest cannot check in."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "D": "contradiction"
+     },
+     "rule": "N2",
+     "rationale_th": "มาหลัง 4 ทุ่มต้องขอรหัสประตูล่วงหน้า",
+     "distractor_notes_th": {
+      "A": "ค่าธรรมเนียมคือของสัตว์เลี้ยง",
+      "B": "อาหารเช้าคือเช้าวันถัดไป",
+      "D": "เช็กอินได้ด้วยรหัส"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-M10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "travel_hotels",
+     "question": "How will guests most likely pay for their stay?",
+     "options": {
+      "A": "In cash at the front desk",
+      "B": "By card",
+      "C": "With coupons from the dining room",
+      "D": "With life jackets"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "N2",
+     "rationale_th": "ไม่รับเงินสด จึงน่าจะจ่ายด้วยบัตร",
+     "distractor_notes_th": {
+      "A": "ไม่รับเงินสด",
+      "C": "ไม่มีการพูดถึง",
+      "D": "เสื้อชูชีพให้ยืมพร้อมเรือคายัค"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

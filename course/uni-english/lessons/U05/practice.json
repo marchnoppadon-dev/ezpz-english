@@ -1,0 +1,414 @@
+{
+  "set_id": "UNI-U05-P",
+  "lesson": "U05",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U05-PC1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Online learning has become very popular in Thailand. [1] it is convenient, it also has some problems. [2], students can study at any time and in any place. [3], they do not need to travel to school, which saves time and money. [4], many students find it difficult to stay motivated at home. They are easily [5] by social media and games. [6] this problem, some schools now ask students to turn on their cameras during lessons. [7], teachers can see whether students are paying attention."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U05-PC1-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Although",
+            "B": "Because",
+            "C": "So",
+            "D": "Unless"
+          },
+          "key": "A",
+          "rationale_th": "สะดวก กับ มีปัญหา ขัดกัน จึงใช้ Although",
+          "distractor_notes_th": {
+            "B": "บอกเหตุผล แต่สองส่วนขัดกัน",
+            "C": "บอกผล และไม่ขึ้นต้นประโยคย่อยแบบนี้",
+            "D": "= ถ้าไม่ ความหมายไม่เข้า"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: convenient ↔ problems (ขัดกัน) → Although",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U05-PC1-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "However",
+            "B": "For example",
+            "C": "As a result",
+            "D": "Instead"
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังยกตัวอย่างข้อดีของเรียนออนไลน์ จึงใช้ For example",
+          "distractor_notes_th": {
+            "A": "ขัดแย้ง แต่ประโยคนี้ไม่ได้ขัดกับประโยคก่อน",
+            "C": "บอกผล",
+            "D": "บอกการเลือกแทน"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ประโยคหลังเป็นตัวอย่างข้อดี → For example",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U05-PC1-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Despite",
+            "B": "Although",
+            "C": "In addition",
+            "D": "Otherwise"
+          },
+          "key": "C",
+          "rationale_th": "เพิ่มข้อดีอีกข้อ จึงใช้ In addition",
+          "distractor_notes_th": {
+            "A": "ตามด้วยคำนาม ไม่ใช่ประโยคที่มีจุลภาค",
+            "B": "ขัดแย้ง และใช้แบบนี้ไม่ได้",
+            "D": "= ไม่อย่างนั้น ความหมายผิด"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ข้อดีข้อที่ 2 ต่อจากข้อที่ 1 → In addition / Moreover",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U05-PC1-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Therefore",
+            "B": "For instance",
+            "C": "Moreover",
+            "D": "However"
+          },
+          "key": "D",
+          "rationale_th": "เปลี่ยนจากข้อดีเป็นข้อเสีย จึงใช้ However",
+          "distractor_notes_th": {
+            "A": "บอกผล",
+            "B": "ยกตัวอย่าง",
+            "C": "เพิ่มข้อดี แต่ประโยคนี้เป็นข้อเสีย"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ข้อดี → ข้อเสีย (ขัดกัน) + ต้นประโยค → However",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U05-PC1-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "distracted",
+            "B": "attracted",
+            "C": "interested",
+            "D": "focused"
+          },
+          "key": "A",
+          "rationale_th": "easily ___ by social media and games = เสียสมาธิง่าย",
+          "distractor_notes_th": {
+            "B": "attracted = ถูกดึงดูด ใกล้เคียงแต่ไม่ได้บอกว่าเสียสมาธิ และประโยคก่อนพูดถึงปัญหา",
+            "C": "interested ใช้กับ in ไม่ใช่ by",
+            "D": "focused = มีสมาธิ ความหมายตรงข้าม"
+          },
+          "trick_th": "ประโยคก่อนบอกว่าไม่มีแรงจูงใจ (ปัญหา) → คำที่ไปทางลบ: distracted (เสียสมาธิ)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U05-PC1-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Because",
+            "B": "To solve",
+            "C": "Despite",
+            "D": "Although"
+          },
+          "key": "B",
+          "rationale_th": "To solve this problem = เพื่อแก้ปัญหานี้",
+          "distractor_notes_th": {
+            "A": "Because ต้องตามด้วยประโยค",
+            "C": "Despite this problem ความหมายผิด (แม้จะมีปัญหา)",
+            "D": "Although ต้องตามด้วยประโยค"
+          },
+          "trick_th": "___ this problem, some schools... → เพื่อแก้ปัญหา = To solve",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U05-PC1-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Although",
+            "B": "Instead of",
+            "C": "This way",
+            "D": "Unless"
+          },
+          "key": "C",
+          "rationale_th": "This way = ด้วยวิธีนี้ (การให้เปิดกล้อง) ครูจึงเห็นว่านักเรียนตั้งใจไหม",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยประโยคและขัดแย้ง",
+            "B": "ต้องตามด้วยคำนาม",
+            "D": "= ถ้าไม่ ความหมายผิด"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ผลของวิธีที่เพิ่งบอก → This way / As a result",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U05-PC2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Ban Rak Park was once a dirty, empty piece of land in the city. [1] the local council decided to clean it up in 2019, residents rarely went there. The council planted hundreds of trees and built a running track. [2], it added a small library and a playground for children. The park quickly became popular, [3] on weekends. [4] the park is so popular, the council has had to hire more staff to keep it clean. Some residents have complained about noise at night. [5], the council has decided to close the park at 10 p.m. Most people [6] with this decision because it keeps the area safe. Ban Rak Park is now seen as a good [7] for other parks in the city."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U05-PC2-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "After",
+            "B": "Because",
+            "C": "So",
+            "D": "Before"
+          },
+          "key": "D",
+          "rationale_th": "ก่อนที่สภาจะทำความสะอาด คนแทบไม่ไปที่นั่น จึงใช้ Before",
+          "distractor_notes_th": {
+            "A": "หลังทำความสะอาดคนควรไปมากขึ้น ขัดกับ rarely went",
+            "B": "เหตุผลไม่สมเหตุผล",
+            "C": "ใช้ขึ้นต้นประโยคย่อยแบบนี้ไม่ได้"
+          },
+          "trick_th": "ดูลำดับเวลา: rarely went (อดีตที่แย่) + clean it up → เหตุการณ์ก่อนทำความสะอาด = Before",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U05-PC2-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "In addition",
+            "B": "However",
+            "C": "Instead",
+            "D": "Otherwise"
+          },
+          "key": "A",
+          "rationale_th": "เพิ่มสิ่งที่สภาทำ (ห้องสมุดและสนามเด็กเล่น)",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ขัดกับประโยคก่อน",
+            "C": "ไม่ได้ทำแทน แต่ทำเพิ่ม",
+            "D": "= ไม่อย่างนั้น"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ทำเพิ่มจากที่บอก → In addition",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U05-PC2-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "because",
+            "B": "especially",
+            "C": "although",
+            "D": "unless"
+          },
+          "key": "B",
+          "rationale_th": "popular, especially on weekends = นิยมมาก โดยเฉพาะวันหยุด",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยประโยค",
+            "C": "ต้องตามด้วยประโยค",
+            "D": "ต้องตามด้วยประโยค"
+          },
+          "trick_th": "หลังช่องเป็นแค่วลี (on weekends) → ตัดคำเชื่อมที่ต้องตามด้วยประโยค เหลือ especially",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U05-PC2-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Although",
+            "B": "Despite",
+            "C": "Because",
+            "D": "However"
+          },
+          "key": "C",
+          "rationale_th": "เพราะสวนเป็นที่นิยม จึงต้องจ้างพนักงานเพิ่ม",
+          "distractor_notes_th": {
+            "A": "ขัดแย้ง แต่สองส่วนเป็นเหตุ-ผล",
+            "B": "ต้องตามด้วยคำนาม และความหมายผิด",
+            "D": "ใช้ต้นประโยคใหม่ ไม่ใช่ประโยคย่อย"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: นิยม → ต้องจ้างคนเพิ่ม (เหตุ → ผล) → Because",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U05-PC2-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "For example",
+            "B": "Moreover",
+            "C": "Although",
+            "D": "As a result"
+          },
+          "key": "D",
+          "rationale_th": "มีคนบ่นเรื่องเสียง ผลคือสภาตัดสินใจปิด 4 ทุ่ม",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ตัวอย่าง",
+            "B": "ไม่ใช่การเพิ่มข้อมูลแบบเดียวกัน",
+            "C": "ใช้กับประโยคที่มีจุลภาคแบบนี้ไม่ได้"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ปัญหา → การแก้ (ผลลัพธ์) → As a result",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U05-PC2-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "agree",
+            "B": "accept",
+            "C": "allow",
+            "D": "argue"
+          },
+          "key": "A",
+          "rationale_th": "agree with this decision = เห็นด้วยกับการตัดสินใจนี้",
+          "distractor_notes_th": {
+            "B": "accept ไม่ใช้กับ with",
+            "C": "allow ไม่ใช้กับ with ในความหมายนี้",
+            "D": "argue with = เถียง ขัดกับ because it keeps the area safe"
+          },
+          "trick_th": "ดูคำที่ตามหลังช่อง: ___ with + decision → agree with (คู่คำ)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U05-PC2-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "sample",
+            "B": "example",
+            "C": "exam",
+            "D": "experiment"
+          },
+          "key": "B",
+          "rationale_th": "a good example for other parks = แบบอย่างที่ดีให้สวนอื่น",
+          "distractor_notes_th": {
+            "A": "sample = ตัวอย่างสินค้า/ตัวอย่างทดลอง",
+            "C": "exam = ข้อสอบ",
+            "D": "experiment = การทดลอง"
+          },
+          "trick_th": "a good ___ for others = แบบอย่าง → example (ระวัง sample ที่หน้าตาคล้าย)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        }
+      ]
+    }
+  ]
+}

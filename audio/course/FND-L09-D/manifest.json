@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L09-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L09-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "Could you make a copy of this?",
+      "file": "FND-L09-D01.mp3",
+      "slow_file": "FND-L09-D01_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L09-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "The prices are higher this year.",
+      "file": "FND-L09-D02.mp3",
+      "slow_file": "FND-L09-D02_slow.mp3",
+      "sec": 2.71,
+      "slow_sec": 3.36
+    },
+    {
+      "id": "FND-L09-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "The station isn't far from here.",
+      "file": "FND-L09-D03.mp3",
+      "slow_file": "FND-L09-D03_slow.mp3",
+      "sec": 3.02,
+      "slow_sec": 3.75
+    },
+    {
+      "id": "FND-L09-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "Please update the contact list.",
+      "file": "FND-L09-D04.mp3",
+      "slow_file": "FND-L09-D04_slow.mp3",
+      "sec": 2.81,
+      "slow_sec": 3.48
+    },
+    {
+      "id": "FND-L09-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "The rent goes up next month.",
+      "file": "FND-L09-D05.mp3",
+      "slow_file": "FND-L09-D05_slow.mp3",
+      "sec": 2.06,
+      "slow_sec": 2.55
+    },
+    {
+      "id": "FND-L09-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "He's walking to the bus stop.",
+      "file": "FND-L09-D06.mp3",
+      "slow_file": "FND-L09-D06_slow.mp3",
+      "sec": 2.59,
+      "slow_sec": 3.21
+    },
+    {
+      "id": "FND-L09-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Put the stuff in the storage room.",
+      "file": "FND-L09-D07.mp3",
+      "slow_file": "FND-L09-D07_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L09-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "Where do you live now?",
+      "file": "FND-L09-D08.mp3",
+      "slow_file": "FND-L09-D08_slow.mp3",
+      "sec": 1.99,
+      "slow_sec": 2.46
+    },
+    {
+      "id": "FND-L09-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "The new manager is very tall.",
+      "file": "FND-L09-D09.mp3",
+      "slow_file": "FND-L09-D09_slow.mp3",
+      "sec": 2.28,
+      "slow_sec": 2.82
+    },
+    {
+      "id": "FND-L09-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "I noticed a mistake in the report.",
+      "file": "FND-L09-D10.mp3",
+      "slow_file": "FND-L09-D10_slow.mp3",
+      "sec": 2.98,
+      "slow_sec": 3.69
+    },
+    {
+      "id": "FND-L09-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "The files are in alphabetical order.",
+      "file": "FND-L09-D11.mp3",
+      "slow_file": "FND-L09-D11_slow.mp3",
+      "sec": 3.14,
+      "slow_sec": 3.9
+    },
+    {
+      "id": "FND-L09-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Please be patient while we fix the problem.",
+      "file": "FND-L09-D12.mp3",
+      "slow_file": "FND-L09-D12_slow.mp3",
+      "sec": 2.62,
+      "slow_sec": 3.24
+    },
+    {
+      "id": "FND-L09-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "The flight was canceled due to the storm.",
+      "file": "FND-L09-D13.mp3",
+      "slow_file": "FND-L09-D13_slow.mp3",
+      "sec": 2.93,
+      "slow_sec": 3.63
+    },
+    {
+      "id": "FND-L09-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "The restroom is down the hall.",
+      "file": "FND-L09-D14.mp3",
+      "slow_file": "FND-L09-D14_slow.mp3",
+      "sec": 2.16,
+      "slow_sec": 2.67
+    },
+    {
+      "id": "FND-L09-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "There's a sign on the front door.",
+      "file": "FND-L09-D15.mp3",
+      "slow_file": "FND-L09-D15_slow.mp3",
+      "sec": 2.76,
+      "slow_sec": 3.42
+    },
+    {
+      "id": "FND-L09-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "She stayed home with a cold.",
+      "file": "FND-L09-D16.mp3",
+      "slow_file": "FND-L09-D16_slow.mp3",
+      "sec": 1.92,
+      "slow_sec": 2.37
+    },
+    {
+      "id": "FND-L09-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Please drop off the keys at reception.",
+      "file": "FND-L09-D17.mp3",
+      "slow_file": "FND-L09-D17_slow.mp3",
+      "sec": 2.88,
+      "slow_sec": 3.57
+    },
+    {
+      "id": "FND-L09-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "The bill comes to forty dollars.",
+      "file": "FND-L09-D18.mp3",
+      "slow_file": "FND-L09-D18_slow.mp3",
+      "sec": 2.3,
+      "slow_sec": 2.85
+    },
+    {
+      "id": "FND-L09-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Could you fill the tank before returning the car?",
+      "file": "FND-L09-D19.mp3",
+      "slow_file": "FND-L09-D19_slow.mp3",
+      "sec": 3.46,
+      "slow_sec": 4.29
+    },
+    {
+      "id": "FND-L09-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "I'll take the minutes at the meeting.",
+      "file": "FND-L09-D20.mp3",
+      "slow_file": "FND-L09-D20_slow.mp3",
+      "sec": 1.94,
+      "slow_sec": 2.4
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L22-D",
+  "lesson": "L22",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังแล้วเลือกความหมายเดียวกัน",
+      "prompt_th": "ประโยคนี้ตรงกับข้อไหน",
+      "instructions_th": "ฟังประโยคแบบที่ได้ยินใน Part 3/4 แล้วเลือกตัวเลือกที่ความหมายเดียวกัน ตัวเลือกที่ใช้คำเดิมไม่ได้ถูกเสมอ",
+      "items": [
+        {"id": "FND-L22-D01", "accent": "US", "text": "We've decided to put off the trip until May.", "answer": "The trip was postponed.", "other": "The trip was canceled."},
+        {"id": "FND-L22-D02", "accent": "UK", "text": "The printer on our floor is out of order.", "answer": "A machine is broken.", "other": "A floor is closed."},
+        {"id": "FND-L22-D03", "accent": "AU", "text": "Could you go over the contract before Friday?", "answer": "Review a document", "other": "Sign a contract"},
+        {"id": "FND-L22-D04", "accent": "CA", "text": "We ran out of coffee cups this morning.", "answer": "Some supplies are gone.", "other": "Coffee is too expensive."},
+        {"id": "FND-L22-D05", "accent": "US", "text": "Parking is free for all visitors.", "answer": "Parking costs nothing.", "other": "Parking is full."},
+        {"id": "FND-L22-D06", "accent": "UK", "text": "I'll get back to you after lunch.", "answer": "He will reply later.", "other": "He will return a product."},
+        {"id": "FND-L22-D07", "accent": "AU", "text": "Our sales went up last quarter.", "answer": "Sales increased.", "other": "Sales were reviewed."},
+        {"id": "FND-L22-D08", "accent": "CA", "text": "The bakery isn't far from here.", "answer": "It is nearby.", "other": "It is far away."},
+        {"id": "FND-L22-D09", "accent": "US", "text": "She'll take over the sales team in June.", "answer": "She will become the team leader.", "other": "She will leave the team."},
+        {"id": "FND-L22-D10", "accent": "UK", "text": "Please bring your laptops and tablets.", "answer": "Bring your devices.", "other": "Bring your documents."}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: phrasal verb",
+      "instructions_th": "ฟังประโยคแล้วพิมพ์คำที่หายไปของ phrasal verb จากนั้นดูคำเดียวที่มีความหมายเหมือนกัน",
+      "items": [
+        {"id": "FND-L22-D11", "accent": "CA", "text": "They called off the meeting.", "gap": "They called ______ the meeting.", "answer": "off", "note_th": "call off = cancel"},
+        {"id": "FND-L22-D12", "accent": "US", "text": "Can you look into the problem?", "gap": "Can you look ______ the problem?", "answer": "into", "note_th": "look into = investigate"},
+        {"id": "FND-L22-D13", "accent": "UK", "text": "He turned down the offer.", "gap": "He turned ______ the offer.", "answer": "down", "note_th": "turn down = reject"},
+        {"id": "FND-L22-D14", "accent": "AU", "text": "Please fill out this form.", "gap": "Please fill ______ this form.", "answer": "out", "note_th": "fill out = complete"},
+        {"id": "FND-L22-D15", "accent": "CA", "text": "We need to cut down on costs.", "gap": "We need to cut ______ on costs.", "answer": "down", "note_th": "cut down on = reduce"},
+        {"id": "FND-L22-D16", "accent": "US", "text": "Let's push back the deadline.", "gap": "Let's push ______ the deadline.", "answer": "back", "note_th": "push back = postpone"},
+        {"id": "FND-L22-D17", "accent": "UK", "text": "I'll set up the projector.", "gap": "I'll set ______ the projector.", "answer": "up", "note_th": "set up = install / arrange"},
+        {"id": "FND-L22-D18", "accent": "AU", "text": "We're running out of time.", "gap": "We're running ______ of time.", "answer": "out", "note_th": "run out of = have no more"},
+        {"id": "FND-L22-D19", "accent": "CA", "text": "The company will phase out paper forms.", "gap": "The company will phase ______ paper forms.", "answer": "out", "note_th": "phase out = gradually stop using"},
+        {"id": "FND-L22-D20", "accent": "US", "text": "Let's go over the numbers again.", "gap": "Let's go ______ the numbers again.", "answer": "over", "note_th": "go over = review"}
+      ]
+    }
+  ]
+}

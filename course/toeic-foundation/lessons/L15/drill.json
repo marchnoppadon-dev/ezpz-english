@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L15-D",
+  "lesson": "L15",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังตัวเลขให้ถูก",
+      "prompt_th": "ได้ยินตัวเลขไหน",
+      "instructions_th": "ตัวเลขเสียงคล้ายเป็นกับดักบ่อยใน Part 3 ฟังการเน้นเสียง -TEEN (เน้นท้าย) กับ -ty (เน้นหน้า)",
+      "items": [
+        {"id": "FND-L15-D01", "accent": "US", "text": "We need fifteen boxes of paper.", "answer": "15", "other": "50"},
+        {"id": "FND-L15-D02", "accent": "UK", "text": "The bus leaves at four thirty.", "answer": "4:30", "other": "4:13"},
+        {"id": "FND-L15-D03", "accent": "AU", "text": "About fifty people signed up.", "answer": "50", "other": "15"},
+        {"id": "FND-L15-D04", "accent": "CA", "text": "Her office is in room thirteen.", "answer": "13", "other": "30"},
+        {"id": "FND-L15-D05", "accent": "US", "text": "Tickets are forty dollars each.", "answer": "$40", "other": "$14"},
+        {"id": "FND-L15-D06", "accent": "UK", "text": "The sale ends on the eighteenth.", "answer": "18th", "other": "80th"},
+        {"id": "FND-L15-D07", "accent": "AU", "text": "The trip takes ninety minutes.", "answer": "90 นาที", "other": "19 นาที"},
+        {"id": "FND-L15-D08", "accent": "CA", "text": "We ordered sixteen chairs.", "answer": "16", "other": "60"},
+        {"id": "FND-L15-D09", "accent": "US", "text": "The rent is twelve hundred dollars a month.", "answer": "$1,200", "other": "$12,000"},
+        {"id": "FND-L15-D10", "accent": "UK", "text": "Groups of ten or more get a twenty percent discount.", "answer": "ลด 20%", "other": "ลด 10%"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: คำที่บอกว่าข้อมูลเปลี่ยน",
+      "instructions_th": "คำเหล่านี้บอกว่าตัวเลขหรือแผนเปลี่ยน คำตอบมักอยู่หลังคำนี้ ฟังแล้วพิมพ์คำที่หายไป",
+      "items": [
+        {"id": "FND-L15-D11", "accent": "CA", "text": "Last month we ordered ten, but let's get fifteen this time.", "gap": "Last month we ordered ten, but let's get ______ this time.", "answer": "fifteen", "note_th": "but this time → ตัวเลขใหม่คือคำตอบ"},
+        {"id": "FND-L15-D12", "accent": "US", "text": "Actually, the meeting was moved to room five.", "gap": "______, the meeting was moved to room five.", "answer": "actually", "note_th": "actually → แก้ข้อมูลเดิม"},
+        {"id": "FND-L15-D13", "accent": "UK", "text": "The ten o'clock ferry is fully booked.", "gap": "The ten o'clock ferry is fully ______.", "answer": "booked", "note_th": "เต็มแล้ว → ต้องเลือกรอบอื่น"},
+        {"id": "FND-L15-D14", "accent": "AU", "text": "We'll take the next one instead.", "gap": "We'll take the next one ______.", "answer": "instead", "note_th": "แทน → แผนเปลี่ยน"},
+        {"id": "FND-L15-D15", "accent": "CA", "text": "Please have it delivered by Wednesday.", "gap": "Please have it delivered ______ Wednesday.", "answer": "by", "note_th": "by = ภายใน (ไม่เกิน)"},
+        {"id": "FND-L15-D16", "accent": "US", "text": "Daniel, could you choose four people from your shift?", "gap": "Daniel, could you choose four people from your ______?", "answer": "shift", "note_th": "เรียกชื่อ → คนถัดไปที่ตอบคือ Daniel"},
+        {"id": "FND-L15-D17", "accent": "UK", "text": "They switched floors with the design company.", "gap": "They ______ floors with the design company.", "answer": "switched", "note_th": "สลับกัน → ต้องโยงกับตาราง"},
+        {"id": "FND-L15-D18", "accent": "AU", "text": "The tour guide isn't meeting us until noon.", "gap": "The tour guide isn't meeting us ______ noon.", "answer": "until", "note_th": "not until noon = เที่ยงถึงจะมา"},
+        {"id": "FND-L15-D19", "accent": "CA", "text": "Our travel costs were thirty percent higher than planned.", "gap": "Our travel costs were ______ percent higher than planned.", "answer": "thirty", "note_th": "thirty เน้นหน้า THIR-ty"},
+        {"id": "FND-L15-D20", "accent": "US", "text": "Flights should be booked at least three weeks in advance.", "gap": "Flights should be booked at least three weeks in ______.", "answer": "advance", "note_th": "in advance = ล่วงหน้า"}
+      ]
+    }
+  ]
+}

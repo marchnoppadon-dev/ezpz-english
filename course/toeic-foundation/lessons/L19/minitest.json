@@ -1,0 +1,406 @@
+{
+ "set_id": "FND-L19-M",
+ "lesson": "L19",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 10 min 0 s total (about 1 min per item, real Part 7 pace); pass 7/10",
+ "sets": [
+  {
+   "group_id": "FND-L19-MG01",
+   "passage_kind": "single",
+   "domain": "customer_service",
+   "passages": [
+    {
+     "passage_type": "email",
+     "title": "To: FitZone Members | From: The FitZone Team | Subject: Changes to class bookings",
+     "body": "Dear FitZone Members,\n\nStarting June 1, all group fitness classes must be booked through the FitZone mobile app. Until now, members could simply arrive and join a class, but many popular classes have become too crowded.\n\nYou can book a class up to seven days in advance. If you cannot attend, please cancel at least two hours before the class starts so that another member can take your place. Members who miss three booked classes in one month without canceling will not be able to book classes for one week.\n\nThe app can be downloaded for free. Our front desk staff will be happy to help you set it up.\n\nThe FitZone Team"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-M01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "Why was the e-mail written?",
+     "options": {
+      "A": "To advertise an app for sale",
+      "B": "To announce new fitness classes",
+      "C": "To explain a new way to reserve classes",
+      "D": "To report that the gym will close"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "S1",
+     "rationale_th": "ต้องจองคลาสผ่านแอป = วิธีจองแบบใหม่",
+     "distractor_notes_th": {
+      "A": "แอปดาวน์โหลดฟรี",
+      "B": "ไม่มีคลาสใหม่",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "Why is the change being made?",
+     "options": {
+      "A": "Some classes have too many people.",
+      "B": "Members asked for an app.",
+      "C": "There are not enough staff.",
+      "D": "The gym is being renovated."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "S3",
+     "rationale_th": "many popular classes have become too crowded",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "พนักงานช่วยตั้งค่าแอป ไม่ได้ขาดคน",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "What happens to members who miss three booked classes in a month without canceling?",
+     "options": {
+      "A": "They must pay a fine.",
+      "B": "They cannot book classes for a period.",
+      "C": "Their membership is canceled.",
+      "D": "They must speak to the front desk."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "S3",
+     "rationale_th": "will not be able to book classes for one week",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "แค่จองไม่ได้ 1 สัปดาห์",
+      "D": "front desk ช่วยตั้งค่าแอป"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-MG02",
+   "passage_kind": "single",
+   "domain": "technology_it",
+   "passages": [
+    {
+     "passage_type": "notice",
+     "title": "IT Department Notice",
+     "body": "On Saturday, October 12, from 8:00 A.M. to 6:00 P.M., the company e-mail system will be unavailable while we move it to a new server. Messages sent to you during this time will not be lost; they will be delivered once the system is back online.\n\nIf you need to contact a client urgently on Saturday, please use your company phone. For questions, contact the IT help desk at extension 400."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-M04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "What is the notice mainly about?",
+     "options": {
+      "A": "A security problem",
+      "B": "A new phone system",
+      "C": "Changes to office hours",
+      "D": "A planned break in a service"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "C": "association"
+     },
+     "rule": "S1",
+     "rationale_th": "อีเมลใช้ไม่ได้ชั่วคราวเพราะย้ายเซิร์ฟเวอร์ = หยุดบริการตามแผน",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "โทรศัพท์เป็นทางเลือกชั่วคราว",
+      "C": "เวลา 8-18 คือช่วงปิดระบบ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "What is stated about e-mails sent to employees on Saturday?",
+     "options": {
+      "A": "They will be deleted.",
+      "B": "They will arrive later.",
+      "C": "They will be forwarded to phones.",
+      "D": "They will go to the help desk."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "contradiction",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "S3",
+     "rationale_th": "will be delivered once the system is back online",
+     "distractor_notes_th": {
+      "A": "will not be lost",
+      "C": "ให้ใช้โทรศัพท์ติดต่อลูกค้า",
+      "D": "help desk สำหรับคำถาม"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-MG03",
+   "passage_kind": "single",
+   "domain": "purchasing_orders",
+   "passages": [
+    {
+     "passage_type": "online_chat",
+     "title": "Online chat",
+     "body": "Linda Park [3:02 P.M.]\nHi team, the printer paper we usually order from Office Hub has gone up by 15 percent.\n\nOmar Haddad [3:04 P.M.]\nThat's a lot. Did you check other suppliers?\n\nLinda Park [3:05 P.M.]\nPaperPlus sells the same brand for about the same price we paid before, but delivery takes a week instead of two days.\n\nRosa Diaz [3:07 P.M.]\nWe have enough paper for about three weeks, so a week is fine.\n\nOmar Haddad [3:08 P.M.]\nAgreed. Linda, can you set up an account with PaperPlus?\n\nLinda Park [3:09 P.M.]\nSure, I'll do it today."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-M06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "What problem are the writers discussing?",
+     "options": {
+      "A": "A printer is broken.",
+      "B": "The office has run out of paper.",
+      "C": "A delivery arrived late.",
+      "D": "A supplier has raised its price."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "contradiction",
+      "C": "association"
+     },
+     "rule": "S1",
+     "rationale_th": "has gone up by 15 percent = ขึ้นราคา",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ยังมีกระดาษพอ 3 สัปดาห์",
+      "C": "ไม่มีการส่งช้า"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "What is true about PaperPlus?",
+     "options": {
+      "A": "Its deliveries take longer.",
+      "B": "It sells a different brand.",
+      "C": "It is more expensive than Office Hub.",
+      "D": "It delivers in two days."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "contradiction",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "S3",
+     "rationale_th": "delivery takes a week instead of two days",
+     "distractor_notes_th": {
+      "B": "ยี่ห้อเดียวกัน",
+      "C": "ราคาเท่าที่เคยจ่าย ถูกกว่า Office Hub ตอนนี้",
+      "D": "2 วันคือของ Office Hub"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "What will Ms. Park do today?",
+     "options": {
+      "A": "Call Office Hub",
+      "B": "Order three weeks of paper",
+      "C": "Open an account with a new supplier",
+      "D": "Check the paper supply"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "D": "wrong_speaker"
+     },
+     "rule": "S2",
+     "rationale_th": "set up an account with PaperPlus ... I'll do it today",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "3 สัปดาห์คือกระดาษที่เหลือ",
+      "D": "Ms. Diaz เป็นคนบอกปริมาณกระดาษ"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-MG04",
+   "passage_kind": "single",
+   "domain": "housing_property",
+   "passages": [
+    {
+     "passage_type": "invoice",
+     "title": "Sparkle Cleaning Services: INVOICE",
+     "body": "Invoice number: SC-0457\nDate: September 30\nCustomer: Mr. Daniel Reyes, 22 Birch Lane, Apt. 5B\n\nRegular cleaning (4 visits x $60): $240.00\nWindow cleaning (September 18): $45.00\nCarpet shampoo (living room): $80.00\nTotal: $365.00\n\nPayment is due by October 15. Customers who sign up for automatic monthly payments receive 5% off all future invoices. To sign up, visit www.sparkleclean.com/billing."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-M09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "question": "When were the windows cleaned?",
+     "options": {
+      "A": "On September 18",
+      "B": "On September 30",
+      "C": "On October 15",
+      "D": "Every week"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rule": "S2",
+     "rationale_th": "Window cleaning (September 18)",
+     "distractor_notes_th": {
+      "B": "วันที่ออกใบแจ้งหนี้",
+      "C": "วันครบกำหนดชำระ",
+      "D": "ทำความสะอาดปกติ 4 ครั้ง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-M10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "question": "How can Mr. Reyes get a discount?",
+     "options": {
+      "A": "By paying before September 30",
+      "B": "By setting up automatic payments",
+      "C": "By booking more cleaning visits",
+      "D": "By paying in cash"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "wrong_time",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rule": "S3",
+     "rationale_th": "sign up for automatic monthly payments receive 5% off",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

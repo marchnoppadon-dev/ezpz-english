@@ -1,0 +1,444 @@
+{
+ "set_id": "FND-L08-P",
+ "lesson": "L08",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+ "items": [
+  {
+   "item_id": "FND-L08-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G1",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "stem": "The printer on the third floor ______ not working.",
+   "options": {
+    "A": "are",
+    "B": "is",
+    "C": "were",
+    "D": "be"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ประธานคือ printer (เอกพจน์) ส่วน on the third floor แค่ขยาย จึงใช้ is",
+   "distractor_notes_th": {
+    "A": "are ใช้กับประธานพหูพจน์",
+    "C": "were เป็นอดีตพหูพจน์",
+    "D": "be ต้องมีกริยาช่วยนำหน้า"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Ms. Ward will send ______ the interview schedule tomorrow.",
+   "options": {
+    "A": "you",
+    "B": "your",
+    "C": "yours",
+    "D": "yourself"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "send + คน + สิ่งของ ตำแหน่งคนเป็นกรรม: you",
+   "distractor_notes_th": {
+    "B": "your ต้องมีคำนามตาม",
+    "C": "yours = ของคุณ (ไม่มีคำนามตาม)",
+    "D": "yourself ใช้เมื่อประธานกับกรรมเป็นคนเดียวกัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "shipping_logistics",
+   "stem": "The boxes in the storage room ______ to be moved before Friday.",
+   "options": {
+    "A": "has needed",
+    "B": "needs",
+    "C": "needing",
+    "D": "need"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ประธานคือ boxes (พหูพจน์) ไม่ใช่ room จึงใช้ need",
+   "distractor_notes_th": {
+    "A": "has ใช้กับเอกพจน์",
+    "B": "needs ใช้กับเอกพจน์",
+    "C": "needing ขาดกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "The company announced ______ new product line at the trade fair.",
+   "options": {
+    "A": "it",
+    "B": "its",
+    "C": "it's",
+    "D": "itself"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หน้าคำนาม (product line) ใช้คำแสดงเจ้าของ: its",
+   "distractor_notes_th": {
+    "A": "it เป็นประธาน/กรรม",
+    "C": "it's = it is",
+    "D": "itself ใช้หน้าคำนามไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "stem": "Each room at the hotel ______ a balcony with a sea view.",
+   "options": {
+    "A": "having",
+    "B": "have",
+    "C": "has",
+    "D": "are having"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "Each + คำนามเอกพจน์ ใช้กริยาเอกพจน์: has",
+   "distractor_notes_th": {
+    "A": "ขาดกริยาช่วย",
+    "B": "have ใช้กับพหูพจน์",
+    "D": "พหูพจน์และ have ในความหมายมีไม่ใช้รูป ing"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Mr. Ross prepared the presentation slides by ______.",
+   "options": {
+    "A": "his",
+    "B": "he",
+    "C": "him",
+    "D": "himself"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "by + สรรพนามสะท้อน = ทำเองคนเดียว: by himself",
+   "distractor_notes_th": {
+    "A": "his ต้องมีคำนามตาม",
+    "B": "he เป็นประธาน",
+    "C": "by him = โดยเขา (คนอื่น) ความหมายไม่ถูก"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "One of the accountants ______ on vacation this week.",
+   "options": {
+    "A": "are",
+    "B": "is",
+    "C": "were",
+    "D": "be"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "One of + พหูพจน์ ประธานจริงคือ One (เอกพจน์): is",
+   "distractor_notes_th": {
+    "A": "are ล่อจาก accountants",
+    "C": "were พหูพจน์และอดีต",
+    "D": "be ต้องมีกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "stem": "If you have any questions, please contact ______ at extension 230.",
+   "options": {
+    "A": "our",
+    "B": "we",
+    "C": "us",
+    "D": "ours"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หลังกริยา contact เป็นกรรม: us",
+   "distractor_notes_th": {
+    "A": "our ต้องมีคำนามตาม",
+    "B": "we เป็นประธาน",
+    "D": "ours = ของเรา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "stem": "The quality of the new materials ______ much better than before.",
+   "options": {
+    "A": "have been",
+    "B": "are",
+    "C": "were",
+    "D": "is"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ประธานคือ quality (เอกพจน์) ไม่ใช่ materials: is",
+   "distractor_notes_th": {
+    "A": "have ใช้กับพหูพจน์",
+    "B": "are ล่อจาก materials",
+    "C": "were พหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Neither the manager nor her assistants ______ available on Monday.",
+   "options": {
+    "A": "was",
+    "B": "is",
+    "C": "are",
+    "D": "has been"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "neither ... nor ให้กริยาตามคำนามที่อยู่ใกล้ที่สุด (assistants พหูพจน์): are",
+   "distractor_notes_th": {
+    "A": "was เอกพจน์",
+    "B": "is ตาม manager ซึ่งอยู่ไกล",
+    "D": "has เอกพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "The engineers tested the software, and ______ found two minor errors.",
+   "options": {
+    "A": "they",
+    "B": "them",
+    "C": "their",
+    "D": "themselves"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตำแหน่งประธานของประโยคหลัง and: they",
+   "distractor_notes_th": {
+    "B": "them เป็นกรรม",
+    "C": "their ต้องมีคำนามตาม",
+    "D": "themselves เป็นประธานไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "purchasing_orders",
+   "stem": "Every order over $100 ______ free delivery.",
+   "options": {
+    "A": "receive",
+    "B": "receives",
+    "C": "are receiving",
+    "D": "have received"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "Every + เอกพจน์ ใช้กริยาเอกพจน์: receives",
+   "distractor_notes_th": {
+    "A": "receive ใช้กับพหูพจน์",
+    "C": "are พหูพจน์",
+    "D": "have พหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "entertainment_community",
+   "stem": "The volunteers decorated the hall ______ before the event.",
+   "options": {
+    "A": "their",
+    "B": "them",
+    "C": "themselves",
+    "D": "theirs"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "เน้นว่าทำเอง ใช้สรรพนามสะท้อนท้ายประโยค: themselves",
+   "distractor_notes_th": {
+    "A": "their ต้องมีคำนามตาม",
+    "B": "them = พวกเขา (คนอื่น)",
+    "D": "theirs = ของพวกเขา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "health_clinic",
+   "stem": "The number of patients visiting the clinic ______ increased this year.",
+   "options": {
+    "A": "has",
+    "B": "have",
+    "C": "are",
+    "D": "were"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "The number of ... ประธานคือ number (เอกพจน์): has (ต่างจาก A number of ที่เป็นพหูพจน์)",
+   "distractor_notes_th": {
+    "B": "have ล่อจาก patients",
+    "C": "are พหูพจน์และไม่ใช่ present perfect",
+    "D": "were พหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

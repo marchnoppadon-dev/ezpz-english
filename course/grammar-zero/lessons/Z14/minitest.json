@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z14-M",
+  "lesson": "Z14",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z14-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ he play football?",
+      "options": {
+        "A": "Does",
+        "B": "Do",
+        "C": "Are",
+        "D": "Is"
+      },
+      "key": "A",
+      "rationale_th": "ยืม Does",
+      "distractor_notes_th": {
+        "B": "he ใช้ does",
+        "C": "มีกริยาแท้",
+        "D": "มีกริยาแท้ play"
+      },
+      "trick_th": "he + กริยาแท้ → Does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "______ they waiting for us?",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Have",
+        "D": "Do"
+      },
+      "key": "A",
+      "rationale_th": "are waiting → Are they waiting?",
+      "distractor_notes_th": {
+        "B": "they ใช้ are",
+        "C": "have + V-ing ขาด been",
+        "D": "waiting ต้องใช้ be"
+      },
+      "trick_th": "ย้ายตัวช่วยตัวแรก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "We ______ go to school yesterday.",
+      "options": {
+        "A": "don't",
+        "B": "didn't",
+        "C": "weren't",
+        "D": "haven't"
+      },
+      "key": "B",
+      "rationale_th": "อดีต + V1 → didn't",
+      "distractor_notes_th": {
+        "A": "yesterday เป็นอดีต",
+        "C": "weren't + V1 ผิด",
+        "D": "haven't + V1 ผิด"
+      },
+      "trick_th": "didn't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "What time ______ the train leave?",
+      "options": {
+        "A": "is",
+        "B": "has",
+        "C": "do",
+        "D": "does"
+      },
+      "key": "D",
+      "rationale_th": "Wh- + does + เอกพจน์ + V1",
+      "distractor_notes_th": {
+        "A": "is + V1 ผิด",
+        "B": "has + V1 ผิด",
+        "C": "the train เอกพจน์"
+      },
+      "trick_th": "Wh- + does + S + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Who ______ this cake? It's delicious!",
+      "options": {
+        "A": "did make",
+        "B": "make",
+        "C": "made",
+        "D": "did made"
+      },
+      "key": "C",
+      "rationale_th": "Who + V2",
+      "distractor_notes_th": {
+        "A": "ถามหาผู้ทำ ไม่ยืม did",
+        "B": "ต้องเป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ถามหาผู้ทำ → ไม่ยืม do",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "______ you ever been to Chiang Rai?",
+      "options": {
+        "A": "Did",
+        "B": "Have",
+        "C": "Are",
+        "D": "Do"
+      },
+      "key": "B",
+      "rationale_th": "ever + been → Have you",
+      "distractor_notes_th": {
+        "A": "been ใช้กับ have",
+        "C": "are + been ผิด",
+        "D": "do + been ผิด"
+      },
+      "trick_th": "ever / been → Have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She ______ come tomorrow. She's busy.",
+      "options": {
+        "A": "doesn't",
+        "B": "didn't",
+        "C": "isn't",
+        "D": "won't"
+      },
+      "key": "D",
+      "rationale_th": "อนาคต + ปฏิเสธ → won't + V1",
+      "distractor_notes_th": {
+        "A": "tomorrow เป็นอนาคต",
+        "B": "เป็นอดีต",
+        "C": "isn't + V1 ผิด"
+      },
+      "trick_th": "won't = will not",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Why ______ you call me last night?",
+      "options": {
+        "A": "don't",
+        "B": "haven't",
+        "C": "didn't",
+        "D": "weren't"
+      },
+      "key": "C",
+      "rationale_th": "Why + didn't + you + V1",
+      "distractor_notes_th": {
+        "A": "last night เป็นอดีต",
+        "B": "last night ไม่ใช้ have",
+        "D": "weren't + V1 ผิด"
+      },
+      "trick_th": "Wh- + did(n't) + S + V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G08-M",
+  "lesson": "G08",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G08-M01",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "If you ______ late, you will miss the opening speech.",
+      "options": {
+        "A": "will arrive",
+        "B": "arrived",
+        "C": "arrive",
+        "D": "would arrive"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลักใช้ will จึงเป็น if แบบที่ 1 ประโยค if ใช้ present: arrive",
+      "distractor_notes_th": {
+        "A": "ห้ามใช้ will ในประโยค if",
+        "B": "past ใช้คู่กับ would",
+        "D": "would ไม่ใช้ในประโยค if"
+      },
+      "trick_th": "อีกประโยคมี will → if + present ตัด will / would ในประโยค if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M02",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The building ______ is next to the market is the new library.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "where"
+      },
+      "key": "A",
+      "rationale_th": "The building เป็นสิ่งของ และหลังช่องเป็นกริยา is (ช่องทำหน้าที่ประธาน) จึงใช้ which",
+      "distractor_notes_th": {
+        "B": "who ใช้กับคน",
+        "C": "whose ต้องตามด้วยคำนาม",
+        "D": "where ต้องตามด้วยประโยคครบ แต่หลังช่องขาดประธาน"
+      },
+      "trick_th": "คำนามสถานที่ไม่ได้แปลว่าต้องใช้ where เสมอ ดูหลังช่อง: เป็นกริยาทันที (is) → which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M03",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Applicants ______ submit their documents before 5 p.m. on Friday. Late documents will not be accepted.",
+      "options": {
+        "A": "may",
+        "B": "don't have to",
+        "C": "could",
+        "D": "must"
+      },
+      "key": "D",
+      "rationale_th": "เอกสารที่ส่งช้าไม่รับ จึงเป็นข้อบังคับ must = ต้อง",
+      "distractor_notes_th": {
+        "A": "may = อาจ / อนุญาต ไม่ได้บังคับ",
+        "B": "don't have to = ไม่จำเป็น ขัดกับที่ส่งช้าไม่รับ",
+        "C": "could = สามารถ ไม่ได้บังคับ"
+      },
+      "trick_th": "ประโยคหลังบอกผลถ้าไม่ทำ (will not be accepted) → ต้องทำ = must",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M04",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If the office ______ on Saturdays, more people could use its services.",
+      "options": {
+        "A": "opens",
+        "B": "opened",
+        "C": "will open",
+        "D": "has opened"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลักใช้ could + V1 จึงเป็น if แบบที่ 2 (สมมติ ตอนนี้ไม่เปิด) ประโยค if ใช้ past: opened",
+      "distractor_notes_th": {
+        "A": "present ใช้คู่กับ will",
+        "C": "ห้ามใช้ will ในประโยค if",
+        "D": "present perfect ไม่ใช้ใน if แบบที่ 2"
+      },
+      "trick_th": "อีกประโยคมี could / would + V1 → if + V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M05",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The citizen ______ complaint was published in the newspaper has received a reply.",
+      "options": {
+        "A": "whose",
+        "B": "who",
+        "C": "which",
+        "D": "whom"
+      },
+      "key": "A",
+      "rationale_th": "หลังช่องเป็นคำนาม complaint (คำร้องเรียนของประชาชนคนนั้น) จึงใช้ whose",
+      "distractor_notes_th": {
+        "B": "who ตามด้วยกริยา",
+        "C": "which ใช้กับสิ่งของ",
+        "D": "whom ตามด้วยประธาน+กริยา"
+      },
+      "trick_th": "หลังช่องเป็นคำนามทันที → whose",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M06",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If we had left earlier, we ______ the train.",
+      "options": {
+        "A": "will catch",
+        "B": "would catch",
+        "C": "would have caught",
+        "D": "caught"
+      },
+      "key": "C",
+      "rationale_th": "If + had + V3 เป็นการสมมติในอดีต ประโยคหลักใช้ would have + V3",
+      "distractor_notes_th": {
+        "A": "ใช้กับ if แบบที่ 1",
+        "B": "ใช้กับ if แบบที่ 2",
+        "D": "ประโยคหลักของ if ต้องมี would"
+      },
+      "trick_th": "If + had + V3 → would have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M07",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "You ______ wear a suit to the interview, but you should look neat.",
+      "options": {
+        "A": "must",
+        "B": "have to",
+        "C": "should",
+        "D": "don't have to"
+      },
+      "key": "D",
+      "rationale_th": "but you should look neat = แต่ควรแต่งตัวเรียบร้อย แปลว่าใส่สูทไม่จำเป็น don't have to",
+      "distractor_notes_th": {
+        "A": "must = ต้องใส่ ขัดกับ but ที่ตามมา",
+        "B": "have to = ต้องใส่ ขัดกับ but",
+        "C": "ควรใส่สูท + แต่ควรแต่งตัวเรียบร้อย สองส่วนไม่ได้ขัดกัน จึงใช้ but เชื่อมไม่ได้"
+      },
+      "trick_th": "but ในประโยคบอกว่าสองส่วนขัดกัน: ส่วนหลัง 'ควรเรียบร้อย' → ส่วนแรก 'ไม่จำเป็นต้องใส่สูท' = don't have to",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-M08",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "______ you show your ID card, you cannot enter the building.",
+      "options": {
+        "A": "If",
+        "B": "Unless",
+        "C": "Because",
+        "D": "Although"
+      },
+      "key": "B",
+      "rationale_th": "Unless = ถ้าไม่ ถ้าไม่แสดงบัตร ก็เข้าอาคารไม่ได้",
+      "distractor_notes_th": {
+        "A": "If you show your ID card, you cannot enter = แสดงบัตรแล้วเข้าไม่ได้ ความหมายกลับ",
+        "C": "เพราะแสดงบัตรจึงเข้าไม่ได้ ไม่สมเหตุผล",
+        "D": "แม้แสดงบัตรก็เข้าไม่ได้ ไม่สมเหตุผล"
+      },
+      "trick_th": "ประโยคหลังเป็นปฏิเสธ (cannot) และเงื่อนไขคือต้องแสดงบัตร → Unless (= if not)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

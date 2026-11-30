@@ -1,0 +1,320 @@
+{
+ "set_id": "FND-L05-M",
+ "lesson": "L05",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "items": [
+  {
+   "item_id": "FND-L05-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "entertainment_community",
+   "stem": "The city ______ its first jazz festival in 2015.",
+   "options": {
+    "A": "hold",
+    "B": "held",
+    "C": "has held",
+    "D": "holds"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "in 2015 = อดีตที่ระบุชัด ใช้ past simple: held",
+   "distractor_notes_th": {
+    "A": "ปัจจุบัน",
+    "C": "present perfect ใช้กับปีในอดีตที่ระบุไม่ได้",
+    "D": "ปัจจุบัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "The sales team ______ every Monday morning to review the weekly targets.",
+   "options": {
+    "A": "meet",
+    "B": "met",
+    "C": "meeting",
+    "D": "meets"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "every Monday = ประจำ ใช้ present simple ประธานเอกพจน์ (team): meets",
+   "distractor_notes_th": {
+    "A": "ต้องเติม s",
+    "B": "อดีต",
+    "C": "ขาดกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Mr. Lee ______ in the accounting department for over ten years.",
+   "options": {
+    "A": "has worked",
+    "B": "works",
+    "C": "will work",
+    "D": "working"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "for over ten years (จนถึงตอนนี้) ใช้ present perfect: has worked",
+   "distractor_notes_th": {
+    "B": "ไม่บอกช่วงเวลาต่อเนื่อง",
+    "C": "อนาคต",
+    "D": "ขาดกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "stem": "If the weather is good, the flight ______ on time.",
+   "options": {
+    "A": "leave",
+    "B": "left",
+    "C": "will leave",
+    "D": "leaving"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "If + present simple, ประโยคหลังใช้ will: will leave",
+   "distractor_notes_th": {
+    "A": "ประธานเอกพจน์และควรเป็นอนาคต",
+    "B": "อดีต",
+    "D": "ขาดกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T6",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Your order ______ yesterday and should arrive within three days.",
+   "options": {
+    "A": "shipped",
+    "B": "was shipped",
+    "C": "is shipping",
+    "D": "ships"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "คำสั่งซื้อถูกส่ง (passive) เมื่อวาน: was shipped",
+   "distractor_notes_th": {
+    "A": "active: order ส่งเองไม่ได้",
+    "C": "active ปัจจุบัน",
+    "D": "active ปัจจุบัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Our technicians ______ the network when the power went out.",
+   "options": {
+    "A": "were upgrading",
+    "B": "upgrade",
+    "C": "upgraded",
+    "D": "are upgrading"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "กำลังทำอยู่ในอดีตแล้วไฟดับแทรก ใช้ past continuous: were upgrading",
+   "distractor_notes_th": {
+    "B": "ปัจจุบัน",
+    "C": "ไม่บอกว่ากำลังทำตอนไฟดับ",
+    "D": "ปัจจุบัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "stem": "Once the shipment ______, we will send you a confirmation email.",
+   "options": {
+    "A": "will arrive",
+    "B": "arrived",
+    "C": "arriving",
+    "D": "arrives"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "หลัง once ที่พูดถึงอนาคต ใช้ present simple: arrives",
+   "distractor_notes_th": {
+    "A": "หลัง once ห้ามใช้ will",
+    "B": "อดีต",
+    "C": "ขาดกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T4",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The company's profits ______ steadily since the new CEO joined.",
+   "options": {
+    "A": "increase",
+    "B": "have increased",
+    "C": "increased",
+    "D": "will increase"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "since + เหตุการณ์ในอดีต ใช้ present perfect: have increased",
+   "distractor_notes_th": {
+    "A": "ไม่บอกช่วงเวลา",
+    "C": "past simple ใช้กับ since ไม่ได้",
+    "D": "อนาคต"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "stem": "The old warehouse ______ into apartments next year.",
+   "options": {
+    "A": "will convert",
+    "B": "converted",
+    "C": "will be converted",
+    "D": "is converting"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "โกดังถูกดัดแปลง (passive) ในอนาคต: will be converted",
+   "distractor_notes_th": {
+    "A": "active: โกดังดัดแปลงเองไม่ได้",
+    "B": "อดีต",
+    "D": "active ปัจจุบัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L05-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "rule": "T6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "health_clinic",
+   "stem": "More than 500 patients ______ at the new clinic since it opened in March.",
+   "options": {
+    "A": "have been treated",
+    "B": "treated",
+    "C": "are treating",
+    "D": "treat"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ผู้ป่วยถูกรักษา (passive) + since: have been treated",
+   "distractor_notes_th": {
+    "B": "past simple ใช้กับ since ไม่ได้ และอ่านเป็น active",
+    "C": "active: ผู้ป่วยกำลังรักษาคนอื่น",
+    "D": "active ปัจจุบัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

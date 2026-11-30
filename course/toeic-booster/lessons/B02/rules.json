@@ -1,0 +1,7 @@
+{
+  "I1": "ตอบอ้อม: ไม่รู้ / ยังไม่ตัดสินใจ / ให้ไปถามคนอื่น (It hasn't been announced yet. / Let me check. / Ask Lisa.) ถูกบ่อยในระดับ 600+",
+  "I2": "ประโยคบอกเล่า (ไม่ใช่คำถาม): ตอบด้วยการแก้ปัญหาหรือแสดงความเห็น (The printer is out of paper. → I'll bring some.)",
+  "I3": "ตอบด้วยคำถามกลับ: ขอข้อมูลเพิ่ม (Which one? / How many people are coming? / Morning or afternoon?)",
+  "I4": "ตัดตัวลวง: คำซ้ำจากคำถาม และเสียงคล้าย (copy / coffee, contract / contact, invoices / in voice)",
+  "I5": "คำถาม Yes / No ที่คำตอบไม่มี Yes / No: ตอบข้อมูลที่ทำให้รู้คำตอบ (Is the room free? → There's a meeting until three.)"
+}

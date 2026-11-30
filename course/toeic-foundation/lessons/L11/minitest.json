@@ -1,0 +1,320 @@
+{
+ "set_id": "FND-L11-M",
+ "lesson": "L11",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "items": [
+  {
+   "item_id": "FND-L11-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "______ the meeting, please turn off your phones.",
+   "options": {
+    "A": "While",
+    "B": "During",
+    "C": "When",
+    "D": "Although"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม (the meeting): During",
+   "distractor_notes_th": {
+    "A": "While ตามด้วยประโยค",
+    "C": "When ตามด้วยประโยค",
+    "D": "Although ตามด้วยประโยค"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "stem": "The hotel shuttle runs every 30 minutes ______ the morning.",
+   "options": {
+    "A": "in",
+    "B": "at",
+    "C": "on",
+    "D": "by"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "in the morning",
+   "distractor_notes_th": {
+    "B": "at ใช้กับเวลาเป็นโมง",
+    "C": "on ใช้กับวัน",
+    "D": "by = ไม่เกิน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C1",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "______ the bad weather, the conference attracted 500 visitors.",
+   "options": {
+    "A": "Even though",
+    "B": "Although",
+    "C": "Because",
+    "D": "Despite"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม + ขัดแย้ง: Despite",
+   "distractor_notes_th": {
+    "A": "Even though ตามด้วยประโยค",
+    "B": "Although ตามด้วยประโยค",
+    "C": "Because ตามด้วยประโยค"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Ms. Lee has excellent skills; ______, she speaks three languages.",
+   "options": {
+    "A": "therefore",
+    "B": "however",
+    "C": "moreover",
+    "D": "otherwise"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "เพิ่มข้อมูลด้านดี: moreover = นอกจากนี้",
+   "distractor_notes_th": {
+    "A": "therefore = ผล",
+    "B": "however = ขัดแย้ง",
+    "D": "otherwise = มิฉะนั้น"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Please contact us ______ your order does not arrive within a week.",
+   "options": {
+    "A": "if",
+    "B": "unless",
+    "C": "although",
+    "D": "despite"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "if = ถ้า (เงื่อนไข)",
+   "distractor_notes_th": {
+    "B": "unless + does not ซ้อนปฏิเสธ ความหมายผิด",
+    "C": "although = แม้ว่า",
+    "D": "despite ตามด้วยคำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "The software update must be completed ______ the end of the day.",
+   "options": {
+    "A": "until",
+    "B": "by",
+    "C": "since",
+    "D": "from"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "by = ไม่เกิน (เส้นตาย)",
+   "distractor_notes_th": {
+    "A": "until ใช้กับสิ่งที่ทำต่อเนื่อง",
+    "C": "since ใช้กับ present perfect",
+    "D": "from ต้องมี to"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "housing_property",
+   "stem": "The building is popular ______ its convenient location.",
+   "options": {
+    "A": "despite",
+    "B": "because",
+    "C": "although",
+    "D": "because of"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม บอกเหตุผล: because of",
+   "distractor_notes_th": {
+    "A": "despite ความหมายขัดแย้ง",
+    "B": "because ตามด้วยประโยค",
+    "C": "although ตามด้วยประโยค"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "stem": "The supply room is ______ the copy room and the kitchen.",
+   "options": {
+    "A": "across",
+    "B": "among",
+    "C": "between",
+    "D": "through"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "between A and B = ระหว่าง",
+   "distractor_notes_th": {
+    "A": "across ต้องมี from",
+    "B": "among ไม่ใช้กับ and สองสิ่ง",
+    "D": "through = ผ่าน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "stem": "Please confirm your attendance by Friday; ______, your seat may be given to someone else.",
+   "options": {
+    "A": "therefore",
+    "B": "otherwise",
+    "C": "moreover",
+    "D": "however"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "otherwise = มิฉะนั้น (ถ้าไม่ยืนยัน จะเสียที่นั่ง)",
+   "distractor_notes_th": {
+    "A": "therefore = ดังนั้น",
+    "C": "moreover = นอกจากนี้",
+    "D": "however = อย่างไรก็ตาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L11-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "rule": "C4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "health_clinic",
+   "stem": "Patients should arrive early ______ they need to fill out forms.",
+   "options": {
+    "A": "in case",
+    "B": "unless",
+    "C": "despite",
+    "D": "so as"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "in case = เผื่อว่า",
+   "distractor_notes_th": {
+    "B": "unless = ถ้าไม่",
+    "C": "despite ตามด้วยคำนาม",
+    "D": "so as ต้องมี to"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

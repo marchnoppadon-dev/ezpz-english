@@ -1,0 +1,556 @@
+{
+ "set_id": "FND-L19-P",
+ "lesson": "L19",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the passage(s), answer the questions, then check",
+ "sets": [
+  {
+   "group_id": "FND-L19-PG01",
+   "passage_kind": "single",
+   "domain": "hr_recruiting",
+   "passages": [
+    {
+     "passage_type": "email",
+     "title": "To: Kevin Moore | From: Alicia Grant, Brightwave Media | Date: April 8 | Subject: Interview invitation",
+     "body": "Dear Mr. Moore,\n\nThank you for applying for the position of graphic designer at Brightwave Media. We were impressed by the portfolio you sent, and we would like to invite you to an interview at our office on Thursday, April 17, at 10:00 A.M.\n\nThe interview will last about an hour. You will first meet with our creative director, Paul Ivers, and then complete a short design task on one of our computers. You do not need to bring your own laptop.\n\nPlease reply to this e-mail by April 11 to confirm that you can attend. If the time is not convenient, we can offer an afternoon slot on the same day.\n\nBest regards,\nAlicia Grant\nHuman Resources"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-P01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "hr_recruiting",
+     "question": "Why was the e-mail sent?",
+     "options": {
+      "A": "To offer someone a job",
+      "B": "To invite an applicant to an interview",
+      "C": "To request a portfolio",
+      "D": "To introduce a new director"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "contradiction",
+      "D": "association"
+     },
+     "rule": "S1",
+     "rationale_th": "ย่อหน้าแรก: we would like to invite you to an interview",
+     "distractor_notes_th": {
+      "A": "ยังเป็นแค่การสัมภาษณ์ ไม่ใช่เสนองาน",
+      "C": "ผู้สมัครส่งพอร์ตมาแล้ว",
+      "D": "ผู้อำนวยการถูกพูดถึง แต่ไม่ได้แนะนำว่าเป็นคนใหม่"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What will Mr. Moore do during the interview?",
+     "options": {
+      "A": "Use his own laptop",
+      "B": "Give a presentation",
+      "C": "Complete a design task",
+      "D": "Meet with the head of human resources"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "S2",
+     "rationale_th": "then complete a short design task",
+     "distractor_notes_th": {
+      "A": "ไม่ต้องนำโน้ตบุ๊กมาเอง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "เขาจะพบ creative director ไม่ใช่ฝ่ายบุคคล"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What is Mr. Moore asked to do by April 11?",
+     "options": {
+      "A": "Confirm that he will attend",
+      "B": "Send more examples of his work",
+      "C": "Choose an interview topic",
+      "D": "Visit the office"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "wrong_time"
+     },
+     "rule": "S3",
+     "rationale_th": "reply by April 11 to confirm that you can attend",
+     "distractor_notes_th": {
+      "B": "ส่งพอร์ตแล้ว",
+      "C": "ไม่มีการพูดถึง",
+      "D": "มาที่ออฟฟิศคือวันที่ 17"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-PG02",
+   "passage_kind": "single",
+   "domain": "dining_catering",
+   "passages": [
+    {
+     "passage_type": "advertisement",
+     "title": "Sunrise Kitchen: Now Delivering!",
+     "body": "Sunrise Kitchen, the popular breakfast restaurant on Oak Street, now offers delivery to homes and offices within five kilometers. Order from our full menu, including our famous banana pancakes and fresh fruit smoothies, between 7:00 A.M. and 2:00 P.M. every day.\n\nOrders can be placed through our Web site or by phone. Delivery is free for orders over $25; a $3 fee applies to smaller orders. Office customers ordering for ten or more people should call at least one day ahead.\n\nFor our first month of delivery, every order will include a free cookie."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-P04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "dining_catering",
+     "question": "What is being advertised?",
+     "options": {
+      "A": "A fruit market",
+      "B": "The opening of a new restaurant",
+      "C": "A cooking class",
+      "D": "A new service from a restaurant"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "association",
+      "C": "not_in_stimulus"
+     },
+     "rule": "S1",
+     "rationale_th": "now offers delivery = บริการใหม่ของร้านที่มีอยู่แล้ว",
+     "distractor_notes_th": {
+      "A": "ผลไม้อยู่ในเมนูเท่านั้น",
+      "B": "ร้านเปิดอยู่แล้ว (popular) สิ่งที่ใหม่คือบริการส่ง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "How can customers avoid paying a delivery fee?",
+     "options": {
+      "A": "By picking up a free cookie",
+      "B": "By ordering before 7:00 A.M.",
+      "C": "By ordering through the Web site",
+      "D": "By spending more than $25"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "contradiction",
+      "C": "mentioned_not_answer"
+     },
+     "rule": "S3",
+     "rationale_th": "Delivery is free for orders over $25",
+     "distractor_notes_th": {
+      "A": "คุกกี้ฟรีเป็นของแถม",
+      "B": "ร้านเริ่มรับ 7 โมง",
+      "C": "สั่งผ่านเว็บได้ แต่ไม่ทำให้ส่งฟรี"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What are large office groups asked to do?",
+     "options": {
+      "A": "Order a day in advance",
+      "B": "Pay before delivery",
+      "C": "Visit the restaurant",
+      "D": "Choose from a special menu"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rule": "S3",
+     "rationale_th": "should call at least one day ahead",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-PG03",
+   "passage_kind": "single",
+   "domain": "office_facilities",
+   "passages": [
+    {
+     "passage_type": "notice",
+     "title": "Notice: Building Fire Drill",
+     "body": "A fire drill will take place in the Lakeview Office Tower on Wednesday, May 7, at 2:30 P.M. When the alarm sounds, all employees must leave the building using the nearest stairway. Do not use the elevators.\n\nPlease gather in the parking lot across Main Street, where floor leaders will check that everyone is present. The drill should take about 20 minutes. Employees with meetings scheduled at that time are asked to reschedule them."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-P07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "office_facilities",
+     "question": "Where should employees go during the drill?",
+     "options": {
+      "A": "To the nearest elevator",
+      "B": "To the parking lot across the street",
+      "C": "To the main lobby",
+      "D": "To a meeting room"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "S2",
+     "rationale_th": "gather in the parking lot across Main Street",
+     "distractor_notes_th": {
+      "A": "ห้ามใช้ลิฟต์",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ให้เลื่อนประชุม"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_facilities",
+     "question": "What are employees with meetings at 2:30 P.M. asked to do?",
+     "options": {
+      "A": "Invite the floor leaders",
+      "B": "Hold their meetings outside",
+      "C": "Change the time of their meetings",
+      "D": "Finish their meetings early"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "S3",
+     "rationale_th": "reschedule = เปลี่ยนเวลา",
+     "distractor_notes_th": {
+      "A": "หัวหน้าชั้นเช็กชื่อพนักงาน",
+      "B": "ไปลานจอดรถเพื่อเช็กชื่อ ไม่ใช่ประชุม",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-PG04",
+   "passage_kind": "single",
+   "domain": "shipping_logistics",
+   "passages": [
+    {
+     "passage_type": "text_message_chain",
+     "title": "Text messages",
+     "body": "Jake Turner [9:12 A.M.]\nHi Mina. The truck with the new shelves just arrived, but the driver says there are only 8 boxes. We ordered 12.\n\nMina Cho [9:14 A.M.]\nThat's strange. Let me check the order form.\n\nMina Cho [9:20 A.M.]\nYou're right, 12 boxes. I just called the supplier. The other 4 will come on a second truck this afternoon.\n\nJake Turner [9:21 A.M.]\nOK. Should I sign for these 8 now?\n\nMina Cho [9:22 A.M.]\nYes, but write \"4 boxes missing\" on the delivery form first."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-P09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "shipping_logistics",
+     "question": "What problem does Mr. Turner mention?",
+     "options": {
+      "A": "Part of a delivery has not arrived.",
+      "B": "Some shelves are damaged.",
+      "C": "A truck is late.",
+      "D": "An order form was lost."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "S1",
+     "rationale_th": "สั่ง 12 กล่อง แต่มาแค่ 8",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "รถมาถึงแล้ว",
+      "D": "ใบสั่งยังอยู่ เธอเปิดดูได้"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "What did Ms. Cho do at 9:20 A.M.?",
+     "options": {
+      "A": "She drove a second truck.",
+      "B": "She canceled the order.",
+      "C": "She contacted the supplier.",
+      "D": "She signed the delivery form."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "D": "wrong_speaker"
+     },
+     "rule": "S2",
+     "rationale_th": "I just called the supplier",
+     "distractor_notes_th": {
+      "A": "รถคันที่สองเป็นของซัพพลายเออร์",
+      "B": "ไม่มีการยกเลิก",
+      "D": "Mr. Turner เป็นคนเซ็น"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P11",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "What is Mr. Turner told to do before signing?",
+     "options": {
+      "A": "Wait for the second truck",
+      "B": "Count the boxes again",
+      "C": "Call the driver",
+      "D": "Note a problem on a form"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rule": "S3",
+     "rationale_th": "write \"4 boxes missing\" on the delivery form first",
+     "distractor_notes_th": {
+      "A": "ให้เซ็นรับ 8 กล่องตอนนี้",
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L19-PG05",
+   "passage_kind": "single",
+   "domain": "travel_hotels",
+   "passages": [
+    {
+     "passage_type": "schedule",
+     "title": "Harbor City Walking Tours: Summer Schedule",
+     "body": "Old Town History Walk | Daily, 9:00 A.M. | 2 hours | $18\nWaterfront Food Tour | Fri-Sun, 11:30 A.M. | 3 hours | $45 (includes tastings)\nNight Lights Tour | Wed-Sat, 8:00 P.M. | 90 minutes | $22\nArt and Murals Walk | Tue and Thu, 4:00 P.M. | 90 minutes | $15\n\nAll tours start at the Visitor Center on Pier Road. Children under 12 join free with a paying adult. Tickets can be bought online or at the Visitor Center. Tours run rain or shine."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L19-P12",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "travel_hotels",
+     "question": "Which tour is offered every day?",
+     "options": {
+      "A": "Waterfront Food Tour",
+      "B": "Old Town History Walk",
+      "C": "Night Lights Tour",
+      "D": "Art and Murals Walk"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "S2",
+     "rationale_th": "Old Town History Walk | Daily",
+     "distractor_notes_th": {
+      "A": "ศุกร์-อาทิตย์",
+      "C": "พุธ-เสาร์",
+      "D": "อังคารและพฤหัส"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P13",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What is true about all the tours?",
+     "options": {
+      "A": "They begin at the same place.",
+      "B": "They last two hours.",
+      "C": "They are canceled when it rains.",
+      "D": "Tickets are sold only online."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "mentioned_not_answer",
+      "C": "contradiction",
+      "D": "contradiction"
+     },
+     "rule": "S3",
+     "rationale_th": "All tours start at the Visitor Center",
+     "distractor_notes_th": {
+      "B": "บางทัวร์ 90 นาที หรือ 3 ชม.",
+      "C": "rain or shine = จัดทุกสภาพอากาศ",
+      "D": "ซื้อที่ Visitor Center ได้ด้วย"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L19-P14",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "How much would one adult and a 10-year-old child pay for the Night Lights Tour?",
+     "options": {
+      "A": "$18",
+      "B": "$44",
+      "C": "$15",
+      "D": "$22"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "association",
+      "C": "mentioned_not_answer"
+     },
+     "rule": "S2",
+     "rationale_th": "เด็กอายุต่ำกว่า 12 ฟรีเมื่อมากับผู้ใหญ่ จ่ายแค่ $22",
+     "distractor_notes_th": {
+      "A": "ราคาทัวร์อื่น",
+      "B": "ลืมว่าเด็กฟรี",
+      "C": "ราคาทัวร์อื่น"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

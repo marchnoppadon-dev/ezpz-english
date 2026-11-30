@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S08-M",
+  "lesson": "S08",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S08-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C1",
+      "stem": "She ______ on the phone now.",
+      "options": {
+        "A": "talk",
+        "B": "is talking",
+        "C": "talking",
+        "D": "talks"
+      },
+      "key": "B",
+      "rationale_th": "now → is + V-ing",
+      "distractor_notes_th": {
+        "A": "ไม่บอกว่ากำลังทำ",
+        "C": "ต้องมี is",
+        "D": "ใช้กับเรื่องประจำ"
+      },
+      "trick_th": "now → is + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "I can ______ a car.",
+      "options": {
+        "A": "driving",
+        "B": "drives",
+        "C": "to drive",
+        "D": "drive"
+      },
+      "key": "D",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ V-ing",
+        "B": "ไม่เติม s",
+        "C": "ไม่มี to"
+      },
+      "trick_th": "can + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C2",
+      "stem": "They are ______ in the pool.",
+      "options": {
+        "A": "swimming",
+        "B": "swiming",
+        "C": "swims",
+        "D": "swim"
+      },
+      "key": "A",
+      "rationale_th": "swim ซ้ำ m",
+      "distractor_notes_th": {
+        "B": "ต้องซ้ำ m",
+        "C": "หลัง are ต้องเป็น V-ing",
+        "D": "หลัง are ต้องเป็น V-ing"
+      },
+      "trick_th": "swim → swimming",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C3",
+      "stem": "______ it raining outside?",
+      "options": {
+        "A": "Does",
+        "B": "Do",
+        "C": "Is",
+        "D": "Are"
+      },
+      "key": "C",
+      "rationale_th": "it + V-ing ใช้ Is",
+      "distractor_notes_th": {
+        "A": "Does ใช้คู่กับ V1",
+        "B": "Do ใช้คู่กับ V1",
+        "D": "Are ไม่ใช้กับ it"
+      },
+      "trick_th": "มี V-ing → Is / Are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C4",
+      "stem": "We ______ a meeting every Monday.",
+      "options": {
+        "A": "are having",
+        "B": "have",
+        "C": "having",
+        "D": "has"
+      },
+      "key": "B",
+      "rationale_th": "every Monday = ประจำ",
+      "distractor_notes_th": {
+        "A": "ประจำไม่ใช้ V-ing",
+        "C": "ต้องมีกริยาแท้",
+        "D": "we ไม่ใช้ has"
+      },
+      "trick_th": "every + วัน → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "______ you open the window, please? It's hot.",
+      "options": {
+        "A": "Can",
+        "B": "Are",
+        "C": "Is",
+        "D": "Does"
+      },
+      "key": "A",
+      "rationale_th": "ขอร้อง Can you + V1",
+      "distractor_notes_th": {
+        "B": "Are ใช้คู่กับ V1 ไม่ได้",
+        "C": "Is ใช้คู่กับ V1 ไม่ได้",
+        "D": "Does ใช้กับ he / she / it"
+      },
+      "trick_th": "please → ขอร้อง → Can you",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C1",
+      "stem": "Listen! Someone ______ at the door.",
+      "options": {
+        "A": "knock",
+        "B": "knocks",
+        "C": "knocking",
+        "D": "is knocking"
+      },
+      "key": "D",
+      "rationale_th": "Listen! = กำลังเกิด",
+      "distractor_notes_th": {
+        "A": "ไม่บอกว่ากำลังทำ",
+        "B": "ใช้กับเรื่องประจำ",
+        "C": "ต้องมี is"
+      },
+      "trick_th": "Listen! → is + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C3",
+      "stem": "I ______ watching TV. I'm reading a book.",
+      "options": {
+        "A": "don't",
+        "B": "isn't",
+        "C": "am not",
+        "D": "not"
+      },
+      "key": "C",
+      "rationale_th": "ไม่ได้ดูทีวี I ใช้ am not",
+      "distractor_notes_th": {
+        "A": "don't ใช้คู่กับ V1",
+        "B": "isn't ไม่ใช้กับ I",
+        "D": "ต้องมี am"
+      },
+      "trick_th": "I + V-ing ปฏิเสธ → I'm not",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

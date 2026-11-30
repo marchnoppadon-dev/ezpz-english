@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S03-P",
+  "lesson": "S03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S03-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A1",
+      "stem": "I have ______ meeting at 10 a.m.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "two",
+        "D": "some"
+      },
+      "key": "A",
+      "rationale_th": "meeting ขึ้นต้นด้วยเสียงพยัญชนะ เอกพจน์ ใช้ a",
+      "distractor_notes_th": {
+        "B": "an ใช้กับเสียงสระ",
+        "C": "two ต้องตามด้วย meetings",
+        "D": "some ใช้กับพหูพจน์หรือนามนับไม่ได้"
+      },
+      "trick_th": "คำนามเอกพจน์ไม่มี s → a / an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A1",
+      "stem": "She is ______ office manager.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "many",
+        "D": "these"
+      },
+      "key": "B",
+      "rationale_th": "office ขึ้นต้นด้วยเสียงสระ ใช้ an",
+      "distractor_notes_th": {
+        "A": "a ใช้กับเสียงพยัญชนะ",
+        "C": "many ใช้กับพหูพจน์",
+        "D": "these ใช้กับพหูพจน์"
+      },
+      "trick_th": "ดูเสียงแรกของคำถัดไป (office = เสียง ออ) → an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "There are three ______ on the table.",
+      "options": {
+        "A": "box",
+        "B": "boxs",
+        "C": "boxes",
+        "D": "boxies"
+      },
+      "key": "C",
+      "rationale_th": "box ลงท้าย x เติม es",
+      "distractor_notes_th": {
+        "A": "three ต้องตามด้วยพหูพจน์",
+        "B": "ลงท้าย x ต้องเติม es",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "ลงท้าย s, x, sh, ch → es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A5",
+      "stem": "______ chairs are new.",
+      "options": {
+        "A": "This",
+        "B": "That",
+        "C": "A",
+        "D": "These"
+      },
+      "key": "D",
+      "rationale_th": "chairs เป็นพหูพจน์ ใช้ These",
+      "distractor_notes_th": {
+        "A": "This ใช้กับเอกพจน์",
+        "B": "That ใช้กับเอกพจน์",
+        "C": "a ใช้กับเอกพจน์"
+      },
+      "trick_th": "คำนาม -s → these / those",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A4",
+      "stem": "Can you give me some ______ about the hotel?",
+      "options": {
+        "A": "information",
+        "B": "informations",
+        "C": "an information",
+        "D": "a information"
+      },
+      "key": "A",
+      "rationale_th": "information นับไม่ได้ ไม่เติม s ไม่มี a / an",
+      "distractor_notes_th": {
+        "B": "information ไม่เติม s",
+        "C": "นามนับไม่ได้ไม่ใช้ an",
+        "D": "นามนับไม่ได้ไม่ใช้ a"
+      },
+      "trick_th": "information / money / furniture / advice → ไม่มี a และไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "Two ______ are waiting in the lobby.",
+      "options": {
+        "A": "man",
+        "B": "men",
+        "C": "mans",
+        "D": "mens"
+      },
+      "key": "B",
+      "rationale_th": "man พหูพจน์คือ men",
+      "distractor_notes_th": {
+        "A": "two ต้องตามด้วยพหูพจน์",
+        "C": "man เปลี่ยนรูปเป็น men ไม่เติม s",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "พหูพจน์พิเศษ man → men, woman → women",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A2",
+      "stem": "Please close ______ door. It's cold.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "these"
+      },
+      "key": "C",
+      "rationale_th": "ประตูของห้องนี้ ผู้ฟังรู้ว่าบานไหน ใช้ the",
+      "distractor_notes_th": {
+        "A": "a = ประตูบานไหนก็ได้ ไม่เข้ากับคำขอ",
+        "B": "an ใช้กับเสียงสระ",
+        "D": "these ใช้กับพหูพจน์"
+      },
+      "trick_th": "ผู้ฟังรู้ว่าอันไหน → the",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A1",
+      "stem": "It takes ______ hour to get to the airport.",
+      "options": {
+        "A": "a",
+        "B": "many",
+        "C": "these",
+        "D": "an"
+      },
+      "key": "D",
+      "rationale_th": "hour ออกเสียงขึ้นต้นด้วยสระ (h ไม่ออกเสียง) ใช้ an",
+      "distractor_notes_th": {
+        "A": "hour ขึ้นต้นด้วยเสียงสระ",
+        "B": "many ต้องตามด้วยพหูพจน์",
+        "C": "these ต้องตามด้วยพหูพจน์"
+      },
+      "trick_th": "an hour / a uniform ดูที่เสียง ไม่ใช่ตัวอักษร",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_objects",
+      "rule": "A5",
+      "stem": "Is ______ your bag over there?",
+      "options": {
+        "A": "that",
+        "B": "these",
+        "C": "those",
+        "D": "this"
+      },
+      "key": "A",
+      "rationale_th": "bag เอกพจน์ และอยู่ไกล (over there) ใช้ that",
+      "distractor_notes_th": {
+        "B": "these ใช้กับพหูพจน์",
+        "C": "those ใช้กับพหูพจน์",
+        "D": "this ใช้กับของใกล้ ขัดกับ over there"
+      },
+      "trick_th": "over there = ไกล → that / those · เอกพจน์ → that",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "Many ______ live in this city.",
+      "options": {
+        "A": "person",
+        "B": "people",
+        "C": "peoples",
+        "D": "a person"
+      },
+      "key": "B",
+      "rationale_th": "person พหูพจน์คือ people",
+      "distractor_notes_th": {
+        "A": "many ต้องตามด้วยพหูพจน์",
+        "C": "people เป็นพหูพจน์อยู่แล้ว",
+        "D": "many ใช้กับ a ไม่ได้"
+      },
+      "trick_th": "person → people (ไม่เติม s)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A4",
+      "stem": "We need some new ______ for the office.",
+      "options": {
+        "A": "furnitures",
+        "B": "a furniture",
+        "C": "furniture",
+        "D": "furnitured"
+      },
+      "key": "C",
+      "rationale_th": "furniture นับไม่ได้",
+      "distractor_notes_th": {
+        "A": "furniture ไม่เติม s",
+        "B": "นามนับไม่ได้ไม่ใช้ a",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "furniture = เฟอร์นิเจอร์ทั้งหมด นับไม่ได้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "My sister has two ______.",
+      "options": {
+        "A": "child",
+        "B": "childs",
+        "C": "childrens",
+        "D": "children"
+      },
+      "key": "D",
+      "rationale_th": "child พหูพจน์คือ children",
+      "distractor_notes_th": {
+        "A": "two ต้องตามด้วยพหูพจน์",
+        "B": "child เปลี่ยนรูป ไม่เติม s",
+        "C": "children เป็นพหูพจน์แล้ว ไม่เติม s อีก"
+      },
+      "trick_th": "child → children",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A2",
+      "stem": "I read ______ report you sent me yesterday.",
+      "options": {
+        "A": "the",
+        "B": "a",
+        "C": "an",
+        "D": "these"
+      },
+      "key": "A",
+      "rationale_th": "รายงานที่คุณส่งมา ระบุแล้วว่าฉบับไหน ใช้ the",
+      "distractor_notes_th": {
+        "B": "a = ฉบับไหนก็ได้ แต่ระบุแล้ว",
+        "C": "an ใช้กับเสียงสระ",
+        "D": "these ใช้กับพหูพจน์"
+      },
+      "trick_th": "มีคำขยายบอกว่าอันไหน (you sent me) → the",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S03-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "nouns_articles",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_objects",
+      "rule": "A3",
+      "stem": "Bangkok and Chiang Mai are big ______.",
+      "options": {
+        "A": "city",
+        "B": "cities",
+        "C": "citys",
+        "D": "cityes"
+      },
+      "key": "B",
+      "rationale_th": "city พยัญชนะ + y เปลี่ยนเป็น ies",
+      "distractor_notes_th": {
+        "A": "2 เมืองต้องเป็นพหูพจน์",
+        "C": "พยัญชนะ + y ต้องเปลี่ยน y เป็น ies",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "พยัญชนะ + y → ies (city → cities)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

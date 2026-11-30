@@ -1,0 +1,363 @@
+{
+ "set_id": "FND-L18-M",
+ "lesson": "L18",
+ "part": 4,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed like the real Part 4: each talk plays once; 8 s per question (12 s for graphic) after it ends; pass 7/9",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "talks": [
+  {
+   "talk_id": "FND-L18-MT01",
+   "talk_type": "telephone_message",
+   "domain": "shipping_logistics",
+   "speaker": {
+    "gender": "F",
+    "accent": "UK"
+   },
+   "script": [
+    "Hello, this is Karen from Speedy Post returning your call about sending some documents to Singapore. You said the package needs to arrive by Thursday.",
+    "Our cheapest option takes about ten days, so that won't work. The next option up won't arrive in time either. However, the one after that will get there in three days, which is fine. Overnight is also possible, but I don't think you need to pay that much.",
+    "If you bring the package to our King Street office before five, we can send it today. Please remember to bring photo identification with you."
+   ],
+   "graphic": {
+    "type": "price_list",
+    "title": "Speedy Post: International Delivery",
+    "columns": [
+     "Service",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Economy",
+      "$8"
+     ],
+     [
+      "Standard",
+      "$12"
+     ],
+     [
+      "Express",
+      "$20"
+     ],
+     [
+      "Overnight",
+      "$35"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "FND-L18-M01",
+     "question_type": "purpose",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "Why is the speaker calling?",
+     "options": {
+      "A": "To report a lost package",
+      "B": "To answer a question about shipping",
+      "C": "To confirm a delivery",
+      "D": "To offer a job"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "returning your call about sending documents = โทรกลับเพื่อตอบเรื่องการส่งของ",
+     "distractor_notes_th": {
+      "A": "ไม่มีของหาย",
+      "C": "ยังไม่ได้ส่ง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M02",
+     "question_type": "graphic",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "shipping_logistics",
+     "question": "Look at the graphic. How much will the listener most likely pay?",
+     "options": {
+      "A": "$8",
+      "B": "$12",
+      "C": "$20",
+      "D": "$35"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rationale_th": "ตัวที่ถูกสุดและตัวถัดไปไม่ทัน ตัวที่ 3 ทัน = Express $20",
+     "distractor_notes_th": {
+      "A": "Economy ใช้ 10 วัน",
+      "B": "Standard ไม่ทัน",
+      "D": "Overnight แพงเกินจำเป็น"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M03",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "What is the listener asked to bring?",
+     "options": {
+      "A": "Photo identification",
+      "B": "A printed label",
+      "C": "A payment receipt",
+      "D": "A shipping box"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "bring photo identification",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "นำพัสดุมาเอง แต่ไม่ได้ขอกล่อง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L18-MT02",
+   "talk_type": "meeting_excerpt",
+   "domain": "marketing_sales",
+   "speaker": {
+    "gender": "M",
+    "accent": "US"
+   },
+   "script": [
+    "Thanks for coming, everyone. I have the sales results for our new energy drink. In the first month, we sold twice as many cans as we expected, and several stores have already asked for more.",
+    "I know some of you thought the price was too high. Well, we've got our answer.",
+    "Now, the challenge is production. Our factory can't make enough to meet demand, so we're going to work with a second manufacturer starting in May.",
+    "I'd like the marketing team to hold off on new advertising until then. We don't want customers looking for a product they can't find."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L18-M04",
+     "question_type": "implied_meaning",
+     "difficulty_level": 7,
+     "cefr": "B2",
+     "domain": "marketing_sales",
+     "question": "Why does the speaker say, \"Well, we've got our answer\"?",
+     "options": {
+      "A": "To announce a lower price",
+      "B": "To introduce the results of a survey",
+      "C": "To ask the listeners for their opinions",
+      "D": "To show that the price was not a problem"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "association",
+      "C": "contradiction"
+     },
+     "rationale_th": "ขายได้ 2 เท่าของที่คาด ทั้งที่บางคนว่าแพง = ราคาไม่ใช่ปัญหา",
+     "distractor_notes_th": {
+      "A": "ไม่มีการลดราคา",
+      "B": "ไม่ได้ทำแบบสำรวจ คำตอบมาจากยอดขาย",
+      "C": "เขากำลังสรุป ไม่ได้ถามความเห็น"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M05",
+     "question_type": "detail",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "marketing_sales",
+     "question": "What will happen in May?",
+     "options": {
+      "A": "Another company will help with production.",
+      "B": "A new drink will be launched.",
+      "C": "Prices will go up.",
+      "D": "A new factory will be built."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "work with a second manufacturer starting in May",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ใช้ผู้ผลิตอีกราย ไม่ได้สร้างโรงงาน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M06",
+     "question_type": "next_action_request",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "marketing_sales",
+     "question": "What does the speaker ask the marketing team to do?",
+     "options": {
+      "A": "Visit some stores",
+      "B": "Lower the price",
+      "C": "Delay new advertising",
+      "D": "Design new cans"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "association",
+      "D": "repeated_word"
+     },
+     "rationale_th": "hold off on new advertising = เลื่อนโฆษณาใหม่",
+     "distractor_notes_th": {
+      "A": "ร้านค้าขอสินค้าเพิ่ม แต่ไม่ได้ให้ไปเยี่ยม",
+      "B": "ราคาไม่ได้เปลี่ยน",
+      "D": "cans ซ้ำแต่ไม่ได้ออกแบบใหม่"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L18-MT03",
+   "talk_type": "announcement",
+   "domain": "office_facilities",
+   "speaker": {
+    "gender": "F",
+    "accent": "AU"
+   },
+   "script": [
+    "Attention, all staff. As you know, the parking garage will be repainted this weekend, so it will be closed on Saturday and Sunday.",
+    "Some of you have asked whether you can park on the street instead. Well, the street has two-hour parking limits, and the city checks often.",
+    "If you're coming in this weekend, we suggest taking the train. The station is only a five-minute walk away, and the company will pay for your tickets.",
+    "Just keep your receipts and give them to Ms. Tran in accounting by the end of next week."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L18-M07",
+     "question_type": "implied_meaning",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "office_facilities",
+     "question": "Why does the speaker say, \"the city checks often\"?",
+     "options": {
+      "A": "To praise the city's services",
+      "B": "To warn that street parking may cause problems",
+      "C": "To explain why the garage is closed",
+      "D": "To ask staff to contact the city"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "contradiction",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ที่จอดริมถนนจำกัด 2 ชม. และตรวจบ่อย = เตือนว่าอาจโดนปรับ",
+     "distractor_notes_th": {
+      "A": "ไม่ได้ชม",
+      "C": "โรงจอดรถปิดเพราะทาสี",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M08",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_facilities",
+     "question": "What does the speaker suggest?",
+     "options": {
+      "A": "Walking to the station from home",
+      "B": "Parking on the street",
+      "C": "Working from home",
+      "D": "Using public transportation"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "contradiction",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "we suggest taking the train",
+     "distractor_notes_th": {
+      "A": "เดิน 5 นาทีคือจากสถานีถึงที่ทำงาน",
+      "B": "เธอบอกเป็นนัยว่าไม่ควร",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-M09",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_facilities",
+     "question": "What should staff give to Ms. Tran?",
+     "options": {
+      "A": "Their parking permits",
+      "B": "Their receipts",
+      "C": "Train schedules",
+      "D": "Time sheets"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "mentioned_not_answer",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "keep your receipts and give them to Ms. Tran",
+     "distractor_notes_th": {
+      "A": "เกี่ยวกับที่จอดรถแต่ไม่ได้พูดถึง",
+      "C": "รถไฟถูกพูดถึง แต่ไม่ใช่ตาราง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  }
+ ]
+}

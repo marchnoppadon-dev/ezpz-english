@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S01-P",
+  "lesson": "S01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S01-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B1",
+      "stem": "I ______ a new sales assistant.",
+      "options": {
+        "A": "am",
+        "B": "is",
+        "C": "are",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "ประธาน I ใช้ am",
+      "distractor_notes_th": {
+        "B": "is ใช้กับ he / she / it",
+        "C": "are ใช้กับ you / we / they",
+        "D": "be ต้องผันเป็น am / is / are ก่อนใช้"
+      },
+      "trick_th": "เห็น I → am ทันที ไม่ต้องอ่านทั้งประโยค",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B1",
+      "stem": "She ______ the manager of this hotel.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "ประธาน she ใช้ is",
+      "distractor_notes_th": {
+        "A": "are ใช้กับประธานพหูพจน์",
+        "C": "am ใช้กับ I เท่านั้น",
+        "D": "be ไม่ผัน ใช้ไม่ได้"
+      },
+      "trick_th": "he / she / it → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "My colleagues ______ very friendly.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "are",
+        "D": "isn't"
+      },
+      "key": "C",
+      "rationale_th": "colleagues เติม s เป็นพหูพจน์ ใช้ are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "B": "am ใช้กับ I",
+        "D": "isn't เป็นเอกพจน์ และความหมายปฏิเสธ"
+      },
+      "trick_th": "คำนามลงท้าย -s (พหูพจน์) → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B2",
+      "stem": "Mr. Lee ______ in the office today. He is at home.",
+      "options": {
+        "A": "are",
+        "B": "aren't",
+        "C": "am not",
+        "D": "isn't"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังบอกว่าอยู่บ้าน จึงไม่อยู่ที่ออฟฟิศ Mr. Lee คนเดียวใช้ isn't",
+      "distractor_notes_th": {
+        "A": "are ใช้กับพหูพจน์ และความหมายผิด",
+        "B": "aren't ใช้กับพหูพจน์",
+        "C": "am not ใช้กับ I"
+      },
+      "trick_th": "อ่านประโยคถัดไปเพื่อดูว่าบอกเล่าหรือปฏิเสธ แล้วดูประธาน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B3",
+      "stem": "______ you the new receptionist?",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Am",
+        "D": "Be"
+      },
+      "key": "A",
+      "rationale_th": "คำถามที่ประธานเป็น you ขึ้นต้นด้วย Are",
+      "distractor_notes_th": {
+        "B": "Is ใช้กับ he / she / it",
+        "C": "Am ใช้กับ I",
+        "D": "Be ไม่ผัน"
+      },
+      "trick_th": "ช่องอยู่หน้าประธาน → เป็นคำถาม ดูประธาน you → Are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B3",
+      "stem": "A: Is Nina from Japan?\nB: No, she ______. She's from Korea.",
+      "options": {
+        "A": "is",
+        "B": "isn't",
+        "C": "aren't",
+        "D": "doesn't"
+      },
+      "key": "B",
+      "rationale_th": "ตอบ No กับคำถาม Is... ใช้ No, she isn't",
+      "distractor_notes_th": {
+        "A": "No คู่กับรูปปฏิเสธ",
+        "C": "aren't ใช้กับพหูพจน์",
+        "D": "doesn't ใช้ตอบคำถาม Does"
+      },
+      "trick_th": "คำถามขึ้นด้วย Is → ตอบด้วย is / isn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B5",
+      "stem": "This ______ Mark. He works in the IT department.",
+      "options": {
+        "A": "are",
+        "B": "am",
+        "C": "is",
+        "D": "be"
+      },
+      "key": "C",
+      "rationale_th": "แนะนำคนหนึ่งคนใช้ This is",
+      "distractor_notes_th": {
+        "A": "are ใช้กับหลายคน",
+        "B": "am ใช้กับ I",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "This is + ชื่อ = แนะนำคน จำเป็นวลีเดียว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B5",
+      "stem": "I'm ______ engineer at a car company.",
+      "options": {
+        "A": "a",
+        "B": "the",
+        "C": "in",
+        "D": "an"
+      },
+      "key": "D",
+      "rationale_th": "engineer ขึ้นต้นด้วยเสียงสระ ใช้ an",
+      "distractor_notes_th": {
+        "A": "a ใช้กับเสียงพยัญชนะ",
+        "B": "บอกอาชีพใช้ a / an ไม่ใช้ the",
+        "C": "in ไม่ได้ใช้หน้าอาชีพ"
+      },
+      "trick_th": "I'm + a / an + อาชีพ · คำแรกขึ้นด้วยเสียงสระ (a e i o u) → an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "The meeting room ______ on the third floor.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "The meeting room เป็นห้องเดียว ใช้ is",
+      "distractor_notes_th": {
+        "B": "are ใช้กับพหูพจน์",
+        "C": "am ใช้กับ I",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "สิ่งของชิ้นเดียว → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "Tom and Jane ______ in the same team.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "isn't"
+      },
+      "key": "B",
+      "rationale_th": "Tom and Jane = 2 คน ใช้ are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับคนเดียว",
+        "C": "am ใช้กับ I",
+        "D": "isn't เป็นเอกพจน์"
+      },
+      "trick_th": "ชื่อ + and + ชื่อ = หลายคน → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B2",
+      "stem": "We ______ busy right now, so we can help you.",
+      "options": {
+        "A": "isn't",
+        "B": "am not",
+        "C": "aren't",
+        "D": "not"
+      },
+      "key": "C",
+      "rationale_th": "ช่วยได้เพราะไม่ยุ่ง ประธาน we ใช้ aren't",
+      "distractor_notes_th": {
+        "A": "isn't ใช้กับเอกพจน์",
+        "B": "am not ใช้กับ I",
+        "D": "not ต้องมี are อยู่หน้า"
+      },
+      "trick_th": "so we can help → ต้องไม่ยุ่ง (ปฏิเสธ) แล้วดูประธาน we → aren't",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B3",
+      "stem": "A: Are your customers happy with the new menu?\nB: Yes, ______.",
+      "options": {
+        "A": "it is",
+        "B": "he is",
+        "C": "we are",
+        "D": "they are"
+      },
+      "key": "D",
+      "rationale_th": "your customers เป็นพหูพจน์ แทนด้วย they",
+      "distractor_notes_th": {
+        "A": "it ใช้แทนสิ่งของชิ้นเดียว",
+        "B": "he ใช้แทนผู้ชายคนเดียว",
+        "C": "we รวมผู้พูดด้วย แต่ถามถึงลูกค้า"
+      },
+      "trick_th": "ตอบสั้นใช้สรรพนามแทนประธานในคำถาม: customers → they",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B5",
+      "stem": "I'm ______ Chiang Mai, but I work in Bangkok.",
+      "options": {
+        "A": "from",
+        "B": "in",
+        "C": "at",
+        "D": "of"
+      },
+      "key": "A",
+      "rationale_th": "บอกบ้านเกิดใช้ I'm from",
+      "distractor_notes_th": {
+        "B": "I'm in Chiang Mai = ตอนนี้อยู่เชียงใหม่ ขัดกับ work in Bangkok",
+        "C": "at ใช้กับจุดหรือที่อยู่ ไม่ใช้กับเมือง",
+        "D": "I'm of ไม่ใช้บอกที่มา"
+      },
+      "trick_th": "I'm from + ที่มา จำคู่กัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "Everyone in my office ______ very kind.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "everyone เป็นเอกพจน์ แม้ความหมายเป็นทุกคน",
+      "distractor_notes_th": {
+        "A": "everyone ใช้กริยาเอกพจน์",
+        "C": "am ใช้กับ I",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "everyone / everybody / someone → is (คนไทยพลาดบ่อย)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

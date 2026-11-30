@@ -1,0 +1,1498 @@
+{
+  "set_id": "P2-001",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_number": 0.5,
+    "after_prompt": 1.0,
+    "between_responses": 0.8,
+    "after_directions": 2.0,
+    "after_item": 5
+  },
+  "exam_file": "P2-001_exam.mp3",
+  "exam_duration_sec": 573.8,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 16.92
+    },
+    {
+      "segment": "P2-001-01:number",
+      "start": 18.92,
+      "end": 20.89
+    },
+    {
+      "segment": "P2-001-01:prompt",
+      "start": 21.39,
+      "end": 23.55
+    },
+    {
+      "segment": "P2-001-01:A",
+      "start": 24.55,
+      "end": 27.04
+    },
+    {
+      "segment": "P2-001-01:B",
+      "start": 27.84,
+      "end": 30.51
+    },
+    {
+      "segment": "P2-001-01:C",
+      "start": 31.31,
+      "end": 34.07
+    },
+    {
+      "segment": "P2-001-02:number",
+      "start": 39.07,
+      "end": 40.94
+    },
+    {
+      "segment": "P2-001-02:prompt",
+      "start": 41.44,
+      "end": 44.2
+    },
+    {
+      "segment": "P2-001-02:A",
+      "start": 45.2,
+      "end": 48.44
+    },
+    {
+      "segment": "P2-001-02:B",
+      "start": 49.24,
+      "end": 51.95
+    },
+    {
+      "segment": "P2-001-02:C",
+      "start": 52.75,
+      "end": 55.34
+    },
+    {
+      "segment": "P2-001-03:number",
+      "start": 60.34,
+      "end": 62.24
+    },
+    {
+      "segment": "P2-001-03:prompt",
+      "start": 62.74,
+      "end": 65.76
+    },
+    {
+      "segment": "P2-001-03:A",
+      "start": 66.76,
+      "end": 69.57
+    },
+    {
+      "segment": "P2-001-03:B",
+      "start": 70.37,
+      "end": 72.72
+    },
+    {
+      "segment": "P2-001-03:C",
+      "start": 73.52,
+      "end": 76.38
+    },
+    {
+      "segment": "P2-001-04:number",
+      "start": 81.38,
+      "end": 83.25
+    },
+    {
+      "segment": "P2-001-04:prompt",
+      "start": 83.75,
+      "end": 86.46
+    },
+    {
+      "segment": "P2-001-04:A",
+      "start": 87.46,
+      "end": 89.55
+    },
+    {
+      "segment": "P2-001-04:B",
+      "start": 90.35,
+      "end": 92.78
+    },
+    {
+      "segment": "P2-001-04:C",
+      "start": 93.58,
+      "end": 96.53
+    },
+    {
+      "segment": "P2-001-05:number",
+      "start": 101.53,
+      "end": 103.47
+    },
+    {
+      "segment": "P2-001-05:prompt",
+      "start": 103.97,
+      "end": 106.01
+    },
+    {
+      "segment": "P2-001-05:A",
+      "start": 107.01,
+      "end": 109.58
+    },
+    {
+      "segment": "P2-001-05:B",
+      "start": 110.38,
+      "end": 112.95
+    },
+    {
+      "segment": "P2-001-05:C",
+      "start": 113.75,
+      "end": 115.93
+    },
+    {
+      "segment": "P2-001-06:number",
+      "start": 120.93,
+      "end": 122.95
+    },
+    {
+      "segment": "P2-001-06:prompt",
+      "start": 123.45,
+      "end": 126.62
+    },
+    {
+      "segment": "P2-001-06:A",
+      "start": 127.62,
+      "end": 130.09
+    },
+    {
+      "segment": "P2-001-06:B",
+      "start": 130.89,
+      "end": 133.82
+    },
+    {
+      "segment": "P2-001-06:C",
+      "start": 134.62,
+      "end": 137.47
+    },
+    {
+      "segment": "P2-001-07:number",
+      "start": 142.47,
+      "end": 144.63
+    },
+    {
+      "segment": "P2-001-07:prompt",
+      "start": 145.13,
+      "end": 148.52
+    },
+    {
+      "segment": "P2-001-07:A",
+      "start": 149.52,
+      "end": 151.72
+    },
+    {
+      "segment": "P2-001-07:B",
+      "start": 152.52,
+      "end": 154.83
+    },
+    {
+      "segment": "P2-001-07:C",
+      "start": 155.63,
+      "end": 157.76
+    },
+    {
+      "segment": "P2-001-08:number",
+      "start": 162.76,
+      "end": 164.9
+    },
+    {
+      "segment": "P2-001-08:prompt",
+      "start": 165.4,
+      "end": 168.14
+    },
+    {
+      "segment": "P2-001-08:A",
+      "start": 169.14,
+      "end": 171.06
+    },
+    {
+      "segment": "P2-001-08:B",
+      "start": 171.86,
+      "end": 174.02
+    },
+    {
+      "segment": "P2-001-08:C",
+      "start": 174.82,
+      "end": 177.31
+    },
+    {
+      "segment": "P2-001-09:number",
+      "start": 182.31,
+      "end": 184.45
+    },
+    {
+      "segment": "P2-001-09:prompt",
+      "start": 184.95,
+      "end": 188.21
+    },
+    {
+      "segment": "P2-001-09:A",
+      "start": 189.21,
+      "end": 192.0
+    },
+    {
+      "segment": "P2-001-09:B",
+      "start": 192.8,
+      "end": 194.86
+    },
+    {
+      "segment": "P2-001-09:C",
+      "start": 195.66,
+      "end": 198.3
+    },
+    {
+      "segment": "P2-001-10:number",
+      "start": 203.3,
+      "end": 205.48
+    },
+    {
+      "segment": "P2-001-10:prompt",
+      "start": 205.98,
+      "end": 209.39
+    },
+    {
+      "segment": "P2-001-10:A",
+      "start": 210.39,
+      "end": 213.56
+    },
+    {
+      "segment": "P2-001-10:B",
+      "start": 214.36,
+      "end": 217.48
+    },
+    {
+      "segment": "P2-001-10:C",
+      "start": 218.28,
+      "end": 221.21
+    },
+    {
+      "segment": "P2-001-11:number",
+      "start": 226.21,
+      "end": 228.46
+    },
+    {
+      "segment": "P2-001-11:prompt",
+      "start": 228.96,
+      "end": 232.66
+    },
+    {
+      "segment": "P2-001-11:A",
+      "start": 233.66,
+      "end": 236.9
+    },
+    {
+      "segment": "P2-001-11:B",
+      "start": 237.7,
+      "end": 240.41
+    },
+    {
+      "segment": "P2-001-11:C",
+      "start": 241.21,
+      "end": 243.64
+    },
+    {
+      "segment": "P2-001-12:number",
+      "start": 248.64,
+      "end": 250.77
+    },
+    {
+      "segment": "P2-001-12:prompt",
+      "start": 251.27,
+      "end": 254.18
+    },
+    {
+      "segment": "P2-001-12:A",
+      "start": 255.18,
+      "end": 257.91
+    },
+    {
+      "segment": "P2-001-12:B",
+      "start": 258.71,
+      "end": 261.52
+    },
+    {
+      "segment": "P2-001-12:C",
+      "start": 262.32,
+      "end": 264.96
+    },
+    {
+      "segment": "P2-001-13:number",
+      "start": 269.96,
+      "end": 272.07
+    },
+    {
+      "segment": "P2-001-13:prompt",
+      "start": 272.57,
+      "end": 275.43
+    },
+    {
+      "segment": "P2-001-13:A",
+      "start": 276.43,
+      "end": 279.31
+    },
+    {
+      "segment": "P2-001-13:B",
+      "start": 280.11,
+      "end": 282.84
+    },
+    {
+      "segment": "P2-001-13:C",
+      "start": 283.64,
+      "end": 286.67
+    },
+    {
+      "segment": "P2-001-14:number",
+      "start": 291.67,
+      "end": 293.61
+    },
+    {
+      "segment": "P2-001-14:prompt",
+      "start": 294.11,
+      "end": 297.26
+    },
+    {
+      "segment": "P2-001-14:A",
+      "start": 298.26,
+      "end": 302.22
+    },
+    {
+      "segment": "P2-001-14:B",
+      "start": 303.02,
+      "end": 307.1
+    },
+    {
+      "segment": "P2-001-14:C",
+      "start": 307.9,
+      "end": 312.05
+    },
+    {
+      "segment": "P2-001-15:number",
+      "start": 317.05,
+      "end": 319.18
+    },
+    {
+      "segment": "P2-001-15:prompt",
+      "start": 319.68,
+      "end": 324.15
+    },
+    {
+      "segment": "P2-001-15:A",
+      "start": 325.15,
+      "end": 327.64
+    },
+    {
+      "segment": "P2-001-15:B",
+      "start": 328.44,
+      "end": 331.13
+    },
+    {
+      "segment": "P2-001-15:C",
+      "start": 331.93,
+      "end": 336.35
+    },
+    {
+      "segment": "P2-001-16:number",
+      "start": 341.35,
+      "end": 343.51
+    },
+    {
+      "segment": "P2-001-16:prompt",
+      "start": 344.01,
+      "end": 347.15
+    },
+    {
+      "segment": "P2-001-16:A",
+      "start": 348.15,
+      "end": 350.58
+    },
+    {
+      "segment": "P2-001-16:B",
+      "start": 351.38,
+      "end": 354.35
+    },
+    {
+      "segment": "P2-001-16:C",
+      "start": 355.15,
+      "end": 357.84
+    },
+    {
+      "segment": "P2-001-17:number",
+      "start": 362.84,
+      "end": 365.02
+    },
+    {
+      "segment": "P2-001-17:prompt",
+      "start": 365.52,
+      "end": 369.75
+    },
+    {
+      "segment": "P2-001-17:A",
+      "start": 370.75,
+      "end": 375.38
+    },
+    {
+      "segment": "P2-001-17:B",
+      "start": 376.18,
+      "end": 381.05
+    },
+    {
+      "segment": "P2-001-17:C",
+      "start": 381.85,
+      "end": 385.81
+    },
+    {
+      "segment": "P2-001-18:number",
+      "start": 390.81,
+      "end": 393.0
+    },
+    {
+      "segment": "P2-001-18:prompt",
+      "start": 393.5,
+      "end": 396.76
+    },
+    {
+      "segment": "P2-001-18:A",
+      "start": 397.76,
+      "end": 401.29
+    },
+    {
+      "segment": "P2-001-18:B",
+      "start": 402.09,
+      "end": 405.09
+    },
+    {
+      "segment": "P2-001-18:C",
+      "start": 405.89,
+      "end": 409.27
+    },
+    {
+      "segment": "P2-001-19:number",
+      "start": 414.27,
+      "end": 416.53
+    },
+    {
+      "segment": "P2-001-19:prompt",
+      "start": 417.03,
+      "end": 419.88
+    },
+    {
+      "segment": "P2-001-19:A",
+      "start": 420.88,
+      "end": 423.74
+    },
+    {
+      "segment": "P2-001-19:B",
+      "start": 424.54,
+      "end": 427.18
+    },
+    {
+      "segment": "P2-001-19:C",
+      "start": 427.98,
+      "end": 430.31
+    },
+    {
+      "segment": "P2-001-20:number",
+      "start": 435.31,
+      "end": 437.61
+    },
+    {
+      "segment": "P2-001-20:prompt",
+      "start": 438.11,
+      "end": 441.78
+    },
+    {
+      "segment": "P2-001-20:A",
+      "start": 442.78,
+      "end": 445.83
+    },
+    {
+      "segment": "P2-001-20:B",
+      "start": 446.63,
+      "end": 449.18
+    },
+    {
+      "segment": "P2-001-20:C",
+      "start": 449.98,
+      "end": 453.62
+    },
+    {
+      "segment": "P2-001-21:number",
+      "start": 458.62,
+      "end": 460.83
+    },
+    {
+      "segment": "P2-001-21:prompt",
+      "start": 461.33,
+      "end": 464.55
+    },
+    {
+      "segment": "P2-001-21:A",
+      "start": 465.55,
+      "end": 467.78
+    },
+    {
+      "segment": "P2-001-21:B",
+      "start": 468.58,
+      "end": 471.99
+    },
+    {
+      "segment": "P2-001-21:C",
+      "start": 472.79,
+      "end": 475.12
+    },
+    {
+      "segment": "P2-001-22:number",
+      "start": 480.12,
+      "end": 482.25
+    },
+    {
+      "segment": "P2-001-22:prompt",
+      "start": 482.75,
+      "end": 487.02
+    },
+    {
+      "segment": "P2-001-22:A",
+      "start": 488.02,
+      "end": 491.12
+    },
+    {
+      "segment": "P2-001-22:B",
+      "start": 491.92,
+      "end": 495.09
+    },
+    {
+      "segment": "P2-001-22:C",
+      "start": 495.89,
+      "end": 498.7
+    },
+    {
+      "segment": "P2-001-23:number",
+      "start": 503.7,
+      "end": 505.95
+    },
+    {
+      "segment": "P2-001-23:prompt",
+      "start": 506.45,
+      "end": 510.77
+    },
+    {
+      "segment": "P2-001-23:A",
+      "start": 511.77,
+      "end": 514.99
+    },
+    {
+      "segment": "P2-001-23:B",
+      "start": 515.79,
+      "end": 518.84
+    },
+    {
+      "segment": "P2-001-23:C",
+      "start": 519.64,
+      "end": 522.28
+    },
+    {
+      "segment": "P2-001-24:number",
+      "start": 527.28,
+      "end": 529.2
+    },
+    {
+      "segment": "P2-001-24:prompt",
+      "start": 529.7,
+      "end": 534.3
+    },
+    {
+      "segment": "P2-001-24:A",
+      "start": 535.3,
+      "end": 537.75
+    },
+    {
+      "segment": "P2-001-24:B",
+      "start": 538.55,
+      "end": 541.17
+    },
+    {
+      "segment": "P2-001-24:C",
+      "start": 541.97,
+      "end": 545.47
+    },
+    {
+      "segment": "P2-001-25:number",
+      "start": 550.47,
+      "end": 552.66
+    },
+    {
+      "segment": "P2-001-25:prompt",
+      "start": 553.16,
+      "end": 556.56
+    },
+    {
+      "segment": "P2-001-25:A",
+      "start": 557.56,
+      "end": 560.95
+    },
+    {
+      "segment": "P2-001-25:B",
+      "start": 561.75,
+      "end": 565.2
+    },
+    {
+      "segment": "P2-001-25:C",
+      "start": 566.0,
+      "end": 568.84
+    }
+  ],
+  "items": [
+    {
+      "item_id": "P2-001-01",
+      "number": 7,
+      "practice_file": "items/P2-001-01.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-GB-RyanNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-01:number",
+          "start": 0.0,
+          "end": 1.97
+        },
+        {
+          "segment": "P2-001-01:prompt",
+          "start": 2.47,
+          "end": 4.63
+        },
+        {
+          "segment": "P2-001-01:A",
+          "start": 5.63,
+          "end": 8.12
+        },
+        {
+          "segment": "P2-001-01:B",
+          "start": 8.92,
+          "end": 11.59
+        },
+        {
+          "segment": "P2-001-01:C",
+          "start": 12.39,
+          "end": 15.15
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-02",
+      "number": 8,
+      "practice_file": "items/P2-001-02.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-AU-NatashaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-02:number",
+          "start": 0.0,
+          "end": 1.87
+        },
+        {
+          "segment": "P2-001-02:prompt",
+          "start": 2.37,
+          "end": 5.13
+        },
+        {
+          "segment": "P2-001-02:A",
+          "start": 6.13,
+          "end": 9.37
+        },
+        {
+          "segment": "P2-001-02:B",
+          "start": 10.17,
+          "end": 12.88
+        },
+        {
+          "segment": "P2-001-02:C",
+          "start": 13.68,
+          "end": 16.28
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-03",
+      "number": 9,
+      "practice_file": "items/P2-001-03.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-CA-LiamNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-03:number",
+          "start": 0.0,
+          "end": 1.9
+        },
+        {
+          "segment": "P2-001-03:prompt",
+          "start": 2.4,
+          "end": 5.42
+        },
+        {
+          "segment": "P2-001-03:A",
+          "start": 6.42,
+          "end": 9.23
+        },
+        {
+          "segment": "P2-001-03:B",
+          "start": 10.03,
+          "end": 12.38
+        },
+        {
+          "segment": "P2-001-03:C",
+          "start": 13.18,
+          "end": 16.04
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-04",
+      "number": 10,
+      "practice_file": "items/P2-001-04.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-US-EmmaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-04:number",
+          "start": 0.0,
+          "end": 1.87
+        },
+        {
+          "segment": "P2-001-04:prompt",
+          "start": 2.37,
+          "end": 5.08
+        },
+        {
+          "segment": "P2-001-04:A",
+          "start": 6.08,
+          "end": 8.17
+        },
+        {
+          "segment": "P2-001-04:B",
+          "start": 8.97,
+          "end": 11.4
+        },
+        {
+          "segment": "P2-001-04:C",
+          "start": 12.2,
+          "end": 15.15
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-05",
+      "number": 11,
+      "practice_file": "items/P2-001-05.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-AU-WilliamMultilingualNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-05:number",
+          "start": 0.0,
+          "end": 1.94
+        },
+        {
+          "segment": "P2-001-05:prompt",
+          "start": 2.44,
+          "end": 4.48
+        },
+        {
+          "segment": "P2-001-05:A",
+          "start": 5.48,
+          "end": 8.05
+        },
+        {
+          "segment": "P2-001-05:B",
+          "start": 8.85,
+          "end": 11.42
+        },
+        {
+          "segment": "P2-001-05:C",
+          "start": 12.22,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-06",
+      "number": 12,
+      "practice_file": "items/P2-001-06.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-CA-ClaraNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-06:number",
+          "start": 0.0,
+          "end": 2.02
+        },
+        {
+          "segment": "P2-001-06:prompt",
+          "start": 2.52,
+          "end": 5.68
+        },
+        {
+          "segment": "P2-001-06:A",
+          "start": 6.68,
+          "end": 9.16
+        },
+        {
+          "segment": "P2-001-06:B",
+          "start": 9.96,
+          "end": 12.88
+        },
+        {
+          "segment": "P2-001-06:C",
+          "start": 13.68,
+          "end": 16.54
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-07",
+      "number": 13,
+      "practice_file": "items/P2-001-07.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-US-AndrewNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-07:number",
+          "start": 0.0,
+          "end": 2.16
+        },
+        {
+          "segment": "P2-001-07:prompt",
+          "start": 2.66,
+          "end": 6.04
+        },
+        {
+          "segment": "P2-001-07:A",
+          "start": 7.04,
+          "end": 9.25
+        },
+        {
+          "segment": "P2-001-07:B",
+          "start": 10.05,
+          "end": 12.36
+        },
+        {
+          "segment": "P2-001-07:C",
+          "start": 13.16,
+          "end": 15.29
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-08",
+      "number": 14,
+      "practice_file": "items/P2-001-08.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-GB-SoniaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-08:number",
+          "start": 0.0,
+          "end": 2.14
+        },
+        {
+          "segment": "P2-001-08:prompt",
+          "start": 2.64,
+          "end": 5.37
+        },
+        {
+          "segment": "P2-001-08:A",
+          "start": 6.37,
+          "end": 8.29
+        },
+        {
+          "segment": "P2-001-08:B",
+          "start": 9.09,
+          "end": 11.25
+        },
+        {
+          "segment": "P2-001-08:C",
+          "start": 12.05,
+          "end": 14.55
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-09",
+      "number": 15,
+      "practice_file": "items/P2-001-09.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-AU-WilliamMultilingualNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-09:number",
+          "start": 0.0,
+          "end": 2.14
+        },
+        {
+          "segment": "P2-001-09:prompt",
+          "start": 2.64,
+          "end": 5.9
+        },
+        {
+          "segment": "P2-001-09:A",
+          "start": 6.9,
+          "end": 9.68
+        },
+        {
+          "segment": "P2-001-09:B",
+          "start": 10.48,
+          "end": 12.55
+        },
+        {
+          "segment": "P2-001-09:C",
+          "start": 13.35,
+          "end": 15.99
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-10",
+      "number": 16,
+      "practice_file": "items/P2-001-10.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-CA-ClaraNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-10:number",
+          "start": 0.0,
+          "end": 2.18
+        },
+        {
+          "segment": "P2-001-10:prompt",
+          "start": 2.68,
+          "end": 6.09
+        },
+        {
+          "segment": "P2-001-10:A",
+          "start": 7.09,
+          "end": 10.26
+        },
+        {
+          "segment": "P2-001-10:B",
+          "start": 11.06,
+          "end": 14.18
+        },
+        {
+          "segment": "P2-001-10:C",
+          "start": 14.98,
+          "end": 17.91
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-11",
+      "number": 17,
+      "practice_file": "items/P2-001-11.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-US-AndrewNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-11:number",
+          "start": 0.0,
+          "end": 2.26
+        },
+        {
+          "segment": "P2-001-11:prompt",
+          "start": 2.76,
+          "end": 6.45
+        },
+        {
+          "segment": "P2-001-11:A",
+          "start": 7.45,
+          "end": 10.69
+        },
+        {
+          "segment": "P2-001-11:B",
+          "start": 11.49,
+          "end": 14.2
+        },
+        {
+          "segment": "P2-001-11:C",
+          "start": 15.0,
+          "end": 17.43
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-12",
+      "number": 18,
+      "practice_file": "items/P2-001-12.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-GB-SoniaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-12:number",
+          "start": 0.0,
+          "end": 2.14
+        },
+        {
+          "segment": "P2-001-12:prompt",
+          "start": 2.64,
+          "end": 5.54
+        },
+        {
+          "segment": "P2-001-12:A",
+          "start": 6.54,
+          "end": 9.28
+        },
+        {
+          "segment": "P2-001-12:B",
+          "start": 10.08,
+          "end": 12.88
+        },
+        {
+          "segment": "P2-001-12:C",
+          "start": 13.68,
+          "end": 16.32
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-13",
+      "number": 19,
+      "practice_file": "items/P2-001-13.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-CA-LiamNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-13:number",
+          "start": 0.0,
+          "end": 2.11
+        },
+        {
+          "segment": "P2-001-13:prompt",
+          "start": 2.61,
+          "end": 5.47
+        },
+        {
+          "segment": "P2-001-13:A",
+          "start": 6.47,
+          "end": 9.35
+        },
+        {
+          "segment": "P2-001-13:B",
+          "start": 10.15,
+          "end": 12.88
+        },
+        {
+          "segment": "P2-001-13:C",
+          "start": 13.68,
+          "end": 16.71
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-14",
+      "number": 20,
+      "practice_file": "items/P2-001-14.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-AU-NatashaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-14:number",
+          "start": 0.0,
+          "end": 1.94
+        },
+        {
+          "segment": "P2-001-14:prompt",
+          "start": 2.44,
+          "end": 5.59
+        },
+        {
+          "segment": "P2-001-14:A",
+          "start": 6.59,
+          "end": 10.55
+        },
+        {
+          "segment": "P2-001-14:B",
+          "start": 11.35,
+          "end": 15.43
+        },
+        {
+          "segment": "P2-001-14:C",
+          "start": 16.23,
+          "end": 20.38
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-15",
+      "number": 21,
+      "practice_file": "items/P2-001-15.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-CA-LiamNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-15:number",
+          "start": 0.0,
+          "end": 2.14
+        },
+        {
+          "segment": "P2-001-15:prompt",
+          "start": 2.64,
+          "end": 7.1
+        },
+        {
+          "segment": "P2-001-15:A",
+          "start": 8.1,
+          "end": 10.6
+        },
+        {
+          "segment": "P2-001-15:B",
+          "start": 11.4,
+          "end": 14.08
+        },
+        {
+          "segment": "P2-001-15:C",
+          "start": 14.88,
+          "end": 19.3
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-16",
+      "number": 22,
+      "practice_file": "items/P2-001-16.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-US-EmmaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-16:number",
+          "start": 0.0,
+          "end": 2.16
+        },
+        {
+          "segment": "P2-001-16:prompt",
+          "start": 2.66,
+          "end": 5.8
+        },
+        {
+          "segment": "P2-001-16:A",
+          "start": 6.8,
+          "end": 9.23
+        },
+        {
+          "segment": "P2-001-16:B",
+          "start": 10.03,
+          "end": 13.0
+        },
+        {
+          "segment": "P2-001-16:C",
+          "start": 13.8,
+          "end": 16.49
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-17",
+      "number": 23,
+      "practice_file": "items/P2-001-17.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-GB-RyanNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-17:number",
+          "start": 0.0,
+          "end": 2.18
+        },
+        {
+          "segment": "P2-001-17:prompt",
+          "start": 2.68,
+          "end": 6.91
+        },
+        {
+          "segment": "P2-001-17:A",
+          "start": 7.91,
+          "end": 12.54
+        },
+        {
+          "segment": "P2-001-17:B",
+          "start": 13.34,
+          "end": 18.21
+        },
+        {
+          "segment": "P2-001-17:C",
+          "start": 19.01,
+          "end": 22.97
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-18",
+      "number": 24,
+      "practice_file": "items/P2-001-18.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-AU-NatashaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-18:number",
+          "start": 0.0,
+          "end": 2.18
+        },
+        {
+          "segment": "P2-001-18:prompt",
+          "start": 2.68,
+          "end": 5.95
+        },
+        {
+          "segment": "P2-001-18:A",
+          "start": 6.95,
+          "end": 10.48
+        },
+        {
+          "segment": "P2-001-18:B",
+          "start": 11.28,
+          "end": 14.28
+        },
+        {
+          "segment": "P2-001-18:C",
+          "start": 15.08,
+          "end": 18.46
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-19",
+      "number": 25,
+      "practice_file": "items/P2-001-19.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-CA-LiamNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-19:number",
+          "start": 0.0,
+          "end": 2.26
+        },
+        {
+          "segment": "P2-001-19:prompt",
+          "start": 2.76,
+          "end": 5.61
+        },
+        {
+          "segment": "P2-001-19:A",
+          "start": 6.61,
+          "end": 9.47
+        },
+        {
+          "segment": "P2-001-19:B",
+          "start": 10.27,
+          "end": 12.91
+        },
+        {
+          "segment": "P2-001-19:C",
+          "start": 13.71,
+          "end": 16.04
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-20",
+      "number": 26,
+      "practice_file": "items/P2-001-20.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-US-EmmaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-20:number",
+          "start": 0.0,
+          "end": 2.3
+        },
+        {
+          "segment": "P2-001-20:prompt",
+          "start": 2.8,
+          "end": 6.48
+        },
+        {
+          "segment": "P2-001-20:A",
+          "start": 7.48,
+          "end": 10.52
+        },
+        {
+          "segment": "P2-001-20:B",
+          "start": 11.32,
+          "end": 13.87
+        },
+        {
+          "segment": "P2-001-20:C",
+          "start": 14.67,
+          "end": 18.32
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-21",
+      "number": 27,
+      "practice_file": "items/P2-001-21.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-AU-WilliamMultilingualNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-21:number",
+          "start": 0.0,
+          "end": 2.21
+        },
+        {
+          "segment": "P2-001-21:prompt",
+          "start": 2.71,
+          "end": 5.92
+        },
+        {
+          "segment": "P2-001-21:A",
+          "start": 6.92,
+          "end": 9.16
+        },
+        {
+          "segment": "P2-001-21:B",
+          "start": 9.96,
+          "end": 13.36
+        },
+        {
+          "segment": "P2-001-21:C",
+          "start": 14.16,
+          "end": 16.49
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-22",
+      "number": 28,
+      "practice_file": "items/P2-001-22.mp3",
+      "voice_prompt": "en-GB-RyanNeural",
+      "voice_response": "en-CA-ClaraNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-22:number",
+          "start": 0.0,
+          "end": 2.14
+        },
+        {
+          "segment": "P2-001-22:prompt",
+          "start": 2.64,
+          "end": 6.91
+        },
+        {
+          "segment": "P2-001-22:A",
+          "start": 7.91,
+          "end": 11.0
+        },
+        {
+          "segment": "P2-001-22:B",
+          "start": 11.8,
+          "end": 14.97
+        },
+        {
+          "segment": "P2-001-22:C",
+          "start": 15.77,
+          "end": 18.58
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-23",
+      "number": 29,
+      "practice_file": "items/P2-001-23.mp3",
+      "voice_prompt": "en-AU-NatashaNeural",
+      "voice_response": "en-US-AndrewNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-23:number",
+          "start": 0.0,
+          "end": 2.26
+        },
+        {
+          "segment": "P2-001-23:prompt",
+          "start": 2.76,
+          "end": 7.08
+        },
+        {
+          "segment": "P2-001-23:A",
+          "start": 8.08,
+          "end": 11.29
+        },
+        {
+          "segment": "P2-001-23:B",
+          "start": 12.09,
+          "end": 15.14
+        },
+        {
+          "segment": "P2-001-23:C",
+          "start": 15.94,
+          "end": 18.58
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-24",
+      "number": 30,
+      "practice_file": "items/P2-001-24.mp3",
+      "voice_prompt": "en-CA-LiamNeural",
+      "voice_response": "en-GB-SoniaNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-24:number",
+          "start": 0.0,
+          "end": 1.92
+        },
+        {
+          "segment": "P2-001-24:prompt",
+          "start": 2.42,
+          "end": 7.03
+        },
+        {
+          "segment": "P2-001-24:A",
+          "start": 8.03,
+          "end": 10.48
+        },
+        {
+          "segment": "P2-001-24:B",
+          "start": 11.28,
+          "end": 13.89
+        },
+        {
+          "segment": "P2-001-24:C",
+          "start": 14.69,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "item_id": "P2-001-25",
+      "number": 31,
+      "practice_file": "items/P2-001-25.mp3",
+      "voice_prompt": "en-US-EmmaNeural",
+      "voice_response": "en-CA-LiamNeural",
+      "practice_timeline": [
+        {
+          "segment": "P2-001-25:number",
+          "start": 0.0,
+          "end": 2.18
+        },
+        {
+          "segment": "P2-001-25:prompt",
+          "start": 2.68,
+          "end": 6.09
+        },
+        {
+          "segment": "P2-001-25:A",
+          "start": 7.09,
+          "end": 10.48
+        },
+        {
+          "segment": "P2-001-25:B",
+          "start": 11.28,
+          "end": 14.73
+        },
+        {
+          "segment": "P2-001-25:C",
+          "start": 15.53,
+          "end": 18.36
+        }
+      ]
+    }
+  ]
+}

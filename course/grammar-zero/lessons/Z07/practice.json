@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z07-P",
+  "lesson": "Z07",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z07-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I ______ this book. It's great!",
+      "options": {
+        "A": "have reading",
+        "B": "has read",
+        "C": "have read",
+        "D": "am read"
+      },
+      "key": "C",
+      "rationale_th": "อ่านจบแล้วและยังมีผลตอนนี้ → have + V3",
+      "distractor_notes_th": {
+        "A": "have ต้องตามด้วย V3",
+        "B": "I ใช้ have",
+        "D": "am + V3 เป็น passive ความหมายผิด"
+      },
+      "trick_th": "have / has + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She has lived here ______ 2018.",
+      "options": {
+        "A": "ago",
+        "B": "since",
+        "C": "from",
+        "D": "for"
+      },
+      "key": "B",
+      "rationale_th": "2018 เป็นจุดเวลา → since",
+      "distractor_notes_th": {
+        "A": "ago ใช้กับ Past Simple",
+        "C": "ใช้ from ... to ...",
+        "D": "for ใช้กับช่วงเวลา ไม่ใช่ปี"
+      },
+      "trick_th": "จุดเวลา → since · ช่วงเวลา → for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "We have known each other ______ ten years.",
+      "options": {
+        "A": "during",
+        "B": "since",
+        "C": "ago",
+        "D": "for"
+      },
+      "key": "D",
+      "rationale_th": "ten years เป็นช่วงเวลา → for",
+      "distractor_notes_th": {
+        "A": "during + ช่วงเหตุการณ์ ไม่ใช้กับ Perfect แบบนี้",
+        "B": "ten years เป็นช่วงเวลา",
+        "C": "ago ใช้กับ Past Simple"
+      },
+      "trick_th": "for + จำนวนเวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Have you ______ been to Japan?",
+      "options": {
+        "A": "never",
+        "B": "yet",
+        "C": "already",
+        "D": "ever"
+      },
+      "key": "D",
+      "rationale_th": "ถามประสบการณ์ → Have you ever ...?",
+      "distractor_notes_th": {
+        "A": "never ใช้ในประโยคบอกเล่าแบบปฏิเสธ ไม่ใช้ในคำถาม",
+        "B": "yet อยู่ท้ายประโยค",
+        "C": "already ไม่ใช้ถามประสบการณ์"
+      },
+      "trick_th": "เคย...ไหม → ever",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I ______ him yesterday.",
+      "options": {
+        "A": "saw",
+        "B": "see",
+        "C": "seen",
+        "D": "have seen"
+      },
+      "key": "A",
+      "rationale_th": "yesterday → Past Simple",
+      "distractor_notes_th": {
+        "B": "yesterday เป็นอดีต",
+        "C": "seen ต้องมี have",
+        "D": "yesterday เป็นเวลาที่จบแล้ว ห้ามใช้ Perfect"
+      },
+      "trick_th": "มีเวลาที่จบแล้ว → V2 ไม่ใช่ have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I haven't finished my report ______.",
+      "options": {
+        "A": "still",
+        "B": "yet",
+        "C": "already",
+        "D": "ever"
+      },
+      "key": "B",
+      "rationale_th": "ปฏิเสธ + ท้ายประโยค → yet",
+      "distractor_notes_th": {
+        "A": "still อยู่หน้า haven't",
+        "C": "already ใช้ในประโยคบอกเล่า",
+        "D": "ever ใช้ในคำถาม"
+      },
+      "trick_th": "ยัง...ไม่ → haven't ... yet",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My father ______ his car keys. He can't find them anywhere.",
+      "options": {
+        "A": "have lost",
+        "B": "lost at",
+        "C": "has lost",
+        "D": "has losing"
+      },
+      "key": "C",
+      "rationale_th": "ทำหายแล้วและผลยังอยู่ (ยังหาไม่เจอ)",
+      "distractor_notes_th": {
+        "A": "my father ใช้ has",
+        "B": "ผิดรูป",
+        "D": "has + V3"
+      },
+      "trick_th": "ผลยังอยู่ตอนนี้ → has + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The bus has ______ left. You missed it.",
+      "options": {
+        "A": "ever",
+        "B": "yet",
+        "C": "just",
+        "D": "since"
+      },
+      "key": "C",
+      "rationale_th": "เพิ่งออกไป → has just left",
+      "distractor_notes_th": {
+        "A": "ever ใช้ในคำถาม",
+        "B": "yet อยู่ท้ายประโยค",
+        "D": "since ต้องตามด้วยจุดเวลา"
+      },
+      "trick_th": "เพิ่ง → have + just + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She ______ to London in 2019.",
+      "options": {
+        "A": "went",
+        "B": "has gone",
+        "C": "goes",
+        "D": "has been"
+      },
+      "key": "A",
+      "rationale_th": "in + ปีในอดีต → V2",
+      "distractor_notes_th": {
+        "B": "in 2019 เป็นเวลาที่จบแล้ว",
+        "C": "เป็นปัจจุบัน",
+        "D": "in 2019 ใช้ Past Simple"
+      },
+      "trick_th": "ปีที่ผ่านไป → V2",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Lisa isn't here. She ______ to the bank.",
+      "options": {
+        "A": "went at",
+        "B": "has been",
+        "C": "goes",
+        "D": "has gone"
+      },
+      "key": "D",
+      "rationale_th": "ไปแล้วยังไม่กลับ → has gone",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "has been = ไปแล้วกลับมาแล้ว แต่เธอยังไม่อยู่",
+        "C": "เป็นปัจจุบัน"
+      },
+      "trick_th": "gone = ยังไม่กลับ · been = กลับมาแล้ว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I have ______ eaten durian. I want to try it.",
+      "options": {
+        "A": "already",
+        "B": "never",
+        "C": "ever",
+        "D": "yet"
+      },
+      "key": "B",
+      "rationale_th": "ไม่เคยกิน แต่อยากลอง → never",
+      "distractor_notes_th": {
+        "A": "already = กินแล้ว ขัดกับอยากลอง",
+        "C": "ever ใช้ในคำถาม",
+        "D": "yet อยู่ท้ายประโยค"
+      },
+      "trick_th": "ไม่เคย → have never + V3",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "How long ______ you worked here?",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "do",
+        "D": "did"
+      },
+      "key": "A",
+      "rationale_th": "How long + ทำมาถึงตอนนี้ → have + V3",
+      "distractor_notes_th": {
+        "B": "are + V3 ผิดความหมาย",
+        "C": "do + V3 ผิด",
+        "D": "How long + ทำมาจนถึงตอนนี้ ใช้ Perfect"
+      },
+      "trick_th": "How long ...? → have you + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "When ______ you start learning English?",
+      "options": {
+        "A": "do",
+        "B": "did",
+        "C": "have",
+        "D": "are"
+      },
+      "key": "B",
+      "rationale_th": "When ถามจุดเวลาในอดีต → Did",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "When ถามจุดเวลาที่จบแล้ว ใช้ Past Simple",
+        "D": "are + V1 ผิด"
+      },
+      "trick_th": "When ...? → Past Simple (ไม่ใช้ have)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The company ______ three new shops this year.",
+      "options": {
+        "A": "has opened",
+        "B": "have opened",
+        "C": "opens",
+        "D": "opened at"
+      },
+      "key": "A",
+      "rationale_th": "this year ยังไม่จบ → has + V3",
+      "distractor_notes_th": {
+        "B": "the company ใช้ has",
+        "C": "ไม่ใช่ทำเป็นประจำ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "this year / today (ยังไม่จบ) → have + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

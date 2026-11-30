@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z15-P",
+  "lesson": "Z15",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z15-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "If it ______ tomorrow, we will cancel the trip.",
+      "options": {
+        "A": "rains",
+        "B": "would rain",
+        "C": "rained",
+        "D": "will rain"
+      },
+      "key": "A",
+      "rationale_th": "If แบบ 1: If + V-s, will + V1",
+      "distractor_notes_th": {
+        "B": "หลัง If ห้าม would",
+        "C": "แบบ 1 ใช้ V1/V-s",
+        "D": "หลัง If ห้าม will"
+      },
+      "trick_th": "หลัง If ห้าม will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "If you heat water to 100°C, it ______.",
+      "options": {
+        "A": "would boil",
+        "B": "boiled",
+        "C": "will boiled",
+        "D": "boils"
+      },
+      "key": "D",
+      "rationale_th": "ความจริงทางวิทยาศาสตร์ → แบบ 0: V1, V1",
+      "distractor_notes_th": {
+        "A": "เป็นความจริง ไม่ใช่สมมติ",
+        "B": "ความจริงใช้ปัจจุบัน",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "ความจริง → If + V1, V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "If you study hard, you ______ the exam.",
+      "options": {
+        "A": "passed",
+        "B": "will pass",
+        "C": "will passed",
+        "D": "would pass"
+      },
+      "key": "B",
+      "rationale_th": "เป็นไปได้จริง → will + V1",
+      "distractor_notes_th": {
+        "A": "ผิด tense",
+        "C": "หลัง will ใช้ V1",
+        "D": "เป็นไปได้จริง ใช้ will"
+      },
+      "trick_th": "If + V1, will + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "If I ______ a millionaire, I would buy a house by the sea.",
+      "options": {
+        "A": "were",
+        "B": "would be",
+        "C": "will be",
+        "D": "am"
+      },
+      "key": "A",
+      "rationale_th": "สมมติ → If + were",
+      "distractor_notes_th": {
+        "B": "หลัง If ห้าม would",
+        "C": "หลัง If ห้าม will",
+        "D": "สมมติ (ไม่จริงตอนนี้) ต้องถอยเป็น were"
+      },
+      "trick_th": "ฝัน / ไม่จริง → If + V2 (be → were)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "If I had a car, I ______ drive you home.",
+      "options": {
+        "A": "am",
+        "B": "will",
+        "C": "would",
+        "D": "did"
+      },
+      "key": "C",
+      "rationale_th": "If + V2 → would + V1",
+      "distractor_notes_th": {
+        "A": "am + V1 ผิด",
+        "B": "If + V2 (had) คู่กับ would",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "had (V2) → คู่กับ would",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "If I ______ you, I would apologise.",
+      "options": {
+        "A": "were",
+        "B": "will be",
+        "C": "am",
+        "D": "was being"
+      },
+      "key": "A",
+      "rationale_th": "If I were you = ถ้าฉันเป็นคุณ (ให้คำแนะนำ)",
+      "distractor_notes_th": {
+        "B": "หลัง If ห้าม will",
+        "C": "ให้คำแนะนำแบบสมมติ ใช้ were",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "If I were you → would",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "If I had left earlier, I ______ the bus.",
+      "options": {
+        "A": "caught",
+        "B": "would have caught",
+        "C": "would catch",
+        "D": "will catch"
+      },
+      "key": "B",
+      "rationale_th": "If + had V3 → would have + V3",
+      "distractor_notes_th": {
+        "A": "ผิดแบบ",
+        "C": "เหตุการณ์ในอดีต ต้องเป็น would have V3",
+        "D": "ผิดแบบ"
+      },
+      "trick_th": "had V3 → would have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I will call you if I ______ any news.",
+      "options": {
+        "A": "will hear",
+        "B": "hear",
+        "C": "heard",
+        "D": "would hear"
+      },
+      "key": "B",
+      "rationale_th": "if อยู่ท้ายก็ใช้กฎเดิม: if + V1",
+      "distractor_notes_th": {
+        "A": "หลัง if ห้าม will",
+        "C": "แบบ 1 ใช้ V1",
+        "D": "หลัง if ห้าม would"
+      },
+      "trick_th": "if อยู่ตรงไหน หลัง if ก็ห้าม will",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "You will be late ______ you hurry.",
+      "options": {
+        "A": "when",
+        "B": "if",
+        "C": "because",
+        "D": "unless"
+      },
+      "key": "D",
+      "rationale_th": "unless = if ... not (ถ้าไม่รีบจะสาย)",
+      "distractor_notes_th": {
+        "A": "ความหมายไม่เข้า",
+        "B": "if ทำให้ความหมายกลับ (ถ้ารีบจะสาย)",
+        "C": "ความหมายไม่เข้า"
+      },
+      "trick_th": "unless = if not",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "If she ______ harder, she would have passed.",
+      "options": {
+        "A": "would study",
+        "B": "has studied",
+        "C": "had studied",
+        "D": "studied"
+      },
+      "key": "C",
+      "rationale_th": "แบบ 3 → If + had + V3",
+      "distractor_notes_th": {
+        "A": "หลัง If ห้าม would",
+        "B": "ผิดแบบ",
+        "D": "ผลเป็น would have V3 ต้องใช้ had V3"
+      },
+      "trick_th": "would have V3 ↔ had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "What would you do if you ______ the lottery?",
+      "options": {
+        "A": "will win",
+        "B": "would win",
+        "C": "win",
+        "D": "won"
+      },
+      "key": "D",
+      "rationale_th": "สมมติ → If + V2 won",
+      "distractor_notes_th": {
+        "A": "หลัง if ห้าม will",
+        "B": "หลัง if ห้าม would",
+        "C": "would → If + V2"
+      },
+      "trick_th": "would ↔ If + V2",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "If you mix red and blue, you ______ purple.",
+      "options": {
+        "A": "will got",
+        "B": "would get",
+        "C": "get",
+        "D": "got"
+      },
+      "key": "C",
+      "rationale_th": "ความจริง → V1, V1",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "เป็นความจริง",
+        "D": "ความจริงใช้ปัจจุบัน"
+      },
+      "trick_th": "ความจริง → แบบ 0",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "We would have won if our best player ______ injured.",
+      "options": {
+        "A": "hadn't been",
+        "B": "isn't",
+        "C": "wasn't",
+        "D": "won't be"
+      },
+      "key": "A",
+      "rationale_th": "แบบ 3 ปฏิเสธ → hadn't + been",
+      "distractor_notes_th": {
+        "B": "เป็นเหตุการณ์ในอดีต",
+        "C": "ผลเป็น would have V3 ต้องใช้ had V3",
+        "D": "หลัง if ห้าม will"
+      },
+      "trick_th": "would have V3 ↔ had(n't) V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z15-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "conditionals",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "If I ______ more time, I would learn Japanese.",
+      "options": {
+        "A": "had had",
+        "B": "had",
+        "C": "will have",
+        "D": "have"
+      },
+      "key": "B",
+      "rationale_th": "ไม่จริงตอนนี้ → ถอย have → had",
+      "distractor_notes_th": {
+        "A": "had had เป็นแบบ 3 แต่ผลเป็น would + V1",
+        "C": "หลัง If ห้าม will",
+        "D": "ผล would → ต้องถอยเป็น V2"
+      },
+      "trick_th": "ถอยหลัง 1 ขั้น",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

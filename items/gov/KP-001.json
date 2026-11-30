@@ -1,0 +1,644 @@
+{
+  "set_id": "KP-001",
+  "exam": "ocsc_pak_kor_english_style",
+  "version": 1,
+  "created": "2026-11-27",
+  "note": "EZPZ original diagnostic in the style of the ก.พ. ภาค ก English subject (25 items, pass 13). Written from the public topic scope only; no item copied from any published or recalled exam.",
+  "pass_items": 13,
+  "minutes": 30,
+  "items": [
+    {
+      "item_id": "KP-001-01",
+      "n": 1,
+      "section": "conversation",
+      "question_type": "function",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "A: I'm afraid Mr. Somchai is in a meeting right now.\nB: ______",
+      "options": {
+        "A": "Could I leave a message for him?",
+        "B": "Yes, he is very afraid.",
+        "C": "I'm in a meeting too.",
+        "D": "No, thank you. I'm full."
+      },
+      "key": "A",
+      "rationale_th": "เมื่อคนที่ต้องการคุยด้วยไม่ว่าง ประโยคที่เหมาะคือขอฝากข้อความ I'm afraid ในที่นี้แปลว่า 'เสียใจที่ต้องบอกว่า' ไม่ใช่ 'กลัว'",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "B": "afraid ในประโยค A แปลว่า 'เสียใจที่ต้องบอก' ไม่ใช่ 'กลัว' ตัวเลือกนี้หลงไปตามคำว่า afraid",
+        "C": "ตัวลวงทวนคำ meeting ไม่ได้ตอบสนองว่าคนที่ต้องการคุยด้วยไม่ว่าง",
+        "D": "I'm full แปลว่า 'อิ่มแล้ว' ใช้ตอบตอนถูกชวนกินอาหาร ไม่เกี่ยวกับบทสนทนานี้"
+      }
+    },
+    {
+      "item_id": "KP-001-02",
+      "n": 2,
+      "section": "conversation",
+      "question_type": "function",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "A: Is it OK if I open the window?\nB: ______",
+      "options": {
+        "A": "Yes, the window is very old.",
+        "B": "Sure. It's quite warm in here.",
+        "C": "I don't mind the door at all.",
+        "D": "No, I've already opened it."
+      },
+      "key": "B",
+      "rationale_th": "Is it OK if I...? = ขออนุญาต ตอบ Sure = ได้เลย แล้วบอกเหตุผลว่าห้องร้อน",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "ทวนคำ window และพูดเรื่องหน้าต่างเก่า ไม่ได้ตอบว่าอนุญาตไหม",
+        "C": "พูดถึงประตู ไม่ใช่หน้าต่างที่ถูกขอ",
+        "D": "ปฏิเสธ แต่บอกว่าตัวเองเปิดไปแล้ว ขัดกันเอง"
+      },
+      "trick_th": "Is it OK if I...? = ขออนุญาต → Sure / Go ahead ตัดตัวที่ทวนคำ window และตัวที่ขัดกันเอง"
+    },
+    {
+      "item_id": "KP-001-03",
+      "n": 3,
+      "section": "conversation",
+      "question_type": "function",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "A: Thank you so much for your help with the report.\nB: ______",
+      "options": {
+        "A": "Help yourself.",
+        "B": "Never mind.",
+        "C": "It was my pleasure.",
+        "D": "Same to you."
+      },
+      "key": "C",
+      "rationale_th": "ตอบรับคำขอบคุณใช้ It was my pleasure / You're welcome ส่วน Help yourself ใช้เชิญให้หยิบเอง Never mind ใช้ตอบคำขอโทษ",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "Help yourself ใช้เชิญให้อีกฝ่ายหยิบอาหารหรือของเอง ไม่ได้ตอบคำขอบคุณ",
+        "B": "Never mind ใช้ตอบเมื่ออีกฝ่ายขอโทษ แปลว่า 'ไม่เป็นไร ช่างมันเถอะ'",
+        "D": "Same to you ใช้ตอบคำอวยพร เช่น Have a nice weekend ไม่ใช่คำขอบคุณ"
+      }
+    },
+    {
+      "item_id": "KP-001-04",
+      "n": 4,
+      "section": "conversation",
+      "question_type": "function",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "A: Good morning. I'd like to renew my passport.\nB: Certainly. ______",
+      "options": {
+        "A": "I renewed mine last year.",
+        "B": "How long will you stay renewed?",
+        "C": "Please don't mention it.",
+        "D": "Have you filled in the application form?"
+      },
+      "key": "D",
+      "rationale_th": "เจ้าหน้าที่ตอบรับแล้วถามขั้นตอนต่อไป คือกรอกแบบฟอร์มแล้วหรือยัง ตัวเลือกอื่นไม่ต่อเนื่องกับคำขอ",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "เจ้าหน้าที่ไม่ได้ต่ออายุพาสปอร์ตเอง ประโยคนี้เป็นคำพูดของผู้มาขอรับบริการ",
+        "B": "stay renewed ไม่ใช่สำนวนที่ใช้จริง ตัวลวงทวนคำ renew",
+        "C": "Please don't mention it ใช้ตอบคำขอบคุณ ไม่ใช่ขั้นตอนต่อจากคำขอรับบริการ"
+      }
+    },
+    {
+      "item_id": "KP-001-05",
+      "n": 5,
+      "section": "conversation",
+      "question_type": "function",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "stem": "A: How about having lunch at the new café across the street?\nB: ______ I've heard the food there is great.",
+      "options": {
+        "A": "That sounds like a good idea.",
+        "B": "I'm afraid I can't stand.",
+        "C": "It's across from here.",
+        "D": "No, I've had lunch tomorrow."
+      },
+      "key": "A",
+      "rationale_th": "How about...? เป็นการชวน ประโยคหลังช่องว่างบอกว่าอาหารดี จึงต้องตอบรับคำชวน",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "B": "can't stand แปลว่า 'ทนไม่ได้' ขัดกับประโยคหลังช่องที่บอกว่าอาหารดี",
+        "C": "บอกตำแหน่งร้าน แต่ A ไม่ได้ถามว่าร้านอยู่ไหน ตัวลวงทวนคำ across",
+        "D": "have had (present perfect) ใช้กับ tomorrow ไม่ได้ และปฏิเสธแล้วยังชมอาหารต่อจึงขัดกัน"
+      }
+    },
+    {
+      "item_id": "KP-001-06",
+      "n": 6,
+      "section": "grammar",
+      "question_type": "passive",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "stem": "The new regulations ______ by the committee last month.",
+      "options": {
+        "A": "approve",
+        "B": "approved",
+        "C": "were approved",
+        "D": "have approved"
+      },
+      "key": "C",
+      "rationale_th": "กฎระเบียบถูกอนุมัติ (มี by the committee) ต้องใช้ passive และ last month บอกอดีต จึงเป็น were approved",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "approve เป็น active และเป็นปัจจุบัน ขัดกับ by the committee และ last month",
+        "B": "approved เป็น active อดีต จะแปลว่ากฎระเบียบเป็นผู้อนุมัติเอง ไม่ใช่ผู้ถูกอนุมัติ",
+        "D": "have approved เป็น active present perfect ใช้กับ last month ไม่ได้ และไม่ใช่ passive"
+      }
+    },
+    {
+      "item_id": "KP-001-07",
+      "n": 7,
+      "section": "grammar",
+      "question_type": "agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "The director and his assistant ______ at the seminar right now.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "was",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "ประธานสองคนเชื่อมด้วย and = พหูพจน์ และ right now = ปัจจุบัน: are",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "is ใช้กับประธานเอกพจน์ แต่ A and B เป็นพหูพจน์",
+        "C": "was เป็นอดีตและเอกพจน์ ขัดกับ right now",
+        "D": "be ต้องผันก่อนใช้เป็นกริยาแท้"
+      },
+      "trick_th": "A and B → พหูพจน์ + right now → are"
+    },
+    {
+      "item_id": "KP-001-08",
+      "n": 8,
+      "section": "grammar",
+      "question_type": "conditional",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "stem": "If the budget ______ approved, the project will start in January.",
+      "options": {
+        "A": "is",
+        "B": "will be",
+        "C": "would be",
+        "D": "had been"
+      },
+      "key": "A",
+      "rationale_th": "if แบบที่ 1: ประโยค if ใช้ present (is) ประโยคหลักใช้ will ห้ามใช้ will ในประโยค if",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "B": "ห้ามใช้ will ในประโยค if แม้จะหมายถึงอนาคต ให้ใช้ present แทน",
+        "C": "would be ใช้กับ if แบบที่ 2 คู่กับ would ในประโยคหลัก แต่ประโยคนี้ใช้ will",
+        "D": "had been ใช้กับ if แบบที่ 3 คู่กับ would have + V3 ไม่ใช่ will"
+      }
+    },
+    {
+      "item_id": "KP-001-09",
+      "n": 9,
+      "section": "grammar",
+      "question_type": "tense",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "stem": "She ______ in the public sector since she graduated in 2020.",
+      "options": {
+        "A": "works",
+        "B": "worked",
+        "C": "has worked",
+        "D": "is working"
+      },
+      "key": "C",
+      "rationale_th": "since + จุดเริ่มต้นในอดีต ทำต่อเนื่องถึงปัจจุบัน ใช้ present perfect (has worked)",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "works เป็น present simple ใช้กับ since ไม่ได้ เพราะ since ต้องคู่กับ present perfect",
+        "B": "worked เป็นอดีตที่จบไปแล้ว แต่ since บอกว่ายังทำต่อเนื่องถึงตอนนี้",
+        "D": "is working บอกว่ากำลังทำอยู่ตอนนี้ ไม่ได้บอกช่วงเวลาตั้งแต่อดีตถึงปัจจุบัน"
+      }
+    },
+    {
+      "item_id": "KP-001-10",
+      "n": 10,
+      "section": "grammar",
+      "question_type": "relative",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "The officer ______ handled my request was very helpful.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whom",
+        "D": "whose"
+      },
+      "key": "B",
+      "rationale_th": "officer เป็นคน และช่องว่างทำหน้าที่ประธานของ handled จึงใช้ who",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "which ใช้กับสิ่งของหรือสัตว์ แต่ officer เป็นคน",
+        "C": "whom ใช้เป็นกรรม แต่ช่องว่างตามด้วยกริยา handled จึงต้องเป็นประธาน",
+        "D": "whose ต้องตามด้วยคำนาม (whose + นาม) แต่ช่องว่างตามด้วยกริยา"
+      }
+    },
+    {
+      "item_id": "KP-001-11",
+      "n": 11,
+      "section": "vocabulary",
+      "question_type": "synonym",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "All applicants must submit their documents before the deadline.\nThe word \"submit\" is closest in meaning to ______.",
+      "options": {
+        "A": "hand in",
+        "B": "receive",
+        "C": "copy",
+        "D": "cancel"
+      },
+      "key": "A",
+      "rationale_th": "submit = ยื่น ส่ง ตรงกับ hand in ส่วน receive คือฝั่งผู้รับ",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "B": "receive แปลว่า 'รับ' เป็นการกระทำของฝ่ายผู้รับ ตรงข้ามกับการยื่นส่ง",
+        "C": "copy แปลว่า 'ทำสำเนา' ไม่ได้แปลว่าส่ง",
+        "D": "cancel แปลว่า 'ยกเลิก' ไม่ได้แปลว่าส่ง"
+      }
+    },
+    {
+      "item_id": "KP-001-12",
+      "n": 12,
+      "section": "vocabulary",
+      "question_type": "synonym",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "The city will repair the old bridge next year.\nThe word \"repair\" is closest in meaning to ______.",
+      "options": {
+        "A": "build",
+        "B": "close",
+        "C": "paint",
+        "D": "fix"
+      },
+      "key": "D",
+      "rationale_th": "repair = ซ่อม ตรงกับ fix",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "build = สร้างใหม่ แต่สะพานเก่ามีอยู่แล้ว",
+        "B": "close = ปิด ไม่ใช่ซ่อม",
+        "C": "paint = ทาสี เป็นแค่งานส่วนหนึ่ง ไม่ใช่ความหมายของ repair"
+      },
+      "trick_th": "repair = fix คำพื้นฐานในประกาศงานโยธา ตัด build เพราะ the old bridge มีอยู่แล้ว"
+    },
+    {
+      "item_id": "KP-001-13",
+      "n": 13,
+      "section": "vocabulary",
+      "question_type": "synonym",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "stem": "Due to heavy rain, the outdoor ceremony was postponed.\nThe word \"postponed\" is closest in meaning to ______.",
+      "options": {
+        "A": "cancelled",
+        "B": "moved indoors",
+        "C": "delayed",
+        "D": "shortened"
+      },
+      "key": "C",
+      "rationale_th": "postpone = เลื่อนออกไป ตรงกับ delayed ตัวลวงคือ cancelled (ยกเลิก) ซึ่งหมายถึงไม่จัดเลย",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "cancelled แปลว่า 'ยกเลิก' คือไม่จัดเลย ส่วน postponed ยังจัด แต่เลื่อนไป",
+        "B": "moved indoors แปลว่า 'ย้ายเข้าไปจัดในร่ม' เป็นตัวลวงที่ฟังเข้ากับเรื่องฝนตก แต่ postpone เปลี่ยนเวลา ไม่ใช่สถานที่",
+        "D": "shortened แปลว่า 'ย่อให้สั้นลง' ไม่ได้แปลว่าเลื่อน"
+      }
+    },
+    {
+      "item_id": "KP-001-14",
+      "n": 14,
+      "section": "vocabulary",
+      "question_type": "context",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "The ______ of this survey is to find out what citizens think about public transport.",
+      "options": {
+        "A": "problem",
+        "B": "price",
+        "C": "place",
+        "D": "purpose"
+      },
+      "key": "D",
+      "rationale_th": "The purpose of ... is to + V = จุดประสงค์ของ...คือเพื่อ",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "problem = ปัญหา ไม่เข้ากับ is to find out",
+        "B": "price = ราคา ไม่เข้ากับแบบสำรวจ",
+        "C": "place = สถานที่ ไม่เข้ากับ is to find out"
+      },
+      "trick_th": "The ___ of ... is to + กริยา → purpose (จุดประสงค์)"
+    },
+    {
+      "item_id": "KP-001-15",
+      "n": 15,
+      "section": "vocabulary",
+      "question_type": "antonym",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "stem": "The instructions were quite complicated.\nWhich word is OPPOSITE in meaning to \"complicated\"?",
+      "options": {
+        "A": "careful",
+        "B": "detailed",
+        "C": "simple",
+        "D": "expensive"
+      },
+      "key": "C",
+      "rationale_th": "complicated = ซับซ้อน ตรงข้ามคือ simple (ง่าย) detailed เป็นตัวลวงเพราะความหมายไปทางเดียวกัน",
+      "status": "draft",
+      "pool": "free_gov_diag",
+      "distractor_notes_th": {
+        "A": "careful แปลว่า 'ระมัดระวัง' ไม่ได้ตรงข้ามกับ complicated",
+        "B": "detailed แปลว่า 'ละเอียด' ความหมายไปทางเดียวกับซับซ้อน ไม่ใช่ตรงข้าม",
+        "D": "expensive แปลว่า 'แพง' ไม่เกี่ยวกับความซับซ้อน"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "KP-001-R1",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Ban Suan Municipality: online appointments",
+          "body": "NOTICE TO RESIDENTS\n\nFrom 1 March, Ban Suan Municipality will start an online booking system for the Civil Registration Office. If you need to register a birth or change your address, please book a time on the municipality website at least one day before your visit. Visitors without a booking can still come, but only between 1:00 p.m. and 3:00 p.m.\n\nThe new system will make the office less crowded in the morning, when most people usually come. Staff will also help elderly residents who are not familiar with the internet to book by phone. Please bring your ID card and the original copies of your documents. Photocopies alone will not be accepted.\n\nFor more information, call 053-123-456."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KP-001-16",
+          "n": 16,
+          "section": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 3,
+          "cefr": "B1",
+          "question": "What is the main purpose of the notice?",
+          "options": {
+            "A": "To announce a change in how residents get services",
+            "B": "To ask residents to move to a new address",
+            "C": "To explain why the office will close in March",
+            "D": "To recruit staff for the registration office"
+          },
+          "key": "A",
+          "rationale_th": "ทั้งประกาศพูดถึงระบบนัดหมายออนไลน์แบบใหม่ คือการเปลี่ยนวิธีรับบริการ",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "B": "ประกาศพูดถึงการแจ้งย้ายที่อยู่ (change their address) เป็นแค่ตัวอย่างบริการ ไม่ได้ขอให้ทุกคนย้ายบ้าน",
+            "C": "1 March คือวันเริ่มระบบใหม่ ไม่มีตรงไหนบอกว่าสำนักงานจะปิด",
+            "D": "staff ในประกาศหมายถึงเจ้าหน้าที่ที่ช่วยทางโทรศัพท์ ไม่มีการรับสมัครงาน"
+          }
+        },
+        {
+          "item_id": "KP-001-17",
+          "n": 17,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "question": "When can residents visit the office without an appointment?",
+          "options": {
+            "A": "Before 9:00 a.m.",
+            "B": "Between 1:00 p.m. and 3:00 p.m.",
+            "C": "At any time during office hours",
+            "D": "Only on weekends"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้าแรกบอกว่า walk-in ยังรับ แต่เฉพาะ 13.00–15.00 น.",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "ช่วงเช้าเป็นเวลาที่คนแน่น ประกาศไม่ได้บอกว่ารับ walk-in ก่อน 9 โมง",
+            "C": "during office hours ใช้ในประโยคท้ายกับการโทรสอบถาม ไม่ใช่เวลารับ walk-in",
+            "D": "ประกาศไม่ได้พูดถึงวันหยุดสุดสัปดาห์เลย"
+          }
+        },
+        {
+          "item_id": "KP-001-18",
+          "n": 18,
+          "section": "reading",
+          "question_type": "inference",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "question": "Why does the notice mention the morning?",
+          "options": {
+            "A": "Staff work only in the morning",
+            "B": "The website works only in the morning",
+            "C": "It is usually the busiest time at the office",
+            "D": "Elderly residents prefer to visit then"
+          },
+          "key": "C",
+          "rationale_th": "ระบบใหม่ต้องการลดความแออัดตอนเช้า ซึ่งเป็นเวลาที่คนมามากที่สุด แปลว่าช่วงเช้าคนแน่นที่สุด",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "ประกาศไม่ได้บอกว่าเจ้าหน้าที่ทำงานแค่ช่วงเช้า",
+            "B": "ประกาศไม่ได้บอกว่าเว็บไซต์ใช้ได้เฉพาะช่วงเช้า",
+            "D": "ผู้สูงอายุถูกพูดถึงเรื่องที่ไม่ถนัดใช้อินเทอร์เน็ต ไม่ใช่เรื่องชอบมาตอนเช้า"
+          }
+        },
+        {
+          "item_id": "KP-001-19",
+          "n": 19,
+          "section": "reading",
+          "question_type": "word_in_context",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "question": "The phrase \"familiar with\" in paragraph 2 is closest in meaning to ______.",
+          "options": {
+            "A": "afraid of",
+            "B": "interested in",
+            "C": "related to",
+            "D": "experienced with"
+          },
+          "key": "D",
+          "rationale_th": "not familiar with the internet = ไม่คุ้นเคย ไม่มีประสบการณ์ใช้อินเทอร์เน็ต ตรงกับ experienced with",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "afraid of แปลว่า 'กลัว' ไม่คุ้นเคยไม่ได้แปลว่ากลัว",
+            "B": "interested in แปลว่า 'สนใจ' คนไม่คุ้นเคยกับอินเทอร์เน็ตอาจสนใจก็ได้",
+            "C": "related to แปลว่า 'เกี่ยวข้องกับ' ไม่ได้บอกเรื่องความคุ้นเคย"
+          }
+        },
+        {
+          "item_id": "KP-001-20",
+          "n": 20,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "question": "What must residents bring to their appointment?",
+          "options": {
+            "A": "Only photocopies of their documents",
+            "B": "A page printed from the website",
+            "C": "Their ID card and original documents",
+            "D": "A recent photo of themselves"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้าที่ 2 ให้นำบัตรประชาชนและเอกสารตัวจริง และบอกว่าสำเนาอย่างเดียวไม่รับ (ตัวลวง A)",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "บทความบอกว่าสำเนาอย่างเดียวไม่รับ",
+            "B": "ไม่ได้บอกให้พิมพ์หน้าเว็บมา",
+            "D": "ไม่ได้พูดถึงรูปถ่าย"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "KP-001-R2",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "Orientation training",
+          "body": "To: All new officers\nFrom: Human Resources Division\nSubject: Orientation training\n\nWelcome to the Department of Provincial Development. All officers who joined the department this year are required to attend a two-day training on 18-19 June in Room 401 of the Training Center. You will learn about the department, official documents and the rules for government officials.\n\nOn the afternoon of the second day, you will practise writing official letters in small groups. Lunch and snacks will be provided, but you must travel to the center on your own.\n\nIf you cannot come because of urgent work, please tell your supervisor and our division in writing by 10 June. You can join the next training in September."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KP-001-21",
+          "n": 21,
+          "section": "reading",
+          "question_type": "audience",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "question": "Who is the email written for?",
+          "options": {
+            "A": "Officers who started working this year",
+            "B": "Supervisors of the department",
+            "C": "Trainers at the Training Center",
+            "D": "People applying for jobs"
+          },
+          "key": "A",
+          "rationale_th": "ผู้รับคือ All new officers และเนื้อหาบอกว่าคนที่เข้าทำงานปีนี้ต้องเข้าอบรม",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "B": "ผู้รับคือ All new officers หัวหน้างาน (supervisor) ถูกพูดถึงแค่ว่าต้องแจ้งถ้ามาไม่ได้",
+            "C": "Training Center เป็นแค่สถานที่จัดอบรม ไม่ใช่ผู้รับอีเมล",
+            "D": "ผู้รับคือข้าราชการที่เข้าทำงานแล้ว ไม่ใช่ผู้สมัครงาน"
+          }
+        },
+        {
+          "item_id": "KP-001-22",
+          "n": 22,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "question": "What will participants do on the afternoon of 19 June?",
+          "options": {
+            "A": "Take a test on the code of ethics",
+            "B": "Practise writing official letters in groups",
+            "C": "Visit offices around the province",
+            "D": "Meet the director of the department"
+          },
+          "key": "B",
+          "rationale_th": "อบรม 18–19 มิ.ย. 'บ่ายวันที่สอง' (19 มิ.ย.) แบ่งกลุ่มฝึกเขียนหนังสือราชการ",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "code of ethics เป็นหัวข้อหนึ่งที่สอน ไม่มีการพูดถึงการสอบ",
+            "C": "อบรมจัดที่ Training Center ชั้น 4 ไม่มีการไปดูงานตามสำนักงาน",
+            "D": "อีเมลไม่ได้พูดถึงการพบผู้อำนวยการ"
+          }
+        },
+        {
+          "item_id": "KP-001-23",
+          "n": 23,
+          "section": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "question": "What is NOT provided for participants?",
+          "options": {
+            "A": "Lunch",
+            "B": "Snacks",
+            "C": "Training on official documents",
+            "D": "Transportation"
+          },
+          "key": "D",
+          "rationale_th": "บทความบอกว่ามีอาหารกลางวันและขนมให้ และอบรมเรื่องเอกสารราชการ แต่ต้องเดินทางมาเอง (travel to the center on your own)",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "อีเมลบอกว่ามีอาหารกลางวันให้ (Lunch ... will be provided)",
+            "B": "อีเมลบอกว่ามีของว่างให้ (refreshments will be provided)",
+            "C": "การอบรมเรื่องหนังสือราชการเป็นเนื้อหาหลักของการอบรม จึงมีให้แน่นอน"
+          }
+        },
+        {
+          "item_id": "KP-001-24",
+          "n": 24,
+          "section": "reading",
+          "question_type": "word_in_context",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "question": "The word \"required\" in paragraph 1 is closest in meaning to ______.",
+          "options": {
+            "A": "allowed",
+            "B": "told they must",
+            "C": "invited",
+            "D": "paid"
+          },
+          "key": "B",
+          "rationale_th": "are required to attend = ต้องเข้าร่วม เป็นข้อบังคับ ตรงกับ told they must",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "allowed = อนุญาต ไม่บังคับ",
+            "C": "invited = เชิญ ไม่บังคับ",
+            "D": "paid = ได้รับเงิน ไม่เกี่ยว"
+          },
+          "trick_th": "required to = ต้อง (บังคับ) ตัดคำที่ไม่บังคับ allowed / invited"
+        },
+        {
+          "item_id": "KP-001-25",
+          "n": 25,
+          "section": "reading",
+          "question_type": "inference",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "question": "What will most likely happen to an officer who cannot attend in June?",
+          "options": {
+            "A": "They will lose their position",
+            "B": "They will take the training online",
+            "C": "They will pay a fine",
+            "D": "They will attend the session in September"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าสุดท้ายบอกว่าคนที่ติดภารกิจจะถูกขอให้เข้ารอบถัดไปในเดือนกันยายน",
+          "status": "draft",
+          "pool": "free_gov_diag",
+          "distractor_notes_th": {
+            "A": "อีเมลไม่ได้พูดถึงการเสียตำแหน่ง",
+            "B": "อีเมลไม่ได้พูดถึงการอบรมออนไลน์ ให้ไปเข้ารอบถัดไปแทน",
+            "C": "อีเมลไม่ได้พูดถึงการเสียค่าปรับ"
+          }
+        }
+      ]
+    }
+  ]
+}

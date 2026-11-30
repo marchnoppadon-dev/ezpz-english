@@ -1,0 +1,225 @@
+{
+  "set_id": "UNI-U02-M",
+  "lesson": "U02",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "UNI-U02-M01",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Last weekend.",
+        "B": "It was 500 baht.",
+        "C": "At the night market.",
+        "D": "Because it's cheap."
+      },
+      "key": "C",
+      "rationale_th": "Where ถามสถานที่",
+      "distractor_notes_th": {
+        "A": "ตอบเวลา",
+        "B": "ตอบราคา",
+        "D": "ตอบเหตุผล"
+      },
+      "trick_th": "Where → สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Where did you buy that backpack?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-M02",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "No problem. Any time.",
+        "B": "Never mind.",
+        "C": "I'm sorry to hear that.",
+        "D": "Help yourself."
+      },
+      "key": "A",
+      "rationale_th": "ตอบคำขอบคุณ No problem",
+      "distractor_notes_th": {
+        "B": "ตอบคำขอโทษ",
+        "C": "ใช้กับข่าวร้าย",
+        "D": "เชิญหยิบอาหาร"
+      },
+      "trick_th": "Thank you → No problem / You're welcome",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Thank you for helping me with my homework.\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-M03",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "I'm afraid I can't.",
+        "B": "Yes, I like parties.",
+        "C": "Happy birthday!",
+        "D": "I'd love to."
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังถามเวลาเริ่ม แปลว่าจะไป จึงตอบรับ I'd love to",
+      "distractor_notes_th": {
+        "A": "ปฏิเสธ ขัดกับการถามเวลา",
+        "B": "ตอบ Do you like",
+        "C": "อวยพรวันเกิด ไม่ได้ตอบคำชวน"
+      },
+      "trick_th": "Would you like to...? = ชวน + ประโยคหลังช่องถามรายละเอียด → ตอบรับ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Would you like to come to my birthday party on Saturday?\nB: ______ What time does it start?"
+    },
+    {
+      "item_id": "UNI-U02-M04",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "No, it isn't.",
+        "B": "Yes, it is.",
+        "C": "It's a big library.",
+        "D": "I read on Sundays."
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังบอกเวลาปิด (4 p.m.) แปลว่าเปิด จึงตอบ Yes, it is",
+      "distractor_notes_th": {
+        "A": "ถ้าไม่เปิดก็ไม่ต้องบอกเวลาปิด",
+        "C": "ทวนคำ library ไม่ได้ตอบ",
+        "D": "ทวนคำ Sundays ไม่ได้ตอบ"
+      },
+      "trick_th": "Is...? → Yes, it is / No, it isn't ดูประโยคหลังช่อง (closes at 4 = เปิด) ตัดตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Is the library open on Sundays?\nB: ______ It closes at 4 p.m., though."
+    },
+    {
+      "item_id": "UNI-U02-M05",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "So did I.",
+        "B": "Neither did I.",
+        "C": "I don't think so.",
+        "D": "Me neither."
+      },
+      "key": "A",
+      "rationale_th": "A พูดบอกเล่าในอดีต B เห็นด้วย So did I",
+      "distractor_notes_th": {
+        "B": "ใช้กับประโยคปฏิเสธ",
+        "C": "ไม่เห็นด้วย ขัดกับ The ending was amazing",
+        "D": "ใช้กับประโยคปฏิเสธ"
+      },
+      "trick_th": "ประโยคบอกเล่า (enjoyed) + เห็นด้วย → So did I (ช่วยกริยาตามเวลา: did)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I really enjoyed the movie.\nB: ______ The ending was amazing."
+    },
+    {
+      "item_id": "UNI-U02-M06",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Of course. Go ahead.",
+        "B": "Sure, here it is.",
+        "C": "Sorry, I'm using it right now.",
+        "D": "Yes, you can."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่าต้องชาร์จโทรศัพท์เหมือนกัน จึงปฏิเสธ",
+      "distractor_notes_th": {
+        "A": "อนุญาต ขัดกับประโยคหลัง",
+        "B": "อนุญาต ขัดกับประโยคหลัง",
+        "D": "อนุญาต ขัดกับประโยคหลัง"
+      },
+      "trick_th": "ประโยคหลังช่องตัดสิน: need ... too = ต้องใช้เอง → ปฏิเสธสุภาพ (Sorry, ...)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Can I use your phone charger?\nB: ______ I need to charge my phone too."
+    },
+    {
+      "item_id": "UNI-U02-M07",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "For an hour.",
+        "B": "On my laptop.",
+        "C": "Since last year.",
+        "D": "Several times a day."
+      },
+      "key": "D",
+      "rationale_th": "How often ถามความถี่",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา",
+        "B": "ตอบอุปกรณ์",
+        "C": "ตอบจุดเริ่มต้น"
+      },
+      "trick_th": "How often → ความถี่ (several times a day)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How often do you check your email?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-M08",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "I couldn't agree more.",
+        "B": "I'm not so sure about that.",
+        "C": "So do I.",
+        "D": "Yes, they are."
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังบอกข้อเสียของเรียนออนไลน์ แปลว่าไม่เห็นด้วยกับ A",
+      "distractor_notes_th": {
+        "A": "เห็นด้วย ขัดกับประโยคหลัง",
+        "C": "ใช้ตอบประโยคที่มีกริยา do ของผู้พูด",
+        "D": "เห็นด้วย ขัดกับประโยคหลัง"
+      },
+      "trick_th": "ประโยคหลังช่องค้าน A → ไม่เห็นด้วยแบบสุภาพ I'm not so sure / I don't think so",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Online classes are just as good as classes at school.\nB: ______ It's harder to concentrate at home."
+    }
+  ]
+}

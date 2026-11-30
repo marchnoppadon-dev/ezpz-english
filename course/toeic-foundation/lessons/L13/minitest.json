@@ -1,0 +1,396 @@
+{
+ "set_id": "FND-L13-M",
+ "lesson": "L13",
+ "part": 3,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed like the real Part 3: each conversation plays once; 8 s per question (12 s for graphic) after it ends; pass 7/9",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "conversations": [
+  {
+   "conv_id": "FND-L13-MC01",
+   "domain": "shipping_logistics",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "US"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Hi, I'm calling about an order I placed online last Tuesday. The tracking page still says it's processing, and I need the printer ink by Thursday."
+    },
+    {
+     "speaker": "M",
+     "text": "Let me check. I see. One of the items in your order is on back order, so the whole package is being held."
+    },
+    {
+     "speaker": "W",
+     "text": "Can you send the ink separately? The other items aren't urgent."
+    },
+    {
+     "speaker": "M",
+     "text": "Certainly. I'll split the order and ship the ink by express today at no extra charge."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-M01",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "Why is the woman calling?",
+     "options": {
+      "A": "To complain about damaged goods",
+      "B": "To cancel an order",
+      "C": "To ask about a delayed order",
+      "D": "To change a delivery address"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "โทรถามเรื่องคำสั่งซื้อที่ยังไม่ได้ส่ง",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึงของเสียหาย",
+      "B": "เธอไม่ได้ยกเลิก",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M02",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "Why has the package been held?",
+     "options": {
+      "A": "One item is not in stock",
+      "B": "The address was incorrect",
+      "C": "Payment was not received",
+      "D": "The ink was discontinued"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "มีสินค้าชิ้นหนึ่งค้างส่ง (on back order = ยังไม่มีของ)",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "หมึกพูดถึงแต่ไม่ได้เลิกผลิต"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M03",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "What does the man offer to do?",
+     "options": {
+      "A": "Call the woman on Thursday",
+      "B": "Give a refund",
+      "C": "Cancel the back-ordered item",
+      "D": "Ship part of the order quickly"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "repeated_word",
+      "B": "not_in_stimulus",
+      "C": "association"
+     },
+     "rationale_th": "แยกส่งหมึกแบบด่วนวันนี้ (split the order, ship by express)",
+     "distractor_notes_th": {
+      "A": "Thursday ซ้ำ แต่เป็นวันที่เธอต้องใช้หมึก",
+      "B": "ไม่มีการพูดถึง",
+      "C": "เกี่ยวข้องแต่ไม่ได้เสนอ"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L13-MC02",
+   "domain": "hr_recruiting",
+   "speakers": [
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "UK"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "CA"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M",
+     "text": "Ms. Kwan, thanks for coming in. I've looked over your resume, and your experience managing online stores is impressive."
+    },
+    {
+     "speaker": "W",
+     "text": "Thank you. I really enjoyed building the online shop at my last company. We doubled our sales in two years."
+    },
+    {
+     "speaker": "M",
+     "text": "That's exactly what we need. Our stores are doing well, but our website hasn't been updated in a long time. When could you start if we offered you the position?"
+    },
+    {
+     "speaker": "W",
+     "text": "I'd need to give my current employer a month's notice, so early next month."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-M04",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What is the purpose of the conversation?",
+     "options": {
+      "A": "A sales presentation",
+      "B": "A job interview",
+      "C": "A store opening",
+      "D": "A performance review"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "association",
+      "D": "association"
+     },
+     "rationale_th": "คุยเรื่องเรซูเม่และวันเริ่มงาน จึงเป็นการสัมภาษณ์งาน",
+     "distractor_notes_th": {
+      "A": "พูดถึงยอดขายแต่ไม่ใช่การนำเสนอ",
+      "C": "พูดถึงร้านแต่ไม่มีการเปิดร้าน",
+      "D": "ประเมินผลงานใช้กับพนักงานปัจจุบัน"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M05",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What does the man say about his company's website?",
+     "options": {
+      "A": "It is out of date",
+      "B": "It sells more than the stores",
+      "C": "It was built last year",
+      "D": "It is too expensive"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "hasn't been updated in a long time = ล้าสมัย",
+     "distractor_notes_th": {
+      "B": "กลับกัน: ร้านขายดี",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M06",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "hr_recruiting",
+     "question": "Why can't the woman start immediately?",
+     "options": {
+      "A": "She is finishing a degree",
+      "B": "She is moving to a new city",
+      "C": "She must inform her current employer first",
+      "D": "She needs more training"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ต้องแจ้งลาออกล่วงหน้าหนึ่งเดือน (give notice)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L13-MC03",
+   "domain": "entertainment_community",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "AU"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Excuse me, are there still tickets available for tonight's concert in the park?"
+    },
+    {
+     "speaker": "M",
+     "text": "The concert is actually free, but because of the rain forecast, it's been moved indoors to the community center on Elm Street."
+    },
+    {
+     "speaker": "W",
+     "text": "Oh, I didn't know. Is there parking at the community center?"
+    },
+    {
+     "speaker": "M",
+     "text": "There's a small lot, but it fills up quickly. Most people take the number twelve bus, which stops right in front."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-M07",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What is the conversation mainly about?",
+     "options": {
+      "A": "Joining a community center",
+      "B": "Buying concert tickets",
+      "C": "A new bus route",
+      "D": "Changes to an event"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "mentioned_not_answer",
+      "C": "association"
+     },
+     "rationale_th": "คอนเสิร์ตถูกย้ายสถานที่ (changes to an event)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการสมัครสมาชิก",
+      "B": "ผู้หญิงถามเรื่องตั๋ว แต่คอนเสิร์ตฟรี",
+      "C": "รถเมล์พูดถึงตอนท้ายเท่านั้น"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M08",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "Why was the concert moved?",
+     "options": {
+      "A": "Not enough tickets were sold",
+      "B": "Bad weather is expected",
+      "C": "The park is under repair",
+      "D": "The performers requested it"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "rain forecast = คาดว่าฝนจะตก",
+     "distractor_notes_th": {
+      "A": "คอนเสิร์ตฟรีไม่มีขายตั๋ว",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-M09",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "suggestion_request",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "entertainment_community",
+     "question": "What does the man suggest?",
+     "options": {
+      "A": "Taking public transportation",
+      "B": "Arriving early to find parking",
+      "C": "Buying tickets online",
+      "D": "Bringing an umbrella"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "association",
+      "D": "association"
+     },
+     "rationale_th": "บอกว่าคนส่วนใหญ่นั่งรถเมล์สาย 12 ซึ่งจอดหน้างาน (แนะนำทางอ้อม)",
+     "distractor_notes_th": {
+      "B": "ที่จอดรถเต็มเร็ว เขาไม่ได้แนะนำให้มาเร็ว",
+      "C": "คอนเสิร์ตฟรี",
+      "D": "เกี่ยวกับฝนแต่ไม่ได้พูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

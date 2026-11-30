@@ -1,0 +1,724 @@
+{
+  "set_id": "AB-001",
+  "exam": "ielts_academic_style",
+  "version": 1,
+  "created": "2026-11-28",
+  "minutes": 30,
+  "pass_items": 17,
+  "sections": [
+    [
+      "rd",
+      "การอ่าน"
+    ],
+    [
+      "vc",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "wr",
+      "ภาษาสำหรับเขียน"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "แบบวัดพื้นฐาน ไปเรียนต่อ",
+    "src": "abroad-test",
+    "goal": "เรียนต่อต่างประเทศ",
+    "bar": "ไปเรียนต่อ · แบบวัดพื้นฐาน 24 ข้อ 30 นาที · พร้อมเริ่ม 17 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ เป็นแนว IELTS Academic (อ่าน คำศัพท์ ภาษาสำหรับเขียน) ไม่ใช่ข้อสอบจริงของ IELTS และไม่ใช่การประเมิน band score",
+    "pass_head": "พร้อมเตรียม IELTS 6.0+ แล้ว",
+    "pass_advice": "เริ่มคอร์สได้เลย เน้นบทของหมวดที่ได้ % ต่ำสุดในตาราง",
+    "near_head": "ใกล้พร้อมแล้ว",
+    "near_advice": "เรียนตามลำดับ A02–A05 ก่อน แล้วค่อยต่อส่วนฟังและเขียน",
+    "low_head": "ควรปูพื้นก่อน",
+    "low_advice": "แนะนำ TOEIC Booster หรือคอร์สมหาวิทยาลัย (อ่านบทความยาว) ก่อน แล้วค่อยกลับมาคอร์สนี้",
+    "near_from": 12,
+    "error_note": "ข้อสอบ 24 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ",
+    "lessons": {
+      "rd": "A02, A03, A04",
+      "vc": "A05",
+      "wr": "A09, A10"
+    }
+  },
+  "items": [
+    {
+      "item_id": "AB-001-01",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "exemplified",
+        "B": "exceeded",
+        "C": "examined",
+        "D": "excluded"
+      },
+      "key": "C",
+      "rationale_th": "examine = ศึกษา/ตรวจสอบ",
+      "distractor_notes_th": {
+        "A": "ยกตัวอย่าง",
+        "B": "เกิน",
+        "D": "ไม่รวม"
+      },
+      "trick_th": "study + ___ the effects → examined",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The study ______ the effects of social media on teenagers.",
+      "n": 1
+    },
+    {
+      "item_id": "AB-001-02",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "substance",
+        "B": "substantially",
+        "C": "substantiate",
+        "D": "substantial"
+      },
+      "key": "D",
+      "rationale_th": "a + adj + noun",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "กริยาวิเศษณ์",
+        "C": "กริยา"
+      },
+      "trick_th": "a ___ increase → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "There was a ______ increase in the number of international students.",
+      "n": 2
+    },
+    {
+      "item_id": "AB-001-03",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "collective",
+        "B": "collection",
+        "C": "collected",
+        "D": "collectively"
+      },
+      "key": "C",
+      "rationale_th": "ช่องเป็นกริยาของประโยค (V2)",
+      "distractor_notes_th": {
+        "A": "คุณศัพท์",
+        "B": "คำนาม",
+        "D": "กริยาวิเศษณ์"
+      },
+      "trick_th": "ประธาน + ___ + กรรม → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The researchers ______ data from 300 schools.",
+      "n": 3
+    },
+    {
+      "item_id": "AB-001-04",
+      "section": "vc",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "facts",
+        "B": "factories",
+        "C": "factors",
+        "D": "factions"
+      },
+      "key": "C",
+      "rationale_th": "factor = ปัจจัย",
+      "distractor_notes_th": {
+        "A": "ข้อเท็จจริง",
+        "B": "โรงงาน",
+        "D": "กลุ่มย่อย"
+      },
+      "trick_th": "influence → factors",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "Many ______ influence a student's choice of university.",
+      "n": 4
+    },
+    {
+      "item_id": "AB-001-05",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "similarly",
+        "B": "similarity",
+        "C": "similarities",
+        "D": "similar"
+      },
+      "key": "D",
+      "rationale_th": "adj + noun (results)",
+      "distractor_notes_th": {
+        "A": "กริยาวิเศษณ์",
+        "B": "คำนาม",
+        "C": "คำนามพหูพจน์"
+      },
+      "trick_th": "___ results → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The two methods produced ______ results.",
+      "n": 5
+    },
+    {
+      "item_id": "AB-001-06",
+      "section": "vc",
+      "question_type": "affect_effect",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "affect",
+        "B": "effect",
+        "C": "effective",
+        "D": "affection"
+      },
+      "key": "A",
+      "rationale_th": "affect (กริยา) = ส่งผลต่อ · effect (คำนาม) = ผล",
+      "distractor_notes_th": {
+        "B": "effect เป็นคำนาม",
+        "C": "คุณศัพท์",
+        "D": "ความรักใคร่"
+      },
+      "trick_th": "will + กริยา → affect",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The new rules will ______ all first-year students.",
+      "n": 6
+    },
+    {
+      "item_id": "AB-001-07",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "outlets",
+        "B": "outlines",
+        "C": "outcomes",
+        "D": "outbreaks"
+      },
+      "key": "B",
+      "rationale_th": "outline = สรุปโครงร่าง",
+      "distractor_notes_th": {
+        "A": "ช่องทาง/ร้าน",
+        "C": "ผลลัพธ์",
+        "D": "การระบาด"
+      },
+      "trick_th": "chapter + ___ theories → outlines",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "This chapter ______ the main theories of motivation.",
+      "n": 7
+    },
+    {
+      "item_id": "AB-001-08",
+      "section": "vc",
+      "question_type": "adverb",
+      "rule": "WT1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "sharp",
+        "B": "sharply",
+        "C": "sharpen",
+        "D": "sharpness"
+      },
+      "key": "B",
+      "rationale_th": "ขยายกริยา rose → adverb",
+      "distractor_notes_th": {
+        "A": "adj",
+        "C": "กริยา",
+        "D": "คำนาม"
+      },
+      "trick_th": "กริยา + ___ → -ly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "Prices rose ______ between 2019 and 2023.",
+      "n": 8
+    },
+    {
+      "item_id": "AB-001-09",
+      "section": "wr",
+      "question_type": "graph_verb",
+      "rule": "WT1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "show",
+        "B": "showing",
+        "C": "shows",
+        "D": "is show"
+      },
+      "key": "C",
+      "rationale_th": "ประธานเอกพจน์ + present simple",
+      "distractor_notes_th": {
+        "A": "ไม่เติม s",
+        "B": "ไม่ใช่กริยาแท้",
+        "D": "is + V1 ผิด"
+      },
+      "trick_th": "The graph shows...",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The graph ______ the number of visitors to three museums between 2010 and 2020.",
+      "n": 9
+    },
+    {
+      "item_id": "AB-001-10",
+      "section": "wr",
+      "question_type": "from_to",
+      "rule": "WT1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "from",
+        "B": "at",
+        "C": "in",
+        "D": "on"
+      },
+      "key": "A",
+      "rationale_th": "rose from X to Y",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "from ... to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "The number of students rose ______ 5,000 to 8,000.",
+      "n": 10
+    },
+    {
+      "item_id": "AB-001-11",
+      "section": "wr",
+      "question_type": "conclusion",
+      "rule": "WT2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Finally, here is the end of my essay about it.",
+        "B": "That's all I want to say about this topic.",
+        "C": "So, as you can see, that's basically it.",
+        "D": "In conclusion, I believe the benefits outweigh the drawbacks."
+      },
+      "key": "D",
+      "rationale_th": "สรุปด้วยจุดยืนชัดเจน",
+      "distractor_notes_th": {
+        "A": "ไม่บอกจุดยืน",
+        "B": "ไม่เป็นวิชาการ",
+        "C": "ไม่เป็นวิชาการ"
+      },
+      "trick_th": "conclusion = ย้ำจุดยืน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "Which is the best way to begin the conclusion of an opinion essay?",
+      "n": 11
+    },
+    {
+      "item_id": "AB-001-12",
+      "section": "wr",
+      "question_type": "contrast",
+      "rule": "WT2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "While",
+        "B": "Because",
+        "C": "Despite",
+        "D": "Unless"
+      },
+      "key": "A",
+      "rationale_th": "While = ในขณะที่ (เปรียบเทียบสองความเห็น)",
+      "distractor_notes_th": {
+        "B": "เหตุผล ไม่ใช่ขัดแย้ง",
+        "C": "ต้องตามด้วยคำนาม",
+        "D": "เงื่อนไข"
+      },
+      "trick_th": "some ... others → While / Although",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "______ some people believe that exams are unfair, others argue that they are necessary.",
+      "n": 12
+    },
+    {
+      "item_id": "AB-001-13",
+      "section": "wr",
+      "question_type": "peak",
+      "rule": "WT1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "peak",
+        "B": "pick",
+        "C": "pack",
+        "D": "peek"
+      },
+      "key": "A",
+      "rationale_th": "reach a peak = ขึ้นถึงจุดสูงสุด",
+      "distractor_notes_th": {
+        "B": "เลือก",
+        "C": "ห่อ",
+        "D": "แอบดู"
+      },
+      "trick_th": "reach a peak",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "Sales reached a ______ of 2 million units in 2018.",
+      "n": 13
+    },
+    {
+      "item_id": "AB-001-14",
+      "section": "wr",
+      "question_type": "academic_style",
+      "rule": "WT2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Lots of people think tech is great for school.",
+        "B": "It is widely believed that technology improves education.",
+        "C": "Technology is like super useful for students.",
+        "D": "I reckon gadgets make school way better."
+      },
+      "key": "B",
+      "rationale_th": "It is widely believed that... = รูปแบบวิชาการ",
+      "distractor_notes_th": {
+        "A": "ภาษาพูด",
+        "C": "ภาษาพูด",
+        "D": "สแลง"
+      },
+      "trick_th": "formal = It is ... that / no slang",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "Which sentence uses a formal academic style?",
+      "n": 14
+    },
+    {
+      "item_id": "AB-001-15",
+      "section": "wr",
+      "question_type": "adjective",
+      "rule": "WT1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "dramatic",
+        "B": "dramatically",
+        "C": "drama",
+        "D": "dramatise"
+      },
+      "key": "A",
+      "rationale_th": "a + adj + noun (decline)",
+      "distractor_notes_th": {
+        "B": "adverb",
+        "C": "คำนาม",
+        "D": "กริยา"
+      },
+      "trick_th": "a ___ decline → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "There was a ______ decline in car sales in 2020.",
+      "n": 15
+    },
+    {
+      "item_id": "AB-001-16",
+      "section": "wr",
+      "question_type": "support",
+      "rule": "WT2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "repeat the question several times",
+        "B": "use as many idioms as possible",
+        "C": "write only very short sentences",
+        "D": "give a reason and an example"
+      },
+      "key": "D",
+      "rationale_th": "ย่อหน้าสนับสนุน = เหตุผล + ตัวอย่าง",
+      "distractor_notes_th": {
+        "A": "ไม่ช่วยให้คะแนน",
+        "B": "สำนวนมากเกินไปไม่เหมาะกับงานวิชาการ",
+        "C": "ประโยคหลากหลายได้คะแนนดีกว่า"
+      },
+      "trick_th": "argument = reason + example",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "free_abroad",
+      "stem": "To support an argument in an essay, you should ______.",
+      "n": 16
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "AB-001-RD1",
+      "section": "rd",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Urban Gardens",
+          "body": "Urban gardens are spaces in cities where residents grow vegetables, fruit and flowers. They can be found on rooftops, in empty lots and even inside old factories. In New York, there are now more than 550 community gardens.\n\nSupporters say urban gardens provide fresh food in areas where supermarkets are rare, and that they bring neighbours together. A study in Philadelphia found that cleaning and greening empty lots was linked to a 29 percent fall in gun violence nearby.\n\nUrban gardens also face problems. Land in cities is expensive, so gardens are often removed when developers want to build. In addition, soil in former industrial areas may contain lead or other harmful substances, so it must be tested before food is grown."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "AB-001-17",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า 1: more than 550 community gardens",
+          "distractor_notes_th": {
+            "B": "ข้อความตรงกับบทความ",
+            "C": "บทความระบุไว้ชัด"
+          },
+          "trick_th": "ตัวเลขตรงกัน → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "New York has more than 550 community gardens.",
+          "n": 17
+        },
+        {
+          "item_id": "AB-001-18",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "บทความบอกว่ามีทั้ง rooftops, empty lots, old factories",
+          "distractor_notes_th": {
+            "A": "only ขัดกับบทความ",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "only / all → ระวัง False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Urban gardens are only found on rooftops.",
+          "n": 18
+        },
+        {
+          "item_id": "AB-001-19",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความไม่ได้พูดถึงอายุของผู้ปลูก",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยัน",
+            "B": "ไม่มีข้อมูลขัดแย้ง"
+          },
+          "trick_th": "หาไม่เจอทั้งยืนยันและขัดแย้ง → Not Given",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Most urban gardeners are retired people.",
+          "n": 19
+        },
+        {
+          "item_id": "AB-001-20",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "higher house prices nearby",
+            "B": "more supermarkets in the area",
+            "C": "a fall in violence nearby",
+            "D": "better local school results"
+          },
+          "key": "C",
+          "rationale_th": "29 percent fall in gun violence nearby",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Philadelphia → ย่อหน้า 2",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "The Philadelphia study linked greening empty lots to ______.",
+          "n": 20
+        },
+        {
+          "item_id": "AB-001-21",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "The gardens produce too little food.",
+            "B": "Residents complain about the noise.",
+            "C": "The soil is usually too dry.",
+            "D": "Developers want to build on the land."
+          },
+          "key": "D",
+          "rationale_th": "gardens are often removed when developers want to build",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "removed → ย่อหน้า 3",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Why are urban gardens often removed?",
+          "n": 21
+        },
+        {
+          "item_id": "AB-001-22",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "the soil must be tested",
+            "B": "the land must be bought",
+            "C": "a supermarket must agree",
+            "D": "the garden must be fenced"
+          },
+          "key": "A",
+          "rationale_th": "it must be tested before food is grown",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "before food is grown → ประโยคสุดท้าย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Before food is grown in former industrial areas, ______.",
+          "n": 22
+        },
+        {
+          "item_id": "AB-001-23",
+          "section": "rd",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "Problems facing urban gardens",
+            "B": "Benefits of urban gardens",
+            "C": "Where urban gardens are found",
+            "D": "The history of gardening"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้า 2 พูดถึงข้อดี: fresh food, bring neighbours together, less violence",
+          "distractor_notes_th": {
+            "A": "เป็นย่อหน้า 3",
+            "C": "เป็นย่อหน้า 1",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "heading = ใจความทั้งย่อหน้า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Which heading best fits the second paragraph?",
+          "n": 23
+        },
+        {
+          "item_id": "AB-001-24",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "may contain lead or other harmful substances",
+          "distractor_notes_th": {
+            "B": "ข้อความตรงกับบทความ",
+            "C": "บทความระบุไว้ชัด"
+          },
+          "trick_th": "may contain harmful → may be harmful = True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "free_abroad",
+          "question": "Soil in former industrial areas may be harmful.",
+          "n": 24
+        }
+      ]
+    }
+  ]
+}

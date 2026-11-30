@@ -1,0 +1,489 @@
+{
+  "set_id": "P4-001",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-23",
+  "audio": {"start_number": 71, "gap_after_question_sec": 8, "gap_after_graphic_question_sec": 12},
+  "talks": [
+    {
+      "talk_id": "P4-001-T01", "talk_type": "telephone_message", "domain": "health_clinic",
+      "speaker": {"gender": "F", "accent": "UK"},
+      "script": [
+        "Hello, this message is for Mr. David Okafor. This is Grace calling from Riverside Dental Clinic.",
+        "I'm calling to remind you about your appointment with Dr. Hassan this Thursday at ten thirty.",
+        "Please note that our clinic has moved to a new location. We're now on the second floor of the Lakeview Building, at 45 Harbor Road, right next to the central library.",
+        "Parking is available behind the building and is free for patients. If you need to change your appointment time, please call us at least twenty-four hours in advance.",
+        "Also, please bring your insurance card, since we're updating our records this month. Thank you, and we'll see you on Thursday."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-01", "part": 4, "skill": "listening", "question_type": "purpose",
+          "difficulty_level": 3, "cefr": "A2", "domain": "health_clinic",
+          "question": "Why is the speaker calling?",
+          "options": {"A": "To reschedule an appointment", "B": "To remind a patient of an appointment", "C": "To introduce a new dentist", "D": "To request a payment"},
+          "key": "B",
+          "distractor_types": {"A": "meaning", "C": "association", "D": "not_in_stimulus"},
+          "rationale_th": "ผู้พูดบอกว่า I'm calling to remind you about your appointment คือโทรมาเตือนนัด",
+          "distractor_notes_th": {"A": "เวลานัดยังเหมือนเดิม แค่บอกว่าถ้าจะเปลี่ยนให้โทรมาล่วงหน้า", "C": "Dr. Hassan เป็นทันตแพทย์ที่นัดไว้แล้ว ไม่ได้แนะนำคนใหม่", "D": "ไม่มีการพูดถึงการชำระเงิน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-02", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 3, "cefr": "A2", "domain": "health_clinic",
+          "question": "What does the speaker say about the clinic?",
+          "options": {"A": "It has hired new staff.", "B": "It is closed on Thursdays.", "C": "It has changed its location.", "D": "It offers free checkups."},
+          "key": "C",
+          "distractor_types": {"A": "not_in_stimulus", "B": "contradiction", "D": "repeated_word"},
+          "rationale_th": "our clinic has moved to a new location = คลินิกย้ายที่ตั้ง",
+          "distractor_notes_th": {"A": "ไม่ได้พูดถึง", "B": "ขัดกับข้อความ เพราะนัดคือวันพฤหัสบดี", "D": "คำว่า free ใช้กับที่จอดรถ ไม่ใช่การตรวจฟัน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-03", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 4, "cefr": "B1", "domain": "health_clinic",
+          "question": "What is the listener asked to bring?",
+          "options": {"A": "A parking permit", "B": "His medical records", "C": "A library card", "D": "An insurance card"},
+          "key": "D",
+          "distractor_types": {"A": "association", "B": "repeated_word", "C": "repeated_word"},
+          "rationale_th": "please bring your insurance card เพราะคลินิกกำลังอัปเดตข้อมูล",
+          "distractor_notes_th": {"A": "ที่จอดรถฟรีและไม่ต้องใช้บัตร", "B": "มีคำว่า records แต่คลินิกเป็นฝ่ายอัปเดตข้อมูลเอง", "C": "ห้องสมุดเป็นแค่จุดสังเกตของที่ตั้งใหม่"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T02", "talk_type": "announcement", "domain": "marketing_sales",
+      "speaker": {"gender": "M", "accent": "US"},
+      "script": [
+        "Attention, shoppers. Thank you for shopping at Greenway Market.",
+        "For the next thirty minutes, all fresh bread and pastries from our in-store bakery are twenty percent off. Just look for the yellow stickers.",
+        "We'd also like to remind you that our store will be closing early tonight, at seven P.M., for our annual inventory count. We'll return to our regular hours, eight A.M. to ten P.M., tomorrow morning.",
+        "And don't forget to sign up for a Greenway Rewards card at the customer service desk. Members receive special discounts every week and collect points toward free groceries.",
+        "Thank you, and enjoy your shopping."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-04", "part": 4, "skill": "listening", "question_type": "speaker_or_audience",
+          "difficulty_level": 3, "cefr": "A2", "domain": "marketing_sales",
+          "question": "Where is the announcement being made?",
+          "options": {"A": "At a grocery store", "B": "At a bakery", "C": "At a bank", "D": "At a warehouse"},
+          "key": "A",
+          "distractor_types": {"B": "repeated_word", "C": "not_in_stimulus", "D": "association"},
+          "rationale_th": "Greenway Market และ free groceries บอกว่าเป็นซูเปอร์มาร์เก็ต",
+          "distractor_notes_th": {"B": "เป็นแผนกเบเกอรี่ในร้าน ไม่ใช่ร้านเบเกอรี่", "C": "ไม่ได้พูดถึง", "D": "inventory count อาจทำให้นึกถึงคลังสินค้า"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-05", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 4, "cefr": "B1", "domain": "marketing_sales",
+          "question": "Why will the store close early tonight?",
+          "options": {"A": "For a national holiday", "B": "For renovation work", "C": "To count its products", "D": "To train its staff"},
+          "key": "C",
+          "distractor_types": {"A": "association", "B": "association", "D": "association"},
+          "rationale_th": "ปิดเร็วเพื่อ annual inventory count = นับสต็อกสินค้าประจำปี",
+          "distractor_notes_th": {"A": "เป็นเหตุผลทั่วไปที่ร้านปิดเร็ว แต่ไม่ได้พูดถึง", "B": "เป็นเหตุผลทั่วไปที่ร้านปิดเร็ว แต่ไม่ได้พูดถึง", "D": "เป็นเหตุผลทั่วไปที่ร้านปิดเร็ว แต่ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-06", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 4, "cefr": "B1", "domain": "marketing_sales",
+          "question": "What are listeners encouraged to do?",
+          "options": {"A": "Join a membership program", "B": "Complete a customer survey", "C": "Order a birthday cake", "D": "Shop on the store's Web site"},
+          "key": "A",
+          "distractor_types": {"B": "repeated_word", "C": "association", "D": "not_in_stimulus"},
+          "rationale_th": "sign up for a Greenway Rewards card = สมัครสมาชิกบัตรสะสมแต้ม",
+          "distractor_notes_th": {"B": "มีคำว่า customer service desk แต่ไม่ได้ให้ทำแบบสอบถาม", "C": "เกี่ยวกับเบเกอรี่ แต่ไม่ได้พูดถึง", "D": "ไม่ได้พูดถึงการช้อปออนไลน์"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T03", "talk_type": "broadcast_news", "domain": "travel_hotels",
+      "speaker": {"gender": "M", "accent": "AU"},
+      "script": [
+        "Good morning, and welcome to the seven o'clock traffic report on City Radio.",
+        "If you're heading downtown this morning, expect delays on Highway 9. One lane is closed near the Fulton Street exit because of road repairs, and traffic is moving slowly for about three kilometers.",
+        "The work is expected to continue until Friday. Drivers might want to take Bayside Avenue instead, which is clear at the moment.",
+        "Also, if you're planning to attend the music festival in Central Park this weekend, the city recommends using public transportation, since parking near the park will be very limited.",
+        "I'll be back with another update in fifteen minutes, right after the weather."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-07", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 4, "cefr": "B1", "domain": "travel_hotels",
+          "question": "What is causing delays on Highway 9?",
+          "options": {"A": "A traffic accident", "B": "Road construction", "C": "Bad weather", "D": "A music festival"},
+          "key": "B",
+          "distractor_types": {"A": "association", "C": "repeated_word", "D": "mentioned_not_answer"},
+          "rationale_th": "one lane is closed because of road repairs = งานก่อสร้างหรือซ่อมถนน",
+          "distractor_notes_th": {"A": "เป็นสาเหตุรถติดที่พบบ่อย แต่ไม่ได้พูดถึง", "C": "มีคำว่า weather แต่เป็นรายการที่จะออกอากาศต่อไป", "D": "เทศกาลดนตรีมีสุดสัปดาห์นี้ ไม่ใช่สาเหตุของรถติดเช้านี้"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-08", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 4, "cefr": "B1", "domain": "travel_hotels",
+          "question": "What does the speaker suggest drivers do?",
+          "options": {"A": "Leave earlier than usual", "B": "Park near Central Park", "C": "Avoid downtown completely", "D": "Take an alternative route"},
+          "key": "D",
+          "distractor_types": {"A": "association", "B": "contradiction", "C": "meaning"},
+          "rationale_th": "แนะนำให้ใช้ Bayside Avenue แทน = ใช้เส้นทางอื่น",
+          "distractor_notes_th": {"A": "เป็นคำแนะนำทั่วไปเวลารถติด แต่ไม่ได้พูดถึง", "B": "ขัดกับข้อความ เพราะที่จอดรถใกล้สวนมีจำกัด", "C": "ไม่ได้บอกให้เลี่ยงย่านดาวน์ทาวน์ทั้งหมด แค่ให้เลี่ยงทางหลวง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-09", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 4, "cefr": "B1", "domain": "travel_hotels",
+          "question": "What will listeners most likely hear next?",
+          "options": {"A": "Music from a festival", "B": "An interview", "C": "A weather forecast", "D": "Another traffic report"},
+          "key": "C",
+          "distractor_types": {"A": "repeated_word", "B": "not_in_stimulus", "D": "wrong_time"},
+          "rationale_th": "ผู้พูดบอกว่าจะกลับมาอีก 15 นาทีหลังพยากรณ์อากาศ (right after the weather) จึงแปลว่าต่อไปเป็นพยากรณ์อากาศ",
+          "distractor_notes_th": {"A": "มีคำว่า music festival แต่เป็นงานสุดสัปดาห์", "B": "ไม่ได้พูดถึง", "D": "รายงานจราจรครั้งต่อไปจะมาหลังพยากรณ์อากาศ (กับดักลำดับเวลา)"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T04", "talk_type": "meeting_excerpt", "domain": "office_meetings",
+      "speaker": {"gender": "F", "accent": "CA"},
+      "script": [
+        "Before we finish today's meeting, I want to talk about the new expense reporting app.",
+        "As you know, starting next month, all travel expenses must be submitted through the app instead of on paper forms. I've heard some of you are worried that it'll take longer.",
+        "Honestly, I tried it last week with my receipts from the Chicago trip. It took me five minutes. You just take a photo of each receipt, and the app fills in the amount and date automatically.",
+        "The accounting team will hold a short demonstration on Tuesday at two in the main conference room.",
+        "Please try to attend, and bring your phone so you can install the app during the session."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-10", "part": 4, "skill": "listening", "question_type": "purpose",
+          "difficulty_level": 5, "cefr": "B1", "domain": "office_meetings",
+          "question": "What is the speaker mainly discussing?",
+          "options": {"A": "A trip to Chicago", "B": "A new travel budget", "C": "A process for submitting expenses", "D": "A conference room booking"},
+          "key": "C",
+          "distractor_types": {"A": "repeated_word", "B": "association", "D": "repeated_word"},
+          "rationale_th": "หัวข้อหลักคือแอปใหม่สำหรับส่งเบิกค่าใช้จ่าย ซึ่งจะใช้แทนแบบฟอร์มกระดาษ",
+          "distractor_notes_th": {"A": "ทริปชิคาโกเป็นแค่ตัวอย่างที่ผู้พูดยกมา", "B": "เกี่ยวกับค่าเดินทาง แต่ไม่ได้พูดเรื่องงบประมาณ", "D": "ห้องประชุมเป็นสถานที่สาธิต ไม่ใช่หัวข้อ"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-11", "part": 4, "skill": "listening", "question_type": "implied_meaning",
+          "difficulty_level": 6, "cefr": "B2", "domain": "office_meetings",
+          "question": "Why does the speaker say, \"It took me five minutes\"?",
+          "options": {"A": "To reassure listeners that a task is quick", "B": "To explain why she was late", "C": "To complain about a slow process", "D": "To suggest that the meeting should end"},
+          "key": "A",
+          "distractor_types": {"B": "not_in_stimulus", "C": "contradiction", "D": "meaning"},
+          "rationale_th": "พูดต่อจากที่ว่าบางคนกังวลว่าจะเสียเวลานาน การบอกว่าใช้แค่ 5 นาทีจึงเป็นการทำให้มั่นใจว่างานนี้ทำได้เร็ว",
+          "distractor_notes_th": {"B": "ไม่มีการพูดว่ามาสาย", "C": "ความหมายตรงข้าม เพราะ 5 นาทีคือเร็ว", "D": "แม้จะใกล้จบการประชุม แต่ประโยคนี้ไม่ได้มีเจตนานั้น"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-12", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 5, "cefr": "B1", "domain": "office_meetings",
+          "question": "What does the speaker ask listeners to do?",
+          "options": {"A": "Submit paper forms by Tuesday", "B": "Install the app before the meeting ends", "C": "Collect their receipts from a trip", "D": "Bring a mobile device to a session"},
+          "key": "D",
+          "distractor_types": {"A": "contradiction", "B": "wrong_time", "C": "repeated_word"},
+          "rationale_th": "bring your phone so you can install the app during the session = นำโทรศัพท์มาในการสาธิต",
+          "distractor_notes_th": {"A": "แบบฟอร์มกระดาษจะถูกเลิกใช้", "B": "การติดตั้งจะทำในช่วงสาธิตวันอังคาร", "C": "ใบเสร็จเป็นตัวอย่างจากทริปของผู้พูด"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T05", "talk_type": "tour_guide", "domain": "entertainment_community",
+      "speaker": {"gender": "M", "accent": "UK"},
+      "script": [
+        "Good afternoon, everyone, and welcome to the Hartwell Museum of Art. My name is Oliver, and I'll be your guide today. Our tour will take about ninety minutes.",
+        "We're starting here on the ground floor, and then we'll take the elevator up to see the rest of the collection.",
+        "Unfortunately, the floor directly above us is closed this month while we install new lighting, so we'll skip it today. I apologize for that.",
+        "Please remember that photography is allowed everywhere except in the special exhibition rooms, which are marked with red signs.",
+        "At the end of the tour, I'll give each of you a voucher for ten percent off anything in our gift shop."
+      ],
+      "graphic": {
+        "type": "floor_plan", "title": "Hartwell Museum of Art: Floor Guide",
+        "columns": ["Floor", "Exhibit"],
+        "rows": [["Ground floor", "Ancient Art"], ["Floor 2", "Modern Painting"], ["Floor 3", "Photography"], ["Rooftop", "Sculpture Garden"]]
+      },
+      "items": [
+        {
+          "item_id": "P4-001-13", "part": 4, "skill": "listening", "question_type": "speaker_or_audience",
+          "difficulty_level": 5, "cefr": "B1", "domain": "entertainment_community",
+          "question": "Who most likely are the listeners?",
+          "options": {"A": "New museum employees", "B": "Lighting technicians", "C": "Gift shop staff", "D": "Visitors on a tour"},
+          "key": "D",
+          "distractor_types": {"A": "association", "B": "repeated_word", "C": "repeated_word"},
+          "rationale_th": "ผู้พูดเป็นไกด์ที่ต้อนรับผู้ฟังเข้าพิพิธภัณฑ์และพาทัวร์ ผู้ฟังจึงเป็นผู้มาเยี่ยมชม",
+          "distractor_notes_th": {"A": "เป็นคนในพิพิธภัณฑ์เหมือนกัน แต่ผู้ฟังได้คูปองร้านค้า จึงไม่ใช่พนักงาน", "B": "มีคำว่า lighting แต่หมายถึงงานติดตั้งไฟที่ชั้นที่ปิดอยู่", "C": "gift shop คือที่ใช้คูปอง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-14", "part": 4, "skill": "listening", "question_type": "graphic",
+          "difficulty_level": 6, "cefr": "B2", "domain": "entertainment_community",
+          "question": "Look at the graphic. Which exhibit will the listeners NOT see today?",
+          "options": {"A": "Ancient Art", "B": "Modern Painting", "C": "Photography", "D": "Sculpture Garden"},
+          "key": "B",
+          "distractor_types": {"A": "meaning", "C": "repeated_word", "D": "meaning"},
+          "rationale_th": "ทัวร์เริ่มที่ชั้นล่าง และชั้นที่อยู่เหนือขึ้นไป (Floor 2) ปิดอยู่ เมื่อดูผังชั้นคือ Modern Painting",
+          "distractor_notes_th": {"A": "เป็นชั้นที่ทัวร์เริ่มต้น", "C": "photography ถูกพูดถึงในเรื่องกฎการถ่ายรูป (กับดักหลัก)", "D": "ดาดฟ้าไม่ได้ปิด"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-15", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 5, "cefr": "B1", "domain": "entertainment_community",
+          "question": "What will the listeners receive at the end of the tour?",
+          "options": {"A": "A museum map", "B": "A free photograph", "C": "A coupon for a store", "D": "A guidebook"},
+          "key": "C",
+          "distractor_types": {"A": "association", "B": "repeated_word", "D": "association"},
+          "rationale_th": "a voucher for ten percent off in our gift shop = คูปองส่วนลดร้านค้า",
+          "distractor_notes_th": {"A": "เป็นของที่พิพิธภัณฑ์มักแจก แต่ไม่ได้พูดถึง", "B": "photography ถูกพูดถึงในเรื่องกฎการถ่ายรูป", "D": "เป็นของที่พิพิธภัณฑ์มักแจก แต่ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T06", "talk_type": "advertisement", "domain": "office_facilities",
+      "speaker": {"gender": "F", "accent": "US"},
+      "script": [
+        "Is your office looking a little tired? At Brightside Commercial Cleaning, we keep workplaces spotless so your team can focus on what matters.",
+        "Our trained staff work in the evenings or on weekends, so your business day is never interrupted. We use only environmentally friendly products, which are safe for your employees and for the planet.",
+        "And unlike many other companies, we don't require a long-term contract. You can cancel at any time.",
+        "This month only, new customers receive their first deep cleaning at half price.",
+        "To schedule a free consultation, visit our Web site or call us at 555-0148. Brightside: a fresh start every day."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-16", "part": 4, "skill": "listening", "question_type": "purpose",
+          "difficulty_level": 5, "cefr": "B1", "domain": "office_facilities",
+          "question": "What is being advertised?",
+          "options": {"A": "A cleaning service for businesses", "B": "A line of eco-friendly products", "C": "Office furniture", "D": "A staffing agency"},
+          "key": "A",
+          "distractor_types": {"B": "mentioned_not_answer", "C": "association", "D": "association"},
+          "rationale_th": "Brightside Commercial Cleaning เป็นบริการทำความสะอาดสำหรับที่ทำงาน",
+          "distractor_notes_th": {"B": "ผลิตภัณฑ์รักษ์โลกเป็นสิ่งที่บริษัทใช้ ไม่ได้ขาย", "C": "พูดถึงออฟฟิศ แต่ไม่ใช่เฟอร์นิเจอร์", "D": "trained staff อาจทำให้นึกถึงบริษัทจัดหางาน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-17", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 5, "cefr": "B1", "domain": "office_facilities",
+          "question": "According to the speaker, what makes the company different from others?",
+          "options": {"A": "It is open 24 hours a day.", "B": "It works only on weekends.", "C": "It is the largest company in the area.", "D": "It does not require a long-term agreement."},
+          "key": "D",
+          "distractor_types": {"A": "not_in_stimulus", "B": "contradiction", "C": "not_in_stimulus"},
+          "rationale_th": "unlike many other companies, we don't require a long-term contract บอกจุดต่างจากบริษัทอื่นตรงๆ",
+          "distractor_notes_th": {"A": "ไม่ได้พูดถึง", "B": "ขัดกับข้อความ เพราะทำงานตอนเย็นหรือวันหยุด ไม่ใช่วันหยุดอย่างเดียว", "C": "ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-18", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 6, "cefr": "B2", "domain": "office_facilities",
+          "question": "What is being offered to new customers this month?",
+          "options": {"A": "A gift card", "B": "A discount on a first service", "C": "A free cleaning kit", "D": "An extra hour of cleaning"},
+          "key": "B",
+          "distractor_types": {"A": "not_in_stimulus", "C": "association", "D": "association"},
+          "rationale_th": "ลูกค้าใหม่ได้ deep cleaning ครั้งแรกในราคาครึ่งเดียว = ส่วนลดบริการครั้งแรก",
+          "distractor_notes_th": {"A": "ไม่ได้พูดถึง", "C": "เกี่ยวกับการทำความสะอาด แต่ไม่ได้พูดถึง", "D": "เกี่ยวกับการทำความสะอาด แต่ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T07", "talk_type": "telephone_message", "domain": "purchasing_orders",
+      "speaker": {"gender": "M", "accent": "CA"},
+      "script": [
+        "Hi, Ms. Duarte. This is Kevin from Larkfield Office Supply, calling about your order number 2871.",
+        "Most of your items will ship tomorrow as planned. However, the most expensive item on your order is currently out of stock at our warehouse. We expect a new shipment next Wednesday.",
+        "If you'd prefer, we can send a different brand that's available now, at the same price. Otherwise, we'll ship that item separately as soon as it arrives, with no extra delivery charge.",
+        "Could you please call me back at extension 214 to let me know which option you'd like? Thanks, and sorry for the inconvenience."
+      ],
+      "graphic": {
+        "type": "table", "title": "Order #2871",
+        "columns": ["Item", "Quantity", "Price"],
+        "rows": [["Printer paper", "10 boxes", "$240"], ["Ink cartridges", "12", "$420"], ["Desk organizers", "20", "$180"], ["Whiteboard markers", "50", "$75"]]
+      },
+      "items": [
+        {
+          "item_id": "P4-001-19", "part": 4, "skill": "listening", "question_type": "graphic",
+          "difficulty_level": 6, "cefr": "B2", "domain": "purchasing_orders",
+          "question": "Look at the graphic. Which item is currently unavailable?",
+          "options": {"A": "Printer paper", "B": "Ink cartridges", "C": "Desk organizers", "D": "Whiteboard markers"},
+          "key": "B",
+          "distractor_types": {"A": "meaning", "C": "meaning", "D": "meaning"},
+          "rationale_th": "สินค้าที่ราคาแพงที่สุดในออร์เดอร์หมดสต็อก เมื่อดูตารางคือ Ink cartridges ($420)",
+          "distractor_notes_th": {"A": "ราคาสูงเป็นอันดับสอง", "C": "ราคาไม่สูงที่สุด", "D": "ถูกที่สุดในรายการ"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-20", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 6, "cefr": "B2", "domain": "purchasing_orders",
+          "question": "What does the speaker offer to do?",
+          "options": {"A": "Ship a similar product", "B": "Give a full refund", "C": "Reduce the price", "D": "Deliver the order in person"},
+          "key": "A",
+          "distractor_types": {"B": "association", "C": "contradiction", "D": "association"},
+          "rationale_th": "เสนอส่งสินค้ายี่ห้ออื่นที่มีอยู่แทน ในราคาเดิม = ส่งสินค้าที่คล้ายกัน",
+          "distractor_notes_th": {"B": "ไม่ได้เสนอคืนเงิน", "C": "ราคาเท่าเดิม (at the same price)", "D": "ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-21", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 5, "cefr": "B1", "domain": "purchasing_orders",
+          "question": "What is the listener asked to do?",
+          "options": {"A": "Visit a warehouse", "B": "Pay a delivery fee", "C": "Contact the speaker", "D": "Place a new order"},
+          "key": "C",
+          "distractor_types": {"A": "repeated_word", "B": "contradiction", "D": "association"},
+          "rationale_th": "call me back at extension 214 = ติดต่อกลับผู้พูด",
+          "distractor_notes_th": {"A": "มีคำว่า warehouse แต่ไม่ได้ให้ไป", "B": "ไม่มีค่าส่งเพิ่ม", "D": "เป็นออร์เดอร์เดิม ไม่ต้องสั่งใหม่"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T08", "talk_type": "speaker_introduction", "domain": "hr_recruiting",
+      "speaker": {"gender": "F", "accent": "AU"},
+      "script": [
+        "Good evening, and welcome to the final session of this year's Small Business Leadership Series. Tonight's speaker is Ms. Sofia Marchetti, the founder of Marchetti Foods.",
+        "Ms. Marchetti started her company fifteen years ago with a single food truck. Today, Marchetti Foods supplies sauces to more than two thousand grocery stores in six countries.",
+        "Her new book, From Truck to Table, describes how she grew her business without outside investors.",
+        "Now, I know many of you have questions for her. Well, she's agreed to stay after her talk.",
+        "Copies of her book are available at the back of the room, and Ms. Marchetti will be happy to sign them. Please join me in welcoming Sofia Marchetti."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-22", "part": 4, "skill": "listening", "question_type": "speaker_or_audience",
+          "difficulty_level": 6, "cefr": "B2", "domain": "hr_recruiting",
+          "question": "Who is Sofia Marchetti?",
+          "options": {"A": "A food truck operator", "B": "A grocery store manager", "C": "A company founder", "D": "An investment advisor"},
+          "key": "C",
+          "distractor_types": {"A": "wrong_time", "B": "association", "D": "contradiction"},
+          "rationale_th": "the founder of Marchetti Foods = ผู้ก่อตั้งบริษัท",
+          "distractor_notes_th": {"A": "เคยเริ่มจากรถขายอาหารเมื่อ 15 ปีก่อน แต่ตอนนี้ไม่ใช่แล้ว", "B": "บริษัทของเธอส่งสินค้าให้ร้านขายของชำ", "D": "ขัดกับข้อความ เพราะเธอขยายธุรกิจโดยไม่มีนักลงทุนภายนอก"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-23", "part": 4, "skill": "listening", "question_type": "implied_meaning",
+          "difficulty_level": 7, "cefr": "B2", "domain": "hr_recruiting",
+          "question": "What does the speaker imply when she says, \"she's agreed to stay after her talk\"?",
+          "options": {"A": "The talk will be shorter than planned.", "B": "Listeners can speak with Ms. Marchetti after the presentation.", "C": "The session has been extended.", "D": "Ms. Marchetti will give another presentation."},
+          "key": "B",
+          "distractor_types": {"A": "not_in_stimulus", "C": "meaning", "D": "meaning"},
+          "rationale_th": "ประโยคก่อนหน้าคือ I know many of you have questions for her การที่เธออยู่ต่อหลังพูดจบจึงหมายความว่าผู้ฟังจะได้ถามคำถามและคุยกับเธอ",
+          "distractor_notes_th": {"A": "ไม่ได้พูดถึงความยาวของการบรรยาย", "C": "ไม่ได้บอกว่าขยายเวลาของงาน", "D": "ไม่มีการบรรยายครั้งที่สอง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-24", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 6, "cefr": "B2", "domain": "hr_recruiting",
+          "question": "According to the speaker, what is available at the back of the room?",
+          "options": {"A": "Food samples", "B": "Registration forms", "C": "A list of upcoming sessions", "D": "Copies of a publication"},
+          "key": "D",
+          "distractor_types": {"A": "association", "B": "association", "C": "contradiction"},
+          "rationale_th": "Copies of her book are available at the back of the room (book = publication)",
+          "distractor_notes_th": {"A": "บริษัทของเธอทำซอส แต่ไม่ได้พูดว่ามีให้ชิม", "B": "เป็นสิ่งที่มักมีในงานสัมมนา แต่ไม่ได้พูดถึง", "C": "นี่คือ session สุดท้ายของปีแล้ว"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T09", "talk_type": "broadcast_news", "domain": "finance_budget",
+      "speaker": {"gender": "F", "accent": "UK"},
+      "script": [
+        "In business news, Vantor Appliances released its annual results today.",
+        "The company said its best quarter of the year was the one in which it launched its new line of energy-efficient refrigerators.",
+        "Chief executive Hannah Brooks credited the strong results mainly to the company's online sales channel, which grew much faster than expected.",
+        "Vantor also announced plans to open a new factory in Monterrey next spring, creating about eight hundred jobs. The company's shares rose four percent in afternoon trading.",
+        "Ms. Brooks will discuss the company's plans for the coming year in an interview on this program tomorrow morning."
+      ],
+      "graphic": {
+        "type": "chart", "title": "Vantor Appliances: Sales by Quarter",
+        "columns": ["Quarter", "Sales"],
+        "rows": [["First quarter", "$42 million"], ["Second quarter", "$38 million"], ["Third quarter", "$51 million"], ["Fourth quarter", "$47 million"]]
+      },
+      "items": [
+        {
+          "item_id": "P4-001-25", "part": 4, "skill": "listening", "question_type": "graphic",
+          "difficulty_level": 7, "cefr": "B2", "domain": "finance_budget",
+          "question": "Look at the graphic. When did Vantor launch its new refrigerators?",
+          "options": {"A": "First quarter", "B": "Second quarter", "C": "Third quarter", "D": "Fourth quarter"},
+          "key": "C",
+          "distractor_types": {"A": "meaning", "B": "meaning", "D": "meaning"},
+          "rationale_th": "ไตรมาสที่ยอดขายดีที่สุดคือไตรมาสที่เปิดตัวตู้เย็นรุ่นใหม่ เมื่อดูกราฟ ยอดขายสูงสุดคือไตรมาส 3 ($51 million)",
+          "distractor_notes_th": {"A": "ไม่ใช่ไตรมาสที่ยอดขายสูงสุด", "B": "เป็นไตรมาสที่ยอดขายต่ำที่สุด", "D": "สูงเป็นอันดับสอง (ตัวลวงที่ใกล้ที่สุด)"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-26", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 7, "cefr": "B2", "domain": "finance_budget",
+          "question": "What does Ms. Brooks mainly credit for the company's results?",
+          "options": {"A": "Lower production costs", "B": "Growth in online sales", "C": "A new factory", "D": "A celebrity advertising campaign"},
+          "key": "B",
+          "distractor_types": {"A": "association", "C": "wrong_time", "D": "not_in_stimulus"},
+          "rationale_th": "credited the strong results mainly to the company's online sales channel = ยอดขายออนไลน์ที่โตขึ้น",
+          "distractor_notes_th": {"A": "เป็นเหตุผลทางธุรกิจที่พบบ่อย แต่ไม่ได้พูดถึง", "C": "โรงงานใหม่จะเปิดฤดูใบไม้ผลิหน้า ยังไม่มีผลต่อยอดขาย", "D": "ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-27", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 7, "cefr": "B2", "domain": "finance_budget",
+          "question": "What will happen tomorrow?",
+          "options": {"A": "A company executive will be interviewed.", "B": "A factory will open.", "C": "Annual results will be released.", "D": "New products will go on sale."},
+          "key": "A",
+          "distractor_types": {"B": "wrong_time", "C": "wrong_time", "D": "wrong_time"},
+          "rationale_th": "Ms. Brooks (ผู้บริหารสูงสุด) จะให้สัมภาษณ์ในรายการพรุ่งนี้เช้า",
+          "distractor_notes_th": {"B": "โรงงานจะเปิดฤดูใบไม้ผลิหน้า", "C": "ผลประกอบการประกาศไปแล้ววันนี้", "D": "ตู้เย็นรุ่นใหม่วางขายไปแล้ว"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-001-T10", "talk_type": "announcement", "domain": "shipping_logistics",
+      "speaker": {"gender": "M", "accent": "US"},
+      "script": [
+        "Attention, all warehouse staff. As many of you know, the new automated sorting system will be installed this weekend.",
+        "Because of this, the loading area will be closed from Friday at six P.M. until Monday morning. All incoming deliveries scheduled for Saturday have been moved to our Eastside facility.",
+        "Now, I realize some of you were scheduled to work on Saturday. Don't worry. That doesn't mean a day off without pay. Your supervisors will contact you by Thursday with your temporary assignments at Eastside.",
+        "Also, starting next week, everyone will need to complete a two-hour training course on the new system before using it. Sign-up sheets are posted outside the break room."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-001-28", "part": 4, "skill": "listening", "question_type": "detail",
+          "difficulty_level": 7, "cefr": "B2", "domain": "shipping_logistics",
+          "question": "What will happen this weekend?",
+          "options": {"A": "A training course will be held.", "B": "Some equipment will be installed.", "C": "Deliveries will be canceled.", "D": "A facility will be inspected."},
+          "key": "B",
+          "distractor_types": {"A": "wrong_time", "C": "contradiction", "D": "not_in_stimulus"},
+          "rationale_th": "the new automated sorting system will be installed this weekend = ติดตั้งอุปกรณ์ใหม่",
+          "distractor_notes_th": {"A": "การอบรมเริ่มสัปดาห์หน้า", "C": "การส่งของถูกย้ายไปที่ Eastside ไม่ได้ยกเลิก", "D": "ไม่ได้พูดถึง"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-29", "part": 4, "skill": "listening", "question_type": "implied_meaning",
+          "difficulty_level": 8, "cefr": "C1", "domain": "shipping_logistics",
+          "question": "What does the speaker mean when he says, \"That doesn't mean a day off without pay\"?",
+          "options": {"A": "Overtime pay will be offered.", "B": "The warehouse will open on Saturday.", "C": "Workers can choose to stay home.", "D": "Affected workers will be given other work."},
+          "key": "D",
+          "distractor_types": {"A": "association", "B": "contradiction", "C": "meaning"},
+          "rationale_th": "คนที่มีกะวันเสาร์ยังได้ทำงาน (และได้เงิน) เพราะหัวหน้าจะแจ้งงานชั่วคราวที่ Eastside ให้",
+          "distractor_notes_th": {"A": "พูดเรื่องเงินเหมือนกัน แต่ไม่ได้พูดถึงค่าล่วงเวลา", "B": "ขัดกับข้อความ เพราะพื้นที่ขนถ่ายสินค้าปิดถึงเช้าวันจันทร์", "C": "ความหมายตรงข้าม เพราะยังต้องไปทำงาน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P4-001-30", "part": 4, "skill": "listening", "question_type": "next_action_request",
+          "difficulty_level": 7, "cefr": "B2", "domain": "shipping_logistics",
+          "question": "What are listeners asked to do?",
+          "options": {"A": "Register for a course", "B": "Call their supervisors by Thursday", "C": "Work extra hours on Friday", "D": "Pick up a new schedule"},
+          "key": "A",
+          "distractor_types": {"B": "wrong_speaker", "C": "not_in_stimulus", "D": "association"},
+          "rationale_th": "ทุกคนต้องเข้าอบรมก่อนใช้ระบบใหม่ และมีใบลงชื่ออยู่หน้าห้องพัก จึงต้องลงทะเบียนเรียน",
+          "distractor_notes_th": {"B": "หัวหน้าเป็นฝ่ายติดต่อพนักงาน ไม่ใช่ให้พนักงานโทรหาหัวหน้า (กับดักสลับคน)", "C": "ไม่ได้พูดถึง", "D": "งานชั่วคราวจะถูกแจ้งมาให้ ไม่ต้องไปรับ"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    }
+  ]
+}

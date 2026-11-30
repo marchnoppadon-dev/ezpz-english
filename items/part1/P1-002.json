@@ -1,0 +1,58 @@
+{
+  "set_id": "P1-002",
+  "part": 1,
+  "version": 1,
+  "created": "2026-11-23",
+  "note": "Practice-bank items (photo batch 01, images 7-10). Not a full Part 1 set.",
+  "audio": {"start_number": 1, "gap_after_item_sec": 5},
+  "items": [
+    {
+      "item_id": "P1-002-01", "part": 1, "skill": "listening", "question_type": "people_action",
+      "difficulty_level": 3, "cefr": "A2", "domain": "dining_catering", "accent": "US",
+      "photo_brief": "Inside a bright café, a female barista behind the counter hands a paper coffee cup across the counter to a female customer, who reaches out to take it with one hand. Nobody is seated, and the customer holds nothing else.",
+      "photo": "photos/P1-002-01.jpg",
+      "statements": {"A": "A woman is handing a cup to a customer.", "B": "They're sitting at a table.", "C": "Some chairs are being stacked.", "D": "A woman is paying with a credit card."},
+      "key": "A",
+      "distractor_types": {"B": "contradiction", "C": "not_in_stimulus", "D": "association"},
+      "rationale_th": "บาริสต้ากำลังส่งแก้วกาแฟให้ลูกค้า",
+      "distractor_notes_th": {"B": "ทั้งสองคนยืนอยู่", "C": "กับดัก being: ไม่มีใครกำลังซ้อนเก้าอี้", "D": "การจ่ายเงินเกี่ยวกับร้านกาแฟ แต่ไม่มีบัตรในภาพ"},
+      "status": "draft", "pool": "practice"
+    },
+    {
+      "item_id": "P1-002-02", "part": 1, "skill": "listening", "question_type": "object_position",
+      "difficulty_level": 5, "cefr": "B1", "domain": "office_meetings", "accent": "CA",
+      "photo_brief": "An empty meeting room with no people. Three closed silver laptops and several plastic water bottles are spaced along a long table. A ceiling projector is switched off, and a clean, blank whiteboard hangs on the wall.",
+      "photo": "photos/P1-002-02.jpg",
+      "statements": {"A": "Some laptops are open on a table.", "B": "Water bottles have been placed on a table.", "C": "A presentation is being given.", "D": "Something has been written on the whiteboard."},
+      "key": "B",
+      "distractor_types": {"A": "contradiction", "C": "not_in_stimulus", "D": "contradiction"},
+      "rationale_th": "ขวดน้ำถูกวางไว้บนโต๊ะ (have been placed บอกสภาพที่เห็น)",
+      "distractor_notes_th": {"A": "มีโน้ตบุ๊กจริง แต่ปิดอยู่", "C": "ไม่มีคนและโปรเจกเตอร์ปิดอยู่", "D": "ไวท์บอร์ดว่าง"},
+      "status": "draft", "pool": "practice"
+    },
+    {
+      "item_id": "P1-002-03", "part": 1, "skill": "listening", "question_type": "person_action",
+      "difficulty_level": 4, "cefr": "B1", "domain": "office_facilities", "accent": "AU",
+      "photo_brief": "In an office corridor, a maintenance worker in work clothes stands on the third step of an aluminum stepladder and reaches up with both hands to change a light bulb in a ceiling light fixture. The floor is clear, and there are no tools on it.",
+      "photo": "photos/P1-002-03.jpg",
+      "statements": {"A": "He's painting a wall.", "B": "He's carrying a ladder.", "C": "He's sweeping the floor.", "D": "He's standing on a ladder."},
+      "key": "D",
+      "distractor_types": {"A": "meaning", "B": "meaning", "C": "meaning"},
+      "rationale_th": "ช่างยืนอยู่บนบันไดเพื่อเปลี่ยนหลอดไฟ",
+      "distractor_notes_th": {"A": "มีผนังในภาพ แต่ไม่มีใครทาสี", "B": "มีบันไดจริง แต่เขายืนอยู่บนบันได ไม่ได้ถือ", "C": "พื้นสะอาด ไม่มีใครกวาด"},
+      "status": "draft", "pool": "practice"
+    },
+    {
+      "item_id": "P1-002-04", "part": 1, "skill": "listening", "question_type": "object_state",
+      "difficulty_level": 5, "cefr": "B1", "domain": "travel_hotels", "accent": "UK",
+      "photo_brief": "Outside a modern office building on a sunny day, about eight bicycles are parked in a neat row in a metal bike rack on the sidewalk. No people are in the scene, and the bicycles are well away from any trees.",
+      "photo": "photos/P1-002-04.jpg",
+      "statements": {"A": "Some bicycles are being repaired.", "B": "People are riding bicycles.", "C": "Some bicycles are lined up in a rack.", "D": "A bicycle is leaning against a tree."},
+      "key": "C",
+      "distractor_types": {"A": "not_in_stimulus", "B": "not_in_stimulus", "D": "contradiction"},
+      "rationale_th": "จักรยานจอดเรียงกันในที่จอดจักรยาน",
+      "distractor_notes_th": {"A": "กับดัก being: ไม่มีใครกำลังซ่อม", "B": "ไม่มีคนในภาพ", "D": "จักรยานอยู่ในที่จอด ไม่ได้พิงต้นไม้"},
+      "status": "draft", "pool": "practice"
+    }
+  ]
+}

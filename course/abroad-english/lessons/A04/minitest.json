@@ -1,0 +1,261 @@
+{
+  "set_id": "ABR-A04-M",
+  "lesson": "A04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 1 passage, 8 items, 12 min 0 s total (IELTS pace: about 20 min per 13-item passage); pass 6/8",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A04-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Volunteer Tourism",
+          "body": "Volunteer tourism, or \"voluntourism\", combines travel with unpaid work such as teaching English, building schools or protecting wildlife. It has grown rapidly, with an estimated 10 million volunteer tourists each year.\n\nSupporters say it allows young people to learn about other cultures and develop skills such as teamwork and problem-solving. Dr Kate Simpson, who studied gap-year programmes in the UK, agrees that participants often return more confident, but she warns that many trips are too short to benefit local communities.\n\nCritics point out that some projects may even cause harm. Orphanage volunteering, for example, has been criticised by UNICEF because children can become attached to volunteers who leave after a few weeks. Local workers may also lose jobs when volunteers do the same tasks for free.\n\nExperts recommend choosing longer placements, organisations that work closely with local communities, and tasks that match the volunteer's skills."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A04-M01",
+          "section": "reading",
+          "question_type": "summary",
+          "rule": "SC1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "paid jobs",
+            "B": "unpaid work",
+            "C": "university study",
+            "D": "business meetings"
+          },
+          "key": "B",
+          "rationale_th": "combines travel with unpaid work",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "combines ... with → คำถัดไป",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Voluntourism combines travel with ______."
+        },
+        {
+          "item_id": "ABR-A04-M02",
+          "section": "reading",
+          "question_type": "summary",
+          "rule": "SC1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "1 million",
+            "B": "10 million",
+            "C": "100,000",
+            "D": "100 million"
+          },
+          "key": "B",
+          "rationale_th": "an estimated 10 million",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ตัวเลขในบทความ",
+            "C": "ไม่ใช่ตัวเลขในบทความ",
+            "D": "ไม่ใช่ตัวเลขในบทความ"
+          },
+          "trick_th": "scan million",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "About how many volunteer tourists are there each year?"
+        },
+        {
+          "item_id": "ABR-A04-M03",
+          "section": "reading",
+          "question_type": "matching",
+          "rule": "SC2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "UNICEF",
+            "B": "local workers",
+            "C": "the experts",
+            "D": "Dr Kate Simpson"
+          },
+          "key": "D",
+          "rationale_th": "Dr Kate Simpson, who studied gap-year programmes in the UK",
+          "distractor_notes_th": {
+            "A": "วิจารณ์การเป็นอาสาในบ้านเด็กกำพร้า",
+            "B": "เป็นผู้ได้รับผลกระทบ",
+            "C": "ให้คำแนะนำในย่อหน้าสุดท้าย"
+          },
+          "trick_th": "who studied → ชื่อหน้า who",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Who studied gap-year programmes in the UK?"
+        },
+        {
+          "item_id": "ABR-A04-M04",
+          "section": "reading",
+          "question_type": "opinion",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "are too short to help local people",
+            "B": "are far too expensive",
+            "C": "are badly organised by universities",
+            "D": "do not build confidence"
+          },
+          "key": "A",
+          "rationale_th": "many trips are too short to benefit local communities",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ตรงข้าม เธอบอกว่ามั่นใจขึ้น"
+          },
+          "trick_th": "but she warns → ความกังวล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Kate Simpson's main concern is that many trips ______."
+        },
+        {
+          "item_id": "ABR-A04-M05",
+          "section": "reading",
+          "question_type": "matching",
+          "rule": "SC2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "the UK government",
+            "B": "a gap-year company",
+            "C": "UNICEF",
+            "D": "a local school"
+          },
+          "key": "C",
+          "rationale_th": "has been criticised by UNICEF",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "criticised by → ชื่อหลัง by",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which organisation criticised orphanage volunteering?"
+        },
+        {
+          "item_id": "ABR-A04-M06",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "do the same tasks for free",
+            "B": "earn higher salaries",
+            "C": "refuse to work with locals",
+            "D": "stay for many years"
+          },
+          "key": "A",
+          "rationale_th": "volunteers do the same tasks for free",
+          "distractor_notes_th": {
+            "B": "ตรงข้าม (ไม่มีค่าจ้าง)",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ขัดกับ leave after a few weeks"
+          },
+          "trick_th": "lose jobs → ประโยคเดียวกัน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Local workers may lose jobs because volunteers ______."
+        },
+        {
+          "item_id": "ABR-A04-M07",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "last only a few days",
+            "B": "involve working with children",
+            "C": "match the volunteer's skills",
+            "D": "are close to the volunteer's home"
+          },
+          "key": "C",
+          "rationale_th": "tasks that match the volunteer's skills",
+          "distractor_notes_th": {
+            "A": "ขัดกับ longer placements",
+            "B": "ขัดกับคำวิจารณ์เรื่องบ้านเด็กกำพร้า",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "recommend → ย่อหน้าสุดท้าย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Experts recommend choosing tasks that ______."
+        },
+        {
+          "item_id": "ABR-A04-M08",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "SC3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "entirely positive",
+            "B": "strongly negative",
+            "C": "uninterested",
+            "D": "balanced"
+          },
+          "key": "D",
+          "rationale_th": "เสนอทั้งข้อดี ข้อเสีย และคำแนะนำ = balanced",
+          "distractor_notes_th": {
+            "A": "มีย่อหน้าวิจารณ์",
+            "B": "มีข้อดีและคำแนะนำ",
+            "C": "ผู้เขียนให้รายละเอียดมาก"
+          },
+          "trick_th": "ข้อดี + ข้อเสีย + คำแนะนำ → balanced",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's overall attitude towards volunteer tourism?"
+        }
+      ]
+    }
+  ]
+}

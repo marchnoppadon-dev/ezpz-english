@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L13-D",
+  "lesson": "L13",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังแล้วจับคำที่เปลี่ยนรูป",
+      "prompt_th": "ประโยคนี้ตรงกับตัวเลือกไหน",
+      "instructions_th": "ฟังประโยคจากบทสนทนา แล้วเลือกตัวเลือกที่มีความหมายเดียวกัน คำตอบใน Part 3 มักใช้คำต่างจากเสียง",
+      "items": [
+        {"id": "FND-L13-D01", "accent": "US", "text": "The copier on the third floor isn't working again.", "answer": "A machine is broken.", "other": "A floor is closed."},
+        {"id": "FND-L13-D02", "accent": "UK", "text": "We've run out of paper cups for the event.", "answer": "Some supplies are not available.", "other": "An event was canceled."},
+        {"id": "FND-L13-D03", "accent": "AU", "text": "Could we move the meeting to Thursday?", "answer": "To reschedule a meeting", "other": "To cancel a meeting"},
+        {"id": "FND-L13-D04", "accent": "CA", "text": "I'm calling to check on the status of my order.", "answer": "To ask about a purchase", "other": "To place a new order"},
+        {"id": "FND-L13-D05", "accent": "US", "text": "Your table is ready. Please follow me.", "answer": "At a restaurant", "other": "At a furniture store"},
+        {"id": "FND-L13-D06", "accent": "UK", "text": "Your flight to Tokyo will board at gate twelve.", "answer": "At an airport", "other": "At a train station"},
+        {"id": "FND-L13-D07", "accent": "AU", "text": "I'll fix the leak in your kitchen sink this afternoon.", "answer": "A plumber", "other": "A chef"},
+        {"id": "FND-L13-D08", "accent": "CA", "text": "The price went up by twenty percent this year.", "answer": "The cost has increased.", "other": "There is a discount."},
+        {"id": "FND-L13-D09", "accent": "US", "text": "We hired three new people for the sales team.", "answer": "Staff were recruited.", "other": "Sales went down."},
+        {"id": "FND-L13-D10", "accent": "UK", "text": "Let me email you the updated schedule.", "answer": "Send a revised timetable", "other": "Call a colleague"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: ประโยคเปิดที่บอกใจความ",
+      "instructions_th": "ประโยคแรกๆ ของ Part 3 มักบอกว่าคุยเรื่องอะไร ฟังแล้วพิมพ์คำที่หายไป",
+      "items": [
+        {"id": "FND-L13-D11", "accent": "CA", "text": "I'm calling about the order I placed last week.", "gap": "I'm ______ about the order I placed last week.", "answer": "calling", "note_th": "บอกเหตุผลที่โทร"},
+        {"id": "FND-L13-D12", "accent": "US", "text": "I have a reservation under the name Diaz.", "gap": "I have a ______ under the name Diaz.", "answer": "reservation", "note_th": "การจอง → โรงแรม ร้านอาหาร"},
+        {"id": "FND-L13-D13", "accent": "UK", "text": "I'd like to return this jacket.", "gap": "I'd like to ______ this jacket.", "answer": "return", "note_th": "คืนสินค้า → ร้านค้า"},
+        {"id": "FND-L13-D14", "accent": "AU", "text": "Thanks for coming in for the interview.", "gap": "Thanks for coming in for the ______.", "answer": "interview", "note_th": "สัมภาษณ์งาน"},
+        {"id": "FND-L13-D15", "accent": "CA", "text": "Do you have a minute to talk about the budget?", "gap": "Do you have a minute to talk about the ______?", "answer": "budget", "note_th": "เรื่องที่จะคุย: งบประมาณ"},
+        {"id": "FND-L13-D16", "accent": "US", "text": "I'm having trouble with my laptop.", "gap": "I'm having ______ with my laptop.", "answer": "trouble", "note_th": "แจ้งปัญหา"},
+        {"id": "FND-L13-D17", "accent": "UK", "text": "Is the conference room available this afternoon?", "gap": "Is the conference room ______ this afternoon?", "answer": "available", "note_th": "ว่างไหม"},
+        {"id": "FND-L13-D18", "accent": "AU", "text": "We need to finalize the plans for the trade show.", "gap": "We need to ______ the plans for the trade show.", "answer": "finalize", "note_th": "สรุปแผนให้เสร็จ"},
+        {"id": "FND-L13-D19", "accent": "CA", "text": "Your package will be delivered tomorrow morning.", "gap": "Your package will be ______ tomorrow morning.", "answer": "delivered", "note_th": "จัดส่ง"},
+        {"id": "FND-L13-D20", "accent": "US", "text": "Welcome to Green Valley Pharmacy.", "gap": "Welcome to Green Valley ______.", "answer": "pharmacy", "note_th": "ร้านขายยา → สถานที่"}
+      ]
+    }
+  ]
+}

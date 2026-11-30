@@ -1,0 +1,27 @@
+{
+  "course_id": "KRU-ENG",
+  "title_th": "ครูผู้ช่วย วิชาเอกภาษาอังกฤษ: ภาค ข ให้ถึง 60% ใน 5 สัปดาห์",
+  "title_en": "English Major for the Thai Teacher Assistant Exam (ภาค ข)",
+  "version": 1,
+  "status": "draft",
+  "created": "2026-11-28",
+  "research": "README.md",
+  "target": {"exams": ["kru_assistant_pak_khor_english_major"], "entry": "B1+ (KR-001 10-24 of 30)", "exit_goal": "วิชาเอก ≥ 60% (Mock KR-002 30/50)", "cefr": "B1+ -> B2"},
+  "length": {"weeks": 5, "lessons": 10, "per_week": 2, "minutes_per_lesson": 45},
+  "diagnostic": "items/kru/KR-001.json",
+  "mock": "items/kru/KR-002.json",
+  "lesson_template": {"video": "วิดีโอ 7-10 นาที: หลัก 1 เรื่อง + สาธิต 3 ข้อ", "sheet": "สรุป 1 หน้า: ตาราง กฎ กับดัก", "practice": "แบบฝึก 12 ข้อ (การอ่าน 10 ข้อ) ไม่จับเวลา เฉลยทีละข้อ", "mini_test": "8 ข้อ จับเวลา 1 นาทีต่อข้อ (การอ่าน 75 วินาที) ผ่านที่ 6/8"},
+  "lessons": [
+    {"id": "K01", "week": 1, "skill": "strategy", "title_th": "รู้จักข้อสอบครูผู้ช่วย ภาค ข วิชาเอก + แบบวัดพื้นฐาน 30 ข้อ", "focus": ["โครงสร้างภาค ก ข ค", "6 หมวดของวิชาเอก", "แบบวัด KR-001"], "free_preview": true},
+    {"id": "K02", "week": 1, "skill": "grammar", "title_th": "ไวยากรณ์ขั้นสูง 1: tense ซับซ้อน · if ทุกแบบ · subjunctive", "focus": ["will have V3 / had V3", "mixed และกลับประโยค if", "that + V1, wish"], "free_preview": true, "mini_test_pass": 6},
+    {"id": "K03", "week": 2, "skill": "grammar", "title_th": "ไวยากรณ์ขั้นสูง 2: relative clause · inversion · agreement", "focus": ["who / whom / whose / บุพบท + whom", "Never / No sooner ... than", "the number of / either ... or"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K04", "week": 2, "skill": "grammar", "title_th": "ไวยากรณ์ขั้นสูง 3: passive · causative · verb patterns · reported speech", "focus": ["be + V3 ทุกกาล", "have sth done / make sb do", "to V vs V-ing"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K05", "week": 3, "skill": "vocabulary", "title_th": "คำศัพท์ collocation และ pragmatics", "focus": ["collocation การศึกษา", "phrasal verbs", "ตอบตามสถานการณ์ ความหมายแฝง"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K06", "week": 3, "skill": "linguistics", "title_th": "สัทศาสตร์ เสียงวิทยา และหน่วยคำ", "focus": ["-ed / -s", "stress", "morphemes และสาขาภาษาศาสตร์"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K07", "week": 4, "skill": "teaching", "title_th": "แนวการสอนภาษา 12 วิธี + Krashen / Vygotsky", "focus": ["คำสำคัญ → วิธีสอน", "PPP vs TBLT", "i+1, ZPD"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K08", "week": 4, "skill": "teaching", "title_th": "การวัดผล feedback และหลักสูตรแกนกลาง 2551", "focus": ["formative / summative", "validity / reliability", "4 สาระ 8 มาตรฐาน"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K09", "week": 5, "skill": "reading", "title_th": "การอ่านเชิงวิชาการ: บทความการสอนภาษา", "focus": ["ใจความหลัก", "อนุมานและทัศนคติ", "คำศัพท์ในบริบท"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "K10", "week": 5, "skill": "strategy", "title_th": "Mock 50 ข้อ 60 นาที + แผน 7 วันก่อนสอบ", "focus": ["Mock KR-002", "ลำดับการทำข้อสอบ", "แผน 7 วัน"], "free_preview": false}
+  ],
+  "open_questions": ["include ภาค ข การจัดการเรียนการสอน (75)?", "homepage goal card?", "official scope and item count per year"]
+}

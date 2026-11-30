@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L10-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L10-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "Would you rather meet today or tomorrow?",
+      "file": "FND-L10-D01.mp3",
+      "slow_file": "FND-L10-D01_slow.mp3",
+      "sec": 2.54,
+      "slow_sec": 3.15
+    },
+    {
+      "id": "FND-L10-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "Did you get my message?",
+      "file": "FND-L10-D02.mp3",
+      "slow_file": "FND-L10-D02_slow.mp3",
+      "sec": 2.26,
+      "slow_sec": 2.79
+    },
+    {
+      "id": "FND-L10-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Why don't we take a short break?",
+      "file": "FND-L10-D03.mp3",
+      "slow_file": "FND-L10-D03_slow.mp3",
+      "sec": 2.83,
+      "slow_sec": 3.51
+    },
+    {
+      "id": "FND-L10-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "Why did the printer stop working?",
+      "file": "FND-L10-D04.mp3",
+      "slow_file": "FND-L10-D04_slow.mp3",
+      "sec": 2.59,
+      "slow_sec": 3.21
+    },
+    {
+      "id": "FND-L10-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Could you check these numbers for me?",
+      "file": "FND-L10-D05.mp3",
+      "slow_file": "FND-L10-D05_slow.mp3",
+      "sec": 2.06,
+      "slow_sec": 2.55
+    },
+    {
+      "id": "FND-L10-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "The new chairs arrived this morning.",
+      "file": "FND-L10-D06.mp3",
+      "slow_file": "FND-L10-D06_slow.mp3",
+      "sec": 3.02,
+      "slow_sec": 3.75
+    },
+    {
+      "id": "FND-L10-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "You're coming to the dinner, aren't you?",
+      "file": "FND-L10-D07.mp3",
+      "slow_file": "FND-L10-D07_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L10-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "Should I print it in color or black and white?",
+      "file": "FND-L10-D08.mp3",
+      "slow_file": "FND-L10-D08_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L10-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "How about meeting after lunch?",
+      "file": "FND-L10-D09.mp3",
+      "slow_file": "FND-L10-D09_slow.mp3",
+      "sec": 1.92,
+      "slow_sec": 2.37
+    },
+    {
+      "id": "FND-L10-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Haven't you finished the report yet?",
+      "file": "FND-L10-D10.mp3",
+      "slow_file": "FND-L10-D10_slow.mp3",
+      "sec": 2.66,
+      "slow_sec": 3.3
+    },
+    {
+      "id": "FND-L10-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "I'm doing it right now.",
+      "file": "FND-L10-D11.mp3",
+      "slow_file": "FND-L10-D11_slow.mp3",
+      "sec": 2.45,
+      "slow_sec": 3.03
+    },
+    {
+      "id": "FND-L10-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "It was moved to Friday.",
+      "file": "FND-L10-D12.mp3",
+      "slow_file": "FND-L10-D12_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L10-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Which one is cheaper?",
+      "file": "FND-L10-D13.mp3",
+      "slow_file": "FND-L10-D13_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L10-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Not yet, I'm still reviewing it.",
+      "file": "FND-L10-D14.mp3",
+      "slow_file": "FND-L10-D14_slow.mp3",
+      "sec": 2.62,
+      "slow_sec": 3.24
+    },
+    {
+      "id": "FND-L10-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "I'm in a meeting until three.",
+      "file": "FND-L10-D15.mp3",
+      "slow_file": "FND-L10-D15_slow.mp3",
+      "sec": 2.62,
+      "slow_sec": 3.24
+    },
+    {
+      "id": "FND-L10-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Let me check my schedule.",
+      "file": "FND-L10-D16.mp3",
+      "slow_file": "FND-L10-D16_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L10-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "That would be great, thanks.",
+      "file": "FND-L10-D17.mp3",
+      "slow_file": "FND-L10-D17_slow.mp3",
+      "sec": 2.45,
+      "slow_sec": 3.03
+    },
+    {
+      "id": "FND-L10-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Whichever is easier for you.",
+      "file": "FND-L10-D18.mp3",
+      "slow_file": "FND-L10-D18_slow.mp3",
+      "sec": 2.26,
+      "slow_sec": 2.79
+    },
+    {
+      "id": "FND-L10-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "I haven't decided yet.",
+      "file": "FND-L10-D19.mp3",
+      "slow_file": "FND-L10-D19_slow.mp3",
+      "sec": 2.54,
+      "slow_sec": 3.15
+    },
+    {
+      "id": "FND-L10-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Ask Ms. Park in accounting.",
+      "file": "FND-L10-D20.mp3",
+      "slow_file": "FND-L10-D20_slow.mp3",
+      "sec": 2.02,
+      "slow_sec": 2.49
+    }
+  ]
+}

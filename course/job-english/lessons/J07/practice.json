@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J07-P",
+  "lesson": "J07",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J07-P01",
+      "section": "workplace",
+      "question_type": "phone_opening",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Hello, I am Nok. Give me Mr. Chen on the phone now.",
+        "B": "Hello, this is Nok from XYZ. Could I speak to Mr. Chen, please?",
+        "C": "Who are you? I want to talk to Mr. Chen right now.",
+        "D": "Mr. Chen, please. It's urgent, so hurry up."
+      },
+      "key": "B",
+      "rationale_th": "แนะนำตัว (This is ... from ...) + ขอสายอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "คำสั่ง",
+        "C": "ไม่สุภาพ",
+        "D": "ห้วนเกินไป"
+      },
+      "trick_th": "โทรศัพท์: This is + Could I speak to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Good morning, ABC Company. How can I help you?\" Which reply is best?"
+    },
+    {
+      "item_id": "JOB-J07-P02",
+      "section": "workplace",
+      "question_type": "take_message",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "make",
+        "B": "get",
+        "C": "do",
+        "D": "take"
+      },
+      "key": "D",
+      "rationale_th": "take a message = รับฝากข้อความ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "take / leave a message",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm sorry, he's in a meeting. Can I ______ a message?"
+    },
+    {
+      "item_id": "JOB-J07-P03",
+      "section": "workplace",
+      "question_type": "put_through",
+      "rule": "WP1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "across",
+        "B": "through",
+        "C": "over",
+        "D": "up"
+      },
+      "key": "B",
+      "rationale_th": "put someone through = โอนสาย",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "put up = ให้พัก"
+      },
+      "trick_th": "put you through",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please hold on. I'll put you ______."
+    },
+    {
+      "item_id": "JOB-J07-P04",
+      "section": "workplace",
+      "question_type": "spell",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "spelling",
+        "B": "to spell",
+        "C": "spell",
+        "D": "spelled"
+      },
+      "key": "C",
+      "rationale_th": "Could you + V1",
+      "distractor_notes_th": {
+        "A": "V-ing",
+        "B": "ซ้อน to",
+        "D": "V2"
+      },
+      "trick_th": "Could you + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Could you ______ that, please? I didn't catch your name."
+    },
+    {
+      "item_id": "JOB-J07-P05",
+      "section": "workplace",
+      "question_type": "clarify",
+      "rule": "WP2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "clarify",
+        "B": "clear",
+        "C": "clearly",
+        "D": "clarity"
+      },
+      "key": "A",
+      "rationale_th": "clarify = อธิบายให้ชัด (กริยา)",
+      "distractor_notes_th": {
+        "B": "clear ใช้ในความหมายนี้ไม่ได้",
+        "C": "กริยาวิเศษณ์",
+        "D": "คำนาม"
+      },
+      "trick_th": "could you + กริยา → clarify",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Sorry to interrupt, but could you ______ what you mean by \"Q3 targets\"?"
+    },
+    {
+      "item_id": "JOB-J07-P06",
+      "section": "workplace",
+      "question_type": "move_on",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "run",
+        "B": "take",
+        "C": "move",
+        "D": "put"
+      },
+      "key": "C",
+      "rationale_th": "move on to = ไปหัวข้อถัดไป",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "move on to",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I think we've covered this point. Let's ______ on to the budget."
+    },
+    {
+      "item_id": "JOB-J07-P07",
+      "section": "workplace",
+      "question_type": "small_talk",
+      "rule": "WP3",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Weekend. Nothing special happened, really.",
+        "B": "Why do you ask me about my weekend?",
+        "C": "That's not your business, to be honest.",
+        "D": "Great, thanks. I went hiking with friends. How about yours?"
+      },
+      "key": "D",
+      "rationale_th": "ตอบ + เล่าสั้น ๆ + ถามกลับ",
+      "distractor_notes_th": {
+        "A": "ห้วนเกินไป",
+        "B": "ไม่เป็นมิตร",
+        "C": "ไม่สุภาพ"
+      },
+      "trick_th": "small talk = ตอบ + ถามกลับ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"How was your weekend?\" Which reply is best?"
+    },
+    {
+      "item_id": "JOB-J07-P08",
+      "section": "workplace",
+      "question_type": "ask_help",
+      "rule": "WP4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Printer. It doesn't work. Help me with it now.",
+        "B": "You must show me how this printer works right now.",
+        "C": "Why is this printer so stupid? Nobody fixes anything.",
+        "D": "Sorry to bother you, but could you show me how to use the printer?"
+      },
+      "key": "D",
+      "rationale_th": "ขอโทษที่รบกวน + ขอร้องสุภาพ",
+      "distractor_notes_th": {
+        "A": "ห้วน",
+        "B": "คำสั่ง",
+        "C": "บ่น"
+      },
+      "trick_th": "Sorry to bother you, but could you...?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "You're new at work. Which is the best way to ask for help?"
+    },
+    {
+      "item_id": "JOB-J07-P09",
+      "section": "workplace",
+      "question_type": "get_back",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "again",
+        "B": "back",
+        "C": "return",
+        "D": "over"
+      },
+      "key": "B",
+      "rationale_th": "get back to someone = ติดต่อกลับ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "get back to",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'll get ______ to you by the end of the day."
+    },
+    {
+      "item_id": "JOB-J07-P10",
+      "section": "workplace",
+      "question_type": "schedule",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "schedule",
+        "B": "take place",
+        "C": "put out",
+        "D": "give up"
+      },
+      "key": "A",
+      "rationale_th": "schedule a meeting = นัดประชุม",
+      "distractor_notes_th": {
+        "B": "take place ไม่มีกรรม",
+        "C": "ดับ/เผยแพร่",
+        "D": "เลิก"
+      },
+      "trick_th": "schedule a meeting",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Let's ______ a meeting for next Tuesday at 10."
+    },
+    {
+      "item_id": "JOB-J07-P11",
+      "section": "workplace",
+      "question_type": "agree",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "agree",
+        "B": "agreed",
+        "C": "agreement",
+        "D": "agreeing"
+      },
+      "key": "A",
+      "rationale_th": "I agree with = เห็นด้วย (ไม่ใช่ I am agree)",
+      "distractor_notes_th": {
+        "B": "V2 ผิดกาล",
+        "C": "คำนาม",
+        "D": "V-ing"
+      },
+      "trick_th": "I agree (ไม่มี am)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I completely ______ with you on this point."
+    },
+    {
+      "item_id": "JOB-J07-P12",
+      "section": "workplace",
+      "question_type": "postpone",
+      "rule": "WP2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "prevent",
+        "B": "pretend",
+        "C": "postpone",
+        "D": "protect"
+      },
+      "key": "C",
+      "rationale_th": "postpone = เลื่อนออกไป",
+      "distractor_notes_th": {
+        "A": "ป้องกัน",
+        "B": "แกล้งทำ",
+        "D": "ปกป้อง"
+      },
+      "trick_th": "until + วัน → postpone",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Could we ______ the meeting until Thursday?"
+    }
+  ]
+}

@@ -1,0 +1,2050 @@
+{
+  "set_id": "P7-003",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Booster Full Mock (B16) set: Booster level (550 -> 750+), new items not used anywhere else.",
+  "start_number": 147,
+  "sets": [
+    {
+      "group_id": "P7-003-G01",
+      "passage_kind": "single",
+      "domain": "office_meetings",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "title": "Text messages",
+          "body": "Kenji Mori [9:12 A.M.]\nHi Lisa, the projector in Meeting Room 4 isn't turning on, and the client arrives at ten.\n\nLisa Grant [9:14 A.M.]\nDid you check the power switch on the wall? Someone always turns it off.\n\nKenji Mori [9:15 A.M.]\nYes, it's on. I think the bulb has gone.\n\nLisa Grant [9:16 A.M.]\nRoom 6 is free all morning. I'll ask reception to change your booking.\n\nKenji Mori [9:17 A.M.]\nThat works. I'll move my laptop and the handouts now."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-01",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "office_meetings",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "ข้อความแรก: the projector ... isn't turning on",
+          "distractor_notes_th": {
+            "A": "ลูกค้ายังมา",
+            "B": "เขามีเอกสารแล้ว",
+            "C": "laptop ถูกพูดถึงแต่ไม่ใช่ปัญหา"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why does Mr. Mori contact Ms. Grant?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A client has canceled a meeting.",
+            "B": "He cannot find the handouts.",
+            "C": "He needs a new laptop.",
+            "D": "A projector is not working."
+          }
+        },
+        {
+          "item_id": "P7-003-02",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer_intent",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_meetings",
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "เสนอห้องอื่นแทน และจะเปลี่ยนการจองให้",
+          "distractor_notes_th": {
+            "B": "ไม่ได้เสนอเลื่อน",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "At 9:16 A.M., what does Ms. Grant most likely mean when she writes, \"Room 6 is free all morning\"?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Mr. Mori can use a different room.",
+            "B": "The meeting should be postponed.",
+            "C": "Room 6 needs to be cleaned.",
+            "D": "She will join the meeting."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G02",
+      "passage_kind": "single",
+      "domain": "travel_hotels",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Harbor View Hotel – Guest Notice",
+          "body": "From November 3 to November 10, the hotel's indoor swimming pool will be closed for scheduled maintenance. During this time, guests may use the pool at our sister property, the Seaside Grand Hotel, free of charge. A shuttle bus will leave from our main entrance every hour between 7:00 A.M. and 7:00 P.M. Please show your room key to the shuttle driver. The fitness center on the second floor will remain open as usual. We apologize for any inconvenience."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-03",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "the indoor swimming pool will be closed",
+          "distractor_notes_th": {
+            "A": "ฟิตเนสเปิดตามปกติ",
+            "B": "มีรถรับส่งเพิ่ม",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What will happen from November 3 to November 10?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "The fitness center will close early.",
+            "B": "A shuttle service will be canceled.",
+            "C": "Room prices will increase.",
+            "D": "The swimming pool will be unavailable."
+          }
+        },
+        {
+          "item_id": "P7-003-04",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Please show your room key to the shuttle driver",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ฟรี",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What must guests do to use the shuttle bus?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Show their room key",
+            "B": "Book a seat in advance",
+            "C": "Pay a small fee",
+            "D": "Call the front desk"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G03",
+      "passage_kind": "single",
+      "domain": "housing_property",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Apartment for Rent – Riverside District",
+          "body": "Bright two-bedroom apartment on the 12th floor of Riverside Tower, available from January 1. Features include a fully equipped kitchen, a large balcony with river views, and a washing machine. Building facilities include a gym, a rooftop garden, and 24-hour security. The apartment is a five-minute walk from Riverside Station. Rent is $1,200 per month, including water and internet; electricity is extra. Minimum lease: 12 months. To arrange a viewing, call Somchai at 081-555-2390 between 9 A.M. and 6 P.M."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-05",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ไม่มีสระว่ายน้ำในโฆษณา",
+          "distractor_notes_th": {
+            "A": "มีระเบียง",
+            "C": "มียิม",
+            "D": "มีเครื่องซักผ้า"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is NOT mentioned as a feature of the apartment or building?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A balcony",
+            "B": "A swimming pool",
+            "C": "A gym",
+            "D": "A washing machine"
+          }
+        },
+        {
+          "item_id": "P7-003-06",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "meaning"
+          },
+          "rationale_th": "Minimum lease: 12 months",
+          "distractor_notes_th": {
+            "B": "สัญญาขั้นต่ำ 12 เดือน",
+            "C": "เป็นอพาร์ตเมนต์ ไม่ใช่บ้าน",
+            "D": "เป็นการเช่า ไม่ใช่ขาย"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Who would most likely be interested in this apartment?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Someone who wants to rent for at least a year",
+            "B": "A visitor staying for one month",
+            "C": "A family looking for a house with a yard",
+            "D": "A buyer who wants to purchase property"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G04",
+      "passage_kind": "single",
+      "domain": "purchasing_orders",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: orders@deltapaper.com | From: Helen Park, Sunrise Printing | Subject: Order #4471",
+          "body": "Dear Delta Paper team,\n\nThank you for the quick delivery of our order #4471 on Monday. [1] Unfortunately, when we opened the boxes, we found that we had received A3 paper instead of the A4 paper we ordered. [2]\n\nSince we have a large printing job due on Friday, we need the correct paper by Thursday at the latest. [3] Could you arrange an exchange and let me know when the driver will come? We will keep the A3 paper in our warehouse until then.\n\n[4] Thank you for your help.\n\nBest regards,\nHelen Park\nPurchasing Manager, Sunrise Printing"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-07",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ได้กระดาษ A3 แทน A4 ที่สั่ง",
+          "distractor_notes_th": {
+            "A": "เธอสั่ง A4",
+            "B": "ส่งเร็ว (quick delivery)",
+            "C": "ไม่ได้ยกเลิก"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why did Ms. Park write the e-mail?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "To place an order for A3 paper",
+            "B": "To complain about a late delivery",
+            "C": "To cancel a printing job",
+            "D": "To report that the wrong product was delivered"
+          }
+        },
+        {
+          "item_id": "P7-003-08",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "by Thursday at the latest",
+          "distractor_notes_th": {
+            "A": "วันส่งของ",
+            "B": "วันส่งงานพิมพ์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "By when does Sunrise Printing need the correct paper?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Monday",
+            "B": "Friday",
+            "C": "Thursday",
+            "D": "Wednesday"
+          }
+        },
+        {
+          "item_id": "P7-003-09",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "however แสดงความขัดกับประโยคก่อน (ได้กระดาษผิด) จึงอยู่ที่ [2]",
+          "distractor_notes_th": {
+            "A": "ยังไม่ได้พูดถึงปัญหา",
+            "C": "อยู่ในย่อหน้าขอให้เปลี่ยน",
+            "D": "เป็นคำปิดท้าย"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The order number and quantity on the packing slip were correct, however.\"",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G05",
+      "passage_kind": "single",
+      "domain": "customer_service",
+      "passages": [
+        {
+          "passage_type": "online_chat",
+          "title": "Online chat",
+          "body": "Agent (Mia) [2:03 P.M.]: Hello, and welcome to SkyMart support. How can I help you today?\nArun Patel [2:04 P.M.]: Hi. I ordered a coffee machine last week, but the tracking page hasn't changed for four days.\nAgent (Mia) [2:05 P.M.]: I'm sorry about that. Could you give me your order number?\nArun Patel [2:05 P.M.]: It's SM-88213.\nAgent (Mia) [2:07 P.M.]: Thank you. It looks like the package was sent to our old warehouse by mistake. I've arranged for it to be sent out again today by express delivery, at no extra cost.\nArun Patel [2:08 P.M.]: That's a relief. When should it arrive?\nAgent (Mia) [2:08 P.M.]: You should have it by Friday. I've also added a 10 percent discount code to your account for your next order.\nArun Patel [2:09 P.M.]: I appreciate that. Thanks!"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-10",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "the tracking page hasn't changed for four days",
+          "distractor_notes_th": {
+            "B": "ยังไม่ได้รับสินค้า",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ยังไม่ได้รับสินค้า"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What problem does Mr. Patel report?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "His order tracking has not been updated.",
+            "B": "His coffee machine is broken.",
+            "C": "He was charged twice.",
+            "D": "He received the wrong item."
+          }
+        },
+        {
+          "item_id": "P7-003-11",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ให้หลังจากยอมรับความผิดพลาด = ชดเชยความล่าช้า",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "จัดส่งด่วนให้ฟรี",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why most likely does the agent give Mr. Patel a discount code?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Because it is his first order",
+            "B": "To make up for the delay",
+            "C": "Because he paid for express delivery",
+            "D": "To thank him for a product review"
+          }
+        },
+        {
+          "item_id": "P7-003-12",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer_intent",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "โล่งใจที่จะส่งใหม่แบบด่วนโดยไม่เสียเงิน",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม",
+            "B": "ฟรี ไม่มีค่าใช้จ่าย",
+            "D": "ยังไม่ได้รับ"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "At 2:08 P.M., what does Mr. Patel mean when he writes, \"That's a relief\"?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "He wants to cancel his order.",
+            "B": "He is worried about the cost.",
+            "C": "He is glad the problem is being solved.",
+            "D": "He has already received the package."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G06",
+      "passage_kind": "single",
+      "domain": "technology_it",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Clearwater Bank Moves to Cloud Storage",
+          "body": "Clearwater Bank has completed the transfer of its customer records to a cloud-based system, the bank announced on Monday. [1] The project, which took eighteen months, involved moving data from more than 200 branches.\n\nAccording to chief technology officer Rina Takeda, the new system will allow staff to access customer information more quickly and will cut storage costs by about 30 percent. [2] \"Our customers will notice shorter waiting times at the counter,\" she said.\n\nSome customers have expressed concern about data security. [3] The bank says that all information is encrypted and that the system is monitored around the clock. [4]"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-13",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ทั้งบทพูดถึงการย้ายข้อมูลไประบบคลาวด์",
+          "distractor_notes_th": {
+            "B": "200 สาขามีอยู่แล้ว",
+            "C": "ตรงข้าม รอนานน้อยลง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the article mainly about?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A bank's new data storage system",
+            "B": "The opening of new bank branches",
+            "C": "A rise in customer waiting times",
+            "D": "A change in the bank's management"
+          }
+        },
+        {
+          "item_id": "P7-003-14",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "C",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "cut costs = ลดค่าใช้จ่าย",
+          "distractor_notes_th": {
+            "A": "แบ่ง",
+            "B": "เอาออก",
+            "D": "ขัดจังหวะ"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "The word \"cut\" in paragraph 2, line 2, is closest in meaning to",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "divide",
+            "B": "remove",
+            "C": "reduce",
+            "D": "interrupt"
+          }
+        },
+        {
+          "item_id": "P7-003-15",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "technology_it",
+          "key": "D",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "C": "meaning"
+          },
+          "rationale_th": "also + ต่อจากการตอบเรื่องความปลอดภัย จึงอยู่ท้ายสุด [4]",
+          "distractor_notes_th": {
+            "A": "ยังไม่มีเรื่องที่ต้องชี้แจงลูกค้า",
+            "B": "อยู่ระหว่างคำพูดของ CTO",
+            "C": "ต้องตามหลังคำตอบของธนาคาร"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"It also plans to hold information sessions for customers at several branches next month.\"",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G07",
+      "passage_kind": "single",
+      "domain": "finance_budget",
+      "passages": [
+        {
+          "passage_type": "form",
+          "title": "Expense Reimbursement Form – Atlas Consulting",
+          "body": "Employee: Narin Suksawat\nDepartment: Sales\nTrip: Client meetings in Singapore, October 14–16\n\nExpenses:\nFlight (economy, round trip): $420\nHotel (2 nights): $310\nTaxis: $65\nClient dinner (4 people): $280\n\nTotal claimed: $1,075\n\nNotes: Receipts for all items are attached except taxis; the taxi receipts were lost. Under company policy, meal expenses over $250 require approval from a department head.\nApproved by: ____________"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-16",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "Trip: Client meetings in Singapore",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What was the purpose of Mr. Suksawat's trip?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "To attend a training course",
+            "B": "To visit a branch office",
+            "C": "To speak at a conference",
+            "D": "To meet clients"
+          }
+        },
+        {
+          "item_id": "P7-003-17",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "except taxis; the taxi receipts were lost",
+          "distractor_notes_th": {
+            "B": "มีใบเสร็จ",
+            "C": "มีใบเสร็จ",
+            "D": "มีใบเสร็จ"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Which expense does NOT have a receipt?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Taxis",
+            "B": "Flight",
+            "C": "Hotel",
+            "D": "Client dinner"
+          }
+        },
+        {
+          "item_id": "P7-003-18",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ค่าอาหาร $280 เกิน $250 จึงต้องให้หัวหน้าแผนกอนุมัติ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What will most likely happen before the claim is paid?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "The flight must be changed to business class.",
+            "B": "A department head must approve the dinner expense.",
+            "C": "Mr. Suksawat must return to Singapore.",
+            "D": "The hotel must send a new bill."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G08",
+      "passage_kind": "single",
+      "domain": "health_clinic",
+      "passages": [
+        {
+          "passage_type": "letter",
+          "title": "Green Valley Medical Center",
+          "body": "Dear Ms. Johnson,\n\nOur records show that you are due for your annual health check-up. Green Valley Medical Center now offers early-morning appointments from 7:00 A.M. on weekdays, so you can visit before work.\n\nPlease note that you should not eat or drink anything except water for eight hours before your appointment, as some blood tests require this. The check-up usually takes about 90 minutes.\n\nTo book, please use our online system or call us at 02-555-0142. If you have moved or changed insurance providers, please bring your new insurance card.\n\nSincerely,\nPatient Services Team"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-19",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "health_clinic",
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "you are due for your annual health check-up + วิธีจอง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เปิดใหม่",
+            "B": "พูดถึงบัตรประกันแต่ไม่ใช่กฎหมาย",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the purpose of the letter?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "To announce the opening of a clinic",
+            "B": "To explain a change in insurance law",
+            "C": "To remind a patient to book a check-up",
+            "D": "To confirm a canceled appointment"
+          }
+        },
+        {
+          "item_id": "P7-003-20",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "health_clinic",
+          "key": "D",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "should not eat or drink anything except water for eight hours",
+          "distractor_notes_th": {
+            "A": "7:00 คือเวลาเปิดเร็วที่สุด",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is Ms. Johnson asked to do before her appointment?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Arrive at exactly 7:00 A.M.",
+            "B": "Call her insurance provider",
+            "C": "Bring a list of medicines",
+            "D": "Avoid eating for eight hours"
+          }
+        },
+        {
+          "item_id": "P7-003-21",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "health_clinic",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ไม่มีราคา",
+          "distractor_notes_th": {
+            "A": "90 minutes",
+            "B": "online / phone",
+            "D": "from 7:00 A.M."
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is NOT mentioned in the letter?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "The length of the check-up",
+            "B": "Ways to book an appointment",
+            "C": "The cost of the check-up",
+            "D": "Early-morning appointment times"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G09",
+      "passage_kind": "single",
+      "domain": "manufacturing",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Lumina Electronics Opens Second Factory",
+          "body": "Lumina Electronics opened its second factory in Chonburi last week, doubling its production capacity. The plant will manufacture batteries for electric scooters, a market that has expanded rapidly in Southeast Asia. [1]\n\nThe factory employs 450 workers, most of whom were hired locally. [2] Lumina has also partnered with a nearby technical college to train new staff in battery assembly and safety. Chief executive Thanawat Rojana said the company chose the site because of its access to the port and its skilled workforce. [3]\n\nLumina expects the new plant to be fully operational by March. [4] The company's shares rose 6 percent after the announcement."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-22",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "too_narrow",
+            "D": "contradiction"
+          },
+          "rationale_th": "Lumina opened its second factory",
+          "distractor_notes_th": {
+            "A": "ผลิตแบตเตอรี่ ไม่ใช่สกูตเตอร์",
+            "B": "เป็นรายละเอียด",
+            "D": "หุ้นขึ้น"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the main topic of the article?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A new type of electric scooter",
+            "B": "Training programs at a local college",
+            "C": "The opening of a new production facility",
+            "D": "A fall in Lumina's share price"
+          }
+        },
+        {
+          "item_id": "P7-003-23",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "because of its access to the port and its skilled workforce",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why was the Chonburi site chosen?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Land there is cheaper than elsewhere.",
+            "B": "The government offered tax benefits.",
+            "C": "Lumina's first factory is in the same area.",
+            "D": "It is near a port and has skilled workers."
+          }
+        },
+        {
+          "item_id": "P7-003-24",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "production capacity = กำลังการผลิต",
+          "distractor_notes_th": {
+            "A": "ความจุของห้อง",
+            "C": "อำนาจ",
+            "D": "ตำแหน่งงาน"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "The word \"capacity\" in paragraph 1, line 2, is closest in meaning to",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "size of a room",
+            "B": "ability to produce",
+            "C": "legal power",
+            "D": "job title"
+          }
+        },
+        {
+          "item_id": "P7-003-25",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "ต่อจากประโยคที่บอกว่าโรงงานผลิตแบตเตอรี่ → [1]",
+          "distractor_notes_th": {
+            "B": "อยู่ในย่อหน้าเรื่องพนักงาน",
+            "C": "อยู่หลังเหตุผลเลือกที่ตั้ง",
+            "D": "อยู่ก่อนเรื่องราคาหุ้น"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Production at the site is expected to reach one million batteries a year.\"",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G10",
+      "passage_kind": "single",
+      "domain": "entertainment_community",
+      "passages": [
+        {
+          "passage_type": "web_page",
+          "title": "Northside Community Center – Spring Classes",
+          "body": "Registration for spring classes opens on February 1. Classes run for eight weeks, starting March 2.\n\nPottery for Beginners – Tuesdays, 6:00–8:00 P.M. – $120 (materials included)\nPhotography with Your Phone – Thursdays, 7:00–8:30 P.M. – $80\nThai Cooking – Saturdays, 10:00 A.M.–12:00 P.M. – $150 (ingredients included)\nYoga for Seniors – Mondays and Wednesdays, 9:00–10:00 A.M. – $60\n\nMembers of the community center receive a 15 percent discount on all classes. Classes with fewer than six registered students may be canceled; in that case, fees will be fully refunded. Register online or at the front desk."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-26",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "entertainment_community",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "starting March 2",
+          "distractor_notes_th": {
+            "A": "วันเปิดลงทะเบียน",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "When do spring classes begin?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "February 1",
+            "B": "March 1",
+            "C": "March 2",
+            "D": "February 15"
+          }
+        },
+        {
+          "item_id": "P7-003-27",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "entertainment_community",
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "Mondays and Wednesdays",
+          "distractor_notes_th": {
+            "A": "วันอังคารวันเดียว",
+            "B": "วันเสาร์วันเดียว",
+            "D": "วันพฤหัสวันเดียว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Which class meets twice a week?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Pottery for Beginners",
+            "B": "Thai Cooking",
+            "C": "Yoga for Seniors",
+            "D": "Photography with Your Phone"
+          }
+        },
+        {
+          "item_id": "P7-003-28",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "entertainment_community",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "(ingredients included)",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ทุกคนลงได้ สมาชิกได้ส่วนลด"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is suggested about the Thai Cooking class?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "Its price covers the cost of ingredients.",
+            "B": "It is the most popular class.",
+            "C": "It is taught online.",
+            "D": "It is only for members."
+          }
+        },
+        {
+          "item_id": "P7-003-29",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "entertainment_community",
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ไม่ได้บอกวันปิดลงทะเบียน",
+          "distractor_notes_th": {
+            "A": "Register online",
+            "C": "or at the front desk",
+            "D": "opens on February 1"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is NOT stated about registration?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "It can be done online.",
+            "B": "It closes on March 1.",
+            "C": "It can be done at the front desk.",
+            "D": "It opens on February 1."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G11",
+      "passage_kind": "double",
+      "domain": "hr_recruiting",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Interview candidates | From: Joy Lim, Orion Logistics HR | Subject: Second-round interviews",
+          "body": "Dear candidates,\n\nCongratulations on being selected for the second round of interviews for the Operations Analyst position. Each interview will last about 45 minutes and will include a short data exercise. Please bring a laptop, as our meeting rooms do not have computers available for candidates.\n\nThe attached schedule shows your assigned time. If you cannot attend at that time, please reply by Wednesday so that we can offer you another slot. Interviews will take place on the fifth floor of our head office.\n\nBest regards,\nJoy Lim"
+        },
+        {
+          "passage_type": "schedule",
+          "title": "Second-Round Interview Schedule – Friday, June 12",
+          "body": "9:00 A.M. – Daniel Cho – Room 501\n10:00 A.M. – Priya Nair – Room 502\n11:00 A.M. – Tom Becker – Room 501\n1:30 P.M. – Aya Suzuki – Room 503\n2:30 P.M. – Marco Silva – Room 502\n\nInterviewers: Joy Lim (HR) and Kevin Ross (Operations Manager)"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-30",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "แจ้งรายละเอียดการสัมภาษณ์รอบสอง",
+          "distractor_notes_th": {
+            "A": "ยังไม่ได้เสนองาน",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the purpose of the e-mail?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "To offer a candidate a job",
+            "B": "To announce a new office location",
+            "C": "To give candidates details about their next interview",
+            "D": "To request copies of candidates' résumés"
+          }
+        },
+        {
+          "item_id": "P7-003-31",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "Please bring a laptop",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "data exercise ทำในห้อง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What are candidates asked to bring?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A printed résumé",
+            "B": "An ID card",
+            "C": "A data report",
+            "D": "A laptop"
+          }
+        },
+        {
+          "item_id": "P7-003-32",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "another slot = ช่วงเวลาอื่น",
+          "distractor_notes_th": {
+            "A": "ความหมายทั่วไปที่ไม่เข้าบริบท",
+            "C": "ไม่เข้าบริบท",
+            "D": "ไม่เข้าบริบท"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In the e-mail, the word \"slot\" in paragraph 2, line 2, is closest in meaning to",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "narrow opening",
+            "B": "time",
+            "C": "coin machine",
+            "D": "parking space"
+          }
+        },
+        {
+          "item_id": "P7-003-33",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "hr_recruiting",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "ตาราง: Room 502 + อีเมล: fifth floor",
+          "distractor_notes_th": {
+            "A": "ห้องของ Cho/Becker",
+            "B": "ผิดชั้น",
+            "D": "ผิดห้องและชั้น"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Where will Ms. Nair's interview take place?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "In Room 501 on the fifth floor",
+            "B": "In Room 502 on the second floor",
+            "C": "In Room 502 on the fifth floor",
+            "D": "In Room 503 on the first floor"
+          }
+        },
+        {
+          "item_id": "P7-003-34",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "hr_recruiting",
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "mentioned_not_answer",
+            "D": "contradiction"
+          },
+          "rationale_th": "ชื่อเขาอยู่ในรายชื่อผู้สัมภาษณ์ของทุกคน",
+          "distractor_notes_th": {
+            "A": "เป็นผู้สัมภาษณ์",
+            "C": "เขาเป็น Operations Manager",
+            "D": "อยู่ในตารางวันนั้น"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is suggested about Mr. Ross?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "He is applying for the analyst job.",
+            "B": "He will interview all five candidates.",
+            "C": "He works in the HR department.",
+            "D": "He will not be available on June 12."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G12",
+      "passage_kind": "double",
+      "domain": "dining_catering",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Bella Cucina Catering",
+          "body": "Planning an office party or a business lunch? Bella Cucina Catering offers fresh Italian food delivered to your workplace.\n\nLunch Box Set – $12 per person (pasta, salad, and dessert)\nBuffet Package – $25 per person (three hot dishes, salad bar, desserts, and drinks)\nPremium Buffet – $40 per person (includes a chef who cooks on site)\n\nOrders for 30 people or more receive free delivery. All orders must be placed at least three days in advance. Vegetarian options are available for every package."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: orders@bellacucina.com | From: Wanda Ortiz | Subject: Order for March 20",
+          "body": "Hello,\n\nI would like to order your Buffet Package for our company's tenth-anniversary lunch on March 20. We expect 35 guests, and six of them are vegetarian. Could you also provide plates, glasses, and cutlery? Our office is at 18 King Street, and lunch will start at 12:30 P.M., so please arrive by 11:45 A.M. to set up.\n\nPlease send me an invoice so that our finance team can arrange payment in advance.\n\nThank you,\nWanda Ortiz"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-35",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "meaning",
+            "C": "too_narrow"
+          },
+          "rationale_th": "All orders must be placed at least three days in advance",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "30 คนคือเกณฑ์ส่งฟรี",
+            "C": "เชฟมีเฉพาะ Premium"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the advertisement say about orders?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "They can be paid for only in cash.",
+            "B": "They are limited to 30 people.",
+            "C": "They include a chef for every package.",
+            "D": "They must be placed at least three days ahead."
+          }
+        },
+        {
+          "item_id": "P7-003-36",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "dining_catering",
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "อีเมลสั่ง Buffet Package + โฆษณา: $25",
+          "distractor_notes_th": {
+            "A": "Lunch Box",
+            "C": "Premium Buffet",
+            "D": "35 คือจำนวนแขก"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "How much will Ms. Ortiz's company most likely pay per person?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "$12",
+            "B": "$25",
+            "C": "$40",
+            "D": "$35"
+          }
+        },
+        {
+          "item_id": "P7-003-37",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "dining_catering",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "mentioned_not_answer",
+            "D": "contradiction"
+          },
+          "rationale_th": "35 แขก ≥ 30 → ส่งฟรี",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ฝ่ายการเงินจัดการค่าใช้จ่าย",
+            "D": "ขอให้มาถึง 11:45"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is suggested about the delivery of Ms. Ortiz's order?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "It will cost an extra $25.",
+            "B": "It will be free of charge.",
+            "C": "It must be arranged by her finance team.",
+            "D": "It will arrive after 12:30 P.M."
+          }
+        },
+        {
+          "item_id": "P7-003-38",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Could you also provide plates, glasses, and cutlery?",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does Ms. Ortiz ask the caterer to provide?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "A cake for the anniversary",
+            "B": "Extra chairs and tables",
+            "C": "Plates, glasses, and cutlery",
+            "D": "A list of ingredients"
+          }
+        },
+        {
+          "item_id": "P7-003-39",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "dining_catering",
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ไม่ได้บอกชื่อบริษัท",
+          "distractor_notes_th": {
+            "B": "35 guests",
+            "C": "18 King Street",
+            "D": "12:30 P.M."
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is NOT mentioned in Ms. Ortiz's e-mail?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "The name of her company",
+            "B": "The number of guests",
+            "C": "The delivery address",
+            "D": "The time of the lunch"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G13",
+      "passage_kind": "triple",
+      "domain": "travel_hotels",
+      "passages": [
+        {
+          "passage_type": "web_page",
+          "title": "Lotus Bay Resort – Meeting Packages",
+          "body": "Lotus Bay Resort, just 40 minutes from Phuket International Airport, offers three meeting packages:\n\nHalf-Day Package – meeting room for 4 hours, coffee break – $35 per person\nFull-Day Package – meeting room for 8 hours, lunch, two coffee breaks – $60 per person\nTeam Retreat Package – Full-Day Package plus an evening beach barbecue – $85 per person\n\nAll packages include a projector and free Wi-Fi. Groups of 20 or more receive a free airport transfer for each guest."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: events@lotusbay.com | From: Carlos Mendes | Subject: Booking confirmation",
+          "body": "Dear Events Team,\n\nThank you for confirming our booking for April 8. As discussed, our group of 24 sales staff will need the meeting room from 9:00 A.M. to 5:00 P.M., followed by the beach barbecue in the evening. Two members of our team do not eat seafood, so please prepare a chicken option for them.\n\nOur flight arrives at 7:30 A.M. Could you please confirm that the airport transfer will be ready?\n\nBest regards,\nCarlos Mendes"
+        },
+        {
+          "passage_type": "review",
+          "title": "Online review by C. Mendes – posted April 12",
+          "body": "We held our annual sales meeting at Lotus Bay Resort and were very pleased. The meeting room was spacious and the projector worked perfectly. The barbecue was the highlight of the day, and the staff remembered our special meal requests. My only complaint is that the Wi-Fi was slow in the afternoon, which made our online presentation difficult. I would still recommend the resort for business groups."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-40",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "key": "B",
+          "distractor_types": {
+            "A": "too_narrow",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ห้องประชุม 8 ชม. + บาร์บีคิวตอนเย็น = Team Retreat",
+          "distractor_notes_th": {
+            "A": "ไม่มีบาร์บีคิว",
+            "C": "แค่ 4 ชั่วโมง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Which package did Mr. Mendes most likely book?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "The Full-Day Package",
+            "B": "The Team Retreat Package",
+            "C": "The Half-Day Package",
+            "D": "A custom package"
+          }
+        },
+        {
+          "item_id": "P7-003-41",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "กลุ่ม 24 คน ≥ 20 → รับส่งสนามบินฟรี",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "พวกเขาบินมา",
+            "C": "12 เมษายนคือวันโพสต์รีวิว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is suggested about Mr. Mendes's group?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "They will stay at the resort for a week.",
+            "B": "They all work at an office in Phuket.",
+            "C": "They booked the resort for April 12.",
+            "D": "They qualify for free airport transfers."
+          }
+        },
+        {
+          "item_id": "P7-003-42",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "please prepare a chicken option for them",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does Mr. Mendes request in his e-mail?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "A larger meeting room",
+            "B": "A chicken option for two guests",
+            "C": "A later check-out time",
+            "D": "A second projector"
+          }
+        },
+        {
+          "item_id": "P7-003-43",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "the highlight of the day = ช่วงที่ดีที่สุด",
+          "distractor_notes_th": {
+            "B": "ความหมายตามตัว",
+            "C": "ไม่เข้าบริบท",
+            "D": "ไม่เข้าบริบท"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In the review, the word \"highlight\" in line 2 is closest in meaning to",
+          "needs_passages": [
+            3
+          ],
+          "options": {
+            "A": "best part",
+            "B": "bright light",
+            "C": "main topic",
+            "D": "final stage"
+          }
+        },
+        {
+          "item_id": "P7-003-44",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "the Wi-Fi was slow in the afternoon",
+          "distractor_notes_th": {
+            "B": "ทำงานได้ดี",
+            "C": "กว้างขวาง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What problem does Mr. Mendes mention in his review?",
+          "needs_passages": [
+            3
+          ],
+          "options": {
+            "A": "The Internet connection was slow.",
+            "B": "The projector did not work.",
+            "C": "The meeting room was too small.",
+            "D": "The barbecue started late."
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G14",
+      "passage_kind": "triple",
+      "domain": "shipping_logistics",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Swift Couriers – Holiday Service Notice",
+          "body": "During the New Year holiday, Swift Couriers will operate on a reduced schedule. From December 30 to January 2, we will deliver to business addresses only on December 30. Residential deliveries will continue every day except January 1. Packages sent with Express Service during this period will arrive within two business days instead of one. Customers who need to send urgent items should do so before December 29."
+        },
+        {
+          "passage_type": "form",
+          "title": "Swift Couriers – Delivery Request",
+          "body": "Sender: Orchid Pharmacy, 22 Silom Road\nRecipient: Dr. Somsak Pongpan, 145 Moo 3, Hang Dong (home address)\nService: Express\nContents: medical supplies (keep cool)\nDate sent: December 31\nSpecial instructions: Leave with the security guard if no one is home."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: customer.service@swiftcouriers.com | From: Somsak Pongpan | Subject: Missing package",
+          "body": "Hello,\n\nI was expecting a package of medical supplies from Orchid Pharmacy, which was sent by Express on December 31. It has not arrived yet, and the tracking page says only \"In transit.\" Because the supplies must be kept cool, I am worried about them being left outside. Could you tell me when it will be delivered? I will be at home all day on January 3.\n\nThank you,\nSomsak Pongpan"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-45",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "shipping_logistics",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "แจ้งตารางส่งของช่วงปีใหม่ที่ลดลง",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "Express มีอยู่แล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the purpose of the notice?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "To explain changes to delivery services",
+            "B": "To announce new office hours",
+            "C": "To introduce a new Express Service",
+            "D": "To apologize for lost packages"
+          }
+        },
+        {
+          "item_id": "P7-003-46",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "shipping_logistics",
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "ส่ง Express วันที่ 31 ธ.ค. (ช่วงวันหยุด) → ภายใน 2 วันทำการ",
+          "distractor_notes_th": {
+            "A": "ช่วงนี้ไม่ใช่ 1 วัน",
+            "B": "ไม่ส่งวันที่ 1 ม.ค.",
+            "C": "เป็นคำแนะนำให้ส่งของด่วน"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "When should Dr. Pongpan's package most likely arrive?",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "options": {
+            "A": "On the next day",
+            "B": "On January 1",
+            "C": "Before December 29",
+            "D": "Within two business days"
+          }
+        },
+        {
+          "item_id": "P7-003-47",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "shipping_logistics",
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "medical supplies (keep cool)",
+          "distractor_notes_th": {
+            "A": "ส่งไปบ้าน",
+            "C": "ส่งแบบ Express",
+            "D": "เป็นเวชภัณฑ์"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is indicated about the package?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "It was sent to a business address.",
+            "B": "Its contents must be kept cool.",
+            "C": "It was sent by regular service.",
+            "D": "It contains office equipment."
+          }
+        },
+        {
+          "item_id": "P7-003-48",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "shipping_logistics",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "contradiction"
+          },
+          "rationale_th": "worried about them being left outside + keep cool",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "เขาอยู่บ้านทั้งวัน"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why is Dr. Pongpan concerned?",
+          "needs_passages": [
+            3
+          ],
+          "options": {
+            "A": "The package went to the wrong city.",
+            "B": "He was charged too much.",
+            "C": "He will not be home on January 3.",
+            "D": "The supplies may be damaged by heat."
+          }
+        },
+        {
+          "item_id": "P7-003-49",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "shipping_logistics",
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ไม่มีเบอร์โทรผู้รับ",
+          "distractor_notes_th": {
+            "B": "22 Silom Road",
+            "C": "Express",
+            "D": "Leave with the security guard"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is NOT included in the delivery request?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "The recipient's phone number",
+            "B": "The sender's address",
+            "C": "The type of service",
+            "D": "Special instructions"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "P7-003-G15",
+      "passage_kind": "triple",
+      "domain": "marketing_sales",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Coffee Chain Tests Reusable Cup Program",
+          "body": "Bean & Leaf, a coffee chain with 60 stores in Thailand, has started testing a reusable cup program in ten of its Bangkok branches. Customers pay a deposit of 50 baht for a cup, which they can return to any participating store for a full refund. The company hopes to reduce the number of paper cups it uses by one million a year. If the three-month trial is successful, the program will expand to all branches in June."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: Store managers (trial branches) | From: Lena Ross, Marketing | Subject: Reusable cup trial – week 6 update",
+          "body": "Dear managers,\n\nThank you for your hard work during the first six weeks of the trial. So far, customers have borrowed 18,000 cups, and 85 percent have been returned. The Silom and Ari branches have the highest return rates. However, several branches have reported that they are running out of clean cups during the morning rush. Starting next Monday, each trial branch will receive 200 extra cups. Please also remind staff to offer the reusable cup to every customer.\n\nBest,\nLena"
+        },
+        {
+          "passage_type": "text_message",
+          "title": "Text message from Tom (Ari branch manager) to Lena Ross, 8:15 A.M.",
+          "body": "Hi Lena, the extra cups arrived this morning, just in time. We had a line out the door at 7:30! Customers keep asking whether they can return cups at the Siam branch near their office."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-003-50",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ทดลองแก้วใช้ซ้ำเพื่อลดแก้วกระดาษ",
+          "distractor_notes_th": {
+            "B": "10 สาขาที่ร่วมทดลอง ไม่ใช่สาขาใหม่",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the article mainly about?",
+          "needs_passages": [
+            1
+          ],
+          "options": {
+            "A": "A trial program to reduce paper cup use",
+            "B": "The opening of ten new branches",
+            "C": "A rise in coffee prices",
+            "D": "A new loyalty card for customers"
+          }
+        },
+        {
+          "item_id": "P7-003-51",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "running out of clean cups during the morning rush",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ขัดกับปัญหาที่กล่าว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "According to the e-mail, what problem have some branches had?",
+          "needs_passages": [
+            2
+          ],
+          "options": {
+            "A": "Customers refusing to pay deposits",
+            "B": "Staff forgetting to wash cups",
+            "C": "Not enough clean cups in the morning",
+            "D": "Too many cups being returned"
+          }
+        },
+        {
+          "item_id": "P7-003-52",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "mentioned_not_answer",
+            "C": "contradiction"
+          },
+          "rationale_th": "อีเมล: Starting next Monday + ข้อความ: arrived this morning",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "เดือนที่จะขยายโครงการ",
+            "C": "อีเมลส่งสัปดาห์ที่ 6"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "On what day did Tom's branch most likely receive the extra cups?",
+          "needs_passages": [
+            2,
+            3
+          ],
+          "options": {
+            "A": "On a Friday",
+            "B": "In June",
+            "C": "In the first week of the trial",
+            "D": "On a Monday"
+          }
+        },
+        {
+          "item_id": "P7-003-53",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "not_in_stimulus",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "ทดลองแค่ 10 สาขา และลูกค้าถามว่าคืนที่ Siam ได้ไหม → ไม่ได้ร่วม",
+          "distractor_notes_th": {
+            "A": "Silom และ Ari สูงสุด",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "7:30 คือเวลาที่ Ari คิวยาว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is suggested about the Siam branch?",
+          "needs_passages": [
+            1,
+            3
+          ],
+          "options": {
+            "A": "It has the highest return rate.",
+            "B": "It closed for renovation.",
+            "C": "It is not part of the trial.",
+            "D": "It opens at 7:30 A.M."
+          }
+        },
+        {
+          "item_id": "P7-003-54",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer_intent",
+          "difficulty_level": 8,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "not_in_stimulus",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "คิวยาวจนล้นออกนอกร้าน = ยุ่งมาก (แก้วจึงมาทันเวลา)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "แก้วมาถึงแล้วแต่ไม่ใช่ความหมายของประโยค"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "In the text message, what does Tom most likely mean when he writes, \"We had a line out the door at 7:30\"?",
+          "needs_passages": [
+            3
+          ],
+          "options": {
+            "A": "The store opened late.",
+            "B": "The store was very busy.",
+            "C": "Customers were waiting for a refund.",
+            "D": "A delivery arrived early."
+          }
+        }
+      ]
+    }
+  ]
+}

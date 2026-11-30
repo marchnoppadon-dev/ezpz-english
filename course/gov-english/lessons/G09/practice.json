@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G09-P",
+  "lesson": "G09",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G09-P01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The outdoor event was called off because of the storm.\nThe phrase \"called off\" is closest in meaning to ______.",
+      "options": {
+        "A": "cancelled",
+        "B": "postponed",
+        "C": "started",
+        "D": "announced"
+      },
+      "key": "A",
+      "rationale_th": "call off = ยกเลิก ตรงกับ cancelled",
+      "distractor_notes_th": {
+        "B": "postponed = เลื่อน (ยังจัดในวันอื่น) ตัวลวงความหมายใกล้",
+        "C": "started = เริ่ม ความหมายตรงข้าม",
+        "D": "announced = ประกาศ ไม่ได้แปลว่ายกเลิก"
+      },
+      "trick_th": "call off = cancel (ยกเลิก) ส่วน put off = postpone (เลื่อน) คู่นี้ออกบ่อย",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The information on the form was incorrect.\nWhich word is OPPOSITE in meaning to \"incorrect\"? ______",
+      "options": {
+        "A": "wrong",
+        "B": "correct",
+        "C": "unclear",
+        "D": "false"
+      },
+      "key": "B",
+      "rationale_th": "in- = ไม่ incorrect = ไม่ถูกต้อง ตรงข้ามคือ correct",
+      "distractor_notes_th": {
+        "A": "wrong = ผิด ความหมายเหมือน",
+        "C": "unclear = ไม่ชัดเจน",
+        "D": "false = ไม่จริง ความหมายใกล้กับ incorrect"
+      },
+      "trick_th": "คำที่มี prefix in- / un- / dis- → ตัด prefix ทิ้งได้คำตรงข้ามทันที incorrect → correct",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The road is impassable after the flood, so cars cannot get through.\nThe word \"impassable\" is closest in meaning to ______.",
+      "options": {
+        "A": "busy",
+        "B": "wide",
+        "C": "blocked",
+        "D": "dirty"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลัง so cars cannot get through บอกว่ารถผ่านไม่ได้ impassable = ผ่านไม่ได้ ใกล้กับ blocked",
+      "distractor_notes_th": {
+        "A": "busy = รถติด ยังผ่านได้",
+        "B": "wide = กว้าง ไม่เกี่ยวกับการผ่านไม่ได้",
+        "D": "dirty = สกปรก ยังผ่านได้"
+      },
+      "trick_th": "ไม่รู้คำก็ดูบริบท: so cars cannot get through คือคำอธิบายของคำนั้น → blocked (im- = ไม่ + pass = ผ่าน)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "VS",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The ministry will extend the deadline by one week.\nThe word \"extend\" is closest in meaning to ______.",
+      "options": {
+        "A": "shorten",
+        "B": "cancel",
+        "C": "announce",
+        "D": "lengthen"
+      },
+      "key": "D",
+      "rationale_th": "extend = ขยาย ยืดออก extend the deadline by one week = ขยายเวลาออกไป 1 สัปดาห์ ใกล้กับ lengthen",
+      "distractor_notes_th": {
+        "A": "shorten = ทำให้สั้นลง ความหมายตรงข้าม",
+        "B": "cancel = ยกเลิก",
+        "C": "announce = ประกาศ หน่วยงานอาจประกาศขยายเวลา แต่ไม่ใช่ความหมายของ extend"
+      },
+      "trick_th": "เอาตัวเลือกใส่แทน: 'lengthen the deadline by one week' ความหมายไม่เปลี่ยน ตัดคำตรงข้าม (shorten) ก่อน",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The committee turned down the proposal.\nThe phrase \"turned down\" is closest in meaning to ______.",
+      "options": {
+        "A": "rejected",
+        "B": "accepted",
+        "C": "discussed",
+        "D": "lowered"
+      },
+      "key": "A",
+      "rationale_th": "turn down = ปฏิเสธ ตรงกับ rejected",
+      "distractor_notes_th": {
+        "B": "accepted = ยอมรับ ความหมายตรงข้าม",
+        "C": "discussed = หารือ ยังไม่ได้ตัดสิน",
+        "D": "lowered = ลดลง แปลตามคำว่า down ตรงตัว"
+      },
+      "trick_th": "phrasal verb ห้ามแปลทีละคำ (down ≠ ลด) turn down + ข้อเสนอ/คำเชิญ = reject",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Please reapply if your first application was unsuccessful.\nIn this sentence, \"reapply\" means ______.",
+      "options": {
+        "A": "apply late",
+        "B": "apply again",
+        "C": "apply online",
+        "D": "stop applying"
+      },
+      "key": "B",
+      "rationale_th": "re- = อีกครั้ง reapply = สมัครอีกครั้ง",
+      "distractor_notes_th": {
+        "A": "re- ไม่ได้แปลว่าช้า",
+        "C": "re- ไม่ได้แปลว่าออนไลน์",
+        "D": "ความหมายตรงข้าม"
+      },
+      "trick_th": "re- = อีกครั้ง (resubmit, reapply, reopen) ตัดตัวเลือกที่ไม่มีความหมาย 'อีกครั้ง'",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Unlike his talkative colleague, Somchai is quite reserved and rarely speaks in meetings.\nThe word \"reserved\" is closest in meaning to ______.",
+      "options": {
+        "A": "booked",
+        "B": "kept",
+        "C": "quiet",
+        "D": "angry"
+      },
+      "key": "C",
+      "rationale_th": "Unlike his talkative colleague (ต่างจากเพื่อนที่ช่างพูด) และ rarely speaks บอกว่าสมชายพูดน้อย reserved = เงียบ สงวนท่าที",
+      "distractor_notes_th": {
+        "A": "booked = จองแล้ว ความหมายที่คุ้นของ reserved แต่ใช้กับคนไม่ได้",
+        "B": "kept = เก็บไว้ ใช้กับสิ่งของ",
+        "D": "angry = โกรธ บริบทไม่ได้บอก"
+      },
+      "trick_th": "Unlike + คำตรงข้าม (talkative) บอกความหมายให้: ตรงข้ามกับช่างพูด = เงียบ ข้อสอบใช้ความหมายรองของ reserved",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "VS",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The office will temporarily close for renovation.\nWhich word is OPPOSITE in meaning to \"temporarily\"? ______",
+      "options": {
+        "A": "briefly",
+        "B": "partly",
+        "C": "suddenly",
+        "D": "permanently"
+      },
+      "key": "D",
+      "rationale_th": "temporarily = ชั่วคราว ตรงข้ามคือ permanently = ถาวร",
+      "distractor_notes_th": {
+        "A": "briefly = ช่วงสั้น ๆ ความหมายเหมือน",
+        "B": "partly = บางส่วน",
+        "C": "suddenly = ทันทีทันใด"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน (briefly) ทิ้งก่อน คู่ที่ควรจำ temporary ↔ permanent",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P09",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The police will look into the complaint.\nThe phrase \"look into\" is closest in meaning to ______.",
+      "options": {
+        "A": "investigate",
+        "B": "ignore",
+        "C": "read quickly",
+        "D": "look at"
+      },
+      "key": "A",
+      "rationale_th": "look into = สอบสวน ตรวจสอบอย่างละเอียด ตรงกับ investigate",
+      "distractor_notes_th": {
+        "B": "ignore = เพิกเฉย ความหมายตรงข้าม",
+        "C": "read quickly = อ่านผ่าน ๆ ไม่ใช่ตรวจสอบละเอียด",
+        "D": "look at = มองดู แปลตรงตัว ไม่ใช่ความหมายของ look into"
+      },
+      "trick_th": "look into + ปัญหา/คำร้องเรียน = investigate ตัวลวงคือคำแปลตรงตัว (look at)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P10",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Some of the instructions were misunderstood by new staff.\nIn this sentence, \"misunderstood\" means ______.",
+      "options": {
+        "A": "not read",
+        "B": "understood wrongly",
+        "C": "explained again",
+        "D": "forgotten"
+      },
+      "key": "B",
+      "rationale_th": "mis- = ผิด misunderstood = เข้าใจผิด",
+      "distractor_notes_th": {
+        "A": "mis- ไม่ได้แปลว่าไม่ได้อ่าน",
+        "C": "อธิบายอีกครั้งคือ re-explained",
+        "D": "forgotten = ลืม"
+      },
+      "trick_th": "mis- = ผิด (misunderstand, misspell, misuse) หาตัวเลือกที่มีคำว่า wrongly / incorrectly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P11",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The new system is very efficient; it saves both time and money.\nThe word \"efficient\" is closest in meaning to ______.",
+      "options": {
+        "A": "costing a lot of money",
+        "B": "hard to understand",
+        "C": "working well without waste",
+        "D": "very new and modern"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลัง ; บอกว่าประหยัดทั้งเวลาและเงิน efficient = มีประสิทธิภาพ ไม่สิ้นเปลือง",
+      "distractor_notes_th": {
+        "A": "expensive = แพง ขัดกับ saves money",
+        "B": "complicated = ซับซ้อน บริบทไม่ได้บอก",
+        "D": "modern = ทันสมัย ระบบใหม่อาจทันสมัย แต่ไม่ใช่ความหมายของ efficient"
+      },
+      "trick_th": "ประโยคหลัง ; คือคำอธิบายของคำนั้น (saves time and money) → working well without waste ตัด expensive ที่ขัดกับบริบท",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P12",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "VS",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Residents are obliged to register their pets with the municipality.\nThe word \"obliged\" is closest in meaning to ______.",
+      "options": {
+        "A": "allowed",
+        "B": "encouraged",
+        "C": "paid",
+        "D": "required"
+      },
+      "key": "D",
+      "rationale_th": "be obliged to = ถูกบังคับให้ ต้อง ตรงกับ required",
+      "distractor_notes_th": {
+        "A": "allowed = ได้รับอนุญาต ไม่ได้บังคับ",
+        "B": "encouraged = สนับสนุนให้ทำ ยังไม่ถึงขั้นบังคับ",
+        "C": "paid = ได้รับเงิน"
+      },
+      "trick_th": "obliged / required / must = บังคับ allowed / encouraged อ่อนกว่า ตัวลวงประจำคือคำที่ระดับความบังคับต่างกัน",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P13",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The doctor's handwriting was illegible, so the pharmacist could not read the prescription.\nThe word \"illegible\" is closest in meaning to ______.",
+      "options": {
+        "A": "not clear at all",
+        "B": "very small",
+        "C": "beautiful",
+        "D": "written in pencil"
+      },
+      "key": "A",
+      "rationale_th": "so the pharmacist could not read บอกว่าลายมือไม่ชัดจนอ่านไม่ออก illegible = อ่านไม่ออก (il- = ไม่)",
+      "distractor_notes_th": {
+        "B": "ตัวเล็กอาจยังอ่านได้ บริบทไม่ได้บอกขนาด",
+        "C": "ลายมือสวยต้องอ่านออก ขัดกับบริบท",
+        "D": "บริบทไม่ได้พูดถึงดินสอ"
+      },
+      "trick_th": "so + ผลลัพธ์ (could not read) อธิบายคำนั้น + prefix il- = ไม่ → not clear at all",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-P14",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The court said the decision was irreversible.\nWhich word is OPPOSITE in meaning to \"irreversible\"? ______",
+      "options": {
+        "A": "permanent",
+        "B": "able to be changed",
+        "C": "final",
+        "D": "unclear"
+      },
+      "key": "B",
+      "rationale_th": "ir- = ไม่ irreversible = เปลี่ยนกลับไม่ได้ ตรงข้ามคือ able to be changed",
+      "distractor_notes_th": {
+        "A": "permanent = ถาวร ความหมายเหมือน",
+        "C": "final = สิ้นสุด ความหมายเหมือน",
+        "D": "unclear = ไม่ชัดเจน ไม่เกี่ยว"
+      },
+      "trick_th": "ตัด prefix ir- ออกเหลือ reversible (เปลี่ยนกลับได้) = ตรงข้าม แล้วตัดคำความหมายเหมือน (permanent, final)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,795 @@
+{
+  "course_id": "TOEIC-FND",
+  "title_th": "TOEIC Foundation: ปูพื้นให้แน่น ก่อนลุยคะแนน",
+  "title_en": "TOEIC Foundation",
+  "version": 1,
+  "status": "draft",
+  "target": {
+    "entry_level": [
+      3,
+      4
+    ],
+    "exit_level": 5,
+    "entry_toeic": "250-450",
+    "exit_toeic": "550+",
+    "cefr": "A2 -> B1"
+  },
+  "length": {
+    "weeks": 8,
+    "lessons": 24,
+    "per_week": 3,
+    "minutes_per_lesson": 45
+  },
+  "lesson_template": {
+    "video": "วิดีโอสั้น 8-12 นาที: อธิบายหลัก + สาธิตทำข้อสอบ 2-3 ข้อแบบคิดออกเสียง",
+    "sheet": "เอกสารสรุป 1-2 หน้า (PDF + หน้าเว็บ): กฎ ตาราง คำศัพท์ จุดที่ข้อสอบชอบหลอก",
+    "practice": "แบบฝึก 12-20 ข้อ ไม่จับเวลา เฉลยทันทีทีละข้อ ระบบเลือกระดับตามผู้เรียน",
+    "audio_drill": "เฉพาะบทฟัง: ฝึกฟังซ้ำ / ฟังแล้วพิมพ์ตาม / ปรับความเร็ว 0.8x-1.0x",
+    "mini_test": "10 ข้อ จับเวลาเหมือนจริง ผ่านที่ 7/10 ถ้าไม่ผ่าน ระบบส่งแบบฝึกซ่อมจุดที่ผิด"
+  },
+  "lessons": [
+    {
+      "id": "L01",
+      "week": 1,
+      "skill": "strategy",
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title_th": "รู้จัก TOEIC ใน 45 นาที + วางแผนคะแนน",
+      "focus": [
+        "โครงสร้าง 7 Part 200 ข้อ",
+        "เวลาแต่ละ Part",
+        "คะแนนแปลว่าอะไร",
+        "ตั้งเป้าคะแนนของตัวเอง"
+      ],
+      "level_out": 3,
+      "video_min": 12,
+      "sheet_pages": 2,
+      "practice_items": 0,
+      "audio_drill": false,
+      "mini_test_items": 0,
+      "free_preview": true,
+      "bank": []
+    },
+    {
+      "id": "L02",
+      "week": 1,
+      "skill": "listening",
+      "parts": [
+        1
+      ],
+      "title_th": "Part 1 ภาพคน: ฟังกริยาให้ทัน",
+      "focus": [
+        "is/are + V-ing",
+        "กริยาท่าทางที่เจอบ่อย (holding, reaching, facing)",
+        "กับดักคำนามที่เห็นในภาพแต่กริยาผิด"
+      ],
+      "level_out": 4,
+      "video_min": 10,
+      "sheet_pages": 2,
+      "practice_items": 10,
+      "audio_drill": true,
+      "drill_items": 20,
+      "mini_test_items": 6,
+      "mini_test_pass": 5,
+      "free_preview": true,
+      "bank": [
+        {
+          "part": 1,
+          "question_type": [
+            "person_action",
+            "people_action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "week": 1,
+      "skill": "grammar",
+      "parts": [
+        5,
+        6
+      ],
+      "title_th": "Part 5 ชนิดของคำ: ดูตำแหน่ง ไม่ต้องแปล",
+      "focus": [
+        "noun / verb / adjective / adverb",
+        "คำลงท้ายบอกชนิดคำ",
+        "ดูคำหน้า-หลังช่องว่างแล้วตอบใน 10 วินาที"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": true,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "word_form"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "week": 2,
+      "skill": "listening",
+      "parts": [
+        1
+      ],
+      "title_th": "Part 1 ภาพสิ่งของและสถานที่",
+      "focus": [
+        "is being / has been + V3",
+        "คำบอกตำแหน่ง (next to, stacked, lined up)",
+        "ภาพไม่มีคนแต่ประโยคพูดถึงคน"
+      ],
+      "level_out": 5,
+      "video_min": 10,
+      "sheet_pages": 2,
+      "practice_items": 10,
+      "audio_drill": true,
+      "mini_test_items": 6,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 1,
+          "question_type": [
+            "object_position",
+            "object_state"
+          ]
+        }
+      ],
+      "drill_items": 20,
+      "mini_test_pass": 5
+    },
+    {
+      "id": "L05",
+      "week": 2,
+      "skill": "grammar",
+      "parts": [
+        5,
+        6
+      ],
+      "title_th": "Tense ที่ TOEIC ใช้จริง + คำบอกเวลา",
+      "focus": [
+        "present / past / future / present perfect",
+        "คำบอกเวลาเป็นตัวชี้ tense (since, by next week, already)",
+        "active vs passive เบื้องต้น"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "tense_voice_agreement"
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "week": 2,
+      "skill": "vocab",
+      "parts": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "title_th": "ศัพท์ออฟฟิศ 1: ประชุม นัดหมาย เอกสาร",
+      "focus": [
+        "45 คำหลักหมวดประชุม เอกสาร และอุปกรณ์ออฟฟิศ",
+        "collocation: hold a meeting, submit a report",
+        "ฟังคำเหล่านี้ในประโยคจริง"
+      ],
+      "level_out": 4,
+      "video_min": 8,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "vocabulary_collocation"
+        }
+      ],
+      "drill_items": 20
+    },
+    {
+      "id": "L07",
+      "week": 3,
+      "skill": "listening",
+      "parts": [
+        2
+      ],
+      "title_th": "Part 2 คำถาม Wh-: ฟังคำแรกให้ขาด",
+      "focus": [
+        "who / where / when / why / how",
+        "คำตอบที่ตรงประเภทคำถาม",
+        "กับดักตอบผิดประเภท (wrong_q_type)"
+      ],
+      "level_out": 4,
+      "video_min": 10,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 2,
+          "question_type": [
+            "wh_who",
+            "wh_where",
+            "wh_when",
+            "wh_what",
+            "wh_why",
+            "wh_how"
+          ]
+        }
+      ],
+      "drill_items": 20,
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L08",
+      "week": 3,
+      "skill": "grammar",
+      "parts": [
+        5,
+        6
+      ],
+      "title_th": "ประธาน-กริยา และสรรพนาม",
+      "focus": [
+        "subject-verb agreement",
+        "his / their / its / whose",
+        "each / every / neither ... nor"
+      ],
+      "level_out": 5,
+      "video_min": 10,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "pronoun_determiner"
+        },
+        {
+          "part": 5,
+          "question_type": "tense_voice_agreement"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "week": 3,
+      "skill": "listening",
+      "parts": [
+        2
+      ],
+      "title_th": "Part 2 กับดักเสียงคล้ายและคำซ้ำ",
+      "focus": [
+        "sound_alike: copy / coffee",
+        "repeated_word: ได้ยินคำเดิมอย่าเพิ่งเลือก",
+        "ตัดตัวเลือกทีละตัว"
+      ],
+      "level_out": 5,
+      "video_min": 9,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 2,
+          "distractor": "sound_alike"
+        },
+        {
+          "part": 2,
+          "distractor": "repeated_word"
+        }
+      ],
+      "drill_items": 20,
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L10",
+      "week": 4,
+      "skill": "listening",
+      "parts": [
+        2
+      ],
+      "title_th": "Part 2 คำถาม Yes/No, เลือก, ขอร้อง และคำตอบอ้อม",
+      "focus": [
+        "Yes/No ที่คำตอบถูกไม่มี yes/no",
+        "choice question (A or B)",
+        "คำตอบอ้อม เช่น I haven't checked yet"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 2,
+          "question_type": [
+            "yes_no",
+            "choice",
+            "request_offer_suggestion",
+            "negative_or_tag",
+            "statement"
+          ]
+        }
+      ],
+      "drill_items": 20,
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L11",
+      "week": 4,
+      "skill": "grammar",
+      "parts": [
+        5,
+        6
+      ],
+      "title_th": "บุพบทกับคำเชื่อม: ตามด้วยคำนามหรือประโยค",
+      "focus": [
+        "despite / although, because of / because",
+        "during / while, until / by",
+        "however / therefore ระหว่างประโยค"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "preposition"
+        },
+        {
+          "part": 5,
+          "question_type": "conjunction_connector"
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "week": 4,
+      "skill": "vocab",
+      "parts": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "title_th": "ศัพท์ออฟฟิศ 2: HR การเงิน จัดซื้อ",
+      "focus": [
+        "40 คำหลักหมวด HR การเงิน และจัดซื้อ",
+        "word family: apply / applicant / application",
+        "collocation: place an order, meet a deadline"
+      ],
+      "level_out": 5,
+      "video_min": 8,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "vocabulary_collocation"
+        }
+      ],
+      "drill_items": 20
+    },
+    {
+      "id": "L13",
+      "week": 5,
+      "skill": "listening",
+      "parts": [
+        3
+      ],
+      "title_th": "Part 3 อ่านคำถามก่อนฟัง + จับใจความหลัก",
+      "focus": [
+        "ใช้เวลาว่างอ่านคำถาม 3 ข้อล่วงหน้า",
+        "คำถาม where / who / what about",
+        "คำตอบมักเป็นคำพูดเดิมที่ถูกเปลี่ยนคำ (paraphrase)"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 9,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 3,
+          "question_type": [
+            "gist",
+            "reason_problem"
+          ]
+        }
+      ],
+      "mini_test_pass": 7,
+      "drill_items": 20
+    },
+    {
+      "id": "L14",
+      "week": 5,
+      "skill": "grammar",
+      "parts": [
+        5,
+        6
+      ],
+      "title_th": "Relative clause, V-ing / to V",
+      "focus": [
+        "who / which / whose / that",
+        "กริยาที่ตามด้วย V-ing หรือ to V",
+        "passive ในรูปที่ซับซ้อนขึ้น"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 5,
+          "question_type": "pronoun_determiner"
+        },
+        {
+          "part": 5,
+          "question_type": "tense_voice_agreement"
+        }
+      ],
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L15",
+      "week": 5,
+      "skill": "listening",
+      "parts": [
+        3
+      ],
+      "title_th": "Part 3 รายละเอียด, ผู้พูด 3 คน และข้อที่มีกราฟิก",
+      "focus": [
+        "ฟังตัวเลข เวลา ชื่อ",
+        "แยกว่าใครพูด (wrong_speaker)",
+        "ข้อกราฟิก: คำตอบไม่ถูกพูดตรงๆ ต้องโยงกับตาราง"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 9,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 3,
+          "question_type": [
+            "detail",
+            "next_action",
+            "suggestion_request",
+            "graphic"
+          ]
+        }
+      ],
+      "mini_test_pass": 7,
+      "drill_items": 20
+    },
+    {
+      "id": "L16",
+      "week": 6,
+      "skill": "listening",
+      "parts": [
+        4
+      ],
+      "title_th": "Part 4 รู้ประเภททอล์กก่อน เดาเนื้อหาได้ครึ่งทาง",
+      "focus": [
+        "announcement / voicemail / advertisement / tour / news",
+        "โครงสร้างของแต่ละประเภท",
+        "คำถามว่าผู้พูดเป็นใคร พูดที่ไหน"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 2,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 9,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 4,
+          "question_type": [
+            "purpose",
+            "speaker_or_audience",
+            "detail",
+            "next_action_request"
+          ]
+        }
+      ],
+      "mini_test_pass": 7,
+      "drill_items": 20
+    },
+    {
+      "id": "L17",
+      "week": 6,
+      "skill": "reading",
+      "parts": [
+        6
+      ],
+      "title_th": "Part 6 อ่านทั้งย่อหน้า ไม่ใช่แค่ประโยค",
+      "focus": [
+        "ช่องว่างที่ต้องดูบริบทก่อนหน้า-หลัง",
+        "คำเชื่อมระหว่างประโยค",
+        "ข้อเติมประโยค (sentence insertion)"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 2,
+      "practice_items": 12,
+      "audio_drill": false,
+      "mini_test_items": 8,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 6
+        }
+      ],
+      "mini_test_pass": 6
+    },
+    {
+      "id": "L18",
+      "week": 6,
+      "skill": "listening",
+      "parts": [
+        4
+      ],
+      "title_th": "Part 4 ความหมายแฝงและข้อกราฟิก",
+      "focus": [
+        "What does the speaker mean when she says ...?",
+        "น้ำเสียงและบริบทก่อนประโยคที่ถาม",
+        "กราฟิกใน Part 4"
+      ],
+      "level_out": 5,
+      "video_min": 10,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": true,
+      "mini_test_items": 9,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 4,
+          "question_type": [
+            "implied_meaning",
+            "graphic"
+          ]
+        },
+        {
+          "part": 3,
+          "question_type": [
+            "implied_meaning"
+          ]
+        }
+      ],
+      "mini_test_pass": 7,
+      "drill_items": 20
+    },
+    {
+      "id": "L19",
+      "week": 7,
+      "skill": "reading",
+      "parts": [
+        7
+      ],
+      "title_th": "Part 7 อ่านเร็ว: skim หาเรื่อง scan หาคำตอบ",
+      "focus": [
+        "อ่านคำถามก่อนบทความ",
+        "อีเมล โฆษณา ประกาศ ฟอร์ม",
+        "หาคำ keyword แล้วอ่านรอบๆ"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 2,
+      "practice_items": 14,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 7,
+          "layout": "single"
+        }
+      ],
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L20",
+      "week": 7,
+      "skill": "reading",
+      "parts": [
+        7
+      ],
+      "title_th": "Part 7 ข้อ NOT, อนุมาน และตำแหน่งประโยค",
+      "focus": [
+        "NOT true: ตัดสิ่งที่บทความพูดถึงทีละข้อ",
+        "inference: คำตอบที่บทความบอกเป็นนัย",
+        "sentence position [1]-[4]"
+      ],
+      "level_out": 5,
+      "video_min": 11,
+      "sheet_pages": 1,
+      "practice_items": 12,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 7,
+          "question_type": [
+            "not_true",
+            "inference",
+            "sentence_position",
+            "writer_intent"
+          ]
+        }
+      ],
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L21",
+      "week": 7,
+      "skill": "reading",
+      "parts": [
+        7
+      ],
+      "title_th": "Part 7 บทความ 2-3 ชิ้น: โยงข้อมูลข้ามเอกสาร",
+      "focus": [
+        "อ่านเอกสารไหนก่อน",
+        "ข้อ cross-reference ต้องใช้ 2 เอกสาร",
+        "จัดเวลาไม่ให้ติดชุดยาว"
+      ],
+      "level_out": 5,
+      "video_min": 12,
+      "sheet_pages": 1,
+      "practice_items": 10,
+      "audio_drill": false,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 7,
+          "layout": "double"
+        },
+        {
+          "part": 7,
+          "layout": "triple"
+        }
+      ],
+      "mini_test_pass": 7
+    },
+    {
+      "id": "L22",
+      "week": 8,
+      "skill": "vocab",
+      "parts": [
+        3,
+        4,
+        7
+      ],
+      "title_th": "Paraphrase: คำในโจทย์ไม่เหมือนคำในบทความ",
+      "focus": [
+        "คู่คำที่ TOEIC ชอบสลับ (postpone = push back)",
+        "คำกว้าง-คำแคบ (laptop -> device)",
+        "ฝึกจับคู่คำพูดกับคำตอบ"
+      ],
+      "level_out": 5,
+      "video_min": 9,
+      "sheet_pages": 2,
+      "practice_items": 20,
+      "audio_drill": true,
+      "mini_test_items": 10,
+      "free_preview": false,
+      "bank": [
+        {
+          "part": 3
+        },
+        {
+          "part": 7
+        }
+      ],
+      "mini_test_pass": 7,
+      "drill_items": 20
+    },
+    {
+      "id": "L23",
+      "week": 8,
+      "skill": "strategy",
+      "parts": [
+        5,
+        6,
+        7
+      ],
+      "title_th": "บริหารเวลา 75 นาที + ซ่อมจุดอ่อนของคุณ",
+      "focus": [
+        "งบเวลา Part 5 / 6 / 7",
+        "ข้อไหนควรข้ามแล้วกลับมาทีหลัง",
+        "ชุดฝึกส่วนตัวจากข้อที่เคยผิด"
+      ],
+      "level_out": 5,
+      "video_min": 10,
+      "sheet_pages": 1,
+      "practice_items": 20,
+      "audio_drill": false,
+      "mini_test_items": 0,
+      "free_preview": false,
+      "bank": [
+        {
+          "source": "my_mistakes"
+        }
+      ]
+    },
+    {
+      "id": "L24",
+      "week": 8,
+      "skill": "strategy",
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title_th": "Full Mock Test + วิเคราะห์ผล + แผนต่อไป",
+      "focus": [
+        "ข้อสอบเต็ม 200 ข้อ จับเวลาจริง 2 ชั่วโมง",
+        "รายงานคะแนนราย Part เทียบกับก่อนเรียน",
+        "แนะนำคอร์สถัดไปตามเป้าหมาย"
+      ],
+      "level_out": 5,
+      "video_min": 8,
+      "sheet_pages": 0,
+      "practice_items": 0,
+      "audio_drill": false,
+      "mini_test_items": 200,
+      "free_preview": false,
+      "bank": [
+        {
+          "source": "full_mock"
+        }
+      ]
+    }
+  ]
+}

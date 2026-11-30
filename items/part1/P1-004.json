@@ -1,0 +1,205 @@
+{
+ "set_id": "P1-004",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ Full Mock (L24) set; replaces the *-001 set that the placement test also uses.",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "P1-004-01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "accent": "US",
+   "photo_brief": "A woman in a business suit stands at an office printer, taking a stack of printed pages out of the output tray with both hands. A potted plant sits on a shelf beside the printer, and a window with closed blinds is behind her.",
+   "photo": "photos/P1-004-01.jpg",
+   "statements": {
+    "A": "She's watering a plant on a shelf.",
+    "B": "She's removing some papers from a machine.",
+    "C": "She's opening the window blinds.",
+    "D": "She's repairing a broken printer."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "association",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ผู้หญิงกำลังหยิบกระดาษที่พิมพ์ออกจากถาดเครื่องพิมพ์ (printer = machine, pages = papers)",
+   "distractor_notes_th": {
+    "A": "มีต้นไม้บนชั้นจริง แต่เธอไม่ได้รดน้ำ",
+    "C": "มีหน้าต่างและมู่ลี่ แต่เธอไม่ได้เปิด",
+    "D": "เครื่องพิมพ์ทำงานปกติ เธอไม่ได้ซ่อม"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P1-004-02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "accent": "CA",
+   "photo_brief": "An empty outdoor café terrace with four round metal tables, chairs pushed in neatly under each table, and a large closed patio umbrella standing folded in the center of every table. The terrace is completely empty and unoccupied, on a cloudy morning.",
+   "photo": "photos/P1-004-02.jpg",
+   "statements": {
+    "A": "Some customers are sitting outside.",
+    "B": "Some chairs are stacked on the tables.",
+    "C": "The tables are being cleared.",
+    "D": "The umbrellas have been closed."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "not_in_stimulus",
+    "C": "not_in_stimulus"
+   },
+   "rationale_th": "ร่มทุกคันหุบอยู่ have been closed บอกสภาพที่เป็นอยู่",
+   "distractor_notes_th": {
+    "A": "ร้านว่างเปล่า ไม่มีลูกค้า",
+    "B": "เก้าอี้ถูกดันเข้าใต้โต๊ะ ไม่ได้ซ้อนอยู่บนโต๊ะ",
+    "C": "ไม่มีคนในภาพ กับดัก being ต้องมีคนกำลังทำอยู่"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P1-004-03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "accent": "UK",
+   "photo_brief": "Two warehouse workers in yellow safety vests push a flat hand cart loaded with cardboard boxes together down a wide aisle between tall metal shelves filled with boxes. No ladders in view.",
+   "photo": "photos/P1-004-03.jpg",
+   "statements": {
+    "A": "They're moving some boxes on a cart.",
+    "B": "They're climbing a ladder.",
+    "C": "They're opening some boxes.",
+    "D": "They're putting items on the shelves."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "not_in_stimulus",
+    "C": "meaning",
+    "D": "association"
+   },
+   "rationale_th": "สองคนกำลังเข็นรถเข็นที่บรรทุกกล่อง (push a hand cart = move boxes on a cart)",
+   "distractor_notes_th": {
+    "B": "ไม่มีบันไดในภาพ",
+    "C": "กล่องยังปิดอยู่ ไม่มีใครเปิด",
+    "D": "มีชั้นวางจริง แต่พวกเขาไม่ได้วางของขึ้นชั้น"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P1-004-04",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "health_clinic",
+   "accent": "AU",
+   "photo_brief": "A female doctor in a white coat sits at a desk in a clinic office, typing on a computer keyboard while looking at the monitor. A stethoscope lies on the desk beside a coffee cup, and an empty examination bed is visible behind her.",
+   "photo": "photos/P1-004-04.jpg",
+   "statements": {
+    "A": "She's lying on an examination bed.",
+    "B": "She's putting on a stethoscope.",
+    "C": "She's using a keyboard.",
+    "D": "She's drinking from a cup."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "association",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "หมอกำลังพิมพ์บนคีย์บอร์ดคอมพิวเตอร์ = using a keyboard",
+   "distractor_notes_th": {
+    "A": "มีเตียงตรวจจริง แต่ไม่มีใครนอน",
+    "B": "หูฟังแพทย์วางอยู่บนโต๊ะ เธอไม่ได้ใส่",
+    "D": "มีแก้วบนโต๊ะ แต่เธอไม่ได้ดื่ม"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P1-004-05",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_meetings",
+   "accent": "CA",
+   "photo_brief": "An empty conference room with a long wooden table, a row of chairs on both sides, a large blank screen mounted on the far wall, and a glass water pitcher with four glasses placed in the middle of the table. The room is completely empty and unoccupied.",
+   "photo": "photos/P1-004-05.jpg",
+   "statements": {
+    "A": "Some glasses have been stacked on a shelf.",
+    "B": "Some chairs are being arranged.",
+    "C": "A screen is being installed on the wall.",
+    "D": "A pitcher has been set in the middle of a table."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "not_in_stimulus",
+    "C": "not_in_stimulus"
+   },
+   "rationale_th": "เหยือกน้ำวางอยู่กลางโต๊ะ has been set บอกตำแหน่งที่วางไว้แล้ว",
+   "distractor_notes_th": {
+    "A": "แก้ววางบนโต๊ะ ไม่ได้ซ้อนบนชั้น",
+    "B": "ไม่มีคนในห้อง กับดัก being",
+    "C": "จอติดอยู่แล้ว ไม่มีใครกำลังติดตั้ง"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P1-004-06",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "entertainment_community",
+   "accent": "UK",
+   "photo_brief": "At an outdoor weekend market in a park, a man standing behind a folding table hands a paper bag to a woman customer, who holds out some coins in her other hand. Wooden crates of red apples are on the table, under a white canopy tent that is already set up.",
+   "photo": "photos/P1-004-06.jpg",
+   "statements": {
+    "A": "They're setting up a tent.",
+    "B": "A vendor is handing a bag to a customer.",
+    "C": "A woman is picking apples from a tree.",
+    "D": "They're counting coins on a table."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "association",
+    "C": "association",
+    "D": "meaning"
+   },
+   "rationale_th": "พ่อค้ากำลังส่งถุงกระดาษให้ลูกค้า (man behind the table = vendor)",
+   "distractor_notes_th": {
+    "A": "เต็นท์กางไว้แล้ว ไม่มีใครกำลังกาง",
+    "C": "มีแอปเปิลในลัง แต่ไม่มีต้นไม้และไม่มีใครเก็บ",
+    "D": "ลูกค้าถือเหรียญอยู่ แต่ไม่ได้นับบนโต๊ะ"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  }
+ ]
+}

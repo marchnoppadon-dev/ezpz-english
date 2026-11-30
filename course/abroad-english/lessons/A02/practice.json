@@ -1,0 +1,328 @@
+{
+  "set_id": "ABR-A02-P",
+  "lesson": "A02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice: 2 passages, 10 items, explanation after each item",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A02-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Urban Heat Islands",
+          "body": "A. Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. In large cities, the difference can reach 7°C on summer nights.\n\nB. The main cause is the materials used in construction. Concrete, asphalt and brick absorb heat during the day and release it slowly after sunset. In addition, tall buildings trap warm air and reduce wind flow at street level.\n\nC. The effect is not just uncomfortable. Higher temperatures increase the demand for air conditioning, which raises energy use and pollution. Hospitals in several Asian cities report more heat-related illness during long hot periods.\n\nD. Planners are now testing a range of solutions. Singapore has added gardens to the roofs and walls of many buildings, while Paris is replacing asphalt in school playgrounds with plants and water-permeable surfaces. Early results suggest these changes can lower local temperatures by up to 2°C."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A02-P01",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Why cities hold heat",
+            "B": "How hot cities become at night",
+            "C": "Problems caused by higher temperatures",
+            "D": "Ways to cool urban areas"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า B อธิบายสาเหตุ: วัสดุอมความร้อน ตึกสูงกักอากาศ",
+          "distractor_notes_th": {
+            "B": "เป็นรายละเอียดของย่อหน้า A",
+            "C": "เป็นย่อหน้า C",
+            "D": "เป็นย่อหน้า D"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph B?"
+        },
+        {
+          "item_id": "ABR-A02-P02",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Why cities hold heat",
+            "B": "The costs of urban heat",
+            "C": "New building materials",
+            "D": "Temperatures in the countryside"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้า C: ผลเสีย (พลังงาน มลพิษ ความเจ็บป่วย)",
+          "distractor_notes_th": {
+            "A": "เป็นย่อหน้า B",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "แค่คำที่โผล่ในย่อหน้า A"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph C?"
+        },
+        {
+          "item_id": "ABR-A02-P03",
+          "section": "reading",
+          "question_type": "scan_number",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "up to 7°C",
+            "B": "up to 2°C",
+            "C": "about 5°C",
+            "D": "more than 10°C"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า A: the difference can reach 7°C",
+          "distractor_notes_th": {
+            "B": "2°C คือผลของการแก้ไขในย่อหน้า D",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan ตัวเลข → หา °C",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "By how much can large cities be warmer than the countryside on summer nights?"
+        },
+        {
+          "item_id": "ABR-A02-P04",
+          "section": "reading",
+          "question_type": "scan_name",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "Singapore",
+            "B": "Paris",
+            "C": "Bangkok",
+            "D": "London"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้า D: Paris is replacing asphalt in school playgrounds",
+          "distractor_notes_th": {
+            "A": "Singapore ทำสวนบนหลังคาและผนัง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan ชื่อเมือง → ตัวพิมพ์ใหญ่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which city is replacing asphalt in school playgrounds?"
+        },
+        {
+          "item_id": "ABR-A02-P05",
+          "section": "reading",
+          "question_type": "purpose",
+          "rule": "RD1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "To explain a problem and some possible solutions",
+            "B": "To argue that people should leave big cities",
+            "C": "To compare Singapore and Paris in detail",
+            "D": "To describe new types of air conditioners"
+          },
+          "key": "A",
+          "rationale_th": "A–C อธิบายปัญหา D เสนอทางแก้",
+          "distractor_notes_th": {
+            "B": "ไม่ได้เสนอให้ย้ายออก",
+            "C": "เป็นแค่ตัวอย่างในย่อหน้า D",
+            "D": "air conditioning เป็นผลกระทบ ไม่ใช่หัวข้อ"
+          },
+          "trick_th": "purpose = ดูหน้าที่ของทุกย่อหน้า",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the passage?"
+        }
+      ]
+    },
+    {
+      "group_id": "ABR-A02-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Sleep and Memory",
+          "body": "A. Scientists have long suspected that sleep helps us remember. Recent studies using brain scans show that during deep sleep, the brain replays information learned during the day, strengthening the connections between nerve cells.\n\nB. In one experiment at a university in Germany, students learned pairs of words in the evening. Half of them slept for eight hours, while the other half stayed awake. The next morning, the students who had slept remembered about 20 percent more word pairs.\n\nC. Naps can also help. Researchers found that a nap of 60 to 90 minutes, long enough to include deep sleep, improved memory almost as much as a full night's sleep. Shorter naps made people feel more alert but did little for memory.\n\nD. These findings have practical implications for students. Staying up all night before an exam may give more time to study, but it is likely to reduce how much of that material is remembered."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A02-P06",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "An experiment with word pairs",
+            "B": "The benefits of short naps",
+            "C": "What happens in the brain during sleep",
+            "D": "Advice for students before exams"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า A: สมองทบทวนข้อมูลระหว่างหลับลึก",
+          "distractor_notes_th": {
+            "A": "เป็นย่อหน้า B",
+            "B": "เป็นย่อหน้า C",
+            "D": "เป็นย่อหน้า D"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph A?"
+        },
+        {
+          "item_id": "ABR-A02-P07",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "What happens in the brain during sleep",
+            "B": "Why naps make people alert",
+            "C": "How scientists scan the brain",
+            "D": "Advice for students before exams"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า D: implications for students ไม่ควรอดนอนก่อนสอบ",
+          "distractor_notes_th": {
+            "A": "เป็นย่อหน้า A",
+            "B": "รายละเอียดเล็กในย่อหน้า C",
+            "C": "รายละเอียดเล็กในย่อหน้า A"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph D?"
+        },
+        {
+          "item_id": "ABR-A02-P08",
+          "section": "reading",
+          "question_type": "scan_number",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "about 60 percent more",
+            "B": "about 90 percent more",
+            "C": "about 20 percent more",
+            "D": "about 8 percent more"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า B: about 20 percent more",
+          "distractor_notes_th": {
+            "A": "60 เป็นนาทีของการงีบ",
+            "B": "90 เป็นนาทีของการงีบ",
+            "D": "8 เป็นชั่วโมงการนอน"
+          },
+          "trick_th": "scan percent → ตัวเลขที่มี percent",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How many more word pairs did the students who slept remember?"
+        },
+        {
+          "item_id": "ABR-A02-P09",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "lasts less than twenty minutes",
+            "B": "is long enough to include deep sleep",
+            "C": "is taken just before an exam",
+            "D": "happens late in the evening"
+          },
+          "key": "B",
+          "rationale_th": "long enough to include deep sleep",
+          "distractor_notes_th": {
+            "A": "งีบสั้นช่วยให้ตื่นตัวแต่ไม่ช่วยความจำ",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "paraphrase: 60–90 minutes = long enough",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to paragraph C, a nap improves memory when it ______."
+        },
+        {
+          "item_id": "ABR-A02-P10",
+          "section": "reading",
+          "question_type": "scan_place",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "at a hospital in Asia",
+            "B": "at a school in Paris",
+            "C": "at a sleep clinic in the US",
+            "D": "at a university in Germany"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า B: at a university in Germany",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan สถานที่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Where did the word-pair experiment take place?"
+        }
+      ]
+    }
+  ]
+}

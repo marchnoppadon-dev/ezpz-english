@@ -1,0 +1,234 @@
+{
+  "set_id": "BST-B03-M",
+  "lesson": "B03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 2 min 48 s total (21 s per item, real Part 5 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "BST-B03-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "The new policy ______ last month has reduced costs.",
+      "options": {
+        "A": "introduce",
+        "B": "introducing",
+        "C": "introduced",
+        "D": "introduces"
+      },
+      "key": "C",
+      "rationale_th": "นโยบายถูกนำมาใช้ → V3",
+      "distractor_notes_th": {
+        "A": "V1",
+        "B": "V-ing = นโยบายทำเอง",
+        "D": "กริยาแท้ซ้อน"
+      },
+      "trick_th": "สิ่งของ + ___ + เวลา → V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G2",
+      "stem": "If ______, the system will restart automatically.",
+      "options": {
+        "A": "needed",
+        "B": "needing",
+        "C": "need",
+        "D": "needs"
+      },
+      "key": "A",
+      "rationale_th": "If needed = ถ้าจำเป็น",
+      "distractor_notes_th": {
+        "B": "รูปผิด",
+        "C": "ไม่มีประธาน",
+        "D": "ไม่มีประธาน"
+      },
+      "trick_th": "If needed / If necessary",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G3",
+      "stem": "Ms. Lee insisted that the report ______ before the meeting.",
+      "options": {
+        "A": "is revised",
+        "B": "was revised",
+        "C": "revises",
+        "D": "be revised"
+      },
+      "key": "D",
+      "rationale_th": "insist that + be V3",
+      "distractor_notes_th": {
+        "A": "ต้องใช้ be ไม่ผัน",
+        "B": "ห้ามใช้อดีต",
+        "C": "รายงานแก้เองไม่ได้"
+      },
+      "trick_th": "insist that → be V3 / V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G4",
+      "stem": "Please contact ______ is on duty at the front desk.",
+      "options": {
+        "A": "whatever",
+        "B": "whoever",
+        "C": "whom",
+        "D": "whose"
+      },
+      "key": "B",
+      "rationale_th": "ใครก็ตามที่เข้าเวร → whoever",
+      "distractor_notes_th": {
+        "A": "ใช้กับสิ่งของ",
+        "C": "ไม่ใช่ประธาน",
+        "D": "ต้องตามด้วยคำนาม"
+      },
+      "trick_th": "___ + is → whoever",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G5",
+      "stem": "Mr. Kato would rather ______ by train than by plane.",
+      "options": {
+        "A": "travel",
+        "B": "traveling",
+        "C": "to travel",
+        "D": "traveled"
+      },
+      "key": "A",
+      "rationale_th": "would rather + V1",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้ V-ing",
+        "C": "ไม่มี to",
+        "D": "ไม่ใช้ V2"
+      },
+      "trick_th": "would rather + V1 + than",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "Passengers ______ for Flight 207 should proceed to Gate 12.",
+      "options": {
+        "A": "wait",
+        "B": "waited",
+        "C": "waiting",
+        "D": "waits"
+      },
+      "key": "C",
+      "rationale_th": "ผู้โดยสารรอเอง → V-ing",
+      "distractor_notes_th": {
+        "A": "กริยาแท้ซ้อน",
+        "B": "V3 = ถูกรอ",
+        "D": "กริยาแท้ซ้อน"
+      },
+      "trick_th": "คน + ___ (ทำเอง) → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G2",
+      "stem": "When ______ a complaint, staff should remain polite and calm.",
+      "options": {
+        "A": "handled",
+        "B": "handle",
+        "C": "handles",
+        "D": "handling"
+      },
+      "key": "D",
+      "rationale_th": "พนักงานจัดการเอง → When + V-ing",
+      "distractor_notes_th": {
+        "A": "V3 = ถูกจัดการ",
+        "B": "ไม่มีประธาน",
+        "C": "ไม่มีประธาน"
+      },
+      "trick_th": "ประธานหลัก (staff) ทำเอง → V-ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G4",
+      "stem": "The award goes to the employee ______ ideas saved the most money.",
+      "options": {
+        "A": "who",
+        "B": "whose",
+        "C": "whom",
+        "D": "which"
+      },
+      "key": "B",
+      "rationale_th": "ไอเดียของพนักงาน → whose + คำนาม",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยกริยา",
+        "C": "ใช้เป็นกรรม",
+        "D": "ใช้กับสิ่งของ"
+      },
+      "trick_th": "___ + คำนาม (ideas) → whose",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

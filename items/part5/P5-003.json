@@ -1,0 +1,910 @@
+{
+ "set_id": "P5-003",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ Full Mock (L24) set; replaces the *-001 set that the placement test also uses.",
+ "start_number": 101,
+ "items": [
+  {
+   "item_id": "P5-003-01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "stem": "Employees are reminded to keep the shared kitchen area ______ at all times.",
+   "options": {
+    "A": "clean",
+    "B": "cleanly",
+    "C": "cleanliness",
+    "D": "cleans"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "keep + กรรม + คุณศัพท์ = ทำให้อยู่ในสภาพ... จึงใช้ clean",
+   "distractor_notes_th": {
+    "B": "cleanly เป็นกริยาวิเศษณ์ ใช้หลัง keep + กรรม ไม่ได้",
+    "C": "cleanliness เป็นคำนาม",
+    "D": "cleans เป็นกริยา"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "preposition",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "stem": "Breakfast is served in the hotel restaurant ______ 6:30 and 10:00 A.M. every day.",
+   "options": {
+    "A": "from",
+    "B": "among",
+    "C": "between",
+    "D": "until"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "between A and B = ระหว่างเวลา A ถึง B",
+   "distractor_notes_th": {
+    "A": "from คู่กับ to (from 6:30 to 10:00) ไม่ใช่ and",
+    "B": "among ใช้กับกลุ่มของสิ่งของหรือคน",
+    "D": "until ใช้กับเวลาสิ้นสุดเพียงจุดเดียว"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Ms. Garcia asked ______ assistant to schedule interviews with the three final candidates.",
+   "options": {
+    "A": "she",
+    "B": "her",
+    "C": "hers",
+    "D": "herself"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หน้าคำนาม assistant ต้องใช้คำแสดงความเป็นเจ้าของ her",
+   "distractor_notes_th": {
+    "A": "she เป็นประธาน",
+    "C": "hers ใช้แทนคำนาม ไม่วางหน้าคำนาม",
+    "D": "herself เป็นสรรพนามสะท้อน"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "shipping_logistics",
+   "stem": "The shipment of office chairs ______ yesterday afternoon, two days earlier than expected.",
+   "options": {
+    "A": "arriving",
+    "B": "arrives",
+    "C": "will arrive",
+    "D": "arrived"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "yesterday afternoon บอกอดีต จึงใช้ past simple arrived",
+   "distractor_notes_th": {
+    "A": "-ing เป็นกริยาแท้ไม่ได้",
+    "B": "arrives เป็นปัจจุบัน",
+    "C": "will arrive เป็นอนาคต ขัดกับ yesterday"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "Our new advertising campaign has been very ______ in attracting younger customers.",
+   "options": {
+    "A": "success",
+    "B": "successful",
+    "C": "succeed",
+    "D": "successfully"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "หลัง has been very ต้องใช้คุณศัพท์ successful",
+   "distractor_notes_th": {
+    "A": "success เป็นคำนาม ใช้กับ very ไม่ได้",
+    "C": "succeed เป็นกริยา",
+    "D": "successfully เป็นกริยาวิเศษณ์"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "stem": "Customers who are not satisfied with their purchase may ______ it within thirty days for a full refund.",
+   "options": {
+    "A": "return",
+    "B": "repeat",
+    "C": "remain",
+    "D": "reply"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "return a purchase = คืนสินค้า เพื่อรับเงินคืน",
+   "distractor_notes_th": {
+    "B": "repeat = ทำซ้ำ",
+    "C": "remain = ยังคงอยู่ ไม่มีกรรม",
+    "D": "reply ต้องตามด้วย to และหมายถึงตอบกลับ"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "The quarterly meeting will be moved to Friday ______ the director's flight is delayed again.",
+   "options": {
+    "A": "although",
+    "B": "but",
+    "C": "so",
+    "D": "if"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "if = ถ้า ประชุมจะเลื่อนไปวันศุกร์ในกรณีที่เที่ยวบินล่าช้าอีก",
+   "distractor_notes_th": {
+    "A": "although = แม้ว่า ความหมายไม่เข้ากัน",
+    "B": "but ใช้เชื่อมความขัดแย้ง ความหมายไม่เข้ากัน",
+    "C": "so บอกผลลัพธ์ กลับเหตุกับผล"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The accounting team will ______ review all travel expenses submitted this month.",
+   "options": {
+    "A": "care",
+    "B": "careful",
+    "C": "carefully",
+    "D": "carefulness"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "ช่องว่างอยู่ระหว่าง will กับกริยา review ต้องใช้กริยาวิเศษณ์ carefully",
+   "distractor_notes_th": {
+    "A": "care เป็นกริยา/คำนาม ซ้อนกับ review ไม่ได้",
+    "B": "careful เป็นคุณศัพท์ ขยายกริยาไม่ได้",
+    "D": "carefulness เป็นคำนาม"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "preposition",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "housing_property",
+   "stem": "The new apartment complex is located ______ the river, just a short walk from the train station.",
+   "options": {
+    "A": "along",
+    "B": "during",
+    "C": "among",
+    "D": "onto"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "along the river = เลียบแม่น้ำ",
+   "distractor_notes_th": {
+    "B": "during ใช้กับช่วงเวลา",
+    "C": "among ใช้กับกลุ่มหลายสิ่ง",
+    "D": "onto ใช้กับการเคลื่อนขึ้นไปบนบางสิ่ง"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "By the time the IT team arrived, Mr. Chen ______ the problem with the server himself.",
+   "options": {
+    "A": "already solves",
+    "B": "had already solved",
+    "C": "will already solve",
+    "D": "has already solving"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "By the time + อดีต แสดงว่าอีกเหตุการณ์เกิดก่อนหน้านั้น จึงใช้ past perfect had already solved",
+   "distractor_notes_th": {
+    "A": "ปัจจุบัน ไม่เข้ากับเหตุการณ์ในอดีต",
+    "C": "อนาคต ไม่เข้ากับ arrived",
+    "D": "has + -ing ผิดรูป"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "stem": "The factory has increased its ______ by twenty percent since installing the new equipment.",
+   "options": {
+    "A": "productively",
+    "B": "produce",
+    "C": "productive",
+    "D": "production"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "หลัง its ต้องเป็นคำนาม production = ปริมาณการผลิต",
+   "distractor_notes_th": {
+    "A": "productively เป็นกริยาวิเศษณ์",
+    "B": "produce เป็นกริยา หรือคำนามที่แปลว่าผักผลไม้ ความหมายไม่เข้า",
+    "C": "productive เป็นคุณศัพท์"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "dining_catering",
+   "stem": "The catering staff prepared all of the sandwiches ______, without any help from the hotel kitchen.",
+   "options": {
+    "A": "their",
+    "B": "them",
+    "C": "themselves",
+    "D": "they"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "by/without help เน้นว่าทำเองทั้งหมด ใช้สรรพนามสะท้อน themselves",
+   "distractor_notes_th": {
+    "A": "their ต้องมีคำนามตาม",
+    "B": "them เป็นกรรม ความหมายจะกลายเป็นคนอื่น",
+    "D": "they เป็นประธาน"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "stem": "Passengers must ______ their boarding passes to the gate agent before getting on the plane.",
+   "options": {
+    "A": "express",
+    "B": "present",
+    "C": "prevent",
+    "D": "propose"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "present a pass/ticket = แสดงบัตร",
+   "distractor_notes_th": {
+    "A": "express = แสดงความรู้สึก/ความคิด",
+    "C": "prevent = ป้องกัน",
+    "D": "propose = เสนอแนวคิด"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Please confirm the order quantity ______ we can send the request to the supplier today.",
+   "options": {
+    "A": "so that",
+    "B": "even though",
+    "C": "unless",
+    "D": "whereas"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "so that = เพื่อที่จะ บอกจุดประสงค์ของการยืนยันจำนวน",
+   "distractor_notes_th": {
+    "B": "even though = แม้ว่า ความหมายไม่เข้ากัน",
+    "C": "unless = ถ้าไม่ ความหมายกลับกัน",
+    "D": "whereas ใช้เปรียบเทียบความต่าง"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-15",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "health_clinic",
+   "stem": "The clinic's new online booking system is ______ to use, even for first-time patients.",
+   "options": {
+    "A": "easily",
+    "B": "ease",
+    "C": "easy",
+    "D": "easiness"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "be + คุณศัพท์ + to V: easy to use = ใช้งานง่าย",
+   "distractor_notes_th": {
+    "A": "easily เป็นกริยาวิเศษณ์ ใช้หลัง is แบบนี้ไม่ได้",
+    "B": "ease เป็นคำนาม/กริยา",
+    "D": "easiness เป็นคำนาม"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-16",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "preposition",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "entertainment_community",
+   "stem": "The community festival was canceled ______ the heavy rain that fell all weekend.",
+   "options": {
+    "A": "in addition to",
+    "B": "instead of",
+    "C": "in spite of",
+    "D": "because of"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "because of + คำนาม = เพราะ ฝนตกหนักเป็นสาเหตุที่ยกเลิก",
+   "distractor_notes_th": {
+    "A": "in addition to = นอกจาก...แล้ว",
+    "B": "instead of = แทนที่จะ",
+    "C": "in spite of = แม้ว่า ความหมายขัดกัน"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-17",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "hr_recruiting",
+   "stem": "All new employees ______ to attend a safety training session during their first week.",
+   "options": {
+    "A": "are required",
+    "B": "require",
+    "C": "requiring",
+    "D": "have required"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "พนักงานเป็นผู้ถูกกำหนดให้ทำ จึงใช้ passive: are required to",
+   "distractor_notes_th": {
+    "B": "active จะแปลว่าพนักงานเป็นคนกำหนด",
+    "C": "-ing เป็นกริยาแท้ไม่ได้",
+    "D": "active ความหมายผิดเช่นกัน"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-18",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_meetings",
+   "stem": "Mr. Sato gave a very ______ presentation on the company's plans for expansion into Asia.",
+   "options": {
+    "A": "informatively",
+    "B": "inform",
+    "C": "information",
+    "D": "informative"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "ระหว่าง very กับคำนาม presentation ต้องใช้คุณศัพท์ informative = ให้ข้อมูลดี",
+   "distractor_notes_th": {
+    "A": "informatively เป็นกริยาวิเศษณ์ ขยายคำนามไม่ได้",
+    "B": "inform เป็นกริยา",
+    "C": "information เป็นคำนาม"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-19",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "finance_budget",
+   "stem": "The company plans to ______ costs by moving some of its operations to a smaller building.",
+   "options": {
+    "A": "decline",
+    "B": "reduce",
+    "C": "fall",
+    "D": "descend"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "reduce costs = ลดค่าใช้จ่าย และ reduce ต้องมีกรรม",
+   "distractor_notes_th": {
+    "A": "decline ในความหมายลดลงไม่มีกรรม",
+    "C": "fall ไม่มีกรรม",
+    "D": "descend = ลงจากที่สูง"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-20",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "stem": "The new store will offer not only furniture ______ home decorations and kitchen supplies.",
+   "options": {
+    "A": "and then",
+    "B": "as well",
+    "C": "but also",
+    "D": "either"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "not only A but also B เป็นคู่คำเชื่อมที่ใช้ด้วยกันเสมอ",
+   "distractor_notes_th": {
+    "A": "and then บอกลำดับเวลา",
+    "B": "as well ไม่คู่กับ not only แบบนี้",
+    "D": "either คู่กับ or"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-21",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "shipping_logistics",
+   "stem": "______ shipment must be checked against the order form before it leaves the warehouse.",
+   "options": {
+    "A": "Every",
+    "B": "All",
+    "C": "Many",
+    "D": "Several"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "shipment เป็นคำนามเอกพจน์ และกริยาใช้ it จึงต้องใช้ Every",
+   "distractor_notes_th": {
+    "B": "All ต้องตามด้วยคำนามพหูพจน์",
+    "C": "Many ต้องตามด้วยคำนามพหูพจน์",
+    "D": "Several ต้องตามด้วยคำนามพหูพจน์"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-22",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "technology_it",
+   "stem": "Customers have reported that the latest version of the app is much more ______ than the previous one.",
+   "options": {
+    "A": "response",
+    "B": "respond",
+    "C": "responsive",
+    "D": "responsively"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "much more ______ than เปรียบเทียบคุณศัพท์ หลัง is จึงใช้ responsive = ตอบสนองเร็ว",
+   "distractor_notes_th": {
+    "A": "response เป็นคำนาม",
+    "B": "respond เป็นกริยา",
+    "D": "responsively เป็นกริยาวิเศษณ์ ใช้หลัง is ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-23",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "preposition",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "travel_hotels",
+   "stem": "Hotel guests can use the fitness center free of charge ______ their stay.",
+   "options": {
+    "A": "between",
+    "B": "throughout",
+    "C": "toward",
+    "D": "beside"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "throughout their stay = ตลอดช่วงที่เข้าพัก",
+   "distractor_notes_th": {
+    "A": "between ต้องมีสองจุด",
+    "C": "toward = ไปทาง",
+    "D": "beside = ข้างๆ ใช้กับสถานที่"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-24",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "manufacturing",
+   "stem": "If the new machine ______ as planned, the factory will double its output next year.",
+   "options": {
+    "A": "performing",
+    "B": "will perform",
+    "C": "performed",
+    "D": "performs"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ประโยค If แบบที่ 1: If + present simple, will + V1 จึงใช้ performs",
+   "distractor_notes_th": {
+    "A": "-ing เป็นกริยาแท้ไม่ได้",
+    "B": "ไม่ใช้ will ในประโยค if",
+    "C": "past ใช้กับเงื่อนไขแบบที่ 2 ซึ่งต้องใช้ would"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-25",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "customer_service",
+   "stem": "Our support team responds to all customer complaints ______, usually within two hours.",
+   "options": {
+    "A": "prompt",
+    "B": "promptly",
+    "C": "promptness",
+    "D": "prompted"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "ขยายกริยา responds ต้องใช้กริยาวิเศษณ์ promptly = อย่างรวดเร็ว",
+   "distractor_notes_th": {
+    "A": "prompt เป็นคุณศัพท์ ขยายกริยาไม่ได้",
+    "C": "promptness เป็นคำนาม",
+    "D": "prompted เป็นกริยารูปอดีต"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-26",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "stem": "Tenants are responsible for minor repairs, while the landlord ______ major ones such as roof leaks.",
+   "options": {
+    "A": "handles",
+    "B": "holds",
+    "C": "carries",
+    "D": "brings"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "handle repairs = รับผิดชอบจัดการงานซ่อม",
+   "distractor_notes_th": {
+    "B": "hold = ถือหรือจัดงาน ไม่ใช้กับการซ่อม",
+    "C": "carry = ถือหรือขนไป",
+    "D": "bring = นำมา"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-27",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "hr_recruiting",
+   "stem": "Applicants will be contacted for an interview ______ their documents have been reviewed.",
+   "options": {
+    "A": "during",
+    "B": "despite",
+    "C": "once",
+    "D": "unless"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "once = ทันทีที่/หลังจาก ตามด้วยประโยคเต็ม",
+   "distractor_notes_th": {
+    "A": "during เป็นบุพบท ใช้กับช่วงเวลา",
+    "B": "despite เป็นบุพบท ตามด้วยประโยคเต็มไม่ได้",
+    "D": "unless = ถ้าไม่ ความหมายผิด"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-28",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 8,
+   "cefr": "C1",
+   "domain": "finance_budget",
+   "stem": "The merger is expected to be highly ______ for the shareholders of both companies.",
+   "options": {
+    "A": "profitability",
+    "B": "profit",
+    "C": "profitably",
+    "D": "profitable"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "be highly + คุณศัพท์ จึงใช้ profitable = ทำกำไรได้มาก",
+   "distractor_notes_th": {
+    "A": "profitability เป็นคำนาม",
+    "B": "profit เป็นคำนาม/กริยา ใช้กับ highly ไม่ได้",
+    "C": "profitably เป็นกริยาวิเศษณ์"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-29",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 8,
+   "cefr": "C1",
+   "domain": "office_facilities",
+   "stem": "The renovation of the lobby ______ by the time the new tenants move in next month.",
+   "options": {
+    "A": "will complete",
+    "B": "has completed",
+    "C": "will have been completed",
+    "D": "is completing"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "by the time + อนาคต และงานปรับปรุงเป็นผู้ถูกทำ จึงใช้ future perfect passive",
+   "distractor_notes_th": {
+    "A": "active ความหมายผิด",
+    "B": "active ความหมายผิด (การปรับปรุงทำเองไม่ได้) และไม่ใช่อนาคต",
+    "D": "active และไม่แสดงว่าจะเสร็จก่อนเวลานั้น"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  },
+  {
+   "item_id": "P5-003-30",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 8,
+   "cefr": "C1",
+   "domain": "entertainment_community",
+   "stem": "The museum's new exhibition has ______ record numbers of visitors since it opened in March.",
+   "options": {
+    "A": "attracted",
+    "B": "attended",
+    "C": "applied",
+    "D": "appealed"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "attract visitors = ดึงดูดผู้เข้าชม",
+   "distractor_notes_th": {
+    "B": "attend = เข้าร่วม ผู้ชมเป็นคน attend ไม่ใช่นิทรรศการ",
+    "C": "apply = สมัครหรือนำไปใช้",
+    "D": "appeal ต้องตามด้วย to"
+   },
+   "status": "draft",
+   "pool": "member_mock"
+  }
+ ]
+}

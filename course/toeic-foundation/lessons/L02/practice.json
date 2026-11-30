@@ -1,0 +1,334 @@
+{
+ "set_id": "FND-L02-P",
+ "lesson": "L02",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-25",
+ "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L02-P01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "accent": "US",
+   "photo_brief": "A woman in office clothes stands next to a row of potted plants on a windowsill in a bright open-plan office, pouring water into one pot from a small green watering can. Desks with computers are behind her.",
+   "photo": "photos/FND-L02-P01.jpg",
+   "statements": {
+    "A": "She's planting some flowers.",
+    "B": "She's watering some plants.",
+    "C": "She's opening a window.",
+    "D": "She's sitting at her desk."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "meaning",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ผู้หญิงกำลังรดน้ำต้นไม้ (pouring water into a pot = watering plants)",
+   "distractor_notes_th": {
+    "A": "มีต้นไม้จริง แต่ไม่ได้กำลังปลูก",
+    "C": "มีหน้าต่างในภาพ แต่เธอไม่ได้เปิด",
+    "D": "มีโต๊ะทำงาน แต่เธอยืนอยู่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "accent": "UK",
+   "photo_brief": "Two friends, a man and a woman, sit across from each other at a small round cafe table, each holding an open paper menu and reading it. Two empty glasses stand on the table. A large window is behind them.",
+   "photo": "photos/FND-L02-P02.jpg",
+   "statements": {
+    "A": "They're pouring some water.",
+    "B": "They're paying for a meal.",
+    "C": "They're setting the table.",
+    "D": "They're looking at menus."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "C": "meaning"
+   },
+   "rationale_th": "ทั้งสองคนกำลังดูเมนู (reading = looking at)",
+   "distractor_notes_th": {
+    "A": "มีแก้วบนโต๊ะ แต่ไม่มีใครรินน้ำ",
+    "B": "ยังไม่ได้กิน และไม่มีใครจ่ายเงิน",
+    "C": "ไม่มีใครจัดโต๊ะ ทั้งคู่นั่งอยู่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "shipping_logistics",
+   "accent": "AU",
+   "photo_brief": "A delivery worker in a blue uniform pushes a two-wheeled hand truck loaded with three stacked cardboard boxes along a sidewalk toward the glass entrance of an office building. He grips both handles. The building door is closed.",
+   "photo": "photos/FND-L02-P03.jpg",
+   "statements": {
+    "A": "He's pushing a cart with some boxes.",
+    "B": "He's opening a door.",
+    "C": "He's packing some boxes.",
+    "D": "He's parking a truck."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "meaning",
+    "D": "not_in_stimulus"
+   },
+   "rationale_th": "เขากำลังเข็นรถเข็นที่มีกล่อง (hand truck = cart)",
+   "distractor_notes_th": {
+    "B": "ประตูยังปิด เขาไม่ได้เปิด",
+    "C": "กล่องถูกแพ็กไว้แล้ว เขาไม่ได้กำลังแพ็ก",
+    "D": "ไม่มีรถบรรทุกในภาพ คำว่า truck ล่อจาก hand truck"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P04",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "accent": "CA",
+   "photo_brief": "In a bright office reception area, a man and a woman in business suits stand facing each other and shake hands. The woman holds a folder under her other arm. A reception desk and a potted plant are in the background.",
+   "photo": "photos/FND-L02-P04.jpg",
+   "statements": {
+    "A": "They're sitting across from each other.",
+    "B": "They're handing each other some folders.",
+    "C": "They're shaking hands with each other.",
+    "D": "They're waiting in line at a desk."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ทั้งสองคนกำลังจับมือกัน",
+   "distractor_notes_th": {
+    "A": "ทั้งคู่ยืนอยู่ ไม่ได้นั่ง",
+    "B": "มีแฟ้มในภาพ แต่ไม่ได้ส่งให้กัน",
+    "D": "ไม่มีการเข้าคิว"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P05",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "accent": "US",
+   "photo_brief": "A young man sits at a desk and plugs a charging cable into the side of an open laptop with his right hand. A pair of headphones and a coffee mug rest on the desk beside the laptop. A bookshelf is in the background.",
+   "photo": "photos/FND-L02-P05.jpg",
+   "statements": {
+    "A": "He's connecting a cable to a computer.",
+    "B": "He's putting on some headphones.",
+    "C": "He's drinking from a mug.",
+    "D": "He's closing a laptop."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "เขากำลังเสียบสายเข้ากับแล็ปท็อป (plug in = connect, laptop = computer)",
+   "distractor_notes_th": {
+    "B": "หูฟังวางอยู่บนโต๊ะ ไม่ได้กำลังใส่",
+    "C": "มีแก้ว แต่ไม่ได้ดื่ม",
+    "D": "แล็ปท็อปเปิดอยู่ และเขาไม่ได้กำลังปิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P06",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "health_clinic",
+   "accent": "UK",
+   "photo_brief": "In a clean clinic room, a female nurse in light blue scrubs wraps a blood pressure cuff around the upper arm of a seated older man. The man rests his arm on a small table. A closed wall cabinet with blank labels is behind them.",
+   "photo": "photos/FND-L02-P06.jpg",
+   "statements": {
+    "A": "The man is rolling up his sleeves.",
+    "B": "A nurse is checking a patient's blood pressure.",
+    "C": "The patient is lying on a bed.",
+    "D": "A cabinet is being opened."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "meaning",
+    "C": "not_in_stimulus",
+    "D": "meaning"
+   },
+   "rationale_th": "พยาบาลกำลังวัดความดันให้ผู้ป่วย (checking blood pressure)",
+   "distractor_notes_th": {
+    "A": "แขนเสื้อพับไว้แล้ว เขาไม่ได้กำลังพับ",
+    "C": "มีเตียงตรวจอยู่มุมห้อง แต่ผู้ป่วยนั่งอยู่บนเก้าอี้",
+    "D": "กับดัก being: ตู้ปิดอยู่และไม่มีใครกำลังเปิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P07",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "housing_property",
+   "accent": "AU",
+   "photo_brief": "In a bright, modern apartment kitchen, a woman already wearing yellow rubber gloves wipes the surface of a white countertop with a blue cloth. A spray bottle stands on the counter next to her. The sink beside her is empty.",
+   "photo": "photos/FND-L02-P07.jpg",
+   "statements": {
+    "A": "She's washing some dishes.",
+    "B": "She's putting on some gloves.",
+    "C": "She's spraying some plants.",
+    "D": "She's cleaning a counter."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "C": "not_in_stimulus"
+   },
+   "rationale_th": "เธอกำลังเช็ดเคาน์เตอร์ (wiping = cleaning)",
+   "distractor_notes_th": {
+    "A": "มีอ่างล้างจาน แต่อ่างว่างและเธอไม่ได้ล้างจาน",
+    "B": "กับดัก putting on (กำลังใส่) กับ wearing (ใส่อยู่แล้ว) เธอใส่ถุงมืออยู่แล้ว",
+    "C": "มีขวดสเปรย์และมีต้นไม้ที่ขอบหน้าต่าง แต่เธอไม่ได้ฉีดน้ำใส่ต้นไม้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P08",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "entertainment_community",
+   "accent": "CA",
+   "photo_brief": "In a small community hall, several audience members sit in rows of folding chairs and clap their hands while looking toward a low stage. On the stage, a guitarist stands holding his guitar and smiling. The stage curtains are fully open.",
+   "photo": "photos/FND-L02-P08.jpg",
+   "statements": {
+    "A": "Some people are setting up chairs.",
+    "B": "The musician is tuning his guitar.",
+    "C": "The audience is applauding a performer.",
+    "D": "The curtains are being closed."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ผู้ชมกำลังปรบมือให้นักแสดง (clap = applaud, guitarist = performer)",
+   "distractor_notes_th": {
+    "A": "เก้าอี้ถูกจัดไว้แล้ว และทุกคนนั่งอยู่",
+    "B": "นักดนตรีถือกีตาร์ แต่ไม่ได้กำลังตั้งสาย",
+    "D": "กับดัก being: ม่านเปิดอยู่และไม่มีใครกำลังปิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P09",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "manufacturing",
+   "accent": "US",
+   "photo_brief": "A female factory worker wearing safety glasses and a hair net holds a small metal part up to eye level and examines it closely. A conveyor belt carrying similar metal parts runs in front of her. Machines fill the background, with no other people.",
+   "photo": "photos/FND-L02-P09.jpg",
+   "statements": {
+    "A": "She's adjusting her safety glasses.",
+    "B": "She's inspecting a component.",
+    "C": "Some parts are being packed into boxes.",
+    "D": "She's repairing a conveyor belt."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "meaning",
+    "C": "not_in_stimulus",
+    "D": "meaning"
+   },
+   "rationale_th": "เธอกำลังตรวจชิ้นส่วน (examines a metal part = inspecting a component)",
+   "distractor_notes_th": {
+    "A": "เธอใส่แว่นอยู่ แต่ไม่ได้กำลังขยับแว่น",
+    "C": "ไม่มีกล่องในภาพ และไม่มีใครกำลังแพ็ก",
+    "D": "มีสายพาน แต่เธอไม่ได้ซ่อม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-P10",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "travel_hotels",
+   "accent": "UK",
+   "photo_brief": "At a hotel front desk, a female receptionist hands a key card across the counter to a male guest. The guest has a suitcase standing upright beside him with the handle extended. A small bell and a computer monitor sit on the counter.",
+   "photo": "photos/FND-L02-P10.jpg",
+   "statements": {
+    "A": "A card is being passed across a counter.",
+    "B": "The guest is unpacking his suitcase.",
+    "C": "The woman is ringing a bell.",
+    "D": "They're carrying luggage up the stairs."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "meaning",
+    "D": "not_in_stimulus"
+   },
+   "rationale_th": "การ์ดกำลังถูกส่งข้ามเคาน์เตอร์ (passive + being ที่ถูก เพราะมีคนกำลังทำอยู่จริง)",
+   "distractor_notes_th": {
+    "B": "กระเป๋าตั้งอยู่ ไม่ได้เปิด",
+    "C": "มีกระดิ่งบนเคาน์เตอร์ แต่ไม่มีใครกด",
+    "D": "ไม่มีบันได และไม่มีใครถือกระเป๋า"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

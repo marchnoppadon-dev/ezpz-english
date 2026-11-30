@@ -1,0 +1,387 @@
+{
+  "set_id": "UNI-U15-P",
+  "lesson": "U15",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "UNI-U15-P01",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Every fifteen minutes.",
+        "B": "For fifteen minutes.",
+        "C": "From the main gate.",
+        "D": "By shuttle."
+      },
+      "key": "A",
+      "rationale_th": "How often ถามความถี่",
+      "distractor_notes_th": {
+        "B": "ตอบระยะเวลา (How long)",
+        "C": "ตอบสถานที่",
+        "D": "ทวนคำ shuttle ตอบวิธีเดินทาง"
+      },
+      "trick_th": "How often → ความถี่ (U02 กฎ Q1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How often does the shuttle bus run?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U15-P02",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "T1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "organises",
+        "B": "organised",
+        "C": "has organised",
+        "D": "will organise"
+      },
+      "key": "B",
+      "rationale_th": "Last semester บอกอดีต ใช้ V2",
+      "distractor_notes_th": {
+        "A": "ปัจจุบัน ขัดกับ Last semester",
+        "C": "has + V3 ใช้กับเวลาที่ระบุในอดีตไม่ได้",
+        "D": "อนาคต ขัดกับ Last semester"
+      },
+      "trick_th": "Last ... → V2 (U04 กฎ T1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Last semester, our club ______ a charity concert for the hospital."
+    },
+    {
+      "item_id": "UNI-U15-P03",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "You're welcome.",
+        "B": "Congratulations.",
+        "C": "Don't worry about it.",
+        "D": "Yes, you're afraid."
+      },
+      "key": "C",
+      "rationale_th": "A ขอโทษที่ทำหนังสือหาย B บอกว่าไม่เป็นไร",
+      "distractor_notes_th": {
+        "A": "ตอบคำขอบคุณ",
+        "B": "ใช้กับข่าวดี",
+        "D": "แปล I'm afraid ตรงตัว"
+      },
+      "trick_th": "ขอโทษ → Don't worry / That's OK (U02 กฎ Q5)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I'm afraid I lost the book you lent me.\nB: ______ I can buy another one."
+    },
+    {
+      "item_id": "UNI-U15-P04",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "W1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "convenience",
+        "B": "conveniently",
+        "C": "conveniences",
+        "D": "convenient"
+      },
+      "key": "D",
+      "rationale_th": "very + คำคุณศัพท์",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "คำวิเศษณ์",
+        "C": "คำนามพหูพจน์"
+      },
+      "trick_th": "is very ___ for → คำคุณศัพท์ (U04 กฎ W1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The new library is very ______ for students who live in the dormitory."
+    },
+    {
+      "item_id": "UNI-U15-P05",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "K1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Despite",
+        "B": "Although",
+        "C": "Because",
+        "D": "Unless"
+      },
+      "key": "A",
+      "rationale_th": "หลังช่องเป็นคำนาม (the heavy traffic) และความหมายขัดกัน",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยค และความหมายผิด",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "หลังช่องเป็นคำนาม + ขัดกัน → Despite (U05 กฎ K1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ the heavy traffic, we arrived at the exam centre on time."
+    },
+    {
+      "item_id": "UNI-U15-P06",
+      "section": "vocabulary",
+      "question_type": "mixed_review",
+      "rule": "E7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "make",
+        "B": "pay",
+        "C": "take",
+        "D": "do"
+      },
+      "key": "B",
+      "rationale_th": "pay attention = ใส่ใจ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้กับ attention",
+        "C": "ไม่ใช้กับ attention",
+        "D": "ไม่ใช้กับ attention"
+      },
+      "trick_th": "attention คู่กับ pay (U06 กฎ E7)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please ______ attention to the safety instructions."
+    },
+    {
+      "item_id": "UNI-U15-P07",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "So do I.",
+        "B": "Yes, it was very hard.",
+        "C": "Neither do I.",
+        "D": "I don't agree."
+      },
+      "key": "C",
+      "rationale_th": "A พูดประโยคปฏิเสธ และ B เห็นด้วย (ทำเสร็จเร็วเหมือนกัน) จึงใช้ Neither do I",
+      "distractor_notes_th": {
+        "A": "ใช้กับประโยคบอกเล่า",
+        "B": "ขัดกับ I finished early",
+        "D": "ไม่เห็นด้วย ขัดกับประโยคหลัง"
+      },
+      "trick_th": "ประโยคปฏิเสธ + เห็นด้วย → Neither do I / Me neither (U02 กฎ Q6)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I don't think the exam was very difficult.\nB: ______ I finished early too."
+    },
+    {
+      "item_id": "UNI-U15-P08",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "S1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "are required",
+        "B": "require",
+        "C": "requiring",
+        "D": "is required"
+      },
+      "key": "D",
+      "rationale_th": "Each of + พหูพจน์ ยังเป็นเอกพจน์ และผู้สมัครถูกกำหนดให้นำ",
+      "distractor_notes_th": {
+        "A": "พหูพจน์",
+        "B": "active และไม่เติม s",
+        "C": "V-ing เป็นกริยาแท้ไม่ได้"
+      },
+      "trick_th": "Each (of) → เอกพจน์ + ถูกกำหนด → is required (U04 กฎ S1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Each of the candidates ______ to bring a pencil and an eraser."
+    },
+    {
+      "item_id": "UNI-U15-P09",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "G1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "skimming",
+        "B": "to skim",
+        "C": "skim",
+        "D": "skimmed"
+      },
+      "key": "A",
+      "rationale_th": "suggest ตามด้วย V-ing",
+      "distractor_notes_th": {
+        "B": "suggest ไม่ตามด้วย to V",
+        "C": "ขาดรูป V-ing",
+        "D": "ไม่ใช่รูปที่ใช้หลัง suggest"
+      },
+      "trick_th": "suggest / avoid / finish + V-ing (U04 กฎ G1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "My teacher suggested ______ the reading passage before answering the questions."
+    },
+    {
+      "item_id": "UNI-U15-P10",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "K3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "However",
+        "B": "Therefore",
+        "C": "Although",
+        "D": "For example"
+      },
+      "key": "B",
+      "rationale_th": "ห้องสมุดเต็ม ผลคือไปอ่านที่โรงอาหาร",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ขัดกัน",
+        "C": "ใช้ต้นประโยคที่มีจุลภาคแบบนี้ไม่ได้",
+        "D": "ไม่ใช่ตัวอย่าง"
+      },
+      "trick_th": "เหตุ → ผล + ต้นประโยค → Therefore (U05 กฎ K3)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The library was full. ______, we studied in the canteen."
+    },
+    {
+      "item_id": "UNI-U15-P11",
+      "section": "conversation",
+      "question_type": "mixed_review",
+      "rule": "Q4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "No, let's not stop.",
+        "B": "I broke it.",
+        "C": "Good idea.",
+        "D": "The next section is reading."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่าต้องการน้ำ จึงตอบรับคำชวนพัก",
+      "distractor_notes_th": {
+        "A": "ขัดกับที่ต้องการน้ำ",
+        "B": "แปล break ว่าทำแตก",
+        "D": "ไม่ได้ตอบคำชวน"
+      },
+      "trick_th": "Shall we...? = ชวน + ประโยคหลังช่องสนับสนุน → ตอบรับ (U02 กฎ Q4)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Shall we take a short break before the next section?\nB: ______ I need some water."
+    },
+    {
+      "item_id": "UNI-U15-P12",
+      "section": "vocabulary",
+      "question_type": "mixed_review",
+      "rule": "E6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "confusing",
+        "B": "short",
+        "C": "difficult",
+        "D": "clear"
+      },
+      "key": "D",
+      "rationale_th": "ตัด un- ได้ clear คำตรงข้าม",
+      "distractor_notes_th": {
+        "A": "ความหมายเหมือน unclear",
+        "B": "สั้น ไม่ใช่ตรงข้าม",
+        "C": "ยาก ไปทางเดียวกับ unclear"
+      },
+      "trick_th": "un- → ตัดได้คำตรงข้าม (U06 กฎ E6)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The instructions on the exam paper were unclear.\nWhich word is OPPOSITE in meaning to \"unclear\"? ______"
+    },
+    {
+      "item_id": "UNI-U15-P13",
+      "section": "grammar",
+      "question_type": "mixed_review",
+      "rule": "P1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "will be announced",
+        "B": "announce",
+        "C": "will announce",
+        "D": "announced"
+      },
+      "key": "A",
+      "rationale_th": "ผลสอบถูกประกาศ และ next Monday เป็นอนาคต",
+      "distractor_notes_th": {
+        "B": "active และเป็นปัจจุบัน",
+        "C": "active ผลสอบประกาศเองไม่ได้",
+        "D": "อดีตและขาด be"
+      },
+      "trick_th": "next + ประธานถูกกระทำ → will be + V3 (U04 กฎ P1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The exam results ______ on the website next Monday."
+    },
+    {
+      "item_id": "UNI-U15-P14",
+      "section": "vocabulary",
+      "question_type": "mixed_review",
+      "rule": "V1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "very easy to understand",
+        "B": "difficult and likely to trick people",
+        "C": "very long and detailed",
+        "D": "funny and entertaining"
+      },
+      "key": "B",
+      "rationale_th": "so ... that เกือบทุกคนตอบผิด บอกว่าคำถามหลอกและยาก",
+      "distractor_notes_th": {
+        "A": "ขัดกับที่คนตอบผิด",
+        "C": "ยาวไม่ได้ทำให้ทุกคนตอบผิด",
+        "D": "ตลก ไม่เกี่ยว"
+      },
+      "trick_th": "so ... that + ผล อธิบายคำนั้น (U05 กฎ V1)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The question was so tricky that almost everyone chose the wrong answer.\nThe word \"tricky\" is closest in meaning to ______."
+    }
+  ]
+}

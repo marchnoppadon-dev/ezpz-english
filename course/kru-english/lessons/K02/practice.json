@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K02-P",
+  "lesson": "K02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K02-P01",
+      "section": "grammar",
+      "question_type": "past_perfect",
+      "rule": "TA2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "had already cleaned",
+        "B": "have already cleaned",
+        "C": "will already clean",
+        "D": "already clean"
+      },
+      "key": "A",
+      "rationale_th": "by the time + V2 (arrived) → อีกเหตุการณ์เสร็จก่อนหน้านั้น ใช้ had + V3",
+      "distractor_notes_th": {
+        "B": "present perfect ไม่ใช้คู่กับเหตุการณ์ในอดีตที่ระบุ",
+        "C": "อนาคต ขัดกับ arrived",
+        "D": "present simple ขัดกับเวลาอดีต"
+      },
+      "trick_th": "by the time + V2 → had + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "By the time the supervisor arrived, the teachers ______ the classroom."
+    },
+    {
+      "item_id": "KRU-K02-P02",
+      "section": "grammar",
+      "question_type": "future_perfect",
+      "rule": "TA1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "has opened",
+        "B": "opened",
+        "C": "is opening",
+        "D": "will have opened"
+      },
+      "key": "D",
+      "rationale_th": "by + เวลาในอนาคต (next March) → เสร็จก่อนจุดนั้น ใช้ will have + V3",
+      "distractor_notes_th": {
+        "A": "present perfect นับถึงตอนนี้ ไม่ใช่ถึงอนาคต",
+        "B": "อดีต ขัดกับ next March",
+        "C": "กำลังเกิด ไม่ได้บอกว่าเสร็จก่อนจุดเวลา"
+      },
+      "trick_th": "by + อนาคต → will have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "By next March, the school ______ its new language lab."
+    },
+    {
+      "item_id": "KRU-K02-P03",
+      "section": "grammar",
+      "question_type": "present_perfect_continuous",
+      "rule": "TA3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "marks",
+        "B": "had marked",
+        "C": "will mark",
+        "D": "has been marking"
+      },
+      "key": "D",
+      "rationale_th": "ทำต่อเนื่องมาทั้งเช้าจนถึงตอนนี้ (all morning) และเห็นผลตอนนี้ (looks tired) ใช้ has been + V-ing",
+      "distractor_notes_th": {
+        "A": "present simple บอกกิจวัตร ไม่ใช่สิ่งที่ทำมาทั้งเช้า",
+        "B": "past perfect ต้องมีอีกเหตุการณ์ในอดีต",
+        "C": "อนาคต ขัดกับ looks tired"
+      },
+      "trick_th": "all morning + ผลตอนนี้ → have been V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Ms. Nida looks tired because she ______ exam papers all morning."
+    },
+    {
+      "item_id": "KRU-K02-P04",
+      "section": "grammar",
+      "question_type": "past_perfect",
+      "rule": "TA2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "have read",
+        "B": "had read",
+        "C": "are reading",
+        "D": "will have read"
+      },
+      "key": "B",
+      "rationale_th": "อ่านก่อนดู (before + V2) เหตุการณ์ที่เกิดก่อนในอดีตใช้ had + V3",
+      "distractor_notes_th": {
+        "A": "present perfect ไม่ใช้กับลำดับเหตุการณ์ในอดีต",
+        "C": "present continuous ขัดกับ watched",
+        "D": "อนาคต ขัดกับ watched"
+      },
+      "trick_th": "before + V2 → อีกฝั่ง had + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The students ______ the novel before they watched the film version."
+    },
+    {
+      "item_id": "KRU-K02-P05",
+      "section": "grammar",
+      "question_type": "mixed_conditional",
+      "rule": "IF1",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "would have been",
+        "B": "will be",
+        "C": "would be",
+        "D": "had been"
+      },
+      "key": "C",
+      "rationale_th": "เงื่อนไขในอดีต (had studied) แต่ผลอยู่ปัจจุบัน (now) เป็น mixed conditional ใช้ would + V1",
+      "distractor_notes_th": {
+        "A": "would have been เป็นผลในอดีต ขัดกับ now",
+        "B": "will ใช้กับ if แบบที่ 1",
+        "D": "had been ใช้ในประโยค if ไม่ใช่ประโยคผล"
+      },
+      "trick_th": "เห็น now ในประโยคผล → would + V1 แม้ if จะเป็น had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If she had studied linguistics at university, she ______ a phonetics expert now."
+    },
+    {
+      "item_id": "KRU-K02-P06",
+      "section": "grammar",
+      "question_type": "inverted_conditional",
+      "rule": "IF2",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "Should",
+        "B": "Would",
+        "C": "Had",
+        "D": "Were"
+      },
+      "key": "A",
+      "rationale_th": "Should + ประธาน + V1 = If ... (แบบที่ 1) ผลเป็น will start",
+      "distractor_notes_th": {
+        "B": "would ไม่ขึ้นต้นประโยคเงื่อนไข",
+        "C": "Had ต้องตามด้วย V3 และผลเป็น would have",
+        "D": "Were ต้องตามด้วย to V หรือคำนาม/คุณศัพท์"
+      },
+      "trick_th": "ผลเป็น will + กริยาตามด้วย V1 → Should",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ the principal approve the plan, we will start the reading club next term."
+    },
+    {
+      "item_id": "KRU-K02-P07",
+      "section": "grammar",
+      "question_type": "inverted_conditional",
+      "rule": "IF2",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "Had",
+        "B": "Have",
+        "C": "Did",
+        "D": "Should"
+      },
+      "key": "A",
+      "rationale_th": "Had + ประธาน + V3 = If I had known ผลเป็น would have + V3",
+      "distractor_notes_th": {
+        "B": "Have ไม่ใช้กลับประโยคเงื่อนไข",
+        "C": "Did ใช้กับคำถาม ไม่ใช่เงื่อนไข",
+        "D": "Should ใช้กับ if แบบที่ 1 ตามด้วย V1"
+      },
+      "trick_th": "เห็น V3 (known) + would have → Had",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ I known about the workshop, I would have registered."
+    },
+    {
+      "item_id": "KRU-K02-P08",
+      "section": "grammar",
+      "question_type": "subjunctive",
+      "rule": "SJ1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "submits",
+        "B": "will submit",
+        "C": "is submitting",
+        "D": "submit"
+      },
+      "key": "D",
+      "rationale_th": "insist that + ประธาน + V1 ไม่เติม s (subjunctive)",
+      "distractor_notes_th": {
+        "A": "เติม s ตามประธานเอกพจน์ แต่โครงสร้างนี้ไม่ผัน",
+        "B": "ไม่ใช้ will หลัง insist that",
+        "C": "ไม่ใช้รูป continuous ในโครงสร้างนี้"
+      },
+      "trick_th": "insist / demand / suggest that → V1 เปล่า",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The committee insisted that the new teacher ______ a lesson plan every week."
+    },
+    {
+      "item_id": "KRU-K02-P09",
+      "section": "grammar",
+      "question_type": "wish",
+      "rule": "SJ2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have",
+        "B": "had had",
+        "C": "had",
+        "D": "would have"
+      },
+      "key": "B",
+      "rationale_th": "wish เรื่องในอดีต (yesterday) ใช้ had + V3 → had had",
+      "distractor_notes_th": {
+        "A": "wish ไม่ใช้ V1",
+        "C": "had (V2) ใช้กับ wish เรื่องปัจจุบัน",
+        "D": "would have ไม่ใช้หลัง wish ในความหมายนี้"
+      },
+      "trick_th": "wish + อดีต → had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I wish I ______ more time to prepare for the demonstration lesson yesterday."
+    },
+    {
+      "item_id": "KRU-K02-P10",
+      "section": "grammar",
+      "question_type": "its_time",
+      "rule": "SJ2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "replace",
+        "B": "replaced",
+        "C": "replaces",
+        "D": "will replace"
+      },
+      "key": "B",
+      "rationale_th": "It's (high) time + ประธาน + V2 แปลว่าถึงเวลาที่ควรทำแล้ว",
+      "distractor_notes_th": {
+        "A": "V1 ไม่ใช้หลัง it's time + ประธาน",
+        "C": "present simple ไม่ใช้ในโครงสร้างนี้",
+        "D": "ไม่ใช้ will"
+      },
+      "trick_th": "it's time + ประธาน → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It's high time the school ______ its outdated textbooks."
+    },
+    {
+      "item_id": "KRU-K02-P11",
+      "section": "grammar",
+      "question_type": "future_continuous",
+      "rule": "TA1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "take",
+        "B": "have taken",
+        "C": "will be taking",
+        "D": "took"
+      },
+      "key": "C",
+      "rationale_th": "this time next week = กำลังทำอยู่ ณ จุดเวลาในอนาคต ใช้ will be + V-ing",
+      "distractor_notes_th": {
+        "A": "present simple ไม่บอกว่ากำลังทำ ณ จุดนั้น",
+        "B": "present perfect ขัดกับ next week",
+        "D": "อดีต ขัดกับ next week"
+      },
+      "trick_th": "this time + อนาคต → will be V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "This time next week, we ______ the national exam."
+    },
+    {
+      "item_id": "KRU-K02-P12",
+      "section": "grammar",
+      "question_type": "unless",
+      "rule": "IF1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "don't read",
+        "B": "will read",
+        "C": "read",
+        "D": "would read"
+      },
+      "key": "C",
+      "rationale_th": "unless = if ... not ซึ่งปฏิเสธอยู่แล้ว ประโยคเงื่อนไขแบบที่ 1 ใช้ present simple",
+      "distractor_notes_th": {
+        "A": "ปฏิเสธซ้อน (unless + don't)",
+        "B": "ไม่ใช้ will ในประโยคเงื่อนไข",
+        "D": "would ไม่ใช้ในประโยคเงื่อนไข"
+      },
+      "trick_th": "unless ปฏิเสธในตัว → ห้ามมี not ซ้ำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Unless the students ______ the instructions carefully, they will make mistakes."
+    }
+  ]
+}

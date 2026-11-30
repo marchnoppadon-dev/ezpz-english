@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L18-D",
+  "lesson": "L18",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังบริบทแล้วบอกเจตนา",
+      "prompt_th": "ประโยคสุดท้ายหมายความว่าอะไร",
+      "instructions_th": "ฟัง 2 ประโยค แล้วเลือกเจตนาของประโยคสุดท้าย ความหมายขึ้นกับประโยคแรก",
+      "items": [
+        {"id": "FND-L18-D01", "accent": "US", "text": "Some of you think the report will take all week. I finished mine in an hour.", "answer": "งานนี้ไม่ยาก", "other": "ฉันทำงานช้า"},
+        {"id": "FND-L18-D02", "accent": "UK", "text": "You ordered two hundred chairs. The hall only holds fifty people.", "answer": "สั่งเกิน", "other": "สั่งน้อยไป"},
+        {"id": "FND-L18-D03", "accent": "AU", "text": "Can we finish the design by Friday? Well, the client wants it on Wednesday.", "answer": "ต้องเสร็จเร็วกว่านั้น", "other": "มีเวลาเหลือเยอะ"},
+        {"id": "FND-L18-D04", "accent": "CA", "text": "Should I bring my laptop? The room already has a computer.", "answer": "ไม่ต้องนำมา", "other": "ต้องนำมา"},
+        {"id": "FND-L18-D05", "accent": "US", "text": "Is the new cafe busy? I waited forty minutes for a coffee.", "answer": "คนเยอะมาก", "other": "ร้านเงียบ"},
+        {"id": "FND-L18-D06", "accent": "UK", "text": "Many people said the price was too high. We sold out in two days.", "answer": "ราคาไม่ใช่ปัญหา", "other": "ราคาแพงจริง"},
+        {"id": "FND-L18-D07", "accent": "AU", "text": "Can I park on the street? The police give tickets every hour.", "answer": "ไม่ควรจอด", "other": "จอดได้สบาย"},
+        {"id": "FND-L18-D08", "accent": "CA", "text": "Do we need more paper? I just saw ten boxes in the storeroom.", "answer": "ยังไม่ต้องสั่ง", "other": "ต้องสั่งเพิ่ม"},
+        {"id": "FND-L18-D09", "accent": "US", "text": "The new printer is very fast. It printed the whole manual before I sat down.", "answer": "ชมว่าเร็ว", "other": "บ่นว่าช้า"},
+        {"id": "FND-L18-D10", "accent": "UK", "text": "Is Ms. Lee coming to the meeting? Her flight lands at noon.", "answer": "อาจมาไม่ทัน", "other": "มาแน่นอน"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: คำที่ใช้โยงกับกราฟิก",
+      "instructions_th": "ข้อกราฟิกมักพูดลำดับหรือการเปรียบเทียบแทนชื่อ ฟังแล้วพิมพ์คำที่หายไป",
+      "items": [
+        {"id": "FND-L18-D11", "accent": "CA", "text": "It will depart from the same platform as the train to Cardiff.", "gap": "It will depart from the ______ platform as the train to Cardiff.", "answer": "same", "note_th": "the same ... as = เดียวกับ"},
+        {"id": "FND-L18-D12", "accent": "US", "text": "The next option up won't arrive in time.", "gap": "The ______ option up won't arrive in time.", "answer": "next", "note_th": "ตัวถัดไป (นับลำดับในตาราง)"},
+        {"id": "FND-L18-D13", "accent": "UK", "text": "Our cheapest option takes about ten days.", "gap": "Our ______ option takes about ten days.", "answer": "cheapest", "note_th": "ถูกที่สุด = แถวราคาต่ำสุด"},
+        {"id": "FND-L18-D14", "accent": "AU", "text": "The two o'clock activity has been canceled.", "gap": "The two o'clock activity has been ______.", "answer": "canceled", "note_th": "ยกเลิก (หาแถว 2:00)"},
+        {"id": "FND-L18-D15", "accent": "CA", "text": "Our office is on the floor right above the cafe.", "gap": "Our office is on the floor right ______ the cafe.", "answer": "above", "note_th": "ชั้นที่อยู่เหนือ"},
+        {"id": "FND-L18-D16", "accent": "US", "text": "The second most popular item is on sale.", "gap": "The ______ most popular item is on sale.", "answer": "second", "note_th": "อันดับสอง (ดูกราฟ/ตาราง)"},
+        {"id": "FND-L18-D17", "accent": "UK", "text": "Let's choose the one that costs less than fifteen dollars.", "gap": "Let's choose the one that costs ______ than fifteen dollars.", "answer": "less", "note_th": "ถูกกว่า"},
+        {"id": "FND-L18-D18", "accent": "AU", "text": "The meeting room at the end of the hall is free.", "gap": "The meeting room at the ______ of the hall is free.", "answer": "end", "note_th": "ห้องสุดทางเดิน (ดูแผนผัง)"},
+        {"id": "FND-L18-D19", "accent": "CA", "text": "Sales doubled in the last quarter.", "gap": "Sales ______ in the last quarter.", "answer": "doubled", "note_th": "เพิ่มเป็น 2 เท่า"},
+        {"id": "FND-L18-D20", "accent": "US", "text": "We'll take the earliest flight on Tuesday.", "gap": "We'll take the ______ flight on Tuesday.", "answer": "earliest", "note_th": "เที่ยวเช้าสุด"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+ "set_id": "FND-L21-P",
+ "lesson": "L21",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the passage(s), answer the questions, then check",
+ "sets": [
+  {
+   "group_id": "FND-L21-PG01",
+   "passage_kind": "double",
+   "domain": "travel_hotels",
+   "passages": [
+    {
+     "passage_type": "web_page",
+     "title": "Seaview Hotel: Meeting Rooms",
+     "body": "Coral Room | up to 20 people | $150 per half day | projector included\nPearl Room | up to 40 people | $250 per half day | projector and microphones included\nOcean Hall | up to 120 people | $600 per half day | full sound system and stage\n\nHalf day = 8:00 A.M.-12:00 P.M. or 1:00 P.M.-5:00 P.M. Coffee and tea service can be added for $5 per person. Bookings made at least 30 days in advance receive a 10% discount."
+    },
+    {
+     "passage_type": "email",
+     "title": "To: events@seaviewhotel.com | From: Mark Olsen | Date: March 2 | Subject: Room booking",
+     "body": "Hello,\n\nI would like to book a meeting room for our company's sales training on April 15. We expect 35 participants, and the session will run from 1:00 to 5:00 P.M. Our trainer will use slides, and since the room will be fairly large, she will also need a microphone.\n\nCould you also add coffee and tea for everyone? Finally, several participants will be traveling from out of town. Do you offer a special room rate for guests attending events at the hotel?\n\nBest regards,\nMark Olsen\nTraining Coordinator, Delta Supplies"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L21-P01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "Why did Mr. Olsen write the e-mail?",
+     "options": {
+      "A": "To reserve a space for an event",
+      "B": "To cancel a booking",
+      "C": "To apply for a trainer position",
+      "D": "To complain about a room"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X1",
+     "rationale_th": "I would like to book a meeting room",
+     "distractor_notes_th": {
+      "B": "ไม่มีการยกเลิก",
+      "C": "เทรนเนอร์ถูกพูดถึง แต่ไม่ได้สมัครงาน",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "Which room will Mr. Olsen most likely book?",
+     "options": {
+      "A": "Ocean Hall",
+      "B": "The Coral Room",
+      "C": "The Pearl Room",
+      "D": "The dining room"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล: 35 คน + ไมโครโฟน / เว็บ: Pearl Room รับ 40 คน มีไมค์",
+     "distractor_notes_th": {
+      "A": "ใหญ่และแพงเกินจำเป็น",
+      "B": "รับได้แค่ 20 คน",
+      "D": "ไม่มีในรายการ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "How much will the coffee and tea service cost?",
+     "options": {
+      "A": "$5",
+      "B": "$175",
+      "C": "$150",
+      "D": "$250"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "X2",
+     "rationale_th": "35 คน x $5 = $175 (จำนวนคนจากอีเมล ราคาจากเว็บ)",
+     "distractor_notes_th": {
+      "A": "ราคาต่อคน",
+      "C": "ราคาห้อง Coral",
+      "D": "ราคาห้อง Pearl"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "travel_hotels",
+     "question": "What is suggested about Mr. Olsen's booking?",
+     "options": {
+      "A": "It is for 120 people.",
+      "B": "It is for a morning session.",
+      "C": "It includes a stage.",
+      "D": "It will receive a discount."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "contradiction",
+      "C": "association"
+     },
+     "rule": "X2",
+     "rationale_th": "จองวันที่ 2 มี.ค. สำหรับ 15 เม.ย. = ล่วงหน้าเกิน 30 วัน ได้ลด 10%",
+     "distractor_notes_th": {
+      "A": "120 คือความจุ Ocean Hall",
+      "B": "อบรมช่วงบ่าย",
+      "C": "เวทีอยู่ใน Ocean Hall"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What does Mr. Olsen ask about?",
+     "options": {
+      "A": "Parking for participants",
+      "B": "Special hotel room prices for participants",
+      "C": "Transportation from the airport",
+      "D": "The lunch menu"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X1",
+     "rationale_th": "Do you offer a special room rate for guests attending events?",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "คนเดินทางมาจากต่างเมือง แต่ไม่ได้ถามเรื่องรถรับส่ง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L21-PG02",
+   "passage_kind": "triple",
+   "domain": "hr_recruiting",
+   "passages": [
+    {
+     "passage_type": "advertisement",
+     "title": "Job Opening: Customer Support Specialist, Tallis Software",
+     "body": "Tallis Software is hiring a full-time customer support specialist to help users of our accounting program by phone and online chat. Applicants must have at least one year of customer service experience. The ability to speak Spanish or Japanese in addition to English is preferred.\n\nThe position is based at our Denver office, but employees may work from home two days a week after completing three months of training. Send your resume to careers@tallis.com by June 20."
+    },
+    {
+     "passage_type": "email",
+     "title": "To: careers@tallis.com | From: Nina Park | Date: June 14 | Subject: Customer Support Specialist application",
+     "body": "Dear Hiring Manager,\n\nI am writing to apply for the customer support specialist position advertised on your Web site. For the past two years, I have worked at the help desk of Brightline Electronics, where I answer customer questions by phone and e-mail. I grew up in Osaka and speak Japanese fluently.\n\nI have attached my resume. I am available for an interview any day except June 24, when I will be attending a training course.\n\nSincerely,\nNina Park"
+    },
+    {
+     "passage_type": "schedule",
+     "title": "Tallis Software: Interview Schedule, Customer Support Specialist",
+     "body": "June 23 | 10:00 A.M. | Carlos Mendez\nJune 23 | 2:00 P.M. | Ruth Abara\nJune 24 | 10:00 A.M. | Owen Fisher\nJune 25 | 11:00 A.M. | Nina Park\n\nAll interviews will be held in Meeting Room 3 with support team manager Dana Lee. Candidates will also complete a 20-minute written test on handling customer complaints."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L21-P06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What is indicated about the job?",
+     "options": {
+      "A": "It is based in Osaka.",
+      "B": "It is a part-time position.",
+      "C": "It requires a degree in accounting.",
+      "D": "Some work from home is possible after training."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "contradiction",
+      "C": "association"
+     },
+     "rule": "X1",
+     "rationale_th": "work from home two days a week after three months of training",
+     "distractor_notes_th": {
+      "A": "Osaka คือบ้านเกิดของผู้สมัคร",
+      "B": "เป็นงาน full-time",
+      "C": "โปรแกรมบัญชีคือสินค้า ไม่ใช่คุณสมบัติ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "Why is Ms. Park likely a strong candidate?",
+     "options": {
+      "A": "She speaks a language that the company prefers.",
+      "B": "She has five years of experience.",
+      "C": "She lives in Denver.",
+      "D": "She has used Tallis's accounting program."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "X2",
+     "rationale_th": "โฆษณา: ต้องการคนพูดญี่ปุ่น / อีเมล: พูดญี่ปุ่นคล่อง",
+     "distractor_notes_th": {
+      "B": "ประสบการณ์ 2 ปี",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      2,
+      3
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "hr_recruiting",
+     "question": "Why was Ms. Park's interview most likely scheduled for June 25?",
+     "options": {
+      "A": "Ms. Lee is away on June 23.",
+      "B": "She asked for an afternoon interview.",
+      "C": "She is not available on June 24.",
+      "D": "The written test is held only on June 25."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล: ไม่ว่างวันที่ 24 / ตาราง: นัดวันที่ 25",
+     "distractor_notes_th": {
+      "A": "วันที่ 23 มีสัมภาษณ์ 2 คน",
+      "B": "นัด 11 โมงเช้า และเธอไม่ได้ขอช่วงบ่าย",
+      "D": "ทุกคนทำข้อเขียน"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      3
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "What will all candidates do?",
+     "options": {
+      "A": "Give a presentation",
+      "B": "Take a written test",
+      "C": "Meet the company president",
+      "D": "Use the accounting program"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "X1",
+     "rationale_th": "Candidates will also complete a 20-minute written test",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "สัมภาษณ์กับผู้จัดการทีม Dana Lee",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-P10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "vocabulary_in_context",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "hr_recruiting",
+     "question": "In the e-mail, the word \"available\" in paragraph 2, line 1, is closest in meaning to",
+     "options": {
+      "A": "free",
+      "B": "useful",
+      "C": "present",
+      "D": "ready"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rule": "X1",
+     "rationale_th": "available for an interview = ว่าง (free)",
+     "distractor_notes_th": {
+      "B": "useful = มีประโยชน์",
+      "C": "present = อยู่ ณ ที่นั้น ไม่เข้ากับ any day",
+      "D": "ready = พร้อม ใกล้แต่ไม่ใช่ความหมายของวันว่าง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

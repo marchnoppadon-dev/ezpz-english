@@ -1,0 +1,5 @@
+{
+  "SC1": "summary completion: หาย่อหน้าจากคำสำคัญ แล้วเลือกคำที่เข้าทั้งความหมายและไวยากรณ์ของช่อง",
+  "SC2": "matching (คน/องค์กร ↔ ความคิด): หาชื่อด้วย scanning แล้วอ่านประโยคเดียวกันกับชื่อ",
+  "SC3": "paraphrase: คำถามแทบไม่ใช้คำเดียวกับบทความ (costly = expensive, energy-intensive = uses a lot of energy)"
+}

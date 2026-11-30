@@ -1,0 +1,252 @@
+{
+  "set_id": "UNI-U14-M",
+  "lesson": "U14",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 dialogues, 8 items, 8 min 0 s total; pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U14-DM1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Ken: Have you heard? Our school is going to start classes at 9 a.m. next year.\nAom: [1] I've always found it hard to wake up early.\nKen: [2] But we'll also finish an hour later, at 4:30.\nAom: Hmm, [3] I have swimming practice at 4.\nKen: Maybe you could ask the coach to move it to 5?\nAom: [4] Most of the team would probably prefer that anyway.\nKen: See? It might work out for everyone."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U14-DM1-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Really? That's great news!",
+            "B": "That's a shame.",
+            "C": "I'm sorry to hear that.",
+            "D": "Let's call it a day."
+          },
+          "key": "A",
+          "rationale_th": "ประโยคหลังบอกว่าตื่นเช้ายาก ข่าวนี้จึงเป็นข่าวดี",
+          "distractor_notes_th": {
+            "B": "ขัดกับที่ตื่นเช้ายาก",
+            "C": "ใช้กับข่าวร้าย",
+            "D": "ใช้เมื่อจะเลิกทำงาน"
+          },
+          "trick_th": "ท่าทีต้องตรงกับผลต่อผู้พูด (ตื่นเช้ายาก + เริ่มสาย = ดี)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U14-DM1-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Me neither.",
+            "B": "Me too.",
+            "C": "So do you.",
+            "D": "Neither do I."
+          },
+          "key": "B",
+          "rationale_th": "อ้อมพูดประโยคบอกเล่า (I've always found it hard...) เคนเห็นด้วย ใช้ Me too",
+          "distractor_notes_th": {
+            "A": "ใช้กับประโยคปฏิเสธ",
+            "C": "ผิดประธาน",
+            "D": "ใช้กับประโยคปฏิเสธ"
+          },
+          "trick_th": "ประโยคบอกเล่า + เห็นด้วย → Me too / So have I",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U14-DM1-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "that's perfect.",
+            "B": "no wonder.",
+            "C": "that could be a problem.",
+            "D": "it's not my cup of tea."
+          },
+          "key": "C",
+          "rationale_th": "เลิก 4.30 แต่ซ้อมว่ายน้ำ 4 โมง เวลาชนกัน",
+          "distractor_notes_th": {
+            "A": "ขัดกับเวลาที่ชนกัน",
+            "B": "ใช้เมื่อเข้าใจเหตุผลของสิ่งที่เกิดแล้ว",
+            "D": "ไม่เกี่ยวกับเวลาชน"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U14-DM1-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's out of the question.",
+            "B": "I couldn't care less.",
+            "C": "It's not my business.",
+            "D": "That's a fair point."
+          },
+          "key": "D",
+          "rationale_th": "ประโยคหลังบอกว่าทีมส่วนใหญ่น่าจะชอบเวลาใหม่ แปลว่าเห็นด้วย",
+          "distractor_notes_th": {
+            "A": "ปฏิเสธเด็ดขาด ขัดกับประโยคหลัง",
+            "B": "ไม่สนใจ ขัดกับที่คิดตาม",
+            "C": "ไม่สุภาพและขัดกับประโยคหลัง"
+          },
+          "trick_th": "ประโยคหลังสนับสนุนข้อเสนอ → ตอบรับ (a fair point = มีเหตุผล)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U14-DM2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Interviewer: Thanks for coming. So, tell me why you want to study architecture.\nStudent: [1] I've always loved drawing buildings, and I'm interested in how design affects people.\nInterviewer: Interesting. What's a building you admire?\nStudent: [2] It uses natural light so well that it hardly needs lamps during the day.\nInterviewer: [3] Our program focuses a lot on sustainable design.\nStudent: That's exactly why I applied here. [4]\nInterviewer: Yes, students start working on real projects in the third year."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U14-DM2-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's a big question.",
+            "B": "I don't know architecture.",
+            "C": "Because my parents told me to.",
+            "D": "I'd rather not say."
+          },
+          "key": "A",
+          "rationale_th": "ผู้สมัครตอบต่อด้วยเหตุผลยาว จึงเริ่มด้วยการรับคำถามอย่างสุภาพ",
+          "distractor_notes_th": {
+            "B": "ขัดกับที่ตอบเรื่องสถาปัตย์ได้ยาว",
+            "C": "ขัดกับเหตุผลที่ตามมา และไม่เหมาะในการสัมภาษณ์",
+            "D": "ขัดกับที่ตอบต่อ"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U14-DM2-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I don't really like modern buildings.",
+            "B": "I really admire the new central library in my city.",
+            "C": "Architecture is a very difficult subject.",
+            "D": "I really admire my architecture teacher."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลัง It uses natural light อธิบายอาคาร ช่องจึงต้องเป็นชื่ออาคาร",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่ชอบวาดอาคาร",
+            "C": "ไม่ได้ตอบคำถาม",
+            "D": "ครูไม่ใช่อาคาร"
+          },
+          "trick_th": "คำถาม What's a building... + ประโยคหลังอธิบาย it → ช่องคืออาคาร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U14-DM2-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's not true.",
+            "B": "No wonder you failed.",
+            "C": "That's a great example.",
+            "D": "It's not my cup of tea."
+          },
+          "key": "C",
+          "rationale_th": "ผู้สัมภาษณ์ชมตัวอย่าง แล้วโยงไปเรื่องการออกแบบยั่งยืน",
+          "distractor_notes_th": {
+            "A": "ไม่สุภาพและไม่ต่อกับประโยคถัดไป",
+            "B": "ไม่สุภาพ และไม่มีใครสอบตก",
+            "D": "ขัดกับที่โยงไปหลักสูตรอย่างสนใจ"
+          },
+          "trick_th": "ท่าทีผู้สัมภาษณ์: ชม แล้วต่อเรื่องหลักสูตร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U14-DM2-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "How much is the fee for the course?",
+            "B": "When is lunch served on the first day?",
+            "C": "Can I leave the program early?",
+            "D": "Will we have a chance to work on real projects?"
+          },
+          "key": "D",
+          "rationale_th": "ผู้สัมภาษณ์ตอบว่านักศึกษาทำโปรเจกต์จริงในปีสาม",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ใช่ราคา",
+            "B": "คำตอบไม่ใช่เวลา",
+            "C": "ไม่เกี่ยว"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถามที่ได้คำตอบนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+ "set_id": "FND-L08-M",
+ "lesson": "L08",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "items": [
+  {
+   "item_id": "FND-L08-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "The meeting room on this floor ______ a large screen.",
+   "options": {
+    "A": "have",
+    "B": "has",
+    "C": "having",
+    "D": "are"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ประธาน room เอกพจน์: has",
+   "distractor_notes_th": {
+    "A": "have พหูพจน์",
+    "C": "ขาดกริยาช่วย",
+    "D": "are พหูพจน์และความหมายผิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Please give ______ your completed forms by noon.",
+   "options": {
+    "A": "mine",
+    "B": "I",
+    "C": "my",
+    "D": "me"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "give + คน (กรรม): me",
+   "distractor_notes_th": {
+    "A": "mine = ของฉัน",
+    "B": "I เป็นประธาน",
+    "C": "my ต้องมีคำนามตาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "stem": "Every guest ______ a free breakfast during the stay.",
+   "options": {
+    "A": "receives",
+    "B": "receive",
+    "C": "are receiving",
+    "D": "have received"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "Every + เอกพจน์: receives",
+   "distractor_notes_th": {
+    "B": "receive พหูพจน์",
+    "C": "are พหูพจน์",
+    "D": "have พหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "marketing_sales",
+   "stem": "The team presented ______ ideas to the director.",
+   "options": {
+    "A": "them",
+    "B": "they",
+    "C": "their",
+    "D": "theirs"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หน้าคำนาม ideas ใช้คำแสดงเจ้าของ: their",
+   "distractor_notes_th": {
+    "A": "them กรรม",
+    "B": "they ประธาน",
+    "D": "theirs ไม่มีคำนามตาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Ms. Ito fixed the network problem ______.",
+   "options": {
+    "A": "hers",
+    "B": "she",
+    "C": "her",
+    "D": "herself"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ทำเองท้ายประโยค: herself",
+   "distractor_notes_th": {
+    "A": "hers = ของเธอ",
+    "B": "she ประธาน",
+    "C": "her ไม่สื่อว่าทำเอง และไม่มีคำนามตาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "Either the managers or the director ______ going to sign the contract.",
+   "options": {
+    "A": "is",
+    "B": "are",
+    "C": "were",
+    "D": "be"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "either ... or ให้กริยาตามคำนามที่ใกล้ที่สุด (director เอกพจน์): is",
+   "distractor_notes_th": {
+    "B": "are ตาม managers ซึ่งอยู่ไกล",
+    "C": "were พหูพจน์",
+    "D": "be ต้องมีกริยาช่วย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "stem": "The results of the annual survey ______ been sent to all departments.",
+   "options": {
+    "A": "has",
+    "B": "have",
+    "C": "is",
+    "D": "was"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ประธาน results พหูพจน์ (ไม่ใช่ survey): have",
+   "distractor_notes_th": {
+    "A": "has ล่อจาก survey",
+    "C": "is ใช้กับ been ไม่ได้",
+    "D": "was ใช้กับ been ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Everyone in the office ______ to attend the safety training.",
+   "options": {
+    "A": "needs",
+    "B": "need",
+    "C": "needing",
+    "D": "are needed"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "Everyone ถือเป็นเอกพจน์: needs",
+   "distractor_notes_th": {
+    "B": "need พหูพจน์",
+    "C": "ขาดกริยาช่วย",
+    "D": "are พหูพจน์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "customer_service",
+   "stem": "Customers ______ orders arrive late will receive a discount coupon.",
+   "options": {
+    "A": "whom",
+    "B": "who",
+    "C": "whose",
+    "D": "which"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม (orders) แสดงความเป็นเจ้าของ: whose",
+   "distractor_notes_th": {
+    "A": "whom เป็นกรรม",
+    "B": "who ต้องตามด้วยกริยา",
+    "D": "which ใช้กับสิ่งของ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L08-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "G4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "stem": "The tenants painted the apartment ______ to save money.",
+   "options": {
+    "A": "them",
+    "B": "themselves",
+    "C": "their",
+    "D": "theirs"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ทำเองเพื่อประหยัด: themselves",
+   "distractor_notes_th": {
+    "A": "them = คนอื่น",
+    "C": "their ต้องมีคำนามตาม",
+    "D": "theirs ไม่มีคำนามตาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

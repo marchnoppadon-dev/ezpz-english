@@ -1,0 +1,29 @@
+{
+  "course_id": "STARTER",
+  "title_th": "EZPZ Starter: ปูพื้นภาษาอังกฤษก่อนเรียน TOEIC",
+  "title_en": "EZPZ Starter",
+  "version": 1,
+  "status": "draft",
+  "target": {"entry_level": [1, 2.4], "exit_level": 3, "entry_toeic": "<250", "exit_toeic": "ready for TOEIC Foundation", "cefr": "A1 -> A2"},
+  "length": {"weeks": 4, "lessons": 12, "per_week": 3, "minutes_per_lesson": 30},
+  "lesson_template": {
+    "video": "วิดีโอสั้น 5-7 นาที ภาษาไทย: หลัก 1 เรื่อง + ทำโจทย์ 2-3 ข้อแบบคิดออกเสียง",
+    "sheet": "สรุป 1 หน้า: ตาราง ตัวอย่าง จุดที่คนไทยพลาดบ่อย",
+    "practice": "แบบฝึก 14 ข้อ ไม่จับเวลา เฉลยทุกตัวเลือก + ทริค",
+    "mini_test": "8 ข้อ ผ่าน 6/8 ข้อประโยคข้อละ 45 วินาที ข้อฟังเล่นเสียงครั้งเดียว"
+  },
+  "lessons": [
+    {"id": "S01", "week": 1, "skill": "grammar", "title_th": "Verb to be: am / is / are + แนะนำตัวและงาน", "focus": ["I am / He is / They are", "ปฏิเสธ isn't / aren't", "คำถาม Are you...? Is she...?"], "level_out": 2, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6, "free_preview": true},
+    {"id": "S02", "week": 1, "skill": "listening", "title_th": "ตัวเลข เวลา ราคา วันที่: ฟังให้ทัน", "focus": ["thirteen vs thirty", "บอกเวลา half past / quarter to", "ราคาและวันที่"], "level_out": 2, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6, "free_preview": true, "audio_drill": false},
+    {"id": "S03", "week": 1, "skill": "grammar", "title_th": "คำนาม: a / an / the, เอกพจน์-พหูพจน์, this / these", "focus": ["a + เสียงพยัญชนะ / an + เสียงสระ", "-s / -es / พหูพจน์พิเศษ", "this / that / these / those"], "level_out": 2, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S04", "week": 2, "skill": "grammar", "title_th": "Present simple: กิจวัตร do / does / doesn't", "focus": ["he / she / it + V-s", "don't / doesn't + V1", "always / usually / every day"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S05", "week": 2, "skill": "listening", "title_th": "คำถาม Wh- สั้นๆ: What / Where / When / Who / How much", "focus": ["ฟังคำแรกของคำถาม", "จับคู่ชนิดคำตอบ", "ตัดตัวเลือกที่ทวนคำ"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S06", "week": 2, "skill": "vocab", "title_th": "ศัพท์ที่ทำงาน 50 คำแรก: ของใช้ สถานที่ อาชีพ", "focus": ["ของใช้ในออฟฟิศ", "ห้องและสถานที่", "อาชีพและแผนก"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S07", "week": 3, "skill": "grammar", "title_th": "There is / There are + บุพบทบอกตำแหน่ง", "focus": ["There is + เอกพจน์ / There are + พหูพจน์", "in / on / under / next to / between", "Is there...? Are there any...?"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S08", "week": 3, "skill": "grammar", "title_th": "Present continuous + can / can't", "focus": ["am / is / are + V-ing", "now / right now / at the moment", "can + V1 / can't"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S09", "week": 3, "skill": "grammar", "title_th": "Past simple: was / were + V2", "focus": ["was / were", "V2 ปกติ -ed และ V2 พิเศษ 20 ตัว", "did / didn't + V1"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S10", "week": 4, "skill": "listening", "title_th": "ขอร้อง ชวน เสนอ นัดหมาย: Can you...? Would you like...?", "focus": ["Can you / Could you → Sure", "Would you like → Yes, please / No, thanks", "Let's / Shall we → Good idea"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S11", "week": 4, "skill": "reading", "title_th": "อ่านป้าย ประกาศ และข้อความสั้น", "focus": ["หาคำสำคัญ: เวลา สถานที่ ราคา", "ป้ายห้าม / ป้ายบอกทาง", "ข้อความแชทและอีเมลสั้น"], "level_out": 3, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "S12", "week": 4, "skill": "strategy", "title_th": "ทบทวน + แบบทดสอบจบคอร์ส 30 ข้อ → ต่อ Foundation", "focus": ["ทวนจุดที่พลาดบ่อย", "แบบทดสอบ 30 ข้อ ผ่าน 21", "แผนต่อ TOEIC Foundation"], "level_out": 3, "practice_items": 0, "mini_test_items": 0}
+  ]
+}

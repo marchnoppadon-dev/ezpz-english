@@ -1,0 +1,246 @@
+{
+  "set_id": "BST-B02-M",
+  "lesson": "B02",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 8 items; pass 6/8",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "BST-B02-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "I1",
+      "prompt_text": "When does the new store open?",
+      "responses": {
+        "A": "It's an open space.",
+        "B": "I'm not sure. Ask Lisa.",
+        "C": "Yes, it's new."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": true,
+      "key": "B",
+      "rationale_th": "ไม่แน่ใจ ให้ถาม Lisa",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ open",
+        "C": "ตอบ Yes กับ When"
+      },
+      "trick_th": "ให้ไปถามคนอื่น = ตอบอ้อม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "The air conditioner isn't working.",
+      "responses": {
+        "A": "I'll call maintenance.",
+        "B": "It's air mail.",
+        "C": "Yes, I'm working."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "แจ้งปัญหา ตอบจะเรียกช่าง",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ air",
+        "C": "ซ้ำคำ working"
+      },
+      "trick_th": "ปัญหา → I'll...",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I3",
+      "prompt_text": "Can you cover my shift on Saturday?",
+      "responses": {
+        "A": "The cover is torn.",
+        "B": "It shifted last year.",
+        "C": "Morning or afternoon?"
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "C",
+      "rationale_th": "ถามกลับว่ากะไหน",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ cover",
+        "B": "ซ้ำคำ shift"
+      },
+      "trick_th": "ถามกลับขอรายละเอียด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I5",
+      "prompt_text": "Have the samples arrived?",
+      "responses": {
+        "A": "They're being delivered this afternoon.",
+        "B": "A simple example would help.",
+        "C": "Yes, I arrived this morning."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "A",
+      "rationale_th": "กำลังจัดส่งบ่ายนี้ = ยังไม่มาถึง",
+      "distractor_notes_th": {
+        "B": "เสียงคล้าย samples / simple",
+        "C": "Yes แต่ประธานผิด"
+      },
+      "trick_th": "ตอบข้อมูลแทน Yes / No",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I4",
+      "prompt_text": "Who should I give these invoices to?",
+      "responses": {
+        "A": "I left a message in voice mail.",
+        "B": "Leave them with Tom in accounting.",
+        "C": "Yes, I gave them to you."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ตอบบุคคล Tom",
+      "distractor_notes_th": {
+        "A": "เสียงคล้าย invoices / in voice",
+        "C": "Yes กับ Who"
+      },
+      "trick_th": "Who → คน · ระวังเสียงคล้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I1",
+      "prompt_text": "Which supplier did we choose?",
+      "responses": {
+        "A": "We supply office goods.",
+        "B": "It was a good choice.",
+        "C": "The decision is due next week."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "C",
+      "rationale_th": "ยังไม่ตัดสินใจ",
+      "distractor_notes_th": {
+        "A": "ซ้ำรากคำ supply",
+        "B": "ซ้ำรากคำ choose"
+      },
+      "trick_th": "ยังไม่ตัดสินใจ = ตอบอ้อม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "I think we should hire more staff for the holidays.",
+      "responses": {
+        "A": "I agree. We were too busy last year.",
+        "B": "They're higher than last year.",
+        "C": "Happy holidays."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "เห็นด้วยพร้อมเหตุผล",
+      "distractor_notes_th": {
+        "B": "เสียงคล้าย hire / higher",
+        "C": "ซ้ำคำ holidays"
+      },
+      "trick_th": "ความเห็น → เห็นด้วย / ไม่เห็นด้วย + เหตุผล",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I3",
+      "prompt_text": "Would you like me to book the hotel?",
+      "responses": {
+        "A": "It's a good book about hotels.",
+        "B": "Has the conference date been confirmed?",
+        "C": "The hotel was nice last year."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "B",
+      "rationale_th": "ถามกลับว่ายืนยันวันประชุมหรือยัง",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ book ความหมายหนังสือ",
+        "C": "ซ้ำคำ hotel อดีต"
+      },
+      "trick_th": "ข้อเสนอ → ถามกลับได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

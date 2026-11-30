@@ -1,0 +1,333 @@
+{
+  "course_id": "GRAMMAR_ZERO",
+  "title_th": "EZPZ Grammar Zero: ปูพื้นไวยากรณ์จากศูนย์ เน้น Tense",
+  "title_en": "EZPZ Grammar Zero",
+  "version": 1,
+  "status": "draft",
+  "target": {
+    "entry_level": [
+      0,
+      2.4
+    ],
+    "exit_level": 3,
+    "cefr": "Pre-A1 -> A2/B1",
+    "goal": "จำและเลือก 12 Tense ได้ แปลง Active / Passive ได้ ทำประโยคคำถาม ปฏิเสธ modal if gerund เปรียบเทียบ relative clause และ reported speech ได้"
+  },
+  "length": {
+    "weeks": 5,
+    "lessons": 20,
+    "per_week": 4,
+    "minutes_per_lesson": 30
+  },
+  "lesson_template": {
+    "video": "วิดีโอ 6-8 นาที ภาษาไทย: หลัก 1 เรื่อง + ทริคช่วยจำ + ทำโจทย์ 3 ข้อแบบคิดออกเสียง",
+    "sheet": "สรุป 1 หน้า: ตาราง ทริคช่วยจำ ตัวอย่าง จุดที่คนไทยพลาดบ่อย",
+    "practice": "แบบฝึก 14 ข้อ ไม่จับเวลา เฉลยทุกตัวเลือก + ทริค",
+    "mini_test": "8 ข้อ ผ่าน 6/8 ข้อละ 45 วินาที"
+  },
+  "lessons": [
+    {
+      "id": "Z01",
+      "week": 1,
+      "skill": "grammar",
+      "title_th": "ประโยคมีอะไรบ้าง: ประธาน กริยา กรรม + ชนิดของคำ",
+      "focus": [
+        "S + V + O",
+        "noun / verb / adjective / adverb",
+        "คำคุณศัพท์อยู่หน้าคำนาม"
+      ],
+      "level_out": 1,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6,
+      "free_preview": true
+    },
+    {
+      "id": "Z02",
+      "week": 1,
+      "skill": "grammar",
+      "title_th": "Verb to be + ประธานกับกริยาต้องตรงกัน",
+      "focus": [
+        "I am / he is / they are",
+        "เขา เธอ มัน เติม s",
+        "ห้ามมี is + V1"
+      ],
+      "level_out": 2,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6,
+      "free_preview": true
+    },
+    {
+      "id": "Z03",
+      "week": 1,
+      "skill": "grammar",
+      "title_th": "กริยา 3 ช่อง V1 V2 V3: จำแบบจัดกลุ่ม",
+      "focus": [
+        "-ed ปกติ",
+        "กลุ่ม AAA / ABB / ABA / ABC",
+        "กลุ่มเสียง i-a-u (drink drank drunk)"
+      ],
+      "level_out": 2,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6,
+      "free_preview": true
+    },
+    {
+      "id": "Z04",
+      "week": 1,
+      "skill": "grammar",
+      "title_th": "แผนที่ 12 Tense: ตาราง 3×4 + สูตรต่อบล็อก",
+      "focus": [
+        "3 เวลา × 4 รูปแบบ",
+        "ตัวช่วยตัวแรกบอกเวลา ท้ายกริยาบอกรูปแบบ",
+        "กำลัง = be + ing · แล้ว = have + V3"
+      ],
+      "level_out": 2,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6,
+      "free_preview": true
+    },
+    {
+      "id": "Z05",
+      "week": 2,
+      "skill": "grammar",
+      "title_th": "Present Simple vs Present Continuous",
+      "focus": [
+        "ทำเป็นประจำ vs กำลังทำตอนนี้",
+        "คำบอกเวลา every day / now",
+        "กริยาความรู้สึก ไม่เติม ing"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z06",
+      "week": 2,
+      "skill": "grammar",
+      "title_th": "Past Simple vs Past Continuous",
+      "focus": [
+        "did / didn't + V1",
+        "was / were + V-ing",
+        "when + เหตุการณ์สั้น / while + เหตุการณ์ยาว"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z07",
+      "week": 2,
+      "skill": "grammar",
+      "title_th": "Present Perfect vs Past Simple",
+      "focus": [
+        "have / has + V3",
+        "since + จุดเวลา / for + ช่วงเวลา",
+        "ever / never / already / yet / just"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z08",
+      "week": 2,
+      "skill": "grammar",
+      "title_th": "Perfect Continuous + Past Perfect (อดีตซ้อนอดีต)",
+      "focus": [
+        "have been + V-ing",
+        "had + V3 = เกิดก่อน",
+        "before / after / by the time"
+      ],
+      "level_out": 4,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z09",
+      "week": 3,
+      "skill": "grammar",
+      "title_th": "อนาคต: will / be going to / กำลังจะ + Future Continuous / Perfect",
+      "focus": [
+        "will = ตัดสินใจตอนพูด",
+        "be going to = วางแผนแล้ว / เห็นหลักฐาน",
+        "will be V-ing / will have V3"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z10",
+      "week": 3,
+      "skill": "grammar",
+      "title_th": "เลือก Tense จากคำบอกเวลา: รวม 12 Tense",
+      "focus": [
+        "ตารางคำบอกเวลา",
+        "ดูคำบอกเวลา → เลือกแถวและคอลัมน์",
+        "ประโยคที่ไม่มีคำบอกเวลา"
+      ],
+      "level_out": 4,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z11",
+      "week": 3,
+      "skill": "grammar",
+      "title_th": "Active vs Passive: แปลง 3 ขั้น + ทดสอบ by zombies",
+      "focus": [
+        "ใครทำ vs ถูกทำ",
+        "be + V3 (+ by)",
+        "ทริค by zombies"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z12",
+      "week": 3,
+      "skill": "grammar",
+      "title_th": "Passive ทุก Tense + modal + get",
+      "focus": [
+        "be ผันตาม tense เดิม",
+        "is being / has been / will be + V3",
+        "must be done / can be used"
+      ],
+      "level_out": 4,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z13",
+      "week": 4,
+      "skill": "grammar",
+      "title_th": "Modal verbs: can could should must have to may might",
+      "focus": [
+        "modal + V1 เสมอ",
+        "must vs have to vs don't have to",
+        "may / might = อาจจะ"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z14",
+      "week": 4,
+      "skill": "grammar",
+      "title_th": "ประโยคคำถามและปฏิเสธทุก Tense",
+      "focus": [
+        "ย้ายตัวช่วยตัวแรกไปหน้าประธาน",
+        "ไม่มีตัวช่วย ยืม do / does / did",
+        "Wh- + ตัวช่วย + ประธาน"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z15",
+      "week": 4,
+      "skill": "grammar",
+      "title_th": "If 4 แบบ: จริง / เป็นไปได้ / ฝัน / เสียดาย",
+      "focus": [
+        "If + V1, will + V1",
+        "If + V2, would + V1",
+        "If + had V3, would have V3"
+      ],
+      "level_out": 4,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z16",
+      "week": 4,
+      "skill": "grammar",
+      "title_th": "Gerund vs Infinitive: V-ing หรือ to + V1",
+      "focus": [
+        "enjoy / finish / avoid + V-ing",
+        "want / decide / plan + to V1",
+        "หลังบุพบท (in, at, about) → V-ing"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z17",
+      "week": 5,
+      "skill": "grammar",
+      "title_th": "เปรียบเทียบ: -er / more / the most / as ... as",
+      "focus": [
+        "คำสั้น -er / -est, คำยาว more / most",
+        "good-better-best, bad-worse-worst",
+        "as ... as / not as ... as"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z18",
+      "week": 5,
+      "skill": "grammar",
+      "title_th": "Relative clause: who / which / that / whose / where",
+      "focus": [
+        "who = คน · which = สิ่งของ · that = ทั้งคู่",
+        "whose = ของใคร · where = สถานที่",
+        "ละ who / which ได้เมื่อเป็นกรรม"
+      ],
+      "level_out": 3,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z19",
+      "week": 5,
+      "skill": "grammar",
+      "title_th": "Reported speech: เล่าว่าใครพูดอะไร (ถอย tense)",
+      "focus": [
+        "said / told + ถอย tense 1 ขั้น",
+        "is → was, will → would, V2 → had V3",
+        "คำถามรายงาน: asked if / where + ประโยคบอกเล่า"
+      ],
+      "level_out": 4,
+      "practice_items": 14,
+      "mini_test_items": 8,
+      "mini_test_pass": 6
+    },
+    {
+      "id": "Z20",
+      "week": 5,
+      "skill": "strategy",
+      "title_th": "ทบทวน + แบบทดสอบจบคอร์ส 35 ข้อ",
+      "focus": [
+        "ทวนตาราง 12 Tense และ 6 ทริค",
+        "แบบทดสอบ 35 ข้อ ผ่าน 25",
+        "เลือกคอร์สต่อตามเป้าหมาย"
+      ],
+      "level_out": 3,
+      "practice_items": 0,
+      "mini_test_items": 0
+    }
+  ]
+}

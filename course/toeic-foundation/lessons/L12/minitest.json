@@ -1,0 +1,320 @@
+{
+ "set_id": "FND-L12-M",
+ "lesson": "L12",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "items": [
+  {
+   "item_id": "FND-L12-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "The company plans to ______ ten new sales staff this year.",
+   "options": {
+    "A": "hike",
+    "B": "higher",
+    "C": "hide",
+    "D": "hire"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "hire = จ้าง",
+   "distractor_notes_th": {
+    "A": "hike = เดินป่า/ขึ้นราคา",
+    "B": "higher = สูงกว่า",
+    "C": "hide = ซ่อน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "finance_budget",
+   "stem": "Employees receive their ______ on the last day of each month.",
+   "options": {
+    "A": "celery",
+    "B": "salary",
+    "C": "salad",
+    "D": "sale"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "salary = เงินเดือน",
+   "distractor_notes_th": {
+    "A": "celery = ผักขึ้นฉ่าย",
+    "C": "salad = สลัด",
+    "D": "sale = การขาย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "The ______ will deliver the new desks on Monday.",
+   "options": {
+    "A": "supplier",
+    "B": "supply",
+    "C": "supplied",
+    "D": "supplying"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "supplier = ผู้จัดส่งสินค้า (คนที่ทำหน้าที่ส่ง)",
+   "distractor_notes_th": {
+    "B": "supply = สินค้า/การจัดหา",
+    "C": "supplied เป็นกริยา",
+    "D": "supplying เป็น V-ing"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V5",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Applicants must ______ an application form online.",
+   "options": {
+    "A": "compare",
+    "B": "compete",
+    "C": "complete",
+    "D": "compose"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "complete a form = กรอกแบบฟอร์มให้ครบ",
+   "distractor_notes_th": {
+    "A": "compare = เปรียบเทียบ",
+    "B": "compete = แข่งขัน",
+    "D": "compose = แต่ง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "stem": "The ______ of renovating the new office was much higher than expected.",
+   "options": {
+    "A": "coast",
+    "B": "cost",
+    "C": "cast",
+    "D": "custom"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "cost = ค่าใช้จ่าย",
+   "distractor_notes_th": {
+    "A": "coast = ชายฝั่ง",
+    "C": "cast = นักแสดง",
+    "D": "custom = ธรรมเนียม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Mr. Kim will ______ from the company after 30 years of service.",
+   "options": {
+    "A": "return",
+    "B": "retain",
+    "C": "retail",
+    "D": "retire"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "retire = เกษียณ",
+   "distractor_notes_th": {
+    "A": "return ไม่ใช้กับ after 30 years of service",
+    "B": "retain = รักษาไว้",
+    "C": "retail = ขายปลีก"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "stem": "Orders over $200 qualify for free ______.",
+   "options": {
+    "A": "shipping",
+    "B": "shopping",
+    "C": "sharing",
+    "D": "shaping"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "free shipping = ส่งฟรี",
+   "distractor_notes_th": {
+    "B": "shopping = การช้อปปิ้ง",
+    "C": "sharing = การแบ่งปัน",
+    "D": "shaping = การขึ้นรูป"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V4",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The finance department is responsible for ______ all payments.",
+   "options": {
+    "A": "processed",
+    "B": "process",
+    "C": "processing",
+    "D": "procession"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หลัง for ใช้ V-ing: processing payments = ดำเนินการจ่ายเงิน",
+   "distractor_notes_th": {
+    "A": "processed เป็น V2/V3",
+    "B": "process เป็นกริยาช่อง 1/คำนาม",
+    "D": "procession = ขบวนแห่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "stem": "The company had to ______ its spending due to falling sales.",
+   "options": {
+    "A": "reduce",
+    "B": "reproduce",
+    "C": "refuse",
+    "D": "reuse"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "reduce spending = ลดค่าใช้จ่าย",
+   "distractor_notes_th": {
+    "B": "reproduce = ผลิตซ้ำ",
+    "C": "refuse = ปฏิเสธ",
+    "D": "reuse = ใช้ซ้ำ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "purchasing_orders",
+   "stem": "Please ______ your purchase order number in all correspondence.",
+   "options": {
+    "A": "conclude",
+    "B": "include",
+    "C": "exclude",
+    "D": "intrude"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "include = ใส่ไว้ด้วย",
+   "distractor_notes_th": {
+    "A": "conclude = สรุป",
+    "C": "exclude = ไม่รวม",
+    "D": "intrude = บุกรุก"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+  "set_id": "BST-B15-M",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_directions": 2.0,
+    "after_intro": 1.0,
+    "between_chunks": 0.25,
+    "after_talk": 1.5,
+    "after_question": 8,
+    "after_graphic_question": 12
+  },
+  "exam_file": "BST-B15-M_exam.mp3",
+  "exam_duration_sec": 241.7,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 20.64
+    },
+    {
+      "segment": "BST-B15-MT01:intro",
+      "start": 22.64,
+      "end": 27.01
+    },
+    {
+      "segment": "BST-B15-MT01:chunk0",
+      "start": 28.01,
+      "end": 34.68
+    },
+    {
+      "segment": "BST-B15-MT01:chunk1",
+      "start": 34.93,
+      "end": 38.51
+    },
+    {
+      "segment": "BST-B15-MT01:chunk2",
+      "start": 38.76,
+      "end": 44.52
+    },
+    {
+      "segment": "BST-B15-MT01:chunk3",
+      "start": 44.77,
+      "end": 51.34
+    },
+    {
+      "segment": "BST-B15-MT01-1:question",
+      "start": 52.84,
+      "end": 56.68,
+      "number": 1
+    },
+    {
+      "segment": "BST-B15-MT01-2:question",
+      "start": 64.68,
+      "end": 68.88,
+      "number": 2
+    },
+    {
+      "segment": "BST-B15-MT01-3:question",
+      "start": 76.88,
+      "end": 81.56,
+      "number": 3
+    },
+    {
+      "segment": "BST-B15-MT02:intro",
+      "start": 89.56,
+      "end": 93.69
+    },
+    {
+      "segment": "BST-B15-MT02:chunk0",
+      "start": 94.69,
+      "end": 101.89
+    },
+    {
+      "segment": "BST-B15-MT02:chunk1",
+      "start": 102.14,
+      "end": 112.6
+    },
+    {
+      "segment": "BST-B15-MT02:chunk2",
+      "start": 112.85,
+      "end": 118.33
+    },
+    {
+      "segment": "BST-B15-MT02:chunk3",
+      "start": 118.58,
+      "end": 124.29
+    },
+    {
+      "segment": "BST-B15-MT02-1:question",
+      "start": 125.79,
+      "end": 129.94,
+      "number": 4
+    },
+    {
+      "segment": "BST-B15-MT02-2:question",
+      "start": 137.94,
+      "end": 144.71,
+      "number": 5
+    },
+    {
+      "segment": "BST-B15-MT02-3:question",
+      "start": 152.71,
+      "end": 158.42,
+      "number": 6
+    },
+    {
+      "segment": "BST-B15-MT03:intro",
+      "start": 166.42,
+      "end": 171.27
+    },
+    {
+      "segment": "BST-B15-MT03:chunk0",
+      "start": 172.27,
+      "end": 179.08
+    },
+    {
+      "segment": "BST-B15-MT03:chunk1",
+      "start": 179.33,
+      "end": 185.5
+    },
+    {
+      "segment": "BST-B15-MT03:chunk2",
+      "start": 185.75,
+      "end": 190.29
+    },
+    {
+      "segment": "BST-B15-MT03:chunk3",
+      "start": 190.54,
+      "end": 195.55
+    },
+    {
+      "segment": "BST-B15-MT03-1:question",
+      "start": 197.05,
+      "end": 201.73,
+      "number": 7
+    },
+    {
+      "segment": "BST-B15-MT03-2:question",
+      "start": 209.73,
+      "end": 217.37,
+      "number": 8
+    },
+    {
+      "segment": "BST-B15-MT03-3:question",
+      "start": 229.37,
+      "end": 233.71,
+      "number": 9
+    }
+  ],
+  "talks": [
+    {
+      "talk_id": "BST-B15-MT01",
+      "talk_type": "announcement",
+      "practice_file": "talks/BST-B15-MT01.mp3",
+      "voice": "en-US-EmmaNeural",
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B15-MT01:chunk0",
+          "start": 0.0,
+          "end": 6.67
+        },
+        {
+          "segment": "BST-B15-MT01:chunk1",
+          "start": 6.92,
+          "end": 10.5
+        },
+        {
+          "segment": "BST-B15-MT01:chunk2",
+          "start": 10.75,
+          "end": 16.51
+        },
+        {
+          "segment": "BST-B15-MT01:chunk3",
+          "start": 16.76,
+          "end": 23.33
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-MT02",
+      "talk_type": "tour",
+      "practice_file": "talks/BST-B15-MT02.mp3",
+      "voice": "en-GB-RyanNeural",
+      "numbers": [
+        4,
+        5,
+        6
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B15-MT02:chunk0",
+          "start": 0.0,
+          "end": 7.2
+        },
+        {
+          "segment": "BST-B15-MT02:chunk1",
+          "start": 7.45,
+          "end": 17.91
+        },
+        {
+          "segment": "BST-B15-MT02:chunk2",
+          "start": 18.16,
+          "end": 23.64
+        },
+        {
+          "segment": "BST-B15-MT02:chunk3",
+          "start": 23.89,
+          "end": 29.6
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-MT03",
+      "talk_type": "instructions",
+      "practice_file": "talks/BST-B15-MT03.mp3",
+      "voice": "en-AU-NatashaNeural",
+      "numbers": [
+        7,
+        8,
+        9
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B15-MT03:chunk0",
+          "start": 0.0,
+          "end": 6.82
+        },
+        {
+          "segment": "BST-B15-MT03:chunk1",
+          "start": 7.07,
+          "end": 13.23
+        },
+        {
+          "segment": "BST-B15-MT03:chunk2",
+          "start": 13.48,
+          "end": 18.02
+        },
+        {
+          "segment": "BST-B15-MT03:chunk3",
+          "start": 18.27,
+          "end": 23.29
+        }
+      ]
+    }
+  ]
+}

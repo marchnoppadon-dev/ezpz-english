@@ -1,0 +1,234 @@
+{
+  "set_id": "BST-B05-M",
+  "lesson": "B05",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 2 min 48 s total (21 s per item, real Part 5 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "BST-B05-M01",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "V2",
+      "stem": "Are you familiar ______ the new accounting software?",
+      "options": {
+        "A": "to",
+        "B": "with",
+        "C": "of",
+        "D": "at"
+      },
+      "key": "B",
+      "rationale_th": "familiar with",
+      "distractor_notes_th": {
+        "A": "ผิด",
+        "C": "ผิด",
+        "D": "ผิด"
+      },
+      "trick_th": "familiar with",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M02",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "V3",
+      "stem": "Please ______ your proposal to the committee by Friday.",
+      "options": {
+        "A": "submit",
+        "B": "apply",
+        "C": "propose",
+        "D": "deliver to"
+      },
+      "key": "A",
+      "rationale_th": "submit a proposal",
+      "distractor_notes_th": {
+        "B": "apply for",
+        "C": "propose a proposal ซ้ำ",
+        "D": "ไม่ต้องมี to"
+      },
+      "trick_th": "submit + proposal / application / report",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M03",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V1",
+      "stem": "The manager ______ us that the meeting had been canceled.",
+      "options": {
+        "A": "said",
+        "B": "spoke",
+        "C": "talked",
+        "D": "told"
+      },
+      "key": "D",
+      "rationale_th": "tell + คน + that",
+      "distractor_notes_th": {
+        "A": "said ไม่ตามด้วยคน",
+        "B": "ไม่ตามด้วยคน + that",
+        "C": "ไม่ตามด้วยคน + that"
+      },
+      "trick_th": "หลังช่องเป็นคน (us) → told",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M04",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V4",
+      "stem": "The store offers ______ prices for students and seniors.",
+      "options": {
+        "A": "mandatory",
+        "B": "tentative",
+        "C": "affordable",
+        "D": "outstanding"
+      },
+      "key": "C",
+      "rationale_th": "ราคาที่จับต้องได้",
+      "distractor_notes_th": {
+        "A": "บังคับ",
+        "B": "ไม่แน่นอน",
+        "D": "ค้างจ่าย"
+      },
+      "trick_th": "prices → affordable / competitive",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M05",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V2",
+      "stem": "Mr. Hall will be in charge ______ the new branch.",
+      "options": {
+        "A": "of",
+        "B": "for",
+        "C": "with",
+        "D": "to"
+      },
+      "key": "A",
+      "rationale_th": "in charge of",
+      "distractor_notes_th": {
+        "B": "ผิด",
+        "C": "ผิด",
+        "D": "ผิด"
+      },
+      "trick_th": "in charge of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M06",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V5",
+      "stem": "The firm ______ its first office in Bangkok in 2010.",
+      "options": {
+        "A": "launched",
+        "B": "established",
+        "C": "invented",
+        "D": "raised"
+      },
+      "key": "B",
+      "rationale_th": "establish an office = ก่อตั้งสำนักงาน",
+      "distractor_notes_th": {
+        "A": "launch ใช้กับสินค้า / แคมเปญ",
+        "C": "ประดิษฐ์",
+        "D": "ยกขึ้น / ระดมทุน"
+      },
+      "trick_th": "office / company → establish",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M07",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V1",
+      "stem": "Could you ______ me your stapler for a minute?",
+      "options": {
+        "A": "borrow",
+        "B": "rent",
+        "C": "owe",
+        "D": "lend"
+      },
+      "key": "D",
+      "rationale_th": "lend me = ให้ฉันยืม",
+      "distractor_notes_th": {
+        "A": "borrow from",
+        "B": "เช่า",
+        "C": "ติดหนี้"
+      },
+      "trick_th": "Could you ___ me → lend",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-M08",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V3",
+      "stem": "The factory has to ______ a strict deadline for the holiday orders.",
+      "options": {
+        "A": "reach",
+        "B": "achieve",
+        "C": "meet",
+        "D": "arrive"
+      },
+      "key": "C",
+      "rationale_th": "meet a deadline",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ collocation มาตรฐานใน TOEIC",
+        "B": "achieve a goal",
+        "D": "arrive ไม่มีกรรม"
+      },
+      "trick_th": "meet + deadline / demand / requirements",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

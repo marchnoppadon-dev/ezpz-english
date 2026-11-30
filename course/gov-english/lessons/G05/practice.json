@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G05-P",
+  "lesson": "G05",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G05-P01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Please attach a copy of your ID card to the form.\nThe word \"attach\" is closest in meaning to ______.",
+      "options": {
+        "A": "add",
+        "B": "remove",
+        "C": "photograph",
+        "D": "sign"
+      },
+      "key": "A",
+      "rationale_th": "attach = แนบ คือเอาสำเนาบัตรใส่ไปพร้อมแบบฟอร์ม ใกล้กับ add (เพิ่มเข้าไป)",
+      "distractor_notes_th": {
+        "B": "remove = เอาออก ความหมายตรงข้าม",
+        "C": "photograph = ถ่ายรูป ไม่ได้แปลว่าแนบ",
+        "D": "sign = ลงชื่อ ทำกับแบบฟอร์มได้ แต่ไม่ใช่ความหมายของ attach"
+      },
+      "trick_th": "เอาตัวเลือกใส่แทน attach ในประโยค: 'add a copy ... to the form' ความหมายไม่เปลี่ยน ตัวลวงประจำคือคำตรงข้าม (remove)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "All applicants must ______ the deadline of 15 May.",
+      "options": {
+        "A": "make",
+        "B": "meet",
+        "C": "do",
+        "D": "take"
+      },
+      "key": "B",
+      "rationale_th": "คู่คำที่ใช้กับ deadline คือ meet the deadline = ส่งทันกำหนด",
+      "distractor_notes_th": {
+        "A": "make ไม่ใช้กับ deadline",
+        "C": "do ไม่ใช้กับ deadline",
+        "D": "take ไม่ใช้กับ deadline"
+      },
+      "trick_th": "deadline คู่กับ meet (ทัน) / miss (ไม่ทัน) จำเป็นคู่ ไม่ต้องแปลกริยาตัวอื่น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The ______ of the meeting lists five topics for discussion.",
+      "options": {
+        "A": "minutes",
+        "B": "budget",
+        "C": "agenda",
+        "D": "policy"
+      },
+      "key": "C",
+      "rationale_th": "agenda = วาระการประชุม คือรายการหัวข้อที่จะคุย",
+      "distractor_notes_th": {
+        "A": "minutes = รายงานการประชุม บันทึกหลังประชุม ไม่ใช่รายการหัวข้อที่จะคุย",
+        "B": "budget = งบประมาณ",
+        "D": "policy = นโยบาย"
+      },
+      "trick_th": "topics for discussion (หัวข้อที่จะคุย) → agenda (ก่อนประชุม) ส่วน minutes คือบันทึกหลังประชุม คู่นี้ออกสอบบ่อย",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The government plans to increase the ______ for public health next year.",
+      "options": {
+        "A": "agenda",
+        "B": "applicant",
+        "C": "minutes",
+        "D": "budget"
+      },
+      "key": "D",
+      "rationale_th": "increase the budget = เพิ่มงบประมาณ เป็นสิ่งที่รัฐบาลเพิ่มให้ด้านสาธารณสุขได้",
+      "distractor_notes_th": {
+        "A": "agenda = วาระการประชุม",
+        "B": "applicant = ผู้สมัคร เป็นคน",
+        "C": "minutes = รายงานการประชุม"
+      },
+      "trick_th": "increase the ___ for + หน่วยงาน/เรื่อง → เงิน (budget) ตัดตัวที่เป็นคนและเอกสารประชุม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "He was appointed as the new district chief.\nThe word \"appointed\" is closest in meaning to ______.",
+      "options": {
+        "A": "chosen",
+        "B": "fired",
+        "C": "invited",
+        "D": "trained"
+      },
+      "key": "A",
+      "rationale_th": "appoint = แต่งตั้ง ใกล้กับ chosen (ถูกเลือก) ให้รับตำแหน่ง",
+      "distractor_notes_th": {
+        "B": "fired = ถูกไล่ออก ความหมายตรงข้าม",
+        "C": "invited = ได้รับเชิญ ไม่ได้แปลว่าได้ตำแหน่ง",
+        "D": "trained = ได้รับการฝึก"
+      },
+      "trick_th": "was ___ as the new + ตำแหน่ง → ได้รับตำแหน่ง ใส่ chosen แทนแล้วความหมายเหมือนเดิม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The committee will ______ a decision after the public hearing.",
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "give",
+        "D": "bring"
+      },
+      "key": "B",
+      "rationale_th": "คู่คำที่ใช้กับ decision คือ make a decision = ตัดสินใจ",
+      "distractor_notes_th": {
+        "A": "do ไม่ใช้กับ decision",
+        "C": "give ไม่ใช้กับ decision",
+        "D": "bring ไม่ใช้กับ decision"
+      },
+      "trick_th": "decision คู่กับ make เสมอ (make a decision) จำเป็นคู่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The province will allocate 2 million baht to repair local roads.\nThe word \"allocate\" is closest in meaning to ______.",
+      "options": {
+        "A": "borrow",
+        "B": "collect",
+        "C": "set aside",
+        "D": "count"
+      },
+      "key": "C",
+      "rationale_th": "allocate = จัดสรร คือกันเงินไว้สำหรับเรื่องหนึ่ง ใกล้กับ set aside",
+      "distractor_notes_th": {
+        "A": "borrow = กู้ยืม",
+        "B": "collect = เก็บรวบรวม เช่น เก็บภาษี",
+        "D": "count = นับ"
+      },
+      "trick_th": "allocate + เงิน + to + งาน → กันเงินไว้ให้งานนั้น ใส่ set aside แทนแล้วความหมายเหมือนเดิม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The minutes of the last meeting were sent to all members.\nIn this sentence, \"minutes\" means ______.",
+      "options": {
+        "A": "units of time, like sixty seconds",
+        "B": "short breaks between the talks",
+        "C": "the room where the meeting was held",
+        "D": "a written record of what was said"
+      },
+      "key": "D",
+      "rationale_th": "ในบริบทการประชุม minutes = รายงานการประชุม ส่งให้สมาชิกอ่านได้",
+      "distractor_notes_th": {
+        "A": "ความหมายที่รู้จักกันทั่วไป (นาที) แต่นาทีส่งให้คนอ่านไม่ได้",
+        "B": "ช่วงพัก ส่งให้คนไม่ได้",
+        "C": "ห้องประชุมส่งให้สมาชิกไม่ได้"
+      },
+      "trick_th": "ข้อ 'In this sentence ... means' มักใช้ความหมายรอง ไม่ใช่ความหมายที่คุ้น ดูว่าคำนั้นถูก 'ส่งให้สมาชิก' ได้ → เป็นเอกสาร",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P09",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Mr. Prasit will retire at the end of this year.\nWhich word is OPPOSITE in meaning to \"retire\"? ______",
+      "options": {
+        "A": "start work",
+        "B": "resign",
+        "C": "leave",
+        "D": "stop work"
+      },
+      "key": "A",
+      "rationale_th": "retire = เกษียณ คือหยุดทำงาน ตรงข้ามคือ start work (เริ่มทำงาน)",
+      "distractor_notes_th": {
+        "B": "resign = ลาออก ความหมายไปทางเดียวกับ retire",
+        "C": "leave = ออกไป ความหมายใกล้กับ retire",
+        "D": "stop work คือความหมายเดียวกับ retire ไม่ใช่ตรงข้าม"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัวลวง 2-3 ตัวมักเป็นคำความหมายเหมือน ตัดคำที่ไปทางเดียวกับ 'หยุดทำงาน' ทิ้ง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P10",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Applicants who do not ______ all the required documents will not be considered.",
+      "options": {
+        "A": "receive",
+        "B": "submit",
+        "C": "approve",
+        "D": "cancel"
+      },
+      "key": "B",
+      "rationale_th": "ผู้สมัครต้องยื่น (submit) เอกสาร ถ้าไม่ยื่นครบจะไม่ได้รับการพิจารณา",
+      "distractor_notes_th": {
+        "A": "receive = ได้รับ เป็นการกระทำของหน่วยงาน ไม่ใช่ผู้สมัคร",
+        "C": "approve = อนุมัติ เป็นหน้าที่ของหน่วยงาน",
+        "D": "cancel = ยกเลิก ไม่เข้ากับ required documents"
+      },
+      "trick_th": "ประธานคือ Applicants (ผู้สมัคร) → สิ่งที่ผู้สมัครทำกับเอกสารคือ submit ส่วน approve / receive เป็นงานของเจ้าหน้าที่",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P11",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The new ______ requires all staff to work from the office three days a week.",
+      "options": {
+        "A": "revenue",
+        "B": "quorum",
+        "C": "regulation",
+        "D": "applicant"
+      },
+      "key": "C",
+      "rationale_th": "regulation = ระเบียบ สิ่งที่ 'กำหนดให้' พนักงานทำตาม",
+      "distractor_notes_th": {
+        "A": "revenue = รายได้ กำหนดให้ใครทำอะไรไม่ได้",
+        "B": "quorum = องค์ประชุม",
+        "D": "applicant = ผู้สมัคร เป็นคน"
+      },
+      "trick_th": "The new ___ requires all staff to... → สิ่งที่บังคับคน = กฎ ระเบียบ (regulation / rule / policy)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P12",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Ten officers will ______ part in the training course.",
+      "options": {
+        "A": "make",
+        "B": "do",
+        "C": "have",
+        "D": "take"
+      },
+      "key": "D",
+      "rationale_th": "take part in = เข้าร่วม เป็นคู่คำตายตัว",
+      "distractor_notes_th": {
+        "A": "make part ไม่ใช่สำนวน",
+        "B": "do part ไม่ใช่สำนวน",
+        "C": "have part ไม่ใช่สำนวน"
+      },
+      "trick_th": "เห็น ___ part in → take เท่านั้น จำเป็นคู่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P13",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "She works as a temporary officer at the land office.\nWhich word is OPPOSITE in meaning to \"temporary\"? ______",
+      "options": {
+        "A": "permanent",
+        "B": "part-time",
+        "C": "junior",
+        "D": "short-term"
+      },
+      "key": "A",
+      "rationale_th": "temporary = ชั่วคราว ตรงข้ามคือ permanent (ถาวร ประจำ)",
+      "distractor_notes_th": {
+        "B": "part-time = ทำงานไม่เต็มเวลา ไม่ได้ตรงข้ามกับชั่วคราว",
+        "C": "junior = ตำแหน่งระดับต้น",
+        "D": "short-term = ระยะสั้น ความหมายเหมือน temporary"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน (short-term) ก่อน แล้วเลือกคู่ตรงข้ามที่ชัดที่สุด temporary ↔ permanent",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-P14",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Your application has been approved by the committee.\nThe word \"approved\" is closest in meaning to ______.",
+      "options": {
+        "A": "rejected",
+        "B": "accepted",
+        "C": "received",
+        "D": "reviewed"
+      },
+      "key": "B",
+      "rationale_th": "approve = อนุมัติ ใกล้กับ accepted (ยอมรับ)",
+      "distractor_notes_th": {
+        "A": "rejected = ปฏิเสธ ความหมายตรงข้าม",
+        "C": "received = ได้รับ แค่ได้รับเอกสาร ยังไม่ได้อนุมัติ",
+        "D": "reviewed = พิจารณา ยังไม่ได้ตัดสิน"
+      },
+      "trick_th": "approve / reject เป็นคู่ตรงข้าม ข้อความหมายเหมือนให้ตัดคำตรงข้ามก่อน แล้วระวังคำขั้นตอนก่อนหน้า (received, reviewed)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

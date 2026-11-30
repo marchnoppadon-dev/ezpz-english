@@ -1,0 +1,355 @@
+{
+  "set_id": "ABR-A10-P",
+  "lesson": "A10",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A10-P01",
+      "section": "writing",
+      "question_type": "thesis",
+      "rule": "E1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Online learning is a topic that many people are talking about these days.",
+        "B": "This essay will argue that online learning should complement, not replace, classroom teaching.",
+        "C": "I will write about online learning and other things in this essay now.",
+        "D": "There are lots of good things and bad things about online learning."
+      },
+      "key": "B",
+      "rationale_th": "thesis = จุดยืนชัดเจนที่จะพิสูจน์",
+      "distractor_notes_th": {
+        "A": "ไม่มีจุดยืน",
+        "C": "ไม่มีจุดยืนและไม่เป็นวิชาการ",
+        "D": "คลุมเครือ"
+      },
+      "trick_th": "thesis = argue that + จุดยืน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is the best thesis statement?"
+    },
+    {
+      "item_id": "ABR-A10-P02",
+      "section": "writing",
+      "question_type": "topic_sentence",
+      "rule": "E2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Many people take buses and trains every single day of the week.",
+        "B": "For example, Bangkok has a skytrain system called the BTS.",
+        "C": "In conclusion, public transport is very important for everyone.",
+        "D": "The main advantage of public transport is that it reduces traffic congestion."
+      },
+      "key": "D",
+      "rationale_th": "topic sentence บอกความคิดหลักของย่อหน้า",
+      "distractor_notes_th": {
+        "A": "ข้อเท็จจริงทั่วไป ไม่มีประเด็น",
+        "B": "เป็นตัวอย่าง ไม่ใช่ประโยคใจความ",
+        "C": "เป็นบทสรุป"
+      },
+      "trick_th": "topic sentence = ความคิดหลัก 1 ข้อ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best topic sentence for a paragraph about the benefits of public transport?"
+    },
+    {
+      "item_id": "ABR-A10-P03",
+      "section": "writing",
+      "question_type": "therefore",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "However",
+        "B": "For instance",
+        "C": "Therefore",
+        "D": "In contrast"
+      },
+      "key": "C",
+      "rationale_th": "เหตุ → ผล",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "B": "ตัวอย่าง",
+        "D": "เปรียบเทียบตรงข้าม"
+      },
+      "trick_th": "เหตุ . ___, ผล → Therefore",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Many students cannot afford to study abroad. ______, scholarships are essential."
+    },
+    {
+      "item_id": "ABR-A10-P04",
+      "section": "writing",
+      "question_type": "for_instance",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "However",
+        "B": "For instance",
+        "C": "Nevertheless",
+        "D": "On the contrary"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังยกตัวอย่างความมีประโยชน์",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "C": "ขัดแย้ง",
+        "D": "ตรงกันข้าม"
+      },
+      "trick_th": "กว้าง → เจาะจง = For instance",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Public libraries are useful. ______, they offer free internet access to people on low incomes."
+    },
+    {
+      "item_id": "ABR-A10-P05",
+      "section": "writing",
+      "question_type": "nevertheless",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Therefore",
+        "B": "For example",
+        "C": "As a result",
+        "D": "Nevertheless"
+      },
+      "key": "D",
+      "rationale_th": "ข้อดี → ข้อเสีย = ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ผล",
+        "B": "ตัวอย่าง",
+        "C": "ผล"
+      },
+      "trick_th": "ดี → เสีย = Nevertheless / However",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Technology has many benefits. ______, it can also reduce face-to-face communication."
+    },
+    {
+      "item_id": "ABR-A10-P06",
+      "section": "writing",
+      "question_type": "tone",
+      "rule": "E4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Exams are totally stupid and stress everyone out completely.",
+        "B": "I reckon exams aren't that useful for anyone, to be honest.",
+        "C": "Exams? Nobody really likes them very much, right?",
+        "D": "It could be argued that exams place too much pressure on students."
+      },
+      "key": "D",
+      "rationale_th": "It could be argued that... = hedging วิชาการ",
+      "distractor_notes_th": {
+        "A": "ภาษาพูดและรุนแรง",
+        "B": "ภาษาพูด",
+        "C": "คำถามและภาษาพูด"
+      },
+      "trick_th": "academic = hedging + ไม่มีสแลง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence has the most appropriate academic tone?"
+    },
+    {
+      "item_id": "ABR-A10-P07",
+      "section": "writing",
+      "question_type": "opposing_view",
+      "rule": "E1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Some people argue that",
+        "B": "Everybody knows that",
+        "C": "It is obvious that",
+        "D": "Of course"
+      },
+      "key": "A",
+      "rationale_th": "นำเสนอมุมมองอีกฝ่ายอย่างเป็นกลาง",
+      "distractor_notes_th": {
+        "B": "เหมารวม",
+        "C": "ฟันธงเกินไป",
+        "D": "ภาษาพูด"
+      },
+      "trick_th": "opposite view → Some people argue that",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which phrase is best for introducing the opposite view in an essay?"
+    },
+    {
+      "item_id": "ABR-A10-P08",
+      "section": "writing",
+      "question_type": "contraction",
+      "rule": "E4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Governments",
+        "B": "shouldn't",
+        "C": "money",
+        "D": "research"
+      },
+      "key": "B",
+      "rationale_th": "งานเขียนวิชาการไม่ใช้รูปย่อ → should not",
+      "distractor_notes_th": {
+        "A": "เหมาะสมแล้ว",
+        "C": "เหมาะสมแล้ว",
+        "D": "เหมาะสมแล้ว"
+      },
+      "trick_th": "contractions → เขียนเต็ม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word should be changed to make this sentence more academic?\n\"Governments shouldn't spend so much money on space research.\""
+    },
+    {
+      "item_id": "ABR-A10-P09",
+      "section": "writing",
+      "question_type": "development",
+      "rule": "E2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "an explanation and an example",
+        "B": "a new unrelated idea",
+        "C": "the conclusion of the essay",
+        "D": "a question to the reader"
+      },
+      "key": "A",
+      "rationale_th": "TEE: Topic → Explanation → Example",
+      "distractor_notes_th": {
+        "B": "ทำให้ย่อหน้าไม่เป็นเอกภาพ",
+        "C": "อยู่ท้ายเรียงความ",
+        "D": "ไม่เหมาะกับเรียงความวิชาการ"
+      },
+      "trick_th": "Topic → Explain → Example",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "After the topic sentence, a body paragraph should give ______."
+    },
+    {
+      "item_id": "ABR-A10-P10",
+      "section": "writing",
+      "question_type": "paraphrase_question",
+      "rule": "E1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "It is sometimes argued that higher education should be provided at no cost.",
+        "B": "Some people think that university education should be free for all.",
+        "C": "University is a place where students study for their degrees.",
+        "D": "Free things are always very popular with students everywhere."
+      },
+      "key": "A",
+      "rationale_th": "paraphrase = เปลี่ยนคำ (higher education, at no cost) แต่คงความหมาย",
+      "distractor_notes_th": {
+        "B": "ลอกคำถามเกือบทั้งหมด",
+        "C": "ไม่ได้พูดถึงประเด็น",
+        "D": "ไม่ตรงประเด็น"
+      },
+      "trick_th": "เปลี่ยนคำ คงความหมาย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Question: \"Some people think that university education should be free.\"\nWhich is the best paraphrase for an introduction?"
+    },
+    {
+      "item_id": "ABR-A10-P11",
+      "section": "writing",
+      "question_type": "despite",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Although",
+        "B": "Because",
+        "C": "Despite",
+        "D": "However"
+      },
+      "key": "C",
+      "rationale_th": "Despite + คำนาม (the high cost)",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "B": "เหตุผล ไม่ใช่ขัดแย้ง",
+        "D": "ไม่ใช้ตรงนี้"
+      },
+      "trick_th": "+ คำนาม → Despite",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ the high cost, many families still choose private schools."
+    },
+    {
+      "item_id": "ABR-A10-P12",
+      "section": "writing",
+      "question_type": "conclusion",
+      "rule": "E1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "I have now finished writing about this topic",
+        "B": "there are some other ideas I did not mention",
+        "C": "the advantages of working from home outweigh the disadvantages",
+        "D": "readers should think about this topic more"
+      },
+      "key": "C",
+      "rationale_th": "สรุปจุดยืนของเรียงความ",
+      "distractor_notes_th": {
+        "A": "ไม่สรุปจุดยืน",
+        "B": "ไม่ควรเปิดประเด็นใหม่",
+        "D": "ไม่สรุปจุดยืน"
+      },
+      "trick_th": "conclusion = ย้ำจุดยืน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best way to complete a conclusion? \"In conclusion, ______.\""
+    }
+  ]
+}

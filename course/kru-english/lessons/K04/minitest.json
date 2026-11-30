@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K04-M",
+  "lesson": "K04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K04-M01",
+      "section": "grammar",
+      "question_type": "passive_future",
+      "rule": "PV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "will post",
+        "B": "are posting",
+        "C": "will be posted",
+        "D": "post"
+      },
+      "key": "C",
+      "rationale_th": "ผลสอบถูกประกาศ will be + V3",
+      "distractor_notes_th": {
+        "A": "active: ผลสอบประกาศเองไม่ได้",
+        "B": "active",
+        "D": "active และกาลไม่ตรง"
+      },
+      "trick_th": "ประธานทำเองไม่ได้ → be V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The results ______ on the school website tomorrow morning."
+    },
+    {
+      "item_id": "KRU-K04-M02",
+      "section": "grammar",
+      "question_type": "causative_get",
+      "rule": "PV2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "fix",
+        "B": "fixing",
+        "C": "to fixing",
+        "D": "fixed"
+      },
+      "key": "D",
+      "rationale_th": "get + สิ่งของ + V3 = ทำให้ถูกซ่อม",
+      "distractor_notes_th": {
+        "A": "get + สิ่งของ ไม่ตามด้วย V1",
+        "B": "V-ing ไม่ใช้ในความหมายนี้",
+        "C": "to + V-ing ผิด"
+      },
+      "trick_th": "get / have + สิ่งของ → V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "We need to get the projector ______ before the training session."
+    },
+    {
+      "item_id": "KRU-K04-M03",
+      "section": "grammar",
+      "question_type": "it_is_believed",
+      "rule": "PV3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "believes",
+        "B": "is believed",
+        "C": "is believing",
+        "D": "has believed"
+      },
+      "key": "B",
+      "rationale_th": "It is believed that = มีคนเชื่อว่า (passive รายงาน)",
+      "distractor_notes_th": {
+        "A": "It เชื่อเองไม่ได้",
+        "C": "believe ไม่ใช้ continuous และ active",
+        "D": "active ผิดความหมาย"
+      },
+      "trick_th": "It + be + V3 + that",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It ______ that the exam will be easier this year."
+    },
+    {
+      "item_id": "KRU-K04-M04",
+      "section": "grammar",
+      "question_type": "suggest_ing",
+      "rule": "VP1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "to review",
+        "B": "reviewing",
+        "C": "review",
+        "D": "reviewed"
+      },
+      "key": "B",
+      "rationale_th": "suggest + V-ing (หรือ suggest that + ประธาน + V1)",
+      "distractor_notes_th": {
+        "A": "suggest ไม่ตามด้วย to V",
+        "C": "ขาดรูปที่ถูกต้อง",
+        "D": "V3 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "suggest → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The teacher suggested ______ the vocabulary list every day."
+    },
+    {
+      "item_id": "KRU-K04-M05",
+      "section": "grammar",
+      "question_type": "stop_to",
+      "rule": "VP2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "to buy",
+        "B": "buying",
+        "C": "buy",
+        "D": "bought"
+      },
+      "key": "A",
+      "rationale_th": "stop + to V = หยุด (สิ่งที่ทำอยู่) เพื่อไปทำ ... จึงมาสาย",
+      "distractor_notes_th": {
+        "B": "stop + V-ing = เลิกทำ ไม่ทำให้มาสาย",
+        "C": "ขาด to",
+        "D": "V2 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "stop to V = หยุดเพื่อไปทำ · stop V-ing = เลิกทำ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "He stopped ______ a coffee on his way to school, so he was late."
+    },
+    {
+      "item_id": "KRU-K04-M06",
+      "section": "grammar",
+      "question_type": "used_to",
+      "rule": "VP3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "used to",
+        "B": "was used to",
+        "C": "am used to",
+        "D": "got used to"
+      },
+      "key": "A",
+      "rationale_th": "used to + V1 = เคยทำเป็นประจำในอดีต",
+      "distractor_notes_th": {
+        "B": "was used to ต้องตามด้วย V-ing",
+        "C": "am used to ต้องตามด้วย V-ing และขัดกับอดีต",
+        "D": "got used to ต้องตามด้วย V-ing"
+      },
+      "trick_th": "used to + V1 · be/get used to + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "When I was a student, I ______ walk to school every day."
+    },
+    {
+      "item_id": "KRU-K04-M07",
+      "section": "grammar",
+      "question_type": "reported_backshift",
+      "rule": "RS1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "will be",
+        "B": "is",
+        "C": "has been",
+        "D": "would be"
+      },
+      "key": "D",
+      "rationale_th": "told (อดีต) + the following Monday → ถอย will เป็น would",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ถอยกาล (ข้อสอบยึดการถอยกาล)",
+        "B": "ไม่ได้ถอยกาล",
+        "C": "present perfect ขัดกับ the following Monday"
+      },
+      "trick_th": "the following ... → would",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The teacher told us that the test ______ the following Monday."
+    },
+    {
+      "item_id": "KRU-K04-M08",
+      "section": "grammar",
+      "question_type": "reported_yes_no",
+      "rule": "RS2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "had I finished",
+        "B": "did I finish",
+        "C": "whether I had finished",
+        "D": "if had I finished"
+      },
+      "key": "C",
+      "rationale_th": "Yes/No question ที่เล่าต่อใช้ whether / if + ลำดับบอกเล่า",
+      "distractor_notes_th": {
+        "A": "ลำดับคำถาม",
+        "B": "ลำดับคำถาม",
+        "D": "มี if แล้วแต่ยังเรียงแบบคำถาม"
+      },
+      "trick_th": "wanted to know / asked + Yes/No → if / whether + ประธาน + กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "My mentor wanted to know ______ the lesson plan."
+    }
+  ]
+}

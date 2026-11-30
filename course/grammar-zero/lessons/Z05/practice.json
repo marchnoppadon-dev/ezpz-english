@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z05-P",
+  "lesson": "Z05",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z05-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She ______ breakfast at 7 every morning.",
+      "options": {
+        "A": "eat",
+        "B": "is eating",
+        "C": "eats",
+        "D": "eating"
+      },
+      "key": "C",
+      "rationale_th": "every morning → Present Simple + she → eats",
+      "distractor_notes_th": {
+        "A": "she ต้องเติม s",
+        "B": "every morning = ทำเป็นประจำ",
+        "D": "ขาด is และไม่ใช่กำลังทำ"
+      },
+      "trick_th": "every ... → Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Shh! The teacher ______.",
+      "options": {
+        "A": "speaks",
+        "B": "speak",
+        "C": "spoke",
+        "D": "is speaking"
+      },
+      "key": "D",
+      "rationale_th": "Shh! = ตอนนี้ → is + V-ing",
+      "distractor_notes_th": {
+        "A": "Shh! บอกว่ากำลังเกิดตอนนี้",
+        "B": "the teacher เอกพจน์ และไม่ใช่กำลังทำ",
+        "C": "เป็นอดีต"
+      },
+      "trick_th": "Look! / Listen! / Shh! → กำลัง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Water ______ at 100°C.",
+      "options": {
+        "A": "boils",
+        "B": "is boiling",
+        "C": "boil",
+        "D": "boiled"
+      },
+      "key": "A",
+      "rationale_th": "ความจริงตลอดกาล → Present Simple",
+      "distractor_notes_th": {
+        "B": "เป็นความจริงทางวิทยาศาสตร์ ไม่ใช่กำลังเกิด",
+        "C": "water นับเป็นเอกพจน์",
+        "D": "ความจริงใช้ปัจจุบัน"
+      },
+      "trick_th": "ความจริง / วิทยาศาสตร์ → Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ the answer now.",
+      "options": {
+        "A": "knew",
+        "B": "know",
+        "C": "am knowing",
+        "D": "knows"
+      },
+      "key": "B",
+      "rationale_th": "know ไม่ใช้รูป ing",
+      "distractor_notes_th": {
+        "A": "now เป็นปัจจุบัน",
+        "C": "know เป็นกริยาความคิด ไม่ใช้ ing แม้มี now",
+        "D": "I ไม่เติม s"
+      },
+      "trick_th": "กริยาความรู้สึก/ความคิด ไม่ใช้ ing แม้มี now",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "My brother ______ at a hotel this month.",
+      "options": {
+        "A": "worked",
+        "B": "work",
+        "C": "is working",
+        "D": "works"
+      },
+      "key": "C",
+      "rationale_th": "ช่วงนี้ชั่วคราว → is + V-ing",
+      "distractor_notes_th": {
+        "A": "this month ยังไม่จบ",
+        "B": "my brother ต้องมี is",
+        "D": "this month = ชั่วคราวช่วงนี้"
+      },
+      "trick_th": "this week / this month / these days → กำลัง (ชั่วคราว)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "______ you usually walk to school?",
+      "options": {
+        "A": "Do",
+        "B": "Is",
+        "C": "Does",
+        "D": "Are"
+      },
+      "key": "A",
+      "rationale_th": "usually = Simple · you → Do",
+      "distractor_notes_th": {
+        "B": "Is + V1 ผิด",
+        "C": "you ใช้ Do",
+        "D": "Are + V1 ผิด"
+      },
+      "trick_th": "Simple ถามด้วย Do/Does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Is she ______ a book right now?",
+      "options": {
+        "A": "reading",
+        "B": "read",
+        "C": "to read",
+        "D": "reads"
+      },
+      "key": "A",
+      "rationale_th": "Is + ประธาน + V-ing",
+      "distractor_notes_th": {
+        "B": "หลัง Is ต้องเป็น V-ing",
+        "C": "หลัง Is ต้องเป็น V-ing",
+        "D": "หลัง Is ต้องเป็น V-ing"
+      },
+      "trick_th": "เห็น is/am/are ในคำถาม → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This bag ______ to my sister.",
+      "options": {
+        "A": "belongs",
+        "B": "belong",
+        "C": "is belonging",
+        "D": "belonging"
+      },
+      "key": "A",
+      "rationale_th": "belong เป็นกริยาความเป็นเจ้าของ",
+      "distractor_notes_th": {
+        "B": "this bag ต้องเติม s",
+        "C": "belong ไม่ใช้ ing",
+        "D": "ขาดกริยาแท้"
+      },
+      "trick_th": "own / belong / have(มี) ไม่ใช้ ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The children are ______ in the pool.",
+      "options": {
+        "A": "swimed",
+        "B": "swimming",
+        "C": "swiming",
+        "D": "swim"
+      },
+      "key": "B",
+      "rationale_th": "swim → swimming",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "สระสั้น + พยัญชนะ ต้องเบิ้ล m",
+        "D": "หลัง are ต้อง V-ing"
+      },
+      "trick_th": "สระสั้น + พยัญชนะ 1 ตัว → เบิ้ลก่อน ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The train ______ at 6.30 tomorrow morning.",
+      "options": {
+        "A": "left",
+        "B": "is leave",
+        "C": "leave",
+        "D": "leaves"
+      },
+      "key": "D",
+      "rationale_th": "ตารางเวลาเดินรถใช้ Present Simple แม้เป็นอนาคต",
+      "distractor_notes_th": {
+        "A": "tomorrow ไม่ใช่อดีต",
+        "B": "is + V1 ผิด",
+        "C": "the train ต้องเติม s"
+      },
+      "trick_th": "ตารางรถ / ตารางเรียน → Simple",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Why ______ you laughing?",
+      "options": {
+        "A": "is",
+        "B": "does",
+        "C": "are",
+        "D": "do"
+      },
+      "key": "C",
+      "rationale_th": "V-ing → ตัวช่วยเป็น be: are you",
+      "distractor_notes_th": {
+        "A": "you ใช้ are",
+        "B": "laughing ต้องใช้ be",
+        "D": "laughing ต้องใช้ are"
+      },
+      "trick_th": "เห็น V-ing → ตัวช่วยคือ be",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ a new laptop. Mine is too slow.",
+      "options": {
+        "A": "needing",
+        "B": "need",
+        "C": "needs",
+        "D": "am needing"
+      },
+      "key": "B",
+      "rationale_th": "need เป็นกริยาความต้องการ",
+      "distractor_notes_th": {
+        "A": "ขาดกริยาแท้",
+        "C": "I ไม่เติม s",
+        "D": "need ไม่ใช้ ing"
+      },
+      "trick_th": "want / need ไม่ใช้ ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He ______ meat. He is a vegetarian.",
+      "options": {
+        "A": "doesn't eats",
+        "B": "isn't eat",
+        "C": "don't eat",
+        "D": "doesn't eat"
+      },
+      "key": "D",
+      "rationale_th": "เป็นมังสวิรัติ = ไม่กินเนื้อเป็นประจำ → doesn't + V1",
+      "distractor_notes_th": {
+        "A": "หลัง doesn't ใช้ V1",
+        "B": "isn't + V1 ผิด",
+        "C": "he ใช้ doesn't"
+      },
+      "trick_th": "หลัง doesn't → V1 ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Prices ______ every month these days.",
+      "options": {
+        "A": "rises",
+        "B": "are rising",
+        "C": "rise up at",
+        "D": "is rising"
+      },
+      "key": "B",
+      "rationale_th": "these days = แนวโน้มช่วงนี้ → are + V-ing",
+      "distractor_notes_th": {
+        "A": "prices เป็นพหูพจน์",
+        "C": "ผิดรูป",
+        "D": "prices พหูพจน์ใช้ are"
+      },
+      "trick_th": "these days / กำลังเปลี่ยนแปลง → กำลัง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

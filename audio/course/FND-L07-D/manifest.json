@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L07-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L07-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "Where's the new printer?",
+      "file": "FND-L07-D01.mp3",
+      "slow_file": "FND-L07-D01_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L07-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "When does the store open?",
+      "file": "FND-L07-D02.mp3",
+      "slow_file": "FND-L07-D02_slow.mp3",
+      "sec": 2.33,
+      "slow_sec": 2.88
+    },
+    {
+      "id": "FND-L07-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Who's leading the workshop?",
+      "file": "FND-L07-D03.mp3",
+      "slow_file": "FND-L07-D03_slow.mp3",
+      "sec": 2.42,
+      "slow_sec": 3.0
+    },
+    {
+      "id": "FND-L07-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "How was the conference?",
+      "file": "FND-L07-D04.mp3",
+      "slow_file": "FND-L07-D04_slow.mp3",
+      "sec": 2.21,
+      "slow_sec": 2.73
+    },
+    {
+      "id": "FND-L07-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "What's on the agenda today?",
+      "file": "FND-L07-D05.mp3",
+      "slow_file": "FND-L07-D05_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L07-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "Why is the parking lot closed?",
+      "file": "FND-L07-D06.mp3",
+      "slow_file": "FND-L07-D06_slow.mp3",
+      "sec": 2.93,
+      "slow_sec": 3.63
+    },
+    {
+      "id": "FND-L07-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "How long will the repairs take?",
+      "file": "FND-L07-D07.mp3",
+      "slow_file": "FND-L07-D07_slow.mp3",
+      "sec": 2.81,
+      "slow_sec": 3.48
+    },
+    {
+      "id": "FND-L07-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "How often do you visit the factory?",
+      "file": "FND-L07-D08.mp3",
+      "slow_file": "FND-L07-D08_slow.mp3",
+      "sec": 2.78,
+      "slow_sec": 3.45
+    },
+    {
+      "id": "FND-L07-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "Where will the party be held?",
+      "file": "FND-L07-D09.mp3",
+      "slow_file": "FND-L07-D09_slow.mp3",
+      "sec": 1.9,
+      "slow_sec": 2.34
+    },
+    {
+      "id": "FND-L07-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Whose jacket is this?",
+      "file": "FND-L07-D10.mp3",
+      "slow_file": "FND-L07-D10_slow.mp3",
+      "sec": 2.3,
+      "slow_sec": 2.85
+    },
+    {
+      "id": "FND-L07-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "When is the deadline for the report?",
+      "file": "FND-L07-D11.mp3",
+      "slow_file": "FND-L07-D11_slow.mp3",
+      "sec": 3.0,
+      "slow_sec": 3.72
+    },
+    {
+      "id": "FND-L07-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Who's in charge of the budget?",
+      "file": "FND-L07-D12.mp3",
+      "slow_file": "FND-L07-D12_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L07-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Where did you park your car?",
+      "file": "FND-L07-D13.mp3",
+      "slow_file": "FND-L07-D13_slow.mp3",
+      "sec": 2.09,
+      "slow_sec": 2.58
+    },
+    {
+      "id": "FND-L07-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Why was the flight delayed?",
+      "file": "FND-L07-D14.mp3",
+      "slow_file": "FND-L07-D14_slow.mp3",
+      "sec": 2.14,
+      "slow_sec": 2.64
+    },
+    {
+      "id": "FND-L07-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "How much does the ticket cost?",
+      "file": "FND-L07-D15.mp3",
+      "slow_file": "FND-L07-D15_slow.mp3",
+      "sec": 2.71,
+      "slow_sec": 3.36
+    },
+    {
+      "id": "FND-L07-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "What time should we meet?",
+      "file": "FND-L07-D16.mp3",
+      "slow_file": "FND-L07-D16_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L07-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "How many people signed up?",
+      "file": "FND-L07-D17.mp3",
+      "slow_file": "FND-L07-D17_slow.mp3",
+      "sec": 2.21,
+      "slow_sec": 2.73
+    },
+    {
+      "id": "FND-L07-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Which room is the interview in?",
+      "file": "FND-L07-D18.mp3",
+      "slow_file": "FND-L07-D18_slow.mp3",
+      "sec": 2.42,
+      "slow_sec": 3.0
+    },
+    {
+      "id": "FND-L07-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Who should I give this form to?",
+      "file": "FND-L07-D19.mp3",
+      "slow_file": "FND-L07-D19_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L07-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "How did the presentation go?",
+      "file": "FND-L07-D20.mp3",
+      "slow_file": "FND-L07-D20_slow.mp3",
+      "sec": 1.99,
+      "slow_sec": 2.46
+    }
+  ]
+}

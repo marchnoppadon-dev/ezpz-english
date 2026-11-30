@@ -1,0 +1,533 @@
+{
+  "set_id": "UNI-U12-P",
+  "lesson": "U12",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U12-GX1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "survey",
+          "title": "",
+          "body": "Our school surveyed 400 students about how they get to school every morning. The results are shown in the table below. The student council plans to use the results to ask the city to add a public bus stop near the school gate, because many students say the walk from the nearest stop is too long."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U12-GX1-1",
+          "section": "reading",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "By parents' car",
+            "B": "By school bus",
+            "C": "On foot",
+            "D": "By bicycle"
+          },
+          "key": "A",
+          "rationale_th": "Parents' car มีมากที่สุด 140 คน (35%)",
+          "distractor_notes_th": {
+            "B": "อันดับสอง 100 คน",
+            "C": "น้อยที่สุด 40 คน",
+            "D": "48 คน"
+          },
+          "trick_th": "most common → หาตัวเลขมากสุดในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the most common way students travel to school?"
+        },
+        {
+          "item_id": "UNI-U12-GX1-2",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "48",
+            "B": "88",
+            "C": "40",
+            "D": "100"
+          },
+          "key": "B",
+          "rationale_th": "เดิน 40 + ปั่นจักรยาน 48 = 88 คน",
+          "distractor_notes_th": {
+            "A": "เฉพาะจักรยาน",
+            "C": "เฉพาะเดิน",
+            "D": "จำนวนคนนั่งรถโรงเรียน"
+          },
+          "trick_th": "คำนวณจากตาราง: หาแถวที่ถาม แล้วบวก/ลบ ตัวลวงมักเป็นตัวเลขของแถวเดียวในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How many students walk or cycle to school?"
+        },
+        {
+          "item_id": "UNI-U12-GX1-3",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Half of the students walk.",
+            "B": "Fewer students cycle than walk.",
+            "C": "More students take the school bus than ride motorbikes.",
+            "D": "The school bus is the most popular method."
+          },
+          "key": "C",
+          "rationale_th": "รถโรงเรียน 100 คน มากกว่ามอเตอร์ไซค์ 72 คน",
+          "distractor_notes_th": {
+            "A": "เดินแค่ 10%",
+            "B": "ปั่น 48 มากกว่าเดิน 40",
+            "D": "รถผู้ปกครองนิยมที่สุด"
+          },
+          "trick_th": "ข้อ TRUE: เทียบทุกตัวเลือกกับตาราง ตัวลวงมักกลับคำ more ↔ fewer หรือ most ↔ least",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE according to the table?"
+        },
+        {
+          "item_id": "UNI-U12-GX1-4",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To sell bicycles to students",
+            "B": "To find the fastest route to school",
+            "C": "To count teachers' cars",
+            "D": "To support a request for a new bus stop"
+          },
+          "key": "D",
+          "rationale_th": "ข้อความบอกว่าจะใช้ผลสำรวจขอให้เมืองเพิ่มป้ายรถเมล์",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "ไม่ได้พูดถึง",
+            "C": "สำรวจนักเรียน ไม่ใช่ครู"
+          },
+          "trick_th": "เหตุผล/จุดประสงค์อยู่ในข้อความ ไม่ใช่ในตาราง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why did the student council do the survey?"
+        },
+        {
+          "item_id": "UNI-U12-GX1-5",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Students who travel by public bus",
+            "B": "Students who walk all the way",
+            "C": "Students who ride motorbikes",
+            "D": "Students whose parents drive them"
+          },
+          "key": "A",
+          "rationale_th": "ป้ายรถเมล์ใหม่ทำให้นั่งรถเมล์สะดวกขึ้น",
+          "distractor_notes_th": {
+            "B": "ไม่มีเหตุให้เดินมากขึ้น",
+            "C": "ไม่เกี่ยวกับป้ายรถเมล์",
+            "D": "ไม่เกี่ยวกับป้ายรถเมล์"
+          },
+          "trick_th": "อนุมาน: โยงสิ่งที่จะเปลี่ยน (ป้ายรถเมล์) กับกลุ่มที่ได้ประโยชน์",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "If the new bus stop is built, which group of students will most likely grow?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "How Students Travel to School (400 students)",
+        "columns": [
+          "Method",
+          "Students",
+          "Percent"
+        ],
+        "rows": [
+          [
+            "Parents' car",
+            "140",
+            "35%"
+          ],
+          [
+            "School bus",
+            "100",
+            "25%"
+          ],
+          [
+            "Motorbike",
+            "72",
+            "18%"
+          ],
+          [
+            "Bicycle",
+            "48",
+            "12%"
+          ],
+          [
+            "Walking",
+            "40",
+            "10%"
+          ]
+        ]
+      }
+    },
+    {
+      "group_id": "UNI-U12-GX2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "text",
+          "title": "",
+          "body": "Ploy is looking for a new mobile phone plan. She uses about 15 GB of data a month, mostly for online classes and music, and she rarely makes phone calls. She does not want to pay more than 400 baht a month."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U12-GX2-1",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Basic",
+            "B": "Student",
+            "C": "Plus",
+            "D": "Max"
+          },
+          "key": "B",
+          "rationale_th": "ต้องการเน็ต 15 GB และงบไม่เกิน 400 บาท Student มี 20 GB ราคา 349 บาท",
+          "distractor_notes_th": {
+            "A": "เน็ตแค่ 5 GB ไม่พอ",
+            "C": "449 บาท เกินงบ",
+            "D": "699 บาท เกินงบ"
+          },
+          "trick_th": "เงื่อนไขอยู่ในข้อความ (15 GB, ไม่เกิน 400) → ตัดแถวที่ไม่ผ่านทีละเงื่อนไข",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which plan is the best choice for Ploy?"
+        },
+        {
+          "item_id": "UNI-U12-GX2-2",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "It is too expensive.",
+            "B": "It has no free calls.",
+            "C": "It does not have enough data.",
+            "D": "It is only for students."
+          },
+          "key": "C",
+          "rationale_th": "Basic มี 5 GB แต่ปลอยใช้ 15 GB",
+          "distractor_notes_th": {
+            "A": "ถูกที่สุด",
+            "B": "มีโทรฟรี 100 นาที",
+            "D": "ไม่ได้จำกัดเฉพาะนักเรียน"
+          },
+          "trick_th": "เทียบแถว Basic กับความต้องการในข้อความ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why is the Basic plan NOT suitable for her?"
+        },
+        {
+          "item_id": "UNI-U12-GX2-3",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "50 baht",
+            "B": "250 baht",
+            "C": "449 baht",
+            "D": "100 baht"
+          },
+          "key": "D",
+          "rationale_th": "449 − 349 = 100 บาท",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ส่วนต่าง",
+            "B": "ส่วนต่างระหว่าง Plus กับ Basic",
+            "C": "ราคา Plus ทั้งหมด"
+          },
+          "trick_th": "คำนวณจากตาราง: หาแถวที่ถาม แล้วบวก/ลบ ตัวลวงมักเป็นตัวเลขของแถวเดียวในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How much more does the Plus plan cost than the Student plan?"
+        },
+        {
+          "item_id": "UNI-U12-GX2-4",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Only the Max plan has unlimited data.",
+            "B": "The Student plan has unlimited calls.",
+            "C": "The Basic plan costs more than 300 baht.",
+            "D": "The Plus plan has 20 GB of data."
+          },
+          "key": "A",
+          "rationale_th": "คอลัมน์ Data มี Unlimited แค่แถว Max",
+          "distractor_notes_th": {
+            "B": "Student โทรฟรี 50 นาที",
+            "C": "Basic 199 บาท",
+            "D": "Plus มี 30 GB"
+          },
+          "trick_th": "ข้อ TRUE: เทียบทุกตัวเลือกกับตาราง ตัวลวงมักกลับคำ more ↔ fewer หรือ most ↔ least",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        },
+        {
+          "item_id": "UNI-U12-GX2-5",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Basic",
+            "B": "Plus",
+            "C": "Student",
+            "D": "Max"
+          },
+          "key": "B",
+          "rationale_th": "โทรมากต้องการโทรไม่จำกัด และงบ 500 บาท Plus โทรไม่จำกัดราคา 449 บาท",
+          "distractor_notes_th": {
+            "A": "โทรฟรีแค่ 100 นาที",
+            "C": "โทรฟรีแค่ 50 นาที",
+            "D": "699 บาท เกินงบ"
+          },
+          "trick_th": "ตั้งเงื่อนไขใหม่ (โทรมาก งบ 500) แล้วตัดแถวทีละเงื่อนไข",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which plan would suit someone who makes many calls, uses little data and can pay up to 500 baht?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Mobile Plans",
+        "columns": [
+          "Plan",
+          "Price per month",
+          "Data",
+          "Free calls"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "199 baht",
+            "5 GB",
+            "100 minutes"
+          ],
+          [
+            "Student",
+            "349 baht",
+            "20 GB",
+            "50 minutes"
+          ],
+          [
+            "Plus",
+            "449 baht",
+            "30 GB",
+            "Unlimited"
+          ],
+          [
+            "Max",
+            "699 baht",
+            "Unlimited",
+            "Unlimited"
+          ]
+        ]
+      }
+    },
+    {
+      "group_id": "UNI-U12-GX3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "text",
+          "title": "",
+          "body": "The table shows the number of visitors to the Riverside Night Market in the first half of the year. The market organisers noticed that visitor numbers changed a lot after the rainy season started in May, so they are planning to build a roof over the main walkway."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U12-GX3-1",
+          "section": "reading",
+          "question_type": "graphic_detail",
+          "rule": "G2",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "January",
+            "B": "February",
+            "C": "April",
+            "D": "June"
+          },
+          "key": "C",
+          "rationale_th": "เมษายน 15,600 คน มากที่สุด",
+          "distractor_notes_th": {
+            "A": "12,500",
+            "B": "13,200",
+            "D": "น้อยที่สุด 7,900"
+          },
+          "trick_th": "most → หาตัวเลขมากสุด",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "In which month did the market have the most visitors?"
+        },
+        {
+          "item_id": "UNI-U12-GX3-2",
+          "section": "reading",
+          "question_type": "graphic_calculation",
+          "rule": "G3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "About 4,000",
+            "B": "About 8,300",
+            "C": "About 15,600",
+            "D": "About 7,300"
+          },
+          "key": "D",
+          "rationale_th": "15,600 − 8,300 = 7,300",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ส่วนต่าง",
+            "B": "จำนวนเดือนพฤษภาคม",
+            "C": "จำนวนเดือนเมษายน"
+          },
+          "trick_th": "คำนวณจากตาราง: หาแถวที่ถาม แล้วบวก/ลบ ตัวลวงมักเป็นตัวเลขของแถวเดียวในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "By about how much did the number of visitors fall from April to May?"
+        },
+        {
+          "item_id": "UNI-U12-GX3-3",
+          "section": "reading",
+          "question_type": "graphic_text_link",
+          "rule": "G4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "The start of the rainy season",
+            "B": "A new market opening nearby",
+            "C": "Higher food prices",
+            "D": "School holidays"
+          },
+          "key": "A",
+          "rationale_th": "ข้อความบอกว่าจำนวนเปลี่ยนมากหลังฤดูฝนเริ่มในเดือนพฤษภาคม",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "เหตุผลอยู่ในข้อความ (rainy season started in May)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What most likely caused the drop in May and June?"
+        },
+        {
+          "item_id": "UNI-U12-GX3-4",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "G5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Visitor numbers rose every month.",
+            "B": "There were fewer visitors in March than in February.",
+            "C": "June had more visitors than May.",
+            "D": "January was the busiest month."
+          },
+          "key": "B",
+          "rationale_th": "มีนาคม 11,800 น้อยกว่ากุมภาพันธ์ 13,200",
+          "distractor_notes_th": {
+            "A": "มีนาคม พฤษภาคม มิถุนายน ลดลง",
+            "C": "มิถุนายน 7,900 น้อยกว่าพฤษภาคม 8,300",
+            "D": "เมษายนมากที่สุด"
+          },
+          "trick_th": "ข้อ TRUE: เทียบทุกตัวเลือกกับตาราง ตัวลวงมักกลับคำ more ↔ fewer หรือ most ↔ least",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE?"
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Riverside Night Market: Visitors per Month",
+        "columns": [
+          "Month",
+          "Visitors"
+        ],
+        "rows": [
+          [
+            "January",
+            "12,500"
+          ],
+          [
+            "February",
+            "13,200"
+          ],
+          [
+            "March",
+            "11,800"
+          ],
+          [
+            "April",
+            "15,600"
+          ],
+          [
+            "May",
+            "8,300"
+          ],
+          [
+            "June",
+            "7,900"
+          ]
+        ]
+      }
+    }
+  ]
+}

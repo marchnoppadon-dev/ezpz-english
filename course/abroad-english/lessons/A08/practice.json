@@ -1,0 +1,411 @@
+{
+  "set_id": "ABR-A08-P",
+  "lesson": "A08",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "practice: each recording can be replayed, transcript after answering",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "ABR-A08-PC01",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Tom, have you decided on the topic for our presentation?"
+        },
+        {
+          "speaker": "M",
+          "text": "I was thinking about renewable energy, but I'm worried it's too broad."
+        },
+        {
+          "speaker": "W",
+          "text": "I agree. What if we focus only on solar power in Southeast Asia?"
+        },
+        {
+          "speaker": "M",
+          "text": "That's better. We could use Thailand and Vietnam as case studies."
+        },
+        {
+          "speaker": "W",
+          "text": "Great. I'll find the government data, and you can look for recent news articles."
+        },
+        {
+          "speaker": "M",
+          "text": "Fine. Let's meet again on Thursday to put it all together."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-PC01-1",
+          "section": "listening",
+          "question_type": "reason",
+          "rule": "LD2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "It is too difficult.",
+            "B": "It has no data.",
+            "C": "It is not interesting.",
+            "D": "It is too broad."
+          },
+          "key": "D",
+          "rationale_th": "I'm worried it's too broad",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "worried → เหตุผลตามมา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "Why is Tom worried about his first idea?"
+        },
+        {
+          "item_id": "ABR-A08-PC01-2",
+          "section": "listening",
+          "question_type": "decision",
+          "rule": "LD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "renewable energy in Europe",
+            "B": "wind power in Thailand",
+            "C": "solar power in Southeast Asia",
+            "D": "energy prices in Vietnam"
+          },
+          "key": "C",
+          "rationale_th": "focus only on solar power in Southeast Asia → That's better",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ข้อเสนอที่อีกฝ่ายตอบ That's better",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What topic do they choose?"
+        },
+        {
+          "item_id": "ABR-A08-PC01-3",
+          "section": "listening",
+          "question_type": "who_does",
+          "rule": "LD1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "look for news articles",
+            "B": "find government data",
+            "C": "write the conclusion",
+            "D": "book a meeting room"
+          },
+          "key": "B",
+          "rationale_th": "I'll find the government data",
+          "distractor_notes_th": {
+            "A": "เป็นงานของ Tom",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "I'll ... vs you can ... → แยกใครทำอะไร",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What will the woman do?"
+        }
+      ]
+    },
+    {
+      "conv_id": "ABR-A08-PC02",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Your essay has some good ideas, Daniel, but the structure needs work."
+        },
+        {
+          "speaker": "M",
+          "text": "Do you mean the introduction?"
+        },
+        {
+          "speaker": "W",
+          "text": "Not really. Your introduction is clear. The problem is that each paragraph contains several different ideas."
+        },
+        {
+          "speaker": "M",
+          "text": "So I should have one main idea per paragraph?"
+        },
+        {
+          "speaker": "W",
+          "text": "Exactly. And support each one with evidence from your reading. You can resubmit it by next Friday."
+        },
+        {
+          "speaker": "M",
+          "text": "Thank you. I'll revise it over the weekend."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-PC02-1",
+          "section": "listening",
+          "question_type": "opinion",
+          "rule": "LD1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "It is clear.",
+            "B": "It is too long.",
+            "C": "It has no main idea.",
+            "D": "It needs more evidence."
+          },
+          "key": "A",
+          "rationale_th": "Your introduction is clear",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "evidence ใช้กับย่อหน้าเนื้อหา"
+          },
+          "trick_th": "Not really → แก้ความเข้าใจของนักศึกษา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What does the tutor say about the introduction?"
+        },
+        {
+          "item_id": "ABR-A08-PC02-2",
+          "section": "listening",
+          "question_type": "problem",
+          "rule": "LD2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "The essay is far too short.",
+            "B": "There are many spelling errors.",
+            "C": "Each paragraph has too many ideas.",
+            "D": "It has no conclusion."
+          },
+          "key": "C",
+          "rationale_th": "each paragraph contains several different ideas",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "The problem is → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What is the main problem with the essay?"
+        },
+        {
+          "item_id": "ABR-A08-PC02-3",
+          "section": "listening",
+          "question_type": "deadline",
+          "rule": "LD3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "this weekend",
+            "B": "by next Friday",
+            "C": "on Thursday",
+            "D": "at the end of the month"
+          },
+          "key": "B",
+          "rationale_th": "You can resubmit it by next Friday",
+          "distractor_notes_th": {
+            "A": "เวลาที่ Daniel จะแก้",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "resubmit → ฟังวันหลัง by",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "When can Daniel resubmit the essay?"
+        }
+      ]
+    },
+    {
+      "conv_id": "ABR-A08-PC03",
+      "domain": "education",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Leo, did you finish reading the article on online learning?"
+        },
+        {
+          "speaker": "M",
+          "text": "Yes. I found it convincing. The authors say online students did just as well as students in class."
+        },
+        {
+          "speaker": "W",
+          "text": "Hmm, I'm not so sure. They only studied one university, and the students were all volunteers."
+        },
+        {
+          "speaker": "M",
+          "text": "That's a fair point. Volunteers are probably more motivated."
+        },
+        {
+          "speaker": "W",
+          "text": "Exactly. So I don't think we can say the results apply to everyone."
+        },
+        {
+          "speaker": "M",
+          "text": "OK, let's mention that as a limitation in our report."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A08-PC03-1",
+          "section": "listening",
+          "question_type": "opinion",
+          "rule": "LD2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "He finds it convincing.",
+            "B": "He thinks it is too long.",
+            "C": "He disagrees with it.",
+            "D": "He hasn't read it yet."
+          },
+          "key": "A",
+          "rationale_th": "I found it convincing",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ตอนแรกเห็นด้วย",
+            "D": "เขาอ่านจบแล้ว"
+          },
+          "trick_th": "first opinion → ประโยคแรกของเขา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What is the man's first opinion of the article?"
+        },
+        {
+          "item_id": "ABR-A08-PC03-2",
+          "section": "listening",
+          "question_type": "reason",
+          "rule": "LD2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "The study used only volunteers from one university.",
+            "B": "The article was published many years ago.",
+            "C": "The authors are not experts in education.",
+            "D": "The sample of students was far too large."
+          },
+          "key": "A",
+          "rationale_th": "They only studied one university, and the students were all volunteers",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ตรงข้าม กลุ่มตัวอย่างแคบ"
+          },
+          "trick_th": "I'm not so sure → เหตุผลตามมา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "Why does the woman doubt the results?"
+        },
+        {
+          "item_id": "ABR-A08-PC03-3",
+          "section": "listening",
+          "question_type": "decision",
+          "rule": "LD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "find a different article",
+            "B": "contact the authors",
+            "C": "ignore the article",
+            "D": "mention the limitation in their report"
+          },
+          "key": "D",
+          "rationale_th": "let's mention that as a limitation in our report",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "let's → ข้อสรุป",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 3,
+          "skill": "listening",
+          "question": "What do they decide to do?"
+        }
+      ]
+    }
+  ]
+}

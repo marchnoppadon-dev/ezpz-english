@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K06-P",
+  "lesson": "K06",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K06-P01",
+      "section": "linguistics",
+      "question_type": "phonetics_ed",
+      "rule": "PH1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "laughed",
+        "B": "opened",
+        "C": "decided",
+        "D": "played"
+      },
+      "key": "A",
+      "rationale_th": "laugh ลงท้ายเสียง /f/ ไม่ก้อง → -ed อ่าน /t/",
+      "distractor_notes_th": {
+        "B": "open ลงท้าย /n/ ก้อง → /d/",
+        "C": "decide ลงท้าย /d/ → /ɪd/",
+        "D": "play ลงท้ายสระ → /d/"
+      },
+      "trick_th": "ดูเสียงท้าย ไม่ใช่ตัวสะกด: gh ใน laugh = /f/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In which word is the -ed ending pronounced /t/?"
+    },
+    {
+      "item_id": "KRU-K06-P02",
+      "section": "linguistics",
+      "question_type": "phonetics_ed",
+      "rule": "PH1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "stopped",
+        "B": "cleaned",
+        "C": "wanted",
+        "D": "fixed"
+      },
+      "key": "B",
+      "rationale_th": "clean ลงท้าย /n/ ก้อง → /d/",
+      "distractor_notes_th": {
+        "A": "stop ลงท้าย /p/ ไม่ก้อง → /t/",
+        "C": "want ลงท้าย /t/ → /ɪd/",
+        "D": "fix ลงท้าย /ks/ ไม่ก้อง → /t/"
+      },
+      "trick_th": "เสียงท้ายก้อง (m n l r สระ) → /d/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which verb's -ed ending is pronounced /d/?"
+    },
+    {
+      "item_id": "KRU-K06-P03",
+      "section": "linguistics",
+      "question_type": "phonetics_s",
+      "rule": "PH2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "books",
+        "B": "dogs",
+        "C": "cups",
+        "D": "watches"
+      },
+      "key": "D",
+      "rationale_th": "watch ลงท้าย /tʃ/ → /ɪz/",
+      "distractor_notes_th": {
+        "A": "book ลงท้าย /k/ → /s/",
+        "B": "dog ลงท้าย /g/ ก้อง → /z/",
+        "C": "cup ลงท้าย /p/ → /s/"
+      },
+      "trick_th": "s z ʃ tʃ dʒ → /ɪz/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In which word is the final -es pronounced /ɪz/?"
+    },
+    {
+      "item_id": "KRU-K06-P04",
+      "section": "linguistics",
+      "question_type": "phonetics_s",
+      "rule": "PH2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "cats",
+        "B": "pens",
+        "C": "maps",
+        "D": "desks"
+      },
+      "key": "B",
+      "rationale_th": "pen ลงท้าย /n/ ก้อง → /z/",
+      "distractor_notes_th": {
+        "A": "cat ลงท้าย /t/ → /s/",
+        "C": "map ลงท้าย /p/ → /s/",
+        "D": "desk ลงท้าย /k/ → /s/"
+      },
+      "trick_th": "เสียงท้ายก้อง → /z/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which plural ending is pronounced /z/?"
+    },
+    {
+      "item_id": "KRU-K06-P05",
+      "section": "linguistics",
+      "question_type": "word_stress",
+      "rule": "PH3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "report",
+        "B": "decide",
+        "C": "teacher",
+        "D": "prefer"
+      },
+      "key": "C",
+      "rationale_th": "TEA-cher หนักพยางค์แรก (คำนาม 2 พยางค์)",
+      "distractor_notes_th": {
+        "A": "re-PORT หนักพยางค์หลัง",
+        "B": "de-CIDE หนักพยางค์หลัง (กริยา)",
+        "D": "pre-FER หนักพยางค์หลัง (กริยา)"
+      },
+      "trick_th": "คำนาม 2 พยางค์มักหนักหน้า กริยามักหนักหลัง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word is stressed on the first syllable?"
+    },
+    {
+      "item_id": "KRU-K06-P06",
+      "section": "linguistics",
+      "question_type": "word_stress",
+      "rule": "PH3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "on the first syllable (ED-u-ca-tion)",
+        "B": "on the second syllable (ed-U-ca-tion)",
+        "C": "on the third syllable (ed-u-CA-tion)",
+        "D": "on the last syllable (ed-u-ca-TION)"
+      },
+      "key": "C",
+      "rationale_th": "คำที่ลงท้าย -tion หนักพยางค์ก่อน -tion: ed-u-CA-tion",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่พยางค์แรก",
+        "B": "ไม่ใช่พยางค์ที่สอง",
+        "D": "-tion ไม่รับเสียงหนัก"
+      },
+      "trick_th": "-tion / -sion / -ic → หนักพยางค์ก่อนหน้า",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Where is the main stress in the word \"education\"?"
+    },
+    {
+      "item_id": "KRU-K06-P07",
+      "section": "linguistics",
+      "question_type": "stress_shift",
+      "rule": "PH3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "She gave me a lovely birthday present.",
+        "B": "They will present their project tomorrow.",
+        "C": "All of the students were present today.",
+        "D": "At present, the school has 30 classes."
+      },
+      "key": "B",
+      "rationale_th": "will present (กริยา) อ่าน pre-SENT",
+      "distractor_notes_th": {
+        "A": "คำนาม (ของขวัญ) อ่าน PRE-sent",
+        "C": "คุณศัพท์ (มาเรียน) อ่าน PRE-sent",
+        "D": "at present (ปัจจุบัน) คำนาม อ่าน PRE-sent"
+      },
+      "trick_th": "หาตัวที่ตามหลัง will / to → กริยา",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In which sentence is \"present\" a verb, stressed on the second syllable?"
+    },
+    {
+      "item_id": "KRU-K06-P08",
+      "section": "linguistics",
+      "question_type": "silent_letter",
+      "rule": "PH4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "student",
+        "B": "lesson",
+        "C": "knowledge",
+        "D": "practice"
+      },
+      "key": "C",
+      "rationale_th": "k ใน knowledge ไม่ออกเสียง",
+      "distractor_notes_th": {
+        "A": "ออกเสียงทุกตัว",
+        "B": "ss ออกเสียงเป็น /s/ ตัวเดียว ไม่ใช่ silent letter",
+        "D": "ออกเสียงทุกตัว (c = /s/)"
+      },
+      "trick_th": "kn- ขึ้นต้น → k ไม่ออกเสียง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word contains a silent letter?"
+    },
+    {
+      "item_id": "KRU-K06-P09",
+      "section": "linguistics",
+      "question_type": "minimal_pair",
+      "rule": "PH4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "live – leave",
+        "B": "live – lived",
+        "C": "leave – left",
+        "D": "lift – lifted"
+      },
+      "key": "A",
+      "rationale_th": "live /lɪv/ – leave /liːv/ ต่างกันแค่สระ",
+      "distractor_notes_th": {
+        "B": "เพิ่มเสียง /d/ ไม่ใช่แทนที่",
+        "C": "ต่างกันหลายเสียง",
+        "D": "เพิ่มพยางค์"
+      },
+      "trick_th": "แทนที่ 1 เสียงตำแหน่งเดียวกัน = minimal pair",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which pair is a minimal pair?"
+    },
+    {
+      "item_id": "KRU-K06-P10",
+      "section": "linguistics",
+      "question_type": "morphology",
+      "rule": "MO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "table",
+        "B": "teachers",
+        "C": "rewrite",
+        "D": "careful"
+      },
+      "key": "A",
+      "rationale_th": "table เป็นหน่วยคำอิสระหน่วยเดียว",
+      "distractor_notes_th": {
+        "B": "teach + -er + -s = 3",
+        "C": "re- + write = 2",
+        "D": "care + -ful = 2"
+      },
+      "trick_th": "แยกส่วนที่มีความหมาย ถ้าแยกไม่ได้ = 1 หน่วยคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word consists of only ONE morpheme?"
+    },
+    {
+      "item_id": "KRU-K06-P11",
+      "section": "linguistics",
+      "question_type": "morphology",
+      "rule": "MO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "a derivational morpheme",
+        "B": "a free morpheme",
+        "C": "the root of the word",
+        "D": "an inflectional morpheme"
+      },
+      "key": "D",
+      "rationale_th": "-ed เปลี่ยนแค่กาล ไม่เปลี่ยนชนิดคำ จึงเป็น inflectional",
+      "distractor_notes_th": {
+        "A": "derivational สร้างคำใหม่/เปลี่ยนชนิดคำ เช่น -ness",
+        "B": "-ed อยู่ลำพังไม่ได้ จึงเป็น bound",
+        "C": "root คือ walk"
+      },
+      "trick_th": "-s -ed -ing -er(เปรียบเทียบ) → inflectional",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the word \"walked\", the morpheme \"-ed\" is ______."
+    },
+    {
+      "item_id": "KRU-K06-P12",
+      "section": "linguistics",
+      "question_type": "linguistics_terms",
+      "rule": "LI1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "phonology",
+        "B": "semantics",
+        "C": "morphology",
+        "D": "syntax"
+      },
+      "key": "D",
+      "rationale_th": "syntax = วากยสัมพันธ์ การเรียงคำเป็นประโยค",
+      "distractor_notes_th": {
+        "A": "phonology = ระบบเสียง",
+        "B": "semantics = ความหมาย",
+        "C": "morphology = การสร้างคำ"
+      },
+      "trick_th": "sentence → syntax · word parts → morphology",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The study of how words combine to form sentences is called ______."
+    }
+  ]
+}

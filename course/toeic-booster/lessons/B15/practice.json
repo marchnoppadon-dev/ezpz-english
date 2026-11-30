@@ -1,0 +1,449 @@
+{
+  "set_id": "BST-B15-P",
+  "lesson": "B15",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the 3 questions, play the talk (up to 2 times), answer, then see the transcript",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "BST-B15-PT01",
+      "talk_type": "meeting_excerpt",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "UK"
+      },
+      "script": [
+        "Thanks for coming, everyone. I want to talk about the customer survey results.",
+        "Overall, ratings went up, but many people commented on our delivery times.",
+        "Now, our competitor guarantees delivery in two days. We currently take five.",
+        "So I've asked the logistics team to look into a new courier service. They'll present their findings at next Monday's meeting.",
+        "Before then, please read through the survey comments I've shared in the team folder."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B15-PT01-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "What is the talk mainly about?",
+          "options": {
+            "A": "Customer survey results",
+            "B": "A new product",
+            "C": "Staff training",
+            "D": "An office move"
+          },
+          "key": "A",
+          "rationale_th": "talk about the customer survey results",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "หัวข้อในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT01-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L1",
+          "question": "Why does the speaker say, \"our competitor guarantees delivery in two days\"?",
+          "options": {
+            "A": "To praise a partner company",
+            "B": "To show that their own delivery is too slow",
+            "C": "To announce a new service",
+            "D": "To suggest hiring the competitor"
+          },
+          "key": "B",
+          "rationale_th": "ประโยคถัดไป We currently take five = เทียบเพื่อชี้ว่าช้า",
+          "distractor_notes_th": {
+            "A": "คู่แข่ง ไม่ใช่พาร์ทเนอร์",
+            "C": "ไม่ได้ประกาศบริการใหม่",
+            "D": "จะหาบริษัทขนส่งใหม่ ไม่ใช่จ้างคู่แข่ง"
+          },
+          "trick_th": "เปรียบเทียบกับคู่แข่ง → ชี้ปัญหาของตัวเอง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT01-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "request",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L2",
+          "question": "What are listeners asked to do before Monday?",
+          "options": {
+            "A": "Contact a courier",
+            "B": "Prepare a presentation",
+            "C": "Read survey comments",
+            "D": "Call customers"
+          },
+          "key": "C",
+          "rationale_th": "Before then, please read through the survey comments",
+          "distractor_notes_th": {
+            "A": "ทีมโลจิสติกส์ทำ",
+            "B": "ทีมโลจิสติกส์นำเสนอ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Before then, please... → สิ่งที่ผู้ฟังต้องทำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-PT02",
+      "talk_type": "news_report",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "US"
+      },
+      "script": [
+        "And now for local business news. Bay City's oldest bookstore, Page and Quill, will close its doors at the end of the month after sixty years.",
+        "Owner Ruth Kim says rising rent made it impossible to stay at its current downtown location.",
+        "But fans shouldn't worry too much. Kim plans to reopen in a smaller space near the university next spring, with a café inside.",
+        "Until the store closes, all books are forty percent off."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B15-PT02-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "What is the news report mainly about?",
+          "options": {
+            "A": "An event at the university",
+            "B": "The opening of a new café chain",
+            "C": "A new city law on rent",
+            "D": "A change at a local bookstore"
+          },
+          "key": "D",
+          "rationale_th": "ร้านหนังสือปิดที่เดิมและจะเปิดใหม่",
+          "distractor_notes_th": {
+            "A": "มหาวิทยาลัยเป็นที่ตั้งใหม่",
+            "B": "คาเฟ่อยู่ในร้านใหม่",
+            "C": "ค่าเช่าเป็นเหตุผล ไม่ใช่กฎหมาย"
+          },
+          "trick_th": "ข่าว → ประโยคแรกบอกเรื่องหลัก",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT02-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L1",
+          "question": "Why does the speaker say, \"fans shouldn't worry too much\"?",
+          "options": {
+            "A": "The store will reopen elsewhere",
+            "B": "The rent will be lowered",
+            "C": "Books will be sold online",
+            "D": "The owner will retire"
+          },
+          "key": "A",
+          "rationale_th": "ประโยคหลัง: จะเปิดใหม่ใกล้มหาวิทยาลัย",
+          "distractor_notes_th": {
+            "B": "ค่าเช่าขึ้น",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "เจ้าของจะเปิดร้านใหม่"
+          },
+          "trick_th": "ประโยคปลอบใจ → ข่าวดีในประโยคถัดไป",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT02-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L5",
+          "question": "What is offered until the store closes?",
+          "options": {
+            "A": "Free coffee",
+            "B": "A discount on books",
+            "C": "Free delivery",
+            "D": "Membership cards"
+          },
+          "key": "B",
+          "rationale_th": "all books are forty percent off",
+          "distractor_notes_th": {
+            "A": "คาเฟ่อยู่ร้านใหม่",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "percent off = discount",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-PT03",
+      "talk_type": "tour",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "Before we go into the next gallery, a quick reminder: flash photography isn't allowed in there, because it can damage the old paintings.",
+        "The gallery is also quite dark, so watch your step on the way in.",
+        "We'll spend about twenty minutes inside. After that, we'll head to the gift shop, where you can use the coupon you got with your ticket.",
+        "OK, follow me, please."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B15-PT03-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "location",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "Where most likely are the listeners?",
+          "options": {
+            "A": "At a photography class",
+            "B": "At a theater",
+            "C": "At a museum",
+            "D": "At an airport shop"
+          },
+          "key": "C",
+          "rationale_th": "gallery, old paintings = พิพิธภัณฑ์",
+          "distractor_notes_th": {
+            "A": "ถ่ายรูปเป็นข้อห้าม",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ร้านของที่ระลึกในพิพิธภัณฑ์"
+          },
+          "trick_th": "gallery + paintings → museum",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT03-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L1",
+          "question": "Why does the speaker mention that the gallery is dark?",
+          "options": {
+            "A": "To explain why photos are bad",
+            "B": "To ask for a flashlight",
+            "C": "To recommend a different gallery",
+            "D": "To warn listeners to be careful"
+          },
+          "key": "D",
+          "rationale_th": "so watch your step = ระวัง",
+          "distractor_notes_th": {
+            "A": "เหตุผลห้ามแฟลชคือภาพเสียหาย",
+            "B": "ไม่ได้ขอไฟฉาย",
+            "C": "ไม่ได้แนะนำห้องอื่น"
+          },
+          "trick_th": "so + คำสั่ง → เตือน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT03-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L2",
+          "question": "What will listeners do after the gallery?",
+          "options": {
+            "A": "Take photos",
+            "B": "Visit the gift shop",
+            "C": "Buy tickets",
+            "D": "Watch a film"
+          },
+          "key": "B",
+          "rationale_th": "After that, we'll head to the gift shop",
+          "distractor_notes_th": {
+            "A": "ห้ามแฟลช",
+            "C": "มีตั๋วแล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "After that → สิ่งที่ทำต่อ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-PT04",
+      "talk_type": "voicemail",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "CA"
+      },
+      "script": [
+        "Hi Sophie, it's Mark from Eastgate Events, about your company dinner on the fifteenth.",
+        "You asked for the Standard package, but it doesn't include dessert, and you mentioned that dessert was important to your team.",
+        "The next package up does include it, and it's only seven dollars more per person.",
+        "I'll hold the booking until Friday. Let me know which one you'd like."
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Catering Packages",
+        "columns": [
+          "Package",
+          "Price per person"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "$18"
+          ],
+          [
+            "Standard",
+            "$25"
+          ],
+          [
+            "Premium",
+            "$32"
+          ],
+          [
+            "Deluxe",
+            "$40"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B15-PT04-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "Why is the speaker calling?",
+          "options": {
+            "A": "To discuss a catering choice",
+            "B": "To confirm a payment",
+            "C": "To cancel an event",
+            "D": "To change a date"
+          },
+          "key": "A",
+          "rationale_th": "แพ็กเกจที่เลือกไม่มีของหวาน เสนออีกแพ็กเกจ",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้ยกเลิก",
+            "D": "วันที่เดิม"
+          },
+          "trick_th": "voicemail → เหตุผลที่โทรใน 2 ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT04-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L5",
+          "question": "Look at the graphic. Which price does the speaker recommend?",
+          "options": {
+            "A": "$18",
+            "B": "$25",
+            "C": "$32",
+            "D": "$40"
+          },
+          "key": "C",
+          "rationale_th": "ขั้นถัดจาก Standard ($25) คือ Premium $32 (+$7)",
+          "distractor_notes_th": {
+            "A": "Basic",
+            "B": "Standard ที่ไม่มีของหวาน",
+            "D": "Deluxe ไม่ใช่ขั้นถัดไป"
+          },
+          "trick_th": "the next package up → แถวถัดไปในตาราง (ยืนยันด้วย +$7)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-PT04-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L2",
+          "question": "What will the speaker do until Friday?",
+          "options": {
+            "A": "Send a menu",
+            "B": "Visit the venue",
+            "C": "Prepare a sample",
+            "D": "Hold the booking"
+          },
+          "key": "D",
+          "rationale_th": "I'll hold the booking until Friday",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "until Friday → ประโยคที่มีคำนี้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

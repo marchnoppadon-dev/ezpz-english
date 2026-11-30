@@ -1,0 +1,396 @@
+{
+  "set_id": "BST-B10-P",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_directions": 2.0,
+    "after_intro": 1.0,
+    "between_turns": 0.3,
+    "after_conversation": 1.5,
+    "after_number": 0.3,
+    "after_question": 8,
+    "after_graphic_question": 12
+  },
+  "exam_file": "BST-B10-P_exam.mp3",
+  "exam_duration_sec": 334.8,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 22.22
+    },
+    {
+      "segment": "BST-B10-PC01:intro",
+      "start": 24.22,
+      "end": 30.37
+    },
+    {
+      "segment": "BST-B10-PC01:line0",
+      "start": 31.37,
+      "end": 37.68,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC01:line1",
+      "start": 37.98,
+      "end": 43.31,
+      "speaker": "M1"
+    },
+    {
+      "segment": "BST-B10-PC01:line2",
+      "start": 43.61,
+      "end": 48.89,
+      "speaker": "M2"
+    },
+    {
+      "segment": "BST-B10-PC01:line3",
+      "start": 49.19,
+      "end": 55.57,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC01:line4",
+      "start": 55.87,
+      "end": 58.46,
+      "speaker": "M1"
+    },
+    {
+      "segment": "BST-B10-PC01-1:question",
+      "start": 59.96,
+      "end": 65.0,
+      "number": 1
+    },
+    {
+      "segment": "BST-B10-PC01-2:question",
+      "start": 73.0,
+      "end": 80.56,
+      "number": 2
+    },
+    {
+      "segment": "BST-B10-PC01-3:question",
+      "start": 92.56,
+      "end": 97.2,
+      "number": 3
+    },
+    {
+      "segment": "BST-B10-PC02:intro",
+      "start": 105.2,
+      "end": 109.73
+    },
+    {
+      "segment": "BST-B10-PC02:line0",
+      "start": 110.73,
+      "end": 117.38,
+      "speaker": "M"
+    },
+    {
+      "segment": "BST-B10-PC02:line1",
+      "start": 117.68,
+      "end": 125.26,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC02:line2",
+      "start": 125.56,
+      "end": 130.6,
+      "speaker": "M"
+    },
+    {
+      "segment": "BST-B10-PC02:line3",
+      "start": 130.9,
+      "end": 136.69,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC02-1:question",
+      "start": 138.19,
+      "end": 142.6,
+      "number": 4
+    },
+    {
+      "segment": "BST-B10-PC02-2:question",
+      "start": 150.6,
+      "end": 155.72,
+      "number": 5
+    },
+    {
+      "segment": "BST-B10-PC02-3:question",
+      "start": 163.72,
+      "end": 167.84,
+      "number": 6
+    },
+    {
+      "segment": "BST-B10-PC03:intro",
+      "start": 175.84,
+      "end": 182.16
+    },
+    {
+      "segment": "BST-B10-PC03:line0",
+      "start": 183.16,
+      "end": 189.8,
+      "speaker": "M1"
+    },
+    {
+      "segment": "BST-B10-PC03:line1",
+      "start": 190.1,
+      "end": 196.44,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC03:line2",
+      "start": 196.74,
+      "end": 205.26,
+      "speaker": "M2"
+    },
+    {
+      "segment": "BST-B10-PC03:line3",
+      "start": 205.56,
+      "end": 214.7,
+      "speaker": "W"
+    },
+    {
+      "segment": "BST-B10-PC03-1:question",
+      "start": 216.2,
+      "end": 220.5,
+      "number": 7
+    },
+    {
+      "segment": "BST-B10-PC03-2:question",
+      "start": 228.5,
+      "end": 236.23,
+      "number": 8
+    },
+    {
+      "segment": "BST-B10-PC03-3:question",
+      "start": 248.23,
+      "end": 253.82,
+      "number": 9
+    },
+    {
+      "segment": "BST-B10-PC04:intro",
+      "start": 261.82,
+      "end": 267.48
+    },
+    {
+      "segment": "BST-B10-PC04:line0",
+      "start": 268.48,
+      "end": 271.05,
+      "speaker": "W1"
+    },
+    {
+      "segment": "BST-B10-PC04:line1",
+      "start": 271.35,
+      "end": 278.62,
+      "speaker": "M"
+    },
+    {
+      "segment": "BST-B10-PC04:line2",
+      "start": 278.92,
+      "end": 286.44,
+      "speaker": "W2"
+    },
+    {
+      "segment": "BST-B10-PC04:line3",
+      "start": 286.74,
+      "end": 291.22,
+      "speaker": "W1"
+    },
+    {
+      "segment": "BST-B10-PC04:line4",
+      "start": 291.52,
+      "end": 295.53,
+      "speaker": "W2"
+    },
+    {
+      "segment": "BST-B10-PC04-1:question",
+      "start": 297.03,
+      "end": 301.74,
+      "number": 10
+    },
+    {
+      "segment": "BST-B10-PC04-2:question",
+      "start": 309.74,
+      "end": 314.42,
+      "number": 11
+    },
+    {
+      "segment": "BST-B10-PC04-3:question",
+      "start": 322.42,
+      "end": 326.76,
+      "number": 12
+    }
+  ],
+  "conversations": [
+    {
+      "conv_id": "BST-B10-PC01",
+      "practice_file": "conversations/BST-B10-PC01.mp3",
+      "voices": {
+        "W": "en-GB-SoniaNeural",
+        "M1": "en-US-AndrewNeural",
+        "M2": "en-AU-WilliamMultilingualNeural"
+      },
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B10-PC01:line0",
+          "start": 0.0,
+          "end": 6.31,
+          "speaker": "W"
+        },
+        {
+          "segment": "BST-B10-PC01:line1",
+          "start": 6.61,
+          "end": 11.94,
+          "speaker": "M1"
+        },
+        {
+          "segment": "BST-B10-PC01:line2",
+          "start": 12.24,
+          "end": 17.52,
+          "speaker": "M2"
+        },
+        {
+          "segment": "BST-B10-PC01:line3",
+          "start": 17.82,
+          "end": 24.2,
+          "speaker": "W"
+        },
+        {
+          "segment": "BST-B10-PC01:line4",
+          "start": 24.5,
+          "end": 27.1,
+          "speaker": "M1"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC02",
+      "practice_file": "conversations/BST-B10-PC02.mp3",
+      "voices": {
+        "M": "en-CA-LiamNeural",
+        "W": "en-US-EmmaNeural"
+      },
+      "numbers": [
+        4,
+        5,
+        6
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B10-PC02:line0",
+          "start": 0.0,
+          "end": 6.65,
+          "speaker": "M"
+        },
+        {
+          "segment": "BST-B10-PC02:line1",
+          "start": 6.95,
+          "end": 14.53,
+          "speaker": "W"
+        },
+        {
+          "segment": "BST-B10-PC02:line2",
+          "start": 14.83,
+          "end": 19.87,
+          "speaker": "M"
+        },
+        {
+          "segment": "BST-B10-PC02:line3",
+          "start": 20.17,
+          "end": 25.96,
+          "speaker": "W"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC03",
+      "practice_file": "conversations/BST-B10-PC03.mp3",
+      "voices": {
+        "M1": "en-GB-RyanNeural",
+        "W": "en-AU-NatashaNeural",
+        "M2": "en-US-AndrewNeural"
+      },
+      "numbers": [
+        7,
+        8,
+        9
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B10-PC03:line0",
+          "start": 0.0,
+          "end": 6.65,
+          "speaker": "M1"
+        },
+        {
+          "segment": "BST-B10-PC03:line1",
+          "start": 6.95,
+          "end": 13.28,
+          "speaker": "W"
+        },
+        {
+          "segment": "BST-B10-PC03:line2",
+          "start": 13.58,
+          "end": 22.1,
+          "speaker": "M2"
+        },
+        {
+          "segment": "BST-B10-PC03:line3",
+          "start": 22.4,
+          "end": 31.55,
+          "speaker": "W"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC04",
+      "practice_file": "conversations/BST-B10-PC04.mp3",
+      "voices": {
+        "W1": "en-US-EmmaNeural",
+        "M": "en-GB-RyanNeural",
+        "W2": "en-CA-ClaraNeural"
+      },
+      "numbers": [
+        10,
+        11,
+        12
+      ],
+      "practice_timeline": [
+        {
+          "segment": "BST-B10-PC04:line0",
+          "start": 0.0,
+          "end": 2.57,
+          "speaker": "W1"
+        },
+        {
+          "segment": "BST-B10-PC04:line1",
+          "start": 2.87,
+          "end": 10.14,
+          "speaker": "M"
+        },
+        {
+          "segment": "BST-B10-PC04:line2",
+          "start": 10.44,
+          "end": 17.95,
+          "speaker": "W2"
+        },
+        {
+          "segment": "BST-B10-PC04:line3",
+          "start": 18.25,
+          "end": 22.74,
+          "speaker": "W1"
+        },
+        {
+          "segment": "BST-B10-PC04:line4",
+          "start": 23.04,
+          "end": 27.05,
+          "speaker": "W2"
+        }
+      ]
+    }
+  ]
+}

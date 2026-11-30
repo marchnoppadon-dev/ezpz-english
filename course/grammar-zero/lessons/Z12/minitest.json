@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z12-M",
+  "lesson": "Z12",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z12-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "My car ______ right now.",
+      "options": {
+        "A": "is washing",
+        "B": "washes",
+        "C": "is being washed",
+        "D": "was washed by"
+      },
+      "key": "C",
+      "rationale_th": "กำลังถูกล้าง → is being + V3",
+      "distractor_notes_th": {
+        "A": "รถล้างตัวเองไม่ได้",
+        "B": "รถล้างตัวเองไม่ได้",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "now + ถูกทำ → is being V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The results ______ tomorrow.",
+      "options": {
+        "A": "are announced at",
+        "B": "announced",
+        "C": "will announce",
+        "D": "will be announced"
+      },
+      "key": "D",
+      "rationale_th": "will be + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "tomorrow เป็นอนาคต",
+        "C": "ผลประกาศตัวเองไม่ได้"
+      },
+      "trick_th": "will be V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Seat belts must ______ at all times.",
+      "options": {
+        "A": "be worn",
+        "B": "worn",
+        "C": "be wore",
+        "D": "wear"
+      },
+      "key": "A",
+      "rationale_th": "must + be + V3 (wear-wore-worn)",
+      "distractor_notes_th": {
+        "B": "หลัง must ต้องมี be",
+        "C": "wore เป็น V2",
+        "D": "เข็มขัดใส่ตัวเองไม่ได้"
+      },
+      "trick_th": "modal + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "All the cakes ______ before I arrived.",
+      "options": {
+        "A": "have been eaten",
+        "B": "had been eaten",
+        "C": "were eating",
+        "D": "had eaten"
+      },
+      "key": "B",
+      "rationale_th": "ถูกกินหมดก่อนฉันมาถึง → had been + V3",
+      "distractor_notes_th": {
+        "A": "arrived เป็นอดีต",
+        "C": "ความหมายผิด",
+        "D": "เค้กกินตัวเองไม่ได้"
+      },
+      "trick_th": "had been V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "______ English spoken in Singapore?",
+      "options": {
+        "A": "Has",
+        "B": "Does",
+        "C": "Are",
+        "D": "Is"
+      },
+      "key": "D",
+      "rationale_th": "คำถาม passive ปัจจุบัน → Is + S + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายเป็นปัจจุบันทั่วไป",
+        "B": "spoken เป็น V3 ใช้ be",
+        "C": "English เอกพจน์"
+      },
+      "trick_th": "ย้าย be ไปหน้า",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Ten people ______ for the job so far.",
+      "options": {
+        "A": "have been interviewed",
+        "B": "has been interviewed",
+        "C": "have interviewed",
+        "D": "are interviewing"
+      },
+      "key": "A",
+      "rationale_th": "so far + ถูกสัมภาษณ์ → have been + V3",
+      "distractor_notes_th": {
+        "B": "ten people พหูพจน์",
+        "C": "ผู้สมัครไม่ได้เป็นผู้สัมภาษณ์",
+        "D": "ความหมายผิด"
+      },
+      "trick_th": "have been V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The suspect ______ by the police when I saw him.",
+      "options": {
+        "A": "is being questioned",
+        "B": "was being questioned",
+        "C": "was questioning",
+        "D": "questioned at"
+      },
+      "key": "B",
+      "rationale_th": "อดีต + กำลังถูกสอบสวน → was being + V3",
+      "distractor_notes_th": {
+        "A": "saw เป็นอดีต",
+        "C": "ผู้ต้องสงสัยถูกสอบสวน ไม่ได้เป็นผู้สอบ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "was being V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My phone ______ broken when I dropped it.",
+      "options": {
+        "A": "get",
+        "B": "has",
+        "C": "got",
+        "D": "was get"
+      },
+      "key": "C",
+      "rationale_th": "get + V3 อดีต → got broken",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "B": "has broken ผิดความหมายและผิด tense",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "got + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

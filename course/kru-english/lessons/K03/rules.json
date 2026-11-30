@@ -1,0 +1,10 @@
+{
+  "RC1": "who (ประธาน) / whom (กรรม) / whose + คำนาม / which (สิ่งของ) · ตัดอนุประโยคแทรกออกก่อนตัดสิน",
+  "RC2": "non-defining (มี , คั่น) ห้ามใช้ that · บุพบท + whom / which (to whom, in which)",
+  "RC3": "ลดรูป relative clause: ผู้กระทำ → V-ing (students taking part) · ถูกกระทำ → V3 (the book published by...)",
+  "IV1": "คำปฏิเสธ/จำกัดขึ้นต้น (Never, Seldom, Hardly, Not only, Only after, No sooner) → กริยาช่วย + ประธาน · No sooner ... than",
+  "IV2": "so + คุณศัพท์/กริยาวิเศษณ์ + that · such (a/an) + คุณศัพท์ + คำนาม + that",
+  "AG1": "each / every / either / neither (of) → กริยาเอกพจน์ · either/neither ... or/nor → ผันตามคำนามที่ชิดกริยา",
+  "AG2": "the number of + พหูพจน์ → กริยาเอกพจน์ · a number of + พหูพจน์ → กริยาพหูพจน์",
+  "AG3": "A as well as / along with / together with B → ผันตาม A (ตัวหน้า)"
+}

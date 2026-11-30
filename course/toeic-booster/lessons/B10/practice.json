@@ -1,0 +1,577 @@
+{
+  "set_id": "BST-B10-P",
+  "lesson": "B10",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the 3 questions, play the conversation (up to 2 times), answer, then see the transcript",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "BST-B10-PC01",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M1",
+          "gender": "M",
+          "accent": "US"
+        },
+        {
+          "label": "M2",
+          "gender": "M",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "So, we need a venue for the year-end party. Last year about a hundred people came."
+        },
+        {
+          "speaker": "M1",
+          "text": "This year we have new staff in the Osaka office, so I'd plan for about a hundred and forty."
+        },
+        {
+          "speaker": "M2",
+          "text": "Then the two smaller rooms are out. I'd go with the cheaper of the remaining two."
+        },
+        {
+          "speaker": "W",
+          "text": "Agreed. Ken, could you call them today to check whether December twentieth is available?"
+        },
+        {
+          "speaker": "M1",
+          "text": "Sure, I'll do that after lunch."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Venue Options",
+        "columns": [
+          "Venue",
+          "Capacity",
+          "Price"
+        ],
+        "rows": [
+          [
+            "Garden Hall",
+            "80",
+            "$1,200"
+          ],
+          [
+            "Lakeview Room",
+            "120",
+            "$1,800"
+          ],
+          [
+            "Sky Terrace",
+            "150",
+            "$2,500"
+          ],
+          [
+            "Harbor Suite",
+            "200",
+            "$3,000"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B10-PC01-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "Why does Ken expect more guests this year?",
+          "options": {
+            "A": "The party will be longer",
+            "B": "The company has new staff",
+            "C": "Clients will be invited",
+            "D": "Families can attend"
+          },
+          "key": "B",
+          "rationale_th": "new staff in the Osaka office",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Ken = ผู้ชายที่ถูกเรียกชื่อ และเป็นคนพูดเรื่องจำนวนคน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC01-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z4",
+          "question": "Look at the graphic. Which venue will the speakers most likely choose?",
+          "options": {
+            "A": "Garden Hall",
+            "B": "Lakeview Room",
+            "C": "Sky Terrace",
+            "D": "Harbor Suite"
+          },
+          "key": "C",
+          "rationale_th": "ต้องจุ 140 คน เหลือ Sky Terrace กับ Harbor Suite เลือกตัวที่ถูกกว่า = Sky Terrace",
+          "distractor_notes_th": {
+            "A": "จุแค่ 80",
+            "B": "จุแค่ 120",
+            "D": "แพงกว่า"
+          },
+          "trick_th": "กรอง 2 ขั้น: ความจุ ≥ 140 → ราคาถูกกว่า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC01-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "request",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "What does the woman ask Ken to do?",
+          "options": {
+            "A": "Check a date",
+            "B": "Send invitations",
+            "C": "Order food",
+            "D": "Visit the venue"
+          },
+          "key": "A",
+          "rationale_th": "check whether December twentieth is available",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ให้โทร ไม่ใช่ไปดู"
+          },
+          "trick_th": "ask X to do → Could you...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC02",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, I'm here for the two o'clock interview with Ms. Ortega. My name is Jun Ito."
+        },
+        {
+          "speaker": "W",
+          "text": "Welcome, Mr. Ito. Ms. Ortega is running a little late from another meeting. Can I get you some water while you wait?"
+        },
+        {
+          "speaker": "M",
+          "text": "No, thank you. Is there somewhere I can review my notes?"
+        },
+        {
+          "speaker": "W",
+          "text": "Sure, you can use the small meeting room by the window. I'll let you know as soon as she's ready."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B10-PC02-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "speaker_job",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z2",
+          "question": "Who most likely is the woman?",
+          "options": {
+            "A": "A job applicant",
+            "B": "A receptionist",
+            "C": "A human resources director",
+            "D": "A taxi driver"
+          },
+          "key": "B",
+          "rationale_th": "ต้อนรับผู้มาสัมภาษณ์และพาไปรอ = พนักงานต้อนรับ",
+          "distractor_notes_th": {
+            "A": "ผู้ชายเป็นผู้สมัคร",
+            "C": "Ms. Ortega น่าจะเป็นผู้สัมภาษณ์",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "ดูจากสิ่งที่ทำ (ต้อนรับ ให้รอ) ไม่ใช่ชื่อที่ได้ยิน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC02-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What does the woman say about Ms. Ortega?",
+          "options": {
+            "A": "She has left the office",
+            "B": "She has canceled the interview",
+            "C": "She is in another meeting",
+            "D": "She will call Mr. Ito later"
+          },
+          "key": "C",
+          "rationale_th": "running a little late from another meeting",
+          "distractor_notes_th": {
+            "A": "ยังอยู่ในออฟฟิศ",
+            "B": "แค่ช้า",
+            "D": "ผู้หญิงจะเป็นคนแจ้ง"
+          },
+          "trick_th": "running late from another meeting = still in a meeting",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC02-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "Where will the man wait?",
+          "options": {
+            "A": "In the lobby",
+            "B": "In Ms. Ortega's office",
+            "C": "At a café",
+            "D": "In a meeting room"
+          },
+          "key": "D",
+          "rationale_th": "use the small meeting room by the window",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ประโยคสุดท้ายบอกที่รอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC03",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M1",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        },
+        {
+          "label": "M2",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Linda, the River Mall store just called. They're closed on Tuesday for renovation."
+        },
+        {
+          "speaker": "W",
+          "text": "Then we'll have to move their delivery. What about switching with the Thursday store?"
+        },
+        {
+          "speaker": "M2",
+          "text": "That won't work. Station Square needs its stock before the weekend sale. But Park Avenue told me they have plenty of stock, so they could wait."
+        },
+        {
+          "speaker": "W",
+          "text": "OK, then River Mall gets Park Avenue's day, and Park Avenue moves to Tuesday. I'll update the drivers."
+        }
+      ],
+      "graphic": {
+        "type": "schedule",
+        "title": "Delivery Schedule – Week of March 10",
+        "columns": [
+          "Day",
+          "Store"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "Central Plaza"
+          ],
+          [
+            "Tuesday",
+            "River Mall"
+          ],
+          [
+            "Wednesday",
+            "Park Avenue"
+          ],
+          [
+            "Thursday",
+            "Station Square"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B10-PC03-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What problem is mentioned?",
+          "options": {
+            "A": "A store will be closed",
+            "B": "A truck has broken down",
+            "C": "A shipment was lost",
+            "D": "A driver is sick"
+          },
+          "key": "A",
+          "rationale_th": "closed on Tuesday for renovation",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ปัญหาอยู่ในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC03-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z3",
+          "question": "Look at the graphic. On which day will River Mall now receive its delivery?",
+          "options": {
+            "A": "Monday",
+            "B": "Tuesday",
+            "C": "Wednesday",
+            "D": "Thursday"
+          },
+          "key": "C",
+          "rationale_th": "River Mall ได้วันของ Park Avenue = วันพุธ",
+          "distractor_notes_th": {
+            "A": "Central Plaza",
+            "B": "วันเดิมที่ปิด",
+            "D": "Station Square ไม่สลับ"
+          },
+          "trick_th": "แผนเดิม → ข้อเสนอที่ถูกปฏิเสธ → แผนสุดท้าย (ตอบแผนสุดท้าย)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC03-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "Why can't Station Square's delivery be changed?",
+          "options": {
+            "A": "It is closed for renovation",
+            "B": "It has plenty of stock",
+            "C": "It is too far away",
+            "D": "It is having a sale soon"
+          },
+          "key": "D",
+          "rationale_th": "needs its stock before the weekend sale",
+          "distractor_notes_th": {
+            "A": "River Mall ปิด",
+            "B": "Park Avenue มีสต็อกพอ",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ระวังข้อมูลของร้านอื่นในตัวเลือก",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-PC04",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W1",
+          "gender": "F",
+          "accent": "US"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "W2",
+          "gender": "F",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Have you two tried the new expense app yet?"
+        },
+        {
+          "speaker": "M",
+          "text": "I have. Submitting receipts is much faster now. You just take a photo."
+        },
+        {
+          "speaker": "W2",
+          "text": "I haven't. I'm still using the old paper forms. Is there a guide somewhere?"
+        },
+        {
+          "speaker": "W1",
+          "text": "There's a short training session on Thursday at four. I'll send you the link."
+        },
+        {
+          "speaker": "W2",
+          "text": "Perfect. Thursday works for me."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B10-PC04-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "A new expense app",
+            "B": "A travel policy",
+            "C": "A photography class",
+            "D": "A budget meeting"
+          },
+          "key": "A",
+          "rationale_th": "the new expense app",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ถ่ายรูปใบเสร็จ ไม่ใช่คลาสถ่ายภาพ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "หัวข้ออยู่ในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC04-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What does the man say about the app?",
+          "options": {
+            "A": "It is expensive",
+            "B": "It saves time",
+            "C": "It needs an update",
+            "D": "It is hard to install"
+          },
+          "key": "B",
+          "rationale_th": "much faster now = ประหยัดเวลา",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "much faster = saves time (paraphrase)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-PC04-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "What will one of the women do?",
+          "options": {
+            "A": "Lead a training session",
+            "B": "Collect paper forms",
+            "C": "Take some photos",
+            "D": "Send a link"
+          },
+          "key": "D",
+          "rationale_th": "I'll send you the link",
+          "distractor_notes_th": {
+            "A": "บอกว่ามีอบรม ไม่ได้บอกว่าจะสอน",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ผู้ชายพูดถึงการถ่ายรูป"
+          },
+          "trick_th": "I'll... = สิ่งที่จะทำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

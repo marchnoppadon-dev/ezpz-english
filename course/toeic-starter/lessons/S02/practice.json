@@ -1,0 +1,420 @@
+{
+  "set_id": "STR-S02-P",
+  "lesson": "S02",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S02-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_much",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N3",
+      "prompt_text": "How much is this coffee?",
+      "responses": {
+        "A": "It's forty-five baht.",
+        "B": "It's very hot.",
+        "C": "Two cups, please."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "How much ถามราคา ตอบ 45 บาท",
+      "distractor_notes_th": {
+        "B": "ตอบลักษณะกาแฟ ไม่ใช่ราคา",
+        "C": "ตอบจำนวนที่สั่ง"
+      },
+      "trick_th": "How much → ฟังหาคำว่า baht / dollars",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_time",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N2",
+      "prompt_text": "What time does the bank open?",
+      "responses": {
+        "A": "It's open today.",
+        "B": "At half past eight.",
+        "C": "For two hours."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "What time ถามเวลา half past eight = 8:30",
+      "distractor_notes_th": {
+        "A": "ทวนคำ open แต่ไม่บอกเวลา",
+        "C": "ตอบระยะเวลา (How long)"
+      },
+      "trick_th": "What time → At + เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "when",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N4",
+      "prompt_text": "When is your birthday?",
+      "responses": {
+        "A": "I'm twenty-five.",
+        "B": "It's a big party.",
+        "C": "On June twelfth."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "When is your birthday ถามวันที่ ตอบ On June twelfth",
+      "distractor_notes_th": {
+        "A": "ตอบอายุ (How old)",
+        "B": "ทวนเรื่องงานเลี้ยง ไม่ได้บอกวัน"
+      },
+      "trick_th": "When → On + วันที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_many",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N5",
+      "prompt_text": "How many people work in your office?",
+      "responses": {
+        "A": "About fifteen.",
+        "B": "At five o'clock.",
+        "C": "It's on the fifth floor."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "How many ถามจำนวน ตอบประมาณ 15 คน",
+      "distractor_notes_th": {
+        "B": "ตอบเวลา",
+        "C": "ตอบชั้น (Where)"
+      },
+      "trick_th": "How many → ตัวเลขจำนวน ไม่มี o'clock หรือ floor",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_info",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N5",
+      "prompt_text": "What's your phone number?",
+      "responses": {
+        "A": "Very well, thanks.",
+        "B": "It's 081-234-5678.",
+        "C": "I have two phones."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ถามเบอร์โทร ตอบเป็นตัวเลขทีละตัว",
+      "distractor_notes_th": {
+        "A": "ตอบ How are you",
+        "C": "ทวนคำ phone แต่บอกจำนวนเครื่อง"
+      },
+      "trick_th": "phone number → ตัวเลขยาว อ่านทีละตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_time",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N2",
+      "prompt_text": "What time is it now?",
+      "responses": {
+        "A": "It's Monday.",
+        "B": "Yes, I have time.",
+        "C": "It's quarter past ten."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ถามเวลาตอนนี้ quarter past ten = 10:15",
+      "distractor_notes_th": {
+        "A": "ตอบวัน",
+        "B": "ทวนคำ time และตอบ Yes ซึ่งใช้กับคำถาม What ไม่ได้"
+      },
+      "trick_th": "What time → เวลา · คำถาม What ห้ามตอบ Yes",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_much",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N3",
+      "prompt_text": "How much are the tickets?",
+      "responses": {
+        "A": "Ten dollars each.",
+        "B": "Two tickets, please.",
+        "C": "At the ticket office."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ถามราคาตั๋ว ตอบใบละ 10 ดอลลาร์",
+      "distractor_notes_th": {
+        "B": "ทวนคำ tickets แต่บอกจำนวน",
+        "C": "ทวนคำ ticket แต่บอกสถานที่"
+      },
+      "trick_th": "ตัวที่ทวนคำในคำถามมักเป็นตัวลวง How much → ราคา",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_info",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N4",
+      "prompt_text": "What's the date today?",
+      "responses": {
+        "A": "It's sunny.",
+        "B": "It's May the third.",
+        "C": "It's three o'clock."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ถามวันที่ ตอบ May the third",
+      "distractor_notes_th": {
+        "A": "ตอบอากาศ",
+        "C": "ตอบเวลา ใช้คำว่า three ให้สับสน"
+      },
+      "trick_th": "date = วันที่ · time = เวลา อย่าสับสน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_old",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N5",
+      "prompt_text": "How old is your son?",
+      "responses": {
+        "A": "He's at school.",
+        "B": "He's very tall.",
+        "C": "He's seven."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "How old ถามอายุ ตอบ 7 ขวบ",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่",
+        "B": "ตอบรูปร่าง"
+      },
+      "trick_th": "How old → ตัวเลขอายุ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N2",
+      "prompt_text": "When does the train leave?",
+      "responses": {
+        "A": "At quarter to six.",
+        "B": "From platform two.",
+        "C": "It takes an hour."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "When ถามเวลา quarter to six = 5:45",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่ขึ้นรถ",
+        "C": "ตอบระยะเวลาเดินทาง"
+      },
+      "trick_th": "When → เวลา · quarter to six = อีก 15 นาทีหกโมง = 5:45",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N4",
+      "prompt_text": "When is the meeting?",
+      "responses": {
+        "A": "In the meeting room.",
+        "B": "On Friday morning.",
+        "C": "With the manager."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "When ถามเวลา ตอบวันศุกร์ตอนเช้า",
+      "distractor_notes_th": {
+        "A": "ทวนคำ meeting บอกสถานที่",
+        "C": "ตอบว่ากับใคร"
+      },
+      "trick_th": "When → On + วัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_many",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N5",
+      "prompt_text": "How many copies do you need?",
+      "responses": {
+        "A": "Yes, I need them.",
+        "B": "At the copy machine.",
+        "C": "Twenty, please."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "How many ถามจำนวน ตอบ 20 ชุด",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes ใช้กับคำถาม How ไม่ได้",
+        "B": "ทวนรากคำ copy บอกสถานที่"
+      },
+      "trick_th": "How many → ตัวเลข ตัด Yes และตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_much",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N3",
+      "prompt_text": "How much does the bus cost?",
+      "responses": {
+        "A": "It's twelve baht.",
+        "B": "It leaves every ten minutes.",
+        "C": "Bus number eight."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ถามค่ารถ ตอบ 12 บาท",
+      "distractor_notes_th": {
+        "B": "ตอบความถี่ ใช้ตัวเลขให้สับสน",
+        "C": "ทวนคำ bus บอกสายรถ"
+      },
+      "trick_th": "How much / cost → ราคา มีตัวเลขหลายตัวในตัวเลือก ต้องดูว่าเป็นตัวเลขของอะไร",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-P14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N1",
+      "prompt_text": "Did you say fifteen or fifty?",
+      "responses": {
+        "A": "Yes, I did.",
+        "B": "Fifteen. One-five.",
+        "C": "On the fifteenth."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ถามให้เลือกระหว่าง 15 กับ 50 ตอบ 15 แล้วยืนยันทีละตัว",
+      "distractor_notes_th": {
+        "A": "คำถามให้เลือก (or) ตอบ Yes ไม่ได้",
+        "C": "ตอบวันที่"
+      },
+      "trick_th": "คำถาม A or B → ตอบตัวใดตัวหนึ่ง ห้ามตอบ Yes · 15 vs 50 ยืนยันด้วย one-five / five-zero",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

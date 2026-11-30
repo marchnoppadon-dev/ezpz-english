@@ -1,0 +1,402 @@
+{
+  "set_id": "BST-B03-P",
+  "lesson": "B03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 6, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "BST-B03-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "Please review the documents ______ to this e-mail.",
+      "options": {
+        "A": "attached",
+        "B": "attaching",
+        "C": "attach",
+        "D": "attaches"
+      },
+      "key": "A",
+      "rationale_th": "เอกสารถูกแนบ → V3 ขยายคำนาม",
+      "distractor_notes_th": {
+        "B": "V-ing = เอกสารแนบเอง ความหมายผิด",
+        "C": "กริยา V1 วางตรงนี้ไม่ได้",
+        "D": "กริยาผัน ประโยคมีกริยาแท้ review แล้ว"
+      },
+      "trick_th": "คำนาม + ___ + to / by → V3 (attached, enclosed)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "The woman ______ next to the window is our new director.",
+      "options": {
+        "A": "stands",
+        "B": "standing",
+        "C": "stood",
+        "D": "to stand"
+      },
+      "key": "B",
+      "rationale_th": "ผู้หญิงยืนเอง → V-ing ขยายคำนาม (กริยาแท้คือ is)",
+      "distractor_notes_th": {
+        "A": "ประโยคจะมีกริยาแท้ 2 ตัว",
+        "C": "ประโยคจะมีกริยาแท้ 2 ตัว",
+        "D": "to stand = เพื่อยืน ความหมายผิด"
+      },
+      "trick_th": "มีกริยาแท้แล้ว (is) → ช่องเป็น V-ing / V3 ขยายคำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G2",
+      "stem": "Once ______, the new budget will be sent to all department heads.",
+      "options": {
+        "A": "approve",
+        "B": "approving",
+        "C": "approved",
+        "D": "approval"
+      },
+      "key": "C",
+      "rationale_th": "งบถูกอนุมัติ → Once + V3",
+      "distractor_notes_th": {
+        "A": "V1 ไม่มีประธาน",
+        "B": "V-ing = งบอนุมัติเอง ความหมายผิด",
+        "D": "คำนาม ต้องเป็น Once the approval is given"
+      },
+      "trick_th": "Once / If / When + ___ , ประธาน... → ถ้าประธานถูกกระทำ ใช้ V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G3",
+      "stem": "The manager requested that every employee ______ the safety training by Friday.",
+      "options": {
+        "A": "completes",
+        "B": "completed",
+        "C": "will complete",
+        "D": "complete"
+      },
+      "key": "D",
+      "rationale_th": "requested that + ประธาน + V1 (subjunctive)",
+      "distractor_notes_th": {
+        "A": "ห้ามเติม s หลัง request that",
+        "B": "ห้ามใช้อดีต",
+        "C": "ห้ามใช้ will"
+      },
+      "trick_th": "request / recommend / insist that → V1 เสมอ แม้ประธานเอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G4",
+      "stem": "______ wins the design contest will receive a cash prize of $500.",
+      "options": {
+        "A": "Whoever",
+        "B": "Whatever",
+        "C": "Who",
+        "D": "Whom"
+      },
+      "key": "A",
+      "rationale_th": "คนไหนก็ตามที่ชนะ → Whoever (เป็นประธานของ wins และ will receive)",
+      "distractor_notes_th": {
+        "B": "ใช้กับสิ่งของ",
+        "C": "Who ขึ้นต้นประโยคแบบนี้ไม่ได้ ต้องเป็น Anyone who",
+        "D": "ใช้เป็นกรรม"
+      },
+      "trick_th": "___ + กริยา ... + กริยา → Whoever",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G5",
+      "stem": "New employees will soon get used to ______ the internal software.",
+      "options": {
+        "A": "use",
+        "B": "using",
+        "C": "used",
+        "D": "uses"
+      },
+      "key": "B",
+      "rationale_th": "get used to + V-ing",
+      "distractor_notes_th": {
+        "A": "to ตรงนี้เป็นบุพบท ต้องตามด้วย V-ing",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "get / be used to + V-ing · used to + V1 = เคย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "All orders ______ after 3 p.m. will be shipped the next day.",
+      "options": {
+        "A": "receive",
+        "B": "receiving",
+        "C": "received",
+        "D": "receives"
+      },
+      "key": "C",
+      "rationale_th": "คำสั่งซื้อถูกรับ → V3",
+      "distractor_notes_th": {
+        "A": "V1 ไม่ได้ขยายคำนาม",
+        "B": "V-ing = คำสั่งซื้อรับเอง",
+        "D": "ประโยคมีกริยาแท้ will be shipped แล้ว"
+      },
+      "trick_th": "สิ่งของ + ___ → ส่วนใหญ่ V3 (ถูกกระทำ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G2",
+      "stem": "While ______ the warehouse, the inspectors found several safety issues.",
+      "options": {
+        "A": "inspect",
+        "B": "inspected",
+        "C": "inspection",
+        "D": "inspecting"
+      },
+      "key": "D",
+      "rationale_th": "ผู้ตรวจตรวจเอง → While + V-ing",
+      "distractor_notes_th": {
+        "A": "V1 ไม่มีประธาน",
+        "B": "V3 = ถูกตรวจ แต่ inspectors เป็นผู้ตรวจ",
+        "C": "คำนามต้องมี the: While on inspection"
+      },
+      "trick_th": "ประธานหลัก (inspectors) ทำเอง → V-ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G3",
+      "stem": "It is essential that the contract ______ by both parties before the project begins.",
+      "options": {
+        "A": "be signed",
+        "B": "is signed",
+        "C": "signs",
+        "D": "will sign"
+      },
+      "key": "A",
+      "rationale_th": "It is essential that + subjunctive (be V3)",
+      "distractor_notes_th": {
+        "B": "หลัง essential that ใช้ be ไม่ผัน",
+        "C": "สัญญาเซ็นเองไม่ได้",
+        "D": "ห้ามใช้ will และความหมายผิด"
+      },
+      "trick_th": "It is essential / important / necessary that → be V3 / V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G4",
+      "stem": "Customers can choose ______ payment method is most convenient for them.",
+      "options": {
+        "A": "whoever",
+        "B": "whichever",
+        "C": "whom",
+        "D": "whose"
+      },
+      "key": "B",
+      "rationale_th": "เลือกวิธีไหนก็ได้ + คำนาม → whichever",
+      "distractor_notes_th": {
+        "A": "ใช้กับคน",
+        "C": "ใช้กับคนในตำแหน่งกรรม",
+        "D": "whose = ของใคร ความหมายผิด"
+      },
+      "trick_th": "___ + คำนามสิ่งของ (method) → whichever",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G1",
+      "stem": "The company announced a ______ increase in sales for the third quarter.",
+      "options": {
+        "A": "surprised",
+        "B": "surprise",
+        "C": "surprising",
+        "D": "surprisingly"
+      },
+      "key": "C",
+      "rationale_th": "ยอดขายที่ทำให้แปลกใจ → -ing adjective",
+      "distractor_notes_th": {
+        "A": "-ed = คนรู้สึก",
+        "B": "คำนาม",
+        "D": "adverb ขยายคำนามไม่ได้"
+      },
+      "trick_th": "สิ่งที่ทำให้รู้สึก → -ing · คนที่รู้สึก → -ed",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G5",
+      "stem": "We look forward to ______ with you on future projects.",
+      "options": {
+        "A": "work",
+        "B": "worked",
+        "C": "works",
+        "D": "working"
+      },
+      "key": "D",
+      "rationale_th": "look forward to + V-ing",
+      "distractor_notes_th": {
+        "A": "to เป็นบุพบท",
+        "B": "ผิดรูป",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "look forward to + V-ing (ท้ายอีเมลธุรกิจ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G2",
+      "stem": "Unless otherwise ______, all meetings will be held in Conference Room B.",
+      "options": {
+        "A": "noted",
+        "B": "noting",
+        "C": "note",
+        "D": "notes"
+      },
+      "key": "A",
+      "rationale_th": "Unless otherwise noted = เว้นแต่จะแจ้งเป็นอย่างอื่น",
+      "distractor_notes_th": {
+        "B": "ต้องเป็นรูปถูกกระทำ",
+        "C": "V1 ไม่มีประธาน",
+        "D": "ไม่มีประธาน"
+      },
+      "trick_th": "จำวลี: unless otherwise noted / stated / specified",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B03-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "G3",
+      "stem": "The consultant recommended that the firm ______ its marketing budget.",
+      "options": {
+        "A": "increases",
+        "B": "increase",
+        "C": "increased",
+        "D": "increasing"
+      },
+      "key": "B",
+      "rationale_th": "recommend that + V1",
+      "distractor_notes_th": {
+        "A": "ห้ามเติม s",
+        "C": "ห้ามใช้อดีต",
+        "D": "ต้องมีกริยาแท้"
+      },
+      "trick_th": "recommend that → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

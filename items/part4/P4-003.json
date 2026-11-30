@@ -1,0 +1,1161 @@
+{
+  "set_id": "P4-003",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Booster Full Mock (B16) set: Booster level (550 -> 750+), new items not used anywhere else.",
+  "audio": {
+    "start_number": 71,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "P4-003-T01",
+      "talk_type": "telephone_message",
+      "domain": "customer_service",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Hello, this message is for Mr. Andrew Lee. This is Karen calling from Clearview Opticians.",
+        "Your new glasses are ready, but there's one thing I need to mention.",
+        "The thinner lenses you ordered were out of stock, so we used a standard lens instead, and we've refunded the price difference to your credit card.",
+        "If you'd prefer to wait for the thinner lenses, they'll arrive in about ten days.",
+        "You can pick up your glasses any weekday until seven P.M. Please call me back at 555-0190 to let me know what you'd like to do."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-01",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "speaker_or_audience",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Clearview Opticians + glasses",
+          "distractor_notes_th": {
+            "B": "credit card ถูกพูดถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Where does the speaker work?",
+          "options": {
+            "A": "At an optician's shop",
+            "B": "At a bank",
+            "C": "At a pharmacy",
+            "D": "At a dental clinic"
+          }
+        },
+        {
+          "item_id": "P4-003-02",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "The thinner lenses you ordered were out of stock",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What problem does the speaker mention?",
+          "options": {
+            "A": "The glasses were damaged.",
+            "B": "Some lenses were out of stock.",
+            "C": "A payment was declined.",
+            "D": "The shop will close early."
+          }
+        },
+        {
+          "item_id": "P4-003-03",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Please call me back",
+          "distractor_notes_th": {
+            "A": "มารับได้เฉพาะวันธรรมดา",
+            "C": "ร้านคืนเงินให้แล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the speaker ask the listener to do?",
+          "options": {
+            "A": "Visit on Saturday",
+            "B": "Call her back",
+            "C": "Pay the price difference",
+            "D": "Choose new frames"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T02",
+      "talk_type": "announcement",
+      "domain": "travel_hotels",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Attention, passengers on Skyway Airlines Flight 482 to Seoul.",
+        "Because of a technical check on the aircraft, this flight will now depart at four fifteen instead of two thirty.",
+        "The flight will also depart from Gate 27 rather than Gate 12.",
+        "We are sorry for this delay, and we will continue to update you as more information becomes available.",
+        "To apologize for the inconvenience, we are offering each passenger a meal voucher worth fifteen dollars.",
+        "Please show your boarding pass at the service desk next to Gate 12 to receive your voucher. Thank you for your patience."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-04",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "เปลี่ยนเวลาและประตูขึ้นเครื่อง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the purpose of the announcement?",
+          "options": {
+            "A": "To announce a new route",
+            "B": "To introduce a crew member",
+            "C": "To advertise a duty-free sale",
+            "D": "To report a schedule change"
+          }
+        },
+        {
+          "item_id": "P4-003-05",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Because of a technical check on the aircraft",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why has the flight been delayed?",
+          "options": {
+            "A": "The weather is bad.",
+            "B": "The plane needs a technical check.",
+            "C": "The crew arrived late.",
+            "D": "The airport is crowded."
+          }
+        },
+        {
+          "item_id": "P4-003-06",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Please show your boarding pass at the service desk",
+          "distractor_notes_th": {
+            "A": "ประตูขึ้นเครื่องใหม่ ไม่ใช่ที่รับคูปอง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What are listeners asked to do to receive a voucher?",
+          "options": {
+            "A": "Go to Gate 27",
+            "B": "Show their boarding pass",
+            "C": "Call the airline",
+            "D": "Fill out a form"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T03",
+      "talk_type": "broadcast_news",
+      "domain": "technology_it",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "In local news, the city council has announced that free Wi-Fi will be available in all twelve city parks starting next month.",
+        "The project, which will cost about two million dollars, is part of the city's plan to support students and small businesses.",
+        "Council member Ruth Okafor said the network will be fast enough for video calls.",
+        "However, some residents have raised concerns about the cost, and the council will hold a public meeting at City Hall next Tuesday evening to answer questions.",
+        "And now, here's Mike with the weather."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-07",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "free Wi-Fi will be available in all twelve city parks",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What will be available in city parks?",
+          "options": {
+            "A": "Outdoor offices",
+            "B": "Free Internet access",
+            "C": "Electric bicycles",
+            "D": "Food trucks"
+          }
+        },
+        {
+          "item_id": "P4-003-08",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "to support students and small businesses",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ผู้อยู่อาศัยกังวลเรื่องค่าใช้จ่าย"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "According to the speaker, who is the project intended to help?",
+          "options": {
+            "A": "Students and small businesses",
+            "B": "Tourists visiting the city",
+            "C": "Workers in the city's parks",
+            "D": "Elderly residents of the city"
+          }
+        },
+        {
+          "item_id": "P4-003-09",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "here's Mike with the weather",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What will listeners most likely hear next?",
+          "options": {
+            "A": "A sports update",
+            "B": "An interview",
+            "C": "A weather report",
+            "D": "An advertisement"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T04",
+      "talk_type": "advertisement",
+      "domain": "housing_property",
+      "speaker": {
+        "gender": "M",
+        "accent": "CA"
+      },
+      "script": [
+        "Moving to a new home or office? Let Easy Move take the stress out of your next move.",
+        "Our trained teams pack, transport, and unpack your belongings, and we even assemble your furniture at no extra cost.",
+        "Whether you're moving across the street or across the country, our friendly staff will make sure everything arrives safely and on time.",
+        "Every move is fully insured, so you don't have to worry about damage.",
+        "This month only, customers who book online receive twenty percent off.",
+        "Visit easymove dot com today to get a free quote in under five minutes."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-10",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Easy Move ขนย้ายของ",
+          "distractor_notes_th": {
+            "A": "ประกอบเฟอร์นิเจอร์เป็นบริการเสริม",
+            "B": "มีประกันแต่ไม่ใช่บริษัทประกัน",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is being advertised?",
+          "options": {
+            "A": "A furniture store",
+            "B": "An insurance company",
+            "C": "A moving service",
+            "D": "A cleaning company"
+          }
+        },
+        {
+          "item_id": "P4-003-11",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "we even assemble your furniture at no extra cost",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the company do at no extra cost?",
+          "options": {
+            "A": "Clean the new home",
+            "B": "Store belongings",
+            "C": "Assemble furniture",
+            "D": "Provide moving boxes"
+          }
+        },
+        {
+          "item_id": "P4-003-12",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "customers who book online receive twenty percent off",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ประกันรวมอยู่แล้ว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "How can listeners get a discount?",
+          "options": {
+            "A": "By booking online",
+            "B": "By calling the office",
+            "C": "By moving on a weekday",
+            "D": "By buying insurance"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T05",
+      "talk_type": "tour_guide",
+      "domain": "manufacturing",
+      "speaker": {
+        "gender": "F",
+        "accent": "UK"
+      },
+      "script": [
+        "Welcome to the Golden Bean chocolate factory. My name is Emma, and I'll be your guide for the next hour.",
+        "We'll start in the roasting room, where cocoa beans are heated to bring out their flavor, and then we'll see the machines that shape our chocolate bars.",
+        "For safety reasons, please wear the hairnets and shoe covers you received at the entrance.",
+        "Photography is allowed everywhere except the packaging area, because some of our designs haven't been released yet.",
+        "At the end of the tour, you'll get to taste three new flavors."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-13",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "speaker_or_audience",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "association"
+          },
+          "rationale_th": "guide for the next hour + tour",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "พูดถึงความปลอดภัยแต่ไม่ใช่ผู้ตรวจ"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Who most likely are the listeners?",
+          "options": {
+            "A": "New factory employees",
+            "B": "Visitors on a factory tour",
+            "C": "Chocolate shop owners",
+            "D": "Safety inspectors"
+          }
+        },
+        {
+          "item_id": "P4-003-14",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "because some of our designs haven't been released yet",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why is photography not allowed in the packaging area?",
+          "options": {
+            "A": "Some designs have not been released.",
+            "B": "The machines are dangerous.",
+            "C": "The lights are too bright.",
+            "D": "The workers prefer privacy."
+          }
+        },
+        {
+          "item_id": "P4-003-15",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "you'll get to taste three new flavors",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What will listeners do at the end of the tour?",
+          "options": {
+            "A": "Buy chocolate at a discount",
+            "B": "Watch a short video",
+            "C": "Meet the factory owner",
+            "D": "Taste some new flavors"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T06",
+      "talk_type": "meeting_excerpt",
+      "domain": "marketing_sales",
+      "speaker": {
+        "gender": "M",
+        "accent": "US"
+      },
+      "script": [
+        "Thanks for coming, everyone. Let's start with our first-quarter results.",
+        "As you can see, total sales were up compared with last year, and the East region did especially well thanks to the new shopping mall there.",
+        "Online sales also grew, mostly because of the free delivery offer we introduced in January.",
+        "However, one region had the lowest sales of all four, and that's where we need to focus.",
+        "I'd like the regional managers there to prepare a plan to improve sales by the end of the month.",
+        "I'll also be visiting their stores next week to talk with staff."
+      ],
+      "graphic": {
+        "type": "chart",
+        "title": "First-Quarter Sales by Region",
+        "columns": [
+          "Region",
+          "Sales"
+        ],
+        "rows": [
+          [
+            "North",
+            "$1.2 million"
+          ],
+          [
+            "South",
+            "$0.8 million"
+          ],
+          [
+            "East",
+            "$1.5 million"
+          ],
+          [
+            "West",
+            "$0.6 million"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "P4-003-16",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "thanks to the new shopping mall there",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why did the East region do especially well?",
+          "options": {
+            "A": "A new shopping mall opened there.",
+            "B": "Prices were reduced there.",
+            "C": "More staff were hired there.",
+            "D": "A new manager was appointed there."
+          }
+        },
+        {
+          "item_id": "P4-003-17",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "D",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "ภูมิภาคที่ยอดขายต่ำสุด → ตาราง: West",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ต่ำสุด",
+            "B": "ไม่ใช่ต่ำสุด",
+            "C": "ทำได้ดีที่สุด"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Look at the graphic. Which region will the speaker visit next week?",
+          "options": {
+            "A": "North",
+            "B": "South",
+            "C": "East",
+            "D": "West"
+          }
+        },
+        {
+          "item_id": "P4-003-18",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "mentioned_not_answer",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "prepare a plan to improve sales",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "East ถูกพูดถึงเป็นตัวอย่างที่ดี",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the speaker ask the regional managers to do?",
+          "options": {
+            "A": "Hire more staff",
+            "B": "Visit the East region",
+            "C": "Reduce their prices",
+            "D": "Prepare a plan"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T07",
+      "talk_type": "telephone_message",
+      "domain": "hr_recruiting",
+      "speaker": {
+        "gender": "F",
+        "accent": "CA"
+      },
+      "script": [
+        "Hi, Mr. Nakamura, this is Olivia Grant from the human resources department at Brightway Logistics.",
+        "I'm calling with good news. We'd like to offer you the position of warehouse supervisor.",
+        "Before we send the official contract, we need a copy of your forklift license, which you mentioned in your interview. Could you e-mail it to me by Friday?",
+        "Oh, and the start date we discussed, March third, is still fine with your future manager.",
+        "If you have any questions about the contract or your benefits, you can reach me directly at extension 315.",
+        "Congratulations, and I look forward to working with you."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-19",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "C",
+          "distractor_types": {
+            "A": "wrong_time",
+            "B": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "We'd like to offer you the position",
+          "distractor_notes_th": {
+            "A": "สัมภาษณ์ไปแล้ว",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "วันเริ่มงานเหมือนเดิม"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Why is the speaker calling?",
+          "options": {
+            "A": "To schedule an interview",
+            "B": "To cancel a contract",
+            "C": "To offer a job",
+            "D": "To change a start date"
+          }
+        },
+        {
+          "item_id": "P4-003-20",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "D",
+          "distractor_types": {
+            "A": "wrong_time",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "we need a copy of your forklift license",
+          "distractor_notes_th": {
+            "A": "สัญญาจะส่งให้ภายหลัง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the speaker ask Mr. Nakamura to send?",
+          "options": {
+            "A": "A signed contract",
+            "B": "A list of references",
+            "C": "A recent photo",
+            "D": "A copy of a license"
+          }
+        },
+        {
+          "item_id": "P4-003-21",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implied_meaning",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "hr_recruiting",
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "วันเริ่มงานเดิมยังใช้ได้ = ไม่ต้องเปลี่ยนแผน",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม",
+            "C": "ผู้จัดการตกลงแล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the speaker imply when she says, \"the start date we discussed, March third, is still fine\"?",
+          "options": {
+            "A": "The start date has been moved.",
+            "B": "Mr. Nakamura does not need to change his plans.",
+            "C": "The manager has not decided yet.",
+            "D": "The contract must be signed on March third."
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T08",
+      "talk_type": "announcement",
+      "domain": "dining_catering",
+      "speaker": {
+        "gender": "M",
+        "accent": "AU"
+      },
+      "script": [
+        "Good morning, everyone. This is a short announcement from the building management office.",
+        "Starting today, Tuesday, the cafeteria on the ground floor will be closed for three days for renovation.",
+        "During this time, lunch will be served in the conference hall on the third floor.",
+        "Because there's less kitchen equipment in the hall, tomorrow's lunch special will be replaced with sandwiches.",
+        "The renovation will give us a larger seating area and a new coffee counter, which many of you asked for in our recent survey.",
+        "Please remember to return your trays to the tables at the back of the hall. We look forward to showing you the new cafeteria next week."
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Cafeteria Lunch Specials",
+        "columns": [
+          "Day",
+          "Special"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "Green curry"
+          ],
+          [
+            "Tuesday",
+            "Pasta salad"
+          ],
+          [
+            "Wednesday",
+            "Fried rice"
+          ],
+          [
+            "Thursday",
+            "Noodle soup"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "P4-003-22",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "speaker_or_audience",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "not_in_stimulus",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "from the building management office",
+          "distractor_notes_th": {
+            "B": "พูดเรื่องอาหารแต่ไม่ใช่เชฟ",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "conference hall เป็นสถานที่"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Who most likely is the speaker?",
+          "options": {
+            "A": "A building manager",
+            "B": "A chef",
+            "C": "A restaurant critic",
+            "D": "A conference organizer"
+          }
+        },
+        {
+          "item_id": "P4-003-23",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "lunch will be served in the conference hall",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Where will lunch be served this week?",
+          "options": {
+            "A": "At a nearby restaurant",
+            "B": "In a conference hall",
+            "C": "In the lobby",
+            "D": "In the garden"
+          }
+        },
+        {
+          "item_id": "P4-003-24",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "dining_catering",
+          "key": "C",
+          "distractor_types": {
+            "A": "wrong_time",
+            "B": "wrong_time",
+            "D": "wrong_time"
+          },
+          "rationale_th": "วันนี้วันอังคาร → พรุ่งนี้วันพุธ = Fried rice ถูกเปลี่ยนเป็นแซนด์วิช",
+          "distractor_notes_th": {
+            "A": "วันจันทร์ผ่านไปแล้ว",
+            "B": "เมนูวันนี้",
+            "D": "วันพฤหัส"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Look at the graphic. Which dish will not be served as planned?",
+          "options": {
+            "A": "Green curry",
+            "B": "Pasta salad",
+            "C": "Fried rice",
+            "D": "Noodle soup"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T09",
+      "talk_type": "speaker_introduction",
+      "domain": "finance_budget",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Good evening, and welcome to the third session of our small business finance series.",
+        "Tonight's speaker is Dr. Helen Ward, who has spent twenty years helping restaurants and shops manage their cash flow.",
+        "Before starting her own consulting firm, she worked as an advisor at the National Bank.",
+        "She is also the author of a popular book on budgeting for new business owners.",
+        "Dr. Ward will talk about simple ways to reduce costs without cutting staff.",
+        "Please hold your questions until the end of her talk, when we'll have about twenty minutes for discussion. Please join me in welcoming Dr. Ward."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-25",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Tonight's speaker is Dr. Helen Ward + welcoming",
+          "distractor_notes_th": {
+            "A": "ธนาคารเป็นที่ทำงานเก่า",
+            "B": "ร้านอาหารเป็นลูกค้า",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What is the purpose of the talk?",
+          "options": {
+            "A": "To announce a new bank",
+            "B": "To open a restaurant",
+            "C": "To introduce a speaker",
+            "D": "To explain a tax law"
+          }
+        },
+        {
+          "item_id": "P4-003-26",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "she worked as an advisor at the National Bank",
+          "distractor_notes_th": {
+            "A": "เธอช่วยร้านอาหาร ไม่ได้ทำงานที่ร้าน",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "Where did Dr. Ward work before starting her firm?",
+          "options": {
+            "A": "At a restaurant",
+            "B": "At a university",
+            "C": "At a bank",
+            "D": "At a government office"
+          }
+        },
+        {
+          "item_id": "P4-003-27",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Please hold your questions until the end",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What are listeners asked to do?",
+          "options": {
+            "A": "Wait until the end to ask questions",
+            "B": "Turn off their phones",
+            "C": "Sign up for the next session",
+            "D": "Write down their questions"
+          }
+        }
+      ]
+    },
+    {
+      "talk_id": "P4-003-T10",
+      "talk_type": "meeting_excerpt",
+      "domain": "technology_it",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Before we finish, I want to update you on the new customer database.",
+        "The software company has finished the installation, and staff training will begin next Monday.",
+        "The new system will let us see each customer's full order history on one screen, which should make our work much faster.",
+        "Each training session lasts two hours, and everyone must attend one before the old system is switched off at the end of the month.",
+        "I know many of you are busy with year-end reports. But the old system won't be available after the thirtieth.",
+        "So please sign up for a session on the intranet by this Friday."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P4-003-28",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "D",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "staff training will begin next Monday",
+          "distractor_notes_th": {
+            "A": "วันสุดท้ายของการลงชื่อ",
+            "B": "วันปิดระบบเก่า",
+            "C": "วันปิดระบบเก่า"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "When will staff training begin?",
+          "options": {
+            "A": "This Friday",
+            "B": "At the end of the month",
+            "C": "On the thirtieth",
+            "D": "Next Monday"
+          }
+        },
+        {
+          "item_id": "P4-003-29",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implied_meaning",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "technology_it",
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "not_in_stimulus",
+            "C": "contradiction"
+          },
+          "rationale_th": "ระบบเก่าจะหยุด → ต้องอบรมให้เสร็จก่อน (แม้จะยุ่ง)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกให้ทำรายงานเร็วขึ้น",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ติดตั้งเสร็จแล้ว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What does the speaker imply when he says, \"the old system won't be available after the thirtieth\"?",
+          "options": {
+            "A": "The reports should be finished early.",
+            "B": "The new database will be free to use.",
+            "C": "The installation has been delayed.",
+            "D": "Staff must complete the training this month."
+          }
+        },
+        {
+          "item_id": "P4-003-30",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action_request",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "not_in_stimulus",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "please sign up for a session on the intranet by this Friday",
+          "distractor_notes_th": {
+            "B": "งานที่พวกเขากำลังยุ่ง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ระบบจะถูกปิดเอง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "question": "What are listeners asked to do by Friday?",
+          "options": {
+            "A": "Sign up for a training session",
+            "B": "Finish their year-end reports",
+            "C": "Test the new database",
+            "D": "Switch off the old system"
+          }
+        }
+      ]
+    }
+  ]
+}

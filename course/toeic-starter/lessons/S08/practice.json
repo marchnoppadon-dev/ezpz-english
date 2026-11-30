@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S08-P",
+  "lesson": "S08",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S08-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C1",
+      "stem": "Look! The bus ______.",
+      "options": {
+        "A": "is coming",
+        "B": "come",
+        "C": "comes",
+        "D": "coming"
+      },
+      "key": "A",
+      "rationale_th": "Look! = กำลังเกิดตอนนี้ ใช้ is + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ได้บอกเหตุการณ์ตอนนี้ และประธานเอกพจน์ต้องเติม s",
+        "C": "present simple ใช้กับเรื่องประจำ",
+        "D": "ต้องมี is อยู่หน้า"
+      },
+      "trick_th": "Look! / Listen! / now → am / is / are + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "She can ______ three languages.",
+      "options": {
+        "A": "speaks",
+        "B": "speak",
+        "C": "speaking",
+        "D": "to speak"
+      },
+      "key": "B",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "A": "หลัง can ไม่เติม s",
+        "C": "หลัง can ไม่ใช้ V-ing",
+        "D": "หลัง can ไม่มี to"
+      },
+      "trick_th": "can + V1 เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C1",
+      "stem": "We ______ for the manager right now.",
+      "options": {
+        "A": "waiting",
+        "B": "wait",
+        "C": "are waiting",
+        "D": "waits"
+      },
+      "key": "C",
+      "rationale_th": "right now ใช้ are + V-ing",
+      "distractor_notes_th": {
+        "A": "ต้องมี are อยู่หน้า",
+        "B": "ไม่บอกว่ากำลังทำ",
+        "D": "we ไม่เติม s"
+      },
+      "trick_th": "right now → are + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C2",
+      "stem": "He is ______ an email to the customer.",
+      "options": {
+        "A": "writeing",
+        "B": "writting",
+        "C": "write",
+        "D": "writing"
+      },
+      "key": "D",
+      "rationale_th": "write ลงท้าย e ตัด e แล้วเติม ing",
+      "distractor_notes_th": {
+        "A": "ต้องตัด e",
+        "B": "write ไม่ซ้ำ t",
+        "C": "หลัง is ต้องเป็น V-ing"
+      },
+      "trick_th": "ลงท้าย e → ตัด e + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C3",
+      "stem": "______ you working on the report now?",
+      "options": {
+        "A": "Are",
+        "B": "Do",
+        "C": "Does",
+        "D": "Is"
+      },
+      "key": "A",
+      "rationale_th": "you + V-ing ใช้ Are",
+      "distractor_notes_th": {
+        "B": "Do ใช้กับ V1 ไม่ใช่ V-ing",
+        "C": "Does ใช้กับ he / she / it + V1",
+        "D": "Is ใช้กับ he / she / it"
+      },
+      "trick_th": "มี V-ing (working) → Are / Is ไม่ใช่ Do",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C4",
+      "stem": "I usually ______ to work, but today I'm taking a taxi.",
+      "options": {
+        "A": "am walking",
+        "B": "walk",
+        "C": "walking",
+        "D": "walks"
+      },
+      "key": "B",
+      "rationale_th": "usually = ประจำ ใช้ present simple I walk",
+      "distractor_notes_th": {
+        "A": "usually ไม่ใช้กับ V-ing",
+        "C": "ต้องมีกริยาแท้",
+        "D": "I ไม่เติม s"
+      },
+      "trick_th": "usually → V1 · today → am + V-ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "Sorry, I ______ come to the party. I have to work.",
+      "options": {
+        "A": "can",
+        "B": "am not",
+        "C": "can't",
+        "D": "don't can"
+      },
+      "key": "C",
+      "rationale_th": "ต้องทำงาน จึงไปไม่ได้ can't",
+      "distractor_notes_th": {
+        "A": "can = ไปได้ ขัดกับ Sorry และ have to work",
+        "B": "am not ใช้คู่กับ V1 ไม่ได้",
+        "D": "ไม่มีรูป don't can"
+      },
+      "trick_th": "Sorry + have to work → can't + V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C3",
+      "stem": "The printer ______ working. Please use the one in room 2.",
+      "options": {
+        "A": "doesn't",
+        "B": "not",
+        "C": "aren't",
+        "D": "isn't"
+      },
+      "key": "D",
+      "rationale_th": "เครื่องพิมพ์ใช้ไม่ได้ตอนนี้ is not + working",
+      "distractor_notes_th": {
+        "A": "doesn't ใช้คู่กับ V-ing ไม่ได้",
+        "B": "ต้องมี is",
+        "C": "aren't ใช้กับพหูพจน์"
+      },
+      "trick_th": "V-ing → isn't / aren't ไม่ใช่ doesn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "C2",
+      "stem": "The children are ______ in the park.",
+      "options": {
+        "A": "running",
+        "B": "runing",
+        "C": "runs",
+        "D": "run"
+      },
+      "key": "A",
+      "rationale_th": "run สระเดียว + พยัญชนะเดียว ซ้ำ n",
+      "distractor_notes_th": {
+        "B": "ต้องซ้ำ n",
+        "C": "หลัง are ต้องเป็น V-ing",
+        "D": "หลัง are ต้องเป็น V-ing"
+      },
+      "trick_th": "run → running · swim → swimming · sit → sitting",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C4",
+      "stem": "My father ______ in a hospital every day. He's a doctor.",
+      "options": {
+        "A": "is working",
+        "B": "works",
+        "C": "working",
+        "D": "work"
+      },
+      "key": "B",
+      "rationale_th": "every day = ประจำ My father ใช้ works",
+      "distractor_notes_th": {
+        "A": "every day ใช้ present simple",
+        "C": "ต้องมีกริยาแท้",
+        "D": "ประธานคนเดียวต้องเติม s"
+      },
+      "trick_th": "every day → V-s (ไม่ใช่ is + V-ing)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "______ you help me carry these boxes?",
+      "options": {
+        "A": "Do",
+        "B": "Are",
+        "C": "Can",
+        "D": "Does"
+      },
+      "key": "C",
+      "rationale_th": "ขอร้องให้ช่วย ใช้ Can you + V1",
+      "distractor_notes_th": {
+        "A": "Do you help = ถามนิสัย ไม่ใช่ขอร้อง",
+        "B": "Are ใช้คู่กับ V1 ไม่ได้",
+        "D": "Does ใช้กับ he / she / it"
+      },
+      "trick_th": "ขอร้อง → Can you / Could you + V1",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C1",
+      "stem": "Please be quiet. The baby ______ at the moment.",
+      "options": {
+        "A": "sleeps",
+        "B": "sleep",
+        "C": "sleeping",
+        "D": "is sleeping"
+      },
+      "key": "D",
+      "rationale_th": "at the moment = ตอนนี้ is + V-ing",
+      "distractor_notes_th": {
+        "A": "ใช้กับเรื่องประจำ",
+        "B": "ประธานเอกพจน์ต้องเติม s และไม่บอกว่ากำลังทำ",
+        "C": "ต้องมี is"
+      },
+      "trick_th": "at the moment → is + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C3",
+      "stem": "A: What ______ now?\nB: I'm checking the sales numbers.",
+      "options": {
+        "A": "are you doing",
+        "B": "do you do",
+        "C": "you doing",
+        "D": "does you do"
+      },
+      "key": "A",
+      "rationale_th": "คำตอบเป็น I'm checking (กำลังทำ) คำถามจึงใช้ are you doing",
+      "distractor_notes_th": {
+        "B": "What do you do? = ถามอาชีพ",
+        "C": "ขาด are",
+        "D": "does ไม่ใช้กับ you"
+      },
+      "trick_th": "ดูคำตอบ: I'm + V-ing → คำถาม What are you doing?",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S08-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_continuous_can",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "C5",
+      "stem": "Tom can ______ the guitar very well.",
+      "options": {
+        "A": "plays",
+        "B": "play",
+        "C": "playing",
+        "D": "to play"
+      },
+      "key": "B",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "A": "หลัง can ไม่เติม s",
+        "C": "หลัง can ไม่ใช้ V-ing",
+        "D": "หลัง can ไม่มี to"
+      },
+      "trick_th": "can + V1 แม้ประธานเป็น he",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

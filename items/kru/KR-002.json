@@ -1,0 +1,1489 @@
+{
+  "set_id": "KR-002",
+  "exam": "kru_assistant_english_major_style",
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ original 50-item mock for ครูผู้ช่วย ภาค ข วิชาเอกภาษาอังกฤษ (lesson K10). Not an official paper.",
+  "minutes": 60,
+  "pass_items": 30,
+  "sections": [
+    [
+      "gr",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vc",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "ph",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "tm",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "pr",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "rd",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "Mock ครูผู้ช่วย วิชาเอก 50 ข้อ",
+    "src": "kru-mock",
+    "goal": "สอบครูผู้ช่วย",
+    "bar": "Mock ครูผู้ช่วย ภาค ข วิชาเอกอังกฤษ · 50 ข้อ 60 นาที · เป้าหมาย 30 ข้อ (60%)",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท จำนวนข้อจริงแต่ละเขตต่างกัน ใช้ดูความพร้อมโดยรวม",
+    "pass_head": "ถึงเกณฑ์ 60% แล้ว",
+    "pass_advice": "รักษาระดับด้วยการทวนหมวดที่ได้ % ต่ำสุด และทำ Mock ซ้ำแบบจับเวลาเข้มขึ้น 10%",
+    "near_head": "ใกล้ถึงเกณฑ์แล้ว",
+    "near_advice": "ทวนบทของ 2 หมวดที่ได้ % ต่ำสุด แล้วทำ Mock ใหม่ภายใน 3 วัน",
+    "low_head": "ยังห่างจากเกณฑ์",
+    "low_advice": "กลับไปทำแบบฝึกบท K02–K08 ให้ถูก 10/12 ก่อน หมวดเหล่านี้เก็บคะแนนได้เร็วที่สุด",
+    "near_from": 25,
+    "error_note": "ข้อสอบ 50 ข้อคลาดเคลื่อนได้ประมาณ ±4 ข้อ",
+    "lessons": {
+      "gr": "K02, K03, K04",
+      "vc": "K05",
+      "ph": "K06",
+      "tm": "K07, K08",
+      "pr": "K05",
+      "rd": "K09"
+    }
+  },
+  "items": [
+    {
+      "item_id": "KR-002-01",
+      "section": "gr",
+      "question_type": "future_perfect_passive",
+      "rule": "TA1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "will have been completed",
+        "B": "will complete",
+        "C": "has been completed",
+        "D": "is completing"
+      },
+      "key": "A",
+      "rationale_th": "by the time + อนาคต และห้องถูกปรับปรุง (passive) → will have been + V3",
+      "distractor_notes_th": {
+        "B": "active: การปรับปรุงทำเองไม่ได้",
+        "C": "นับถึงปัจจุบัน ไม่ใช่ถึงเดือนหน้า",
+        "D": "active และกาลไม่ตรง"
+      },
+      "trick_th": "by the time + อนาคต + ถูกกระทำ → will have been V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "By the time the new principal arrives next month, the renovation ______.",
+      "n": 1
+    },
+    {
+      "item_id": "KR-002-02",
+      "section": "gr",
+      "question_type": "inversion_rarely",
+      "rule": "IV1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "we have seen",
+        "B": "we saw",
+        "C": "have we seen",
+        "D": "did we saw"
+      },
+      "key": "C",
+      "rationale_th": "Rarely ขึ้นต้น → สลับกริยาช่วยกับประธาน",
+      "distractor_notes_th": {
+        "A": "ไม่ได้สลับ",
+        "B": "ไม่ได้สลับ",
+        "D": "did ต้องตามด้วย V1"
+      },
+      "trick_th": "Rarely ขึ้นต้น → สลับ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Rarely ______ such creative lesson plans from a first-year teacher.",
+      "n": 2
+    },
+    {
+      "item_id": "KR-002-03",
+      "section": "gr",
+      "question_type": "nondefining",
+      "rule": "RC2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "what",
+        "D": "where"
+      },
+      "key": "B",
+      "rationale_th": "มี , คั่น + สิ่งของ + ช่องเป็นประธานของ took place → which",
+      "distractor_notes_th": {
+        "A": "that ใช้หลัง , ไม่ได้",
+        "C": "what ไม่ใช้ต่อจากคำนาม",
+        "D": "where ต้องตามด้วยประโยคที่มีประธาน"
+      },
+      "trick_th": ", + สิ่งของ + กริยา → which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The workshop, ______ took place in Khon Kaen, attracted over 300 teachers.",
+      "n": 3
+    },
+    {
+      "item_id": "KR-002-04",
+      "section": "gr",
+      "question_type": "inverted_conditional",
+      "rule": "IF2",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "will make",
+        "B": "would have made",
+        "C": "had made",
+        "D": "would make"
+      },
+      "key": "B",
+      "rationale_th": "Had ... been = If ... had been (แบบที่ 3) → would have + V3",
+      "distractor_notes_th": {
+        "A": "will ใช้กับแบบที่ 1",
+        "C": "had made ไม่ใช่รูปของประโยคผล",
+        "D": "would + V1 ใช้กับแบบที่ 2"
+      },
+      "trick_th": "Had + ประธาน + V3 → would have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Had the instructions been clearer, fewer students ______ mistakes.",
+      "n": 4
+    },
+    {
+      "item_id": "KR-002-05",
+      "section": "gr",
+      "question_type": "subjunctive",
+      "rule": "SJ1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "has",
+        "B": "had",
+        "C": "have",
+        "D": "will have"
+      },
+      "key": "C",
+      "rationale_th": "recommend that + ประธาน + V1 ไม่ผัน",
+      "distractor_notes_th": {
+        "A": "เติม s แต่โครงสร้างนี้ไม่ผัน",
+        "B": "อดีตไม่ใช้ในโครงสร้างนี้",
+        "D": "ไม่ใช้ will"
+      },
+      "trick_th": "recommend / suggest that → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The head teacher recommended that every class ______ a reading corner.",
+      "n": 5
+    },
+    {
+      "item_id": "KR-002-06",
+      "section": "gr",
+      "question_type": "not_until",
+      "rule": "IV1",
+      "difficulty_level": 8,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "the students noticed",
+        "B": "did the students notice",
+        "C": "noticed the students",
+        "D": "the students did notice"
+      },
+      "key": "B",
+      "rationale_th": "Not until ... ขึ้นต้น → สลับในประโยคหลัก did + ประธาน + V1",
+      "distractor_notes_th": {
+        "A": "ไม่ได้สลับ",
+        "C": "สลับกริยาแท้โดยไม่มี did ไม่ได้",
+        "D": "ไม่ได้สลับ"
+      },
+      "trick_th": "Not until / Only after ขึ้นต้น → สลับในประโยคหลัก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Not until the end of the term ______ how much progress they had made.",
+      "n": 6
+    },
+    {
+      "item_id": "KR-002-07",
+      "section": "gr",
+      "question_type": "each_of",
+      "rule": "AG1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "has",
+        "D": "were"
+      },
+      "key": "C",
+      "rationale_th": "Each of → เอกพจน์ + has been V3",
+      "distractor_notes_th": {
+        "A": "พหูพจน์",
+        "B": "are + been ผิดโครงสร้าง",
+        "D": "were + been ผิดโครงสร้าง"
+      },
+      "trick_th": "each of → เอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Each of the proposals ______ been reviewed by the committee.",
+      "n": 7
+    },
+    {
+      "item_id": "KR-002-08",
+      "section": "gr",
+      "question_type": "get_someone_to",
+      "rule": "PV2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "move",
+        "B": "moved",
+        "C": "to move",
+        "D": "moving"
+      },
+      "key": "C",
+      "rationale_th": "get + คน + to V",
+      "distractor_notes_th": {
+        "A": "get + คน ต้องมี to",
+        "B": "V3 ใช้กับ get + สิ่งของ",
+        "D": "V-ing ไม่ใช่ความหมายนี้ในข้อสอบ"
+      },
+      "trick_th": "get + คน → to V · get + สิ่งของ → V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The teacher got the students ______ their desks into groups.",
+      "n": 8
+    },
+    {
+      "item_id": "KR-002-09",
+      "section": "gr",
+      "question_type": "be_used_to",
+      "rule": "VP3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "get",
+        "B": "getting",
+        "C": "got",
+        "D": "be getting"
+      },
+      "key": "B",
+      "rationale_th": "be used to + V-ing",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ V1 หลัง be used to",
+        "C": "V2 ไม่เข้าโครงสร้าง",
+        "D": "to be V-ing ผิด"
+      },
+      "trick_th": "be used to → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "She is used to ______ up early for morning assembly.",
+      "n": 9
+    },
+    {
+      "item_id": "KR-002-10",
+      "section": "gr",
+      "question_type": "reported_whether",
+      "rule": "RS2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "whether",
+        "B": "that",
+        "C": "what",
+        "D": "which"
+      },
+      "key": "A",
+      "rationale_th": "Yes/No question ที่เล่าต่อใช้ whether / if",
+      "distractor_notes_th": {
+        "B": "that ใช้กับประโยคบอกเล่า",
+        "C": "what ใช้กับคำถาม wh- ที่ขาดกรรม",
+        "D": "which ต้องตามด้วยตัวเลือก/คำนาม"
+      },
+      "trick_th": "asked + Yes/No → whether / if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The parents asked the teacher ______ their child could join the advanced class.",
+      "n": 10
+    },
+    {
+      "item_id": "KR-002-11",
+      "section": "gr",
+      "question_type": "such_that",
+      "rule": "IV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "so",
+        "B": "too",
+        "C": "very",
+        "D": "such"
+      },
+      "key": "D",
+      "rationale_th": "such + a + คุณศัพท์ + คำนาม + that",
+      "distractor_notes_th": {
+        "A": "so ไม่วางหน้า a + คำนาม",
+        "B": "too ไม่ใช้คู่กับ that",
+        "C": "very ไม่วางหน้า a"
+      },
+      "trick_th": "a/an + คำนาม → such",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "It was ______ a successful event that the school decided to hold it every year.",
+      "n": 11
+    },
+    {
+      "item_id": "KR-002-12",
+      "section": "gr",
+      "question_type": "neither_of",
+      "rule": "AG1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "are",
+        "D": "were"
+      },
+      "key": "B",
+      "rationale_th": "Neither of + พหูพจน์ → กริยาเอกพจน์ (ในข้อสอบ)",
+      "distractor_notes_th": {
+        "A": "ในข้อสอบยึดเอกพจน์",
+        "C": "are + certificate ไม่ได้ความหมาย",
+        "D": "were + certificate ไม่ได้ความหมาย"
+      },
+      "trick_th": "neither of / either of → เอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Neither of the two applicants ______ the required teaching certificate.",
+      "n": 12
+    },
+    {
+      "item_id": "KR-002-13",
+      "section": "vc",
+      "question_type": "vocabulary",
+      "rule": "CO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "implicate",
+        "B": "imply",
+        "C": "implement",
+        "D": "impress"
+      },
+      "key": "C",
+      "rationale_th": "implement = นำไปใช้ปฏิบัติ",
+      "distractor_notes_th": {
+        "A": "implicate = พาดพิง",
+        "B": "imply = บอกเป็นนัย",
+        "D": "impress = ทำให้ประทับใจ"
+      },
+      "trick_th": "programme / policy / plan → implement",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The school plans to ______ a new reading programme in all primary classes.",
+      "n": 13
+    },
+    {
+      "item_id": "KR-002-14",
+      "section": "vc",
+      "question_type": "vocabulary",
+      "rule": "CO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "adopt",
+        "B": "adept",
+        "C": "adapt",
+        "D": "admit"
+      },
+      "key": "C",
+      "rationale_th": "adapt to = ปรับให้เข้ากับ",
+      "distractor_notes_th": {
+        "A": "adopt = รับมาใช้ (ไม่ตามด้วย to + ความต้องการ)",
+        "B": "adept เป็นคุณศัพท์ = ชำนาญ",
+        "D": "admit = ยอมรับ"
+      },
+      "trick_th": "adapt (ปรับ) ≠ adopt (รับมาใช้)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Teachers need to ______ their teaching to the different needs of their students.",
+      "n": 14
+    },
+    {
+      "item_id": "KR-002-15",
+      "section": "vc",
+      "question_type": "vocabulary",
+      "rule": "CO4",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "inconclusive",
+        "B": "consistent",
+        "C": "irrelevant",
+        "D": "obvious"
+      },
+      "key": "A",
+      "rationale_th": "inconclusive = ยังสรุปไม่ได้ (ผลขัดกันเอง)",
+      "distractor_notes_th": {
+        "B": "consistent = สอดคล้องกัน ขัดกับ while others did not",
+        "C": "irrelevant = ไม่เกี่ยวข้อง",
+        "D": "obvious = ชัดเจน ขัดกับผลที่ขัดกัน"
+      },
+      "trick_th": "บางผลสนับสนุน บางผลไม่ → inconclusive",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The research findings were ______; some results supported the theory, while others did not.",
+      "n": 15
+    },
+    {
+      "item_id": "KR-002-16",
+      "section": "vc",
+      "question_type": "collocation",
+      "rule": "CO1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "response",
+        "B": "respect",
+        "C": "responsibility",
+        "D": "reaction"
+      },
+      "key": "C",
+      "rationale_th": "take responsibility for = รับผิดชอบ",
+      "distractor_notes_th": {
+        "A": "response = การตอบสนอง",
+        "B": "respect = ความเคารพ",
+        "D": "reaction = ปฏิกิริยา"
+      },
+      "trick_th": "take ... for → responsibility",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Students should take ______ for their own learning.",
+      "n": 16
+    },
+    {
+      "item_id": "KR-002-17",
+      "section": "vc",
+      "question_type": "vocabulary",
+      "rule": "CO4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "reluctant",
+        "B": "relevant",
+        "C": "redundant",
+        "D": "resistant"
+      },
+      "key": "B",
+      "rationale_th": "relevant to = เกี่ยวข้องกับ",
+      "distractor_notes_th": {
+        "A": "reluctant = ไม่เต็มใจ",
+        "C": "redundant = ซ้ำซ้อน/ไม่จำเป็น",
+        "D": "resistant = ต่อต้าน"
+      },
+      "trick_th": "___ to daily lives + interested → relevant",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The lesson was ______ to the students' daily lives, so they were very interested.",
+      "n": 17
+    },
+    {
+      "item_id": "KR-002-18",
+      "section": "vc",
+      "question_type": "phrasal_verb",
+      "rule": "CO3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "gone",
+        "B": "given",
+        "C": "taken",
+        "D": "drawn"
+      },
+      "key": "D",
+      "rationale_th": "draw up = ร่าง (เอกสาร แผน กฎ)",
+      "distractor_notes_th": {
+        "A": "go up = ขึ้น",
+        "B": "give up = เลิก",
+        "C": "take up = เริ่มทำ (งานอดิเรก)/ใช้พื้นที่"
+      },
+      "trick_th": "plan / code / contract → draw up",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The committee has ______ up a new code of conduct for students.",
+      "n": 18
+    },
+    {
+      "item_id": "KR-002-19",
+      "section": "vc",
+      "question_type": "vocabulary",
+      "rule": "CO2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "consist",
+        "B": "concentrate",
+        "C": "conclude",
+        "D": "contribute"
+      },
+      "key": "B",
+      "rationale_th": "concentrate on = มีสมาธิกับ",
+      "distractor_notes_th": {
+        "A": "consist of = ประกอบด้วย",
+        "C": "conclude = สรุป",
+        "D": "contribute to = มีส่วนร่วม"
+      },
+      "trick_th": "___ on + work → concentrate",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Many students find it hard to ______ on their work when their phones are nearby.",
+      "n": 19
+    },
+    {
+      "item_id": "KR-002-20",
+      "section": "vc",
+      "question_type": "vocabulary_meaning",
+      "rule": "CO4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "optional",
+        "B": "compulsory",
+        "C": "temporary",
+        "D": "expensive"
+      },
+      "key": "B",
+      "rationale_th": "mandatory = บังคับ",
+      "distractor_notes_th": {
+        "A": "optional = ไม่บังคับ (ตรงข้าม)",
+        "C": "temporary = ชั่วคราว",
+        "D": "expensive = แพง"
+      },
+      "trick_th": "for all new teachers → บังคับ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Attendance at the training session is mandatory for all new teachers.\nThe word \"mandatory\" is closest in meaning to ______.",
+      "n": 20
+    },
+    {
+      "item_id": "KR-002-21",
+      "section": "ph",
+      "question_type": "phonetics_ed",
+      "rule": "PH1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "loved",
+        "B": "painted",
+        "C": "helped",
+        "D": "rained"
+      },
+      "key": "C",
+      "rationale_th": "help ลงท้าย /p/ ไม่ก้อง → /t/",
+      "distractor_notes_th": {
+        "A": "love ลงท้าย /v/ ก้อง → /d/",
+        "B": "paint ลงท้าย /t/ → /ɪd/",
+        "D": "rain ลงท้าย /n/ ก้อง → /d/"
+      },
+      "trick_th": "ไม่ก้อง → /t/",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The -ed ending is pronounced /t/ in ______.",
+      "n": 21
+    },
+    {
+      "item_id": "KR-002-22",
+      "section": "ph",
+      "question_type": "vowel_sound",
+      "rule": "PH4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "blue",
+        "B": "good",
+        "C": "foot",
+        "D": "blood"
+      },
+      "key": "A",
+      "rationale_th": "food และ blue มีสระ /uː/",
+      "distractor_notes_th": {
+        "B": "good สระ /ʊ/",
+        "C": "foot สระ /ʊ/",
+        "D": "blood สระ /ʌ/"
+      },
+      "trick_th": "oo อ่านได้ 3 แบบ ดูเสียง ไม่ใช่ตัวสะกด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which word has the same vowel sound as \"food\"?",
+      "n": 22
+    },
+    {
+      "item_id": "KR-002-23",
+      "section": "ph",
+      "question_type": "word_stress",
+      "rule": "PH3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "important",
+        "B": "information",
+        "C": "beautiful",
+        "D": "vocabulary"
+      },
+      "key": "B",
+      "rationale_th": "in-for-MA-tion (-tion → หนักพยางค์ก่อนหน้า = พยางค์ที่ 3)",
+      "distractor_notes_th": {
+        "A": "im-POR-tant หนักพยางค์ที่ 2",
+        "C": "BEAU-ti-ful หนักพยางค์แรก",
+        "D": "vo-CAB-u-la-ry หนักพยางค์ที่ 2"
+      },
+      "trick_th": "-tion → หนักพยางค์ก่อน -tion",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which word is stressed on the third syllable?",
+      "n": 23
+    },
+    {
+      "item_id": "KR-002-24",
+      "section": "ph",
+      "question_type": "morphology",
+      "rule": "MO1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "derivational",
+        "B": "inflectional",
+        "C": "free",
+        "D": "root"
+      },
+      "key": "A",
+      "rationale_th": "-er (ผู้ทำ) เปลี่ยนกริยาเป็นคำนาม = derivational",
+      "distractor_notes_th": {
+        "B": "inflectional ไม่เปลี่ยนชนิดคำ",
+        "C": "-er อยู่ลำพังไม่ได้ จึงไม่ใช่ free",
+        "D": "root คือ teach"
+      },
+      "trick_th": "เปลี่ยนชนิดคำ → derivational",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The words \"teach\" and \"teacher\" differ by a(n) ______ morpheme.",
+      "n": 24
+    },
+    {
+      "item_id": "KR-002-25",
+      "section": "ph",
+      "question_type": "semantics",
+      "rule": "LI1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "antonyms",
+        "B": "homophones",
+        "C": "homographs",
+        "D": "synonyms"
+      },
+      "key": "D",
+      "rationale_th": "synonyms = คำที่ความหมายเหมือน",
+      "distractor_notes_th": {
+        "A": "antonyms = ความหมายตรงข้าม",
+        "B": "homophones = เสียงเหมือน ความหมายต่าง",
+        "C": "homographs = สะกดเหมือน ความหมายต่าง"
+      },
+      "trick_th": "same meaning → synonyms",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "\"Big\" and \"large\" are examples of ______.",
+      "n": 25
+    },
+    {
+      "item_id": "KR-002-26",
+      "section": "ph",
+      "question_type": "homophones",
+      "rule": "PH4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "live – leave",
+        "B": "write – right",
+        "C": "cat – cut",
+        "D": "book – books"
+      },
+      "key": "B",
+      "rationale_th": "write กับ right ออกเสียงเหมือนกัน ความหมายต่าง",
+      "distractor_notes_th": {
+        "A": "เป็น minimal pair (เสียงต่างกัน)",
+        "C": "เป็น minimal pair",
+        "D": "เป็นรูปเอกพจน์/พหูพจน์"
+      },
+      "trick_th": "เสียงเหมือนทุกตัว + ความหมายต่าง → homophones",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which pair are homophones?",
+      "n": 26
+    },
+    {
+      "item_id": "KR-002-27",
+      "section": "tm",
+      "question_type": "natural_approach",
+      "rule": "TM8",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "the Grammar-Translation Method",
+        "B": "the Audio-Lingual Method",
+        "C": "the Natural Approach",
+        "D": "the Silent Way"
+      },
+      "key": "C",
+      "rationale_th": "Natural Approach (Krashen & Terrell) ยอมให้มีช่วงเงียบก่อนพร้อมพูด",
+      "distractor_notes_th": {
+        "A": "GTM ไม่ได้เน้นการฟัง",
+        "B": "ALM ให้พูดตามตั้งแต่แรก",
+        "D": "Silent Way คือครูเงียบ ไม่ใช่ผู้เรียน"
+      },
+      "trick_th": "silent period ของผู้เรียน → Natural Approach",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "During a \"silent period\", learners listen and respond but are not forced to speak. This idea is part of ______.",
+      "n": 27
+    },
+    {
+      "item_id": "KR-002-28",
+      "section": "tm",
+      "question_type": "jigsaw",
+      "rule": "TM5",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "all students read the same text silently",
+        "B": "the teacher reads the text aloud twice",
+        "C": "students translate the text in pairs",
+        "D": "each student reads a different part and shares it with others"
+      },
+      "key": "D",
+      "rationale_th": "jigsaw = แบ่งกันอ่านคนละส่วน แล้วแลกข้อมูลกัน",
+      "distractor_notes_th": {
+        "A": "ไม่มีการแลกข้อมูล",
+        "B": "ไม่ใช่ jigsaw",
+        "C": "ไม่ใช่ jigsaw"
+      },
+      "trick_th": "jigsaw = ชิ้นส่วน → คนละส่วนแล้วต่อกัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "In a jigsaw reading activity, ______.",
+      "n": 28
+    },
+    {
+      "item_id": "KR-002-29",
+      "section": "tm",
+      "question_type": "pre_reading",
+      "rule": "TM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "answering detailed comprehension questions",
+        "B": "writing a summary of the whole text",
+        "C": "discussing the writer's final conclusion",
+        "D": "predicting the content from the title and pictures"
+      },
+      "key": "D",
+      "rationale_th": "pre-reading = ก่อนอ่าน เช่น ทำนายเนื้อหาจากชื่อเรื่อง",
+      "distractor_notes_th": {
+        "A": "เป็น while-reading",
+        "B": "เป็น post-reading",
+        "C": "เป็น post-reading"
+      },
+      "trick_th": "pre = ก่อนอ่าน → predict / activate knowledge",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which is the best example of a pre-reading activity?",
+      "n": 29
+    },
+    {
+      "item_id": "KR-002-30",
+      "section": "tm",
+      "question_type": "differentiation",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "rote learning",
+        "B": "the lecture method",
+        "C": "norm-referenced testing",
+        "D": "differentiated instruction"
+      },
+      "key": "D",
+      "rationale_th": "differentiated instruction = ปรับงานตามระดับผู้เรียน",
+      "distractor_notes_th": {
+        "A": "rote learning = ท่องจำ",
+        "B": "lecture = บรรยาย",
+        "C": "norm-referenced เป็นการประเมิน ไม่ใช่การสอน"
+      },
+      "trick_th": "different tasks by level → differentiated",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A teacher who gives students different tasks based on their levels is using ______.",
+      "n": 30
+    },
+    {
+      "item_id": "KR-002-31",
+      "section": "tm",
+      "question_type": "blooms",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Why do you think the writer chose this ending?",
+        "B": "What is the name of the main character?",
+        "C": "When did the story take place?",
+        "D": "Who wrote this short story?"
+      },
+      "key": "A",
+      "rationale_th": "Why do you think... ต้องวิเคราะห์/ประเมิน (ขั้นสูง)",
+      "distractor_notes_th": {
+        "B": "ถามจำ (ขั้นต่ำ)",
+        "C": "ถามจำ",
+        "D": "ถามจำ"
+      },
+      "trick_th": "Why / evaluate / create → higher-order · What/When/Who → recall",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which question best encourages higher-order thinking (Bloom's taxonomy)?",
+      "n": 31
+    },
+    {
+      "item_id": "KR-002-32",
+      "section": "tm",
+      "question_type": "scanning",
+      "rule": "TM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "skimming",
+        "B": "intensive reading",
+        "C": "extensive reading",
+        "D": "scanning"
+      },
+      "key": "D",
+      "rationale_th": "scanning = กวาดหาข้อมูลเฉพาะ",
+      "distractor_notes_th": {
+        "A": "skimming = อ่านเร็วหาใจความรวม",
+        "B": "intensive = อ่านละเอียด",
+        "C": "extensive = อ่านปริมาณมากเพื่อความเพลิน"
+      },
+      "trick_th": "specific info → scan · general idea → skim",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Reading a text quickly to find a specific piece of information, such as a date, is called ______.",
+      "n": 32
+    },
+    {
+      "item_id": "KR-002-33",
+      "section": "tm",
+      "question_type": "controlled_practice",
+      "rule": "TM6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "a free discussion on any topic students like",
+        "B": "completing a gap-fill with the target verb forms",
+        "C": "writing an essay on a topic of their choice",
+        "D": "a debate between two teams of students"
+      },
+      "key": "B",
+      "rationale_th": "controlled practice = ฝึกแบบควบคุมคำตอบ (gap-fill)",
+      "distractor_notes_th": {
+        "A": "เป็น free practice",
+        "C": "เป็น free practice",
+        "D": "เป็น free practice"
+      },
+      "trick_th": "controlled = มีคำตอบที่ถูกตายตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which activity is the best example of controlled practice?",
+      "n": 33
+    },
+    {
+      "item_id": "KR-002-34",
+      "section": "tm",
+      "question_type": "ccq",
+      "rule": "TM6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "rhetorical question",
+        "B": "warm-up activity",
+        "C": "summative test item",
+        "D": "concept-checking question"
+      },
+      "key": "D",
+      "rationale_th": "CCQ = คำถามสั้นเช็กความเข้าใจความหมายของรูปภาษา",
+      "distractor_notes_th": {
+        "A": "rhetorical ไม่ต้องการคำตอบ",
+        "B": "warm-up อยู่ต้นคาบและไม่ได้เช็กความหมาย",
+        "C": "ไม่ใช่ข้อสอบ"
+      },
+      "trick_th": "คำถามสั้นเช็กความหมาย → CCQ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "To check understanding of \"used to\", the teacher asks, \"Does she do it now?\" This is a ______.",
+      "n": 34
+    },
+    {
+      "item_id": "KR-002-35",
+      "section": "tm",
+      "question_type": "cloze",
+      "rule": "AS3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "cloze",
+        "B": "dictation",
+        "C": "matching",
+        "D": "true/false"
+      },
+      "key": "A",
+      "rationale_th": "cloze test = ลบคำเป็นระยะให้เติม",
+      "distractor_notes_th": {
+        "B": "dictation = เขียนตามคำบอก",
+        "C": "matching = จับคู่",
+        "D": "true/false = ถูก/ผิด"
+      },
+      "trick_th": "every nth word deleted → cloze",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A test in which every seventh word is deleted from a passage for students to fill in is a ______ test.",
+      "n": 35
+    },
+    {
+      "item_id": "KR-002-36",
+      "section": "tm",
+      "question_type": "wait_time",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "drilling",
+        "B": "echoing",
+        "C": "chaining",
+        "D": "wait time"
+      },
+      "key": "D",
+      "rationale_th": "wait time = เวลารอหลังถามคำถาม",
+      "distractor_notes_th": {
+        "A": "drilling = ฝึกซ้ำ",
+        "B": "echoing = ครูพูดซ้ำคำตอบ",
+        "C": "chaining = ส่งต่อคำถาม/ประโยคเป็นทอด ๆ"
+      },
+      "trick_th": "seconds to think → wait time",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Giving students a few seconds to think before they must answer a question is called ______.",
+      "n": 36
+    },
+    {
+      "item_id": "KR-002-37",
+      "section": "pr",
+      "question_type": "response_request",
+      "rule": "PR1",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Yes, I could.",
+        "B": "No, I'm not.",
+        "C": "You're welcome.",
+        "D": "Sure, here you are."
+      },
+      "key": "D",
+      "rationale_th": "ตอบรับคำขอร้องและส่งของให้",
+      "distractor_notes_th": {
+        "A": "Could you เป็นคำขอร้อง ไม่ได้ถามความสามารถ",
+        "B": "ไม่ได้ตอบคำถาม",
+        "C": "ใช้ตอบคำขอบคุณ"
+      },
+      "trick_th": "Could you...? → Sure / Of course / Sorry, I...",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A: Could you lend me your marker for a minute?\nB: ______",
+      "n": 37
+    },
+    {
+      "item_id": "KR-002-38",
+      "section": "pr",
+      "question_type": "response_good_news",
+      "rule": "PR1",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Never mind. Better luck next time.",
+        "B": "Congratulations! You deserve it.",
+        "C": "I'm sorry to hear that news.",
+        "D": "Same to you, my friend."
+      },
+      "key": "B",
+      "rationale_th": "ข่าวดี → แสดงความยินดี",
+      "distractor_notes_th": {
+        "A": "ใช้ปลอบเมื่อสอบตก",
+        "C": "ใช้กับข่าวร้าย",
+        "D": "ใช้ตอบคำอวยพร"
+      },
+      "trick_th": "ข่าวดี → Congratulations",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A: I passed the teacher exam!\nB: ______",
+      "n": 38
+    },
+    {
+      "item_id": "KR-002-39",
+      "section": "pr",
+      "question_type": "do_you_mind",
+      "rule": "PR1",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Yes, I do. Take it, please.",
+        "B": "I'm afraid I can borrow it.",
+        "C": "Yes, you do. It's mine.",
+        "D": "No, go ahead. It's on my desk."
+      },
+      "key": "D",
+      "rationale_th": "Do you mind...? ถ้าอนุญาตตอบ No (ไม่รังเกียจ) แล้วบอกว่าของอยู่ไหน",
+      "distractor_notes_th": {
+        "A": "Yes, I do = รังเกียจ ขัดกับ Take it",
+        "B": "ไม่ได้ความหมาย",
+        "C": "ไม่ได้ตอบคำถาม"
+      },
+      "trick_th": "Do you mind → No = อนุญาต",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A: Do you mind if I borrow your stapler for a moment?\nB: ______",
+      "n": 39
+    },
+    {
+      "item_id": "KR-002-40",
+      "section": "pr",
+      "question_type": "interrupt_politely",
+      "rule": "PR2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Sorry to interrupt, but may I add something?",
+        "B": "Stop talking and listen to me right now.",
+        "C": "You're wrong, so let me speak instead.",
+        "D": "Be quiet, it's my turn to talk now."
+      },
+      "key": "A",
+      "rationale_th": "Sorry to interrupt, but... ขัดจังหวะอย่างสุภาพ",
+      "distractor_notes_th": {
+        "B": "คำสั่ง ไม่สุภาพ",
+        "C": "ตำหนิ ไม่สุภาพ",
+        "D": "คำสั่ง ไม่สุภาพ"
+      },
+      "trick_th": "สุภาพ = Sorry / Excuse me + may I",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which expression is used to interrupt politely in a meeting?",
+      "n": 40
+    },
+    {
+      "item_id": "KR-002-41",
+      "section": "pr",
+      "question_type": "suggest_wait",
+      "rule": "PR3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Yes, we started at nine.",
+        "B": "That was a great meeting.",
+        "C": "Let's wait a few more minutes.",
+        "D": "No, I'm on my way."
+      },
+      "key": "C",
+      "rationale_th": "ยังมีคนมาไม่ถึง → เสนอให้รออีกสักครู่",
+      "distractor_notes_th": {
+        "A": "ขัดกับคำถามที่ยังไม่เริ่ม",
+        "B": "ประชุมยังไม่เริ่ม",
+        "D": "ผู้พูดอยู่ในห้องแล้ว"
+      },
+      "trick_th": "ดูประโยคหลังช่อง (still on their way) → รอ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A: Shall we start the meeting now?\nB: ______ Two teachers are still on their way.",
+      "n": 41
+    },
+    {
+      "item_id": "KR-002-42",
+      "section": "pr",
+      "question_type": "correcting_politely",
+      "rule": "PR3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Yes, it is.",
+        "B": "Of course, tomorrow.",
+        "C": "Actually, no.",
+        "D": "I think so too."
+      },
+      "key": "C",
+      "rationale_th": "Actually, no. = แก้ข้อมูลอย่างสุภาพ ตามด้วยข้อมูลที่ถูก",
+      "distractor_notes_th": {
+        "A": "ขัดกับ next Friday",
+        "B": "ขัดกับ next Friday",
+        "D": "ขัดกับ next Friday"
+      },
+      "trick_th": "ประโยคหลังช่องขัดกับคำถาม → Actually, no.",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A: This report is due tomorrow, isn't it?\nB: ______ It's due next Friday.",
+      "n": 42
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "KR-002-RD1",
+      "section": "rd",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Teacher Talking Time",
+          "body": "Teacher talking time (TTT) refers to the amount of time the teacher speaks during a lesson, while student talking time (STT) is the time learners spend speaking. In many classrooms, observers find that teachers talk for more than 70 percent of the lesson. Because learners need opportunities to use the language, most methodologists recommend reducing TTT and increasing STT.\n\nReducing TTT, however, does not mean that teacher talk is useless. Clear explanations, good questions and natural conversation with the teacher provide valuable input. The aim is quality rather than quantity: teachers should avoid long, unnecessary explanations and instead use techniques such as pair work, concept-checking questions and wait time to give students more chances to speak."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KR-002-43",
+          "section": "rd",
+          "question_type": "main_idea",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Teachers should talk less but more effectively so students speak more.",
+            "B": "Teachers should stop talking completely during lessons.",
+            "C": "Student talking time is not important for language learning.",
+            "D": "Pair work is the only way to reduce teacher talking time."
+          },
+          "key": "A",
+          "rationale_th": "ลด TTT เพิ่ม STT แต่ teacher talk ที่มีคุณภาพยังมีค่า (quality rather than quantity)",
+          "distractor_notes_th": {
+            "B": "ขัดกับ does not mean that teacher talk is useless",
+            "C": "ขัดกับ learners need opportunities",
+            "D": "pair work เป็นแค่หนึ่งในเทคนิค"
+          },
+          "trick_th": "ตัดตัวเลือกสุดโต่ง (completely, only, not important)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "What is the main idea of the passage?",
+          "n": 43
+        },
+        {
+          "item_id": "KR-002-44",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "Students talk more than their teachers.",
+            "B": "Lessons include too much pair work.",
+            "C": "Teachers ask far too many questions.",
+            "D": "Teachers talk for most of the lesson."
+          },
+          "key": "D",
+          "rationale_th": "teachers talk for more than 70 percent of the lesson",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "observers find → ประโยคที่ 2",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "What do observers often find in classrooms?",
+          "n": 44
+        },
+        {
+          "item_id": "KR-002-45",
+          "section": "rd",
+          "question_type": "vocab_in_context",
+          "rule": "RD4",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "language that learners hear or read",
+            "B": "the marks that students receive",
+            "C": "a type of classroom equipment",
+            "D": "the length of time a lesson takes"
+          },
+          "key": "A",
+          "rationale_th": "input ในการเรียนภาษา = ภาษาที่ผู้เรียนได้ฟัง/อ่าน (เชื่อมกับ Krashen)",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่ความหมายในบริบท",
+            "C": "ไม่ใช่ความหมายในบริบท",
+            "D": "ไม่ใช่ความหมายในบริบท"
+          },
+          "trick_th": "explanations, questions, conversation provide ___ → ภาษาที่ได้รับ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "The word \"input\" in the second paragraph refers to ______.",
+          "n": 45
+        },
+        {
+          "item_id": "KR-002-46",
+          "section": "rd",
+          "question_type": "inference",
+          "rule": "RD3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "giving longer and more detailed explanations",
+            "B": "using wait time after asking questions",
+            "C": "speaking to students only in Thai",
+            "D": "removing all pair work from lessons"
+          },
+          "key": "B",
+          "rationale_th": "use techniques such as pair work, concept-checking questions and wait time",
+          "distractor_notes_th": {
+            "A": "ตรงข้ามกับ avoid long explanations",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ตรงข้าม pair work เป็นเทคนิคที่แนะนำ"
+          },
+          "trick_th": "suggest → หาคำว่า should / instead use",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Which technique does the writer suggest for increasing student talk?",
+          "n": 46
+        }
+      ]
+    },
+    {
+      "group_id": "KR-002-RD2",
+      "section": "rd",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Games in the Language Classroom",
+          "body": "Games are often seen as a reward at the end of a lesson rather than a serious learning activity. Yet well-designed language games can provide meaningful repetition, encourage participation from shy students and create a positive atmosphere. A simple guessing game, for example, may require students to ask dozens of questions using the same structure without the boredom of a traditional drill.\n\nThe effectiveness of a game, however, depends on its design. If the language goal is unclear, or if only a few confident students take part, the game becomes entertainment rather than learning. Teachers should therefore choose games with a clear target structure, make sure everyone has a role, and finish with a short reflection on the language used."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KR-002-47",
+          "section": "rd",
+          "question_type": "main_idea",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Games can support learning if they are carefully designed.",
+            "B": "Games should only be used as a reward after lessons.",
+            "C": "Shy students do not enjoy language games at all.",
+            "D": "Traditional drills are always better than games."
+          },
+          "key": "A",
+          "rationale_th": "เกมมีประโยชน์ (ย่อหน้า 1) แต่ขึ้นกับการออกแบบ (ย่อหน้า 2)",
+          "distractor_notes_th": {
+            "B": "ผู้เขียนค้านความคิดนี้",
+            "C": "ขัดกับ encourage participation from shy students",
+            "D": "ขัดกับ without the boredom of a traditional drill"
+          },
+          "trick_th": "Yet + however → ข้อดีมีเงื่อนไข",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "What is the main idea of the passage?",
+          "n": 47
+        },
+        {
+          "item_id": "KR-002-48",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "give repetition without boredom",
+            "B": "replace all grammar lessons",
+            "C": "make shy students leave the class",
+            "D": "reduce the use of target structures"
+          },
+          "key": "A",
+          "rationale_th": "ask dozens of questions using the same structure without the boredom of a traditional drill",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ตรงข้าม",
+            "D": "ตรงข้าม เกมใช้โครงสร้างซ้ำ"
+          },
+          "trick_th": "guessing game → ประโยคที่ยกตัวอย่าง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "According to the passage, a guessing game can ______.",
+          "n": 48
+        },
+        {
+          "item_id": "KR-002-49",
+          "section": "rd",
+          "question_type": "inference",
+          "rule": "RD3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "its language goal is unclear",
+            "B": "every student has a clear role",
+            "C": "it ends with a short reflection",
+            "D": "it practises one target structure"
+          },
+          "key": "A",
+          "rationale_th": "If the language goal is unclear ... the game becomes entertainment rather than learning",
+          "distractor_notes_th": {
+            "B": "เป็นสิ่งที่ผู้เขียนแนะนำให้ทำ",
+            "C": "เป็นสิ่งที่ผู้เขียนแนะนำให้ทำ",
+            "D": "เป็นสิ่งที่ผู้เขียนแนะนำให้ทำ"
+          },
+          "trick_th": "If ... → ผล ดูเงื่อนไขในประโยคเดียวกัน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "According to the writer, a game becomes \"entertainment rather than learning\" when ______.",
+          "n": 49
+        },
+        {
+          "item_id": "KR-002-50",
+          "section": "rd",
+          "question_type": "vocab_in_context",
+          "rule": "RD4",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "very hard to understand",
+            "B": "extremely funny",
+            "C": "having a real purpose",
+            "D": "lasting a long time"
+          },
+          "key": "C",
+          "rationale_th": "meaningful repetition = การทำซ้ำที่มีจุดประสงค์ ไม่ใช่ซ้ำเปล่า ๆ",
+          "distractor_notes_th": {
+            "A": "ไม่เข้ากับบริบท",
+            "B": "ไม่เข้ากับบริบท",
+            "D": "ไม่เข้ากับบริบท"
+          },
+          "trick_th": "meaningful vs boring drill → มีจุดประสงค์",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "The word \"meaningful\" in the first paragraph is closest in meaning to ______.",
+          "n": 50
+        }
+      ]
+    }
+  ]
+}

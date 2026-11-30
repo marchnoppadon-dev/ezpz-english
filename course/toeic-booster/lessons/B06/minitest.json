@@ -1,0 +1,346 @@
+{
+  "set_id": "BST-B06-M",
+  "lesson": "B06",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 4: 8 s to read the questions, the talk plays once, 8 s per question (12 s for graphic); pass 6/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "BST-B06-MT01",
+      "talk_type": "advertisement",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "US"
+      },
+      "script": [
+        "Is your office ready for the new year? At Brightwork Furniture, we're having our biggest sale ever.",
+        "All desks and office chairs are thirty percent off until January 15.",
+        "And if you spend more than one thousand dollars, we'll deliver and set up your furniture for free.",
+        "Visit our showroom on Park Street, or order online at brightwork dot com."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B06-MT01-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "business",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "What kind of business is being advertised?",
+          "options": {
+            "A": "A furniture store",
+            "B": "A moving company",
+            "C": "A cleaning service",
+            "D": "An interior design school"
+          },
+          "key": "A",
+          "rationale_th": "Brightwork Furniture ขายโต๊ะและเก้าอี้",
+          "distractor_notes_th": {
+            "B": "ส่งของเป็นบริการเสริม",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ชื่อธุรกิจมักบอกในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT01-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "What is offered to customers who spend over $1,000?",
+          "options": {
+            "A": "A free chair",
+            "B": "Free delivery and setup",
+            "C": "A gift card",
+            "D": "An extra 30 percent off"
+          },
+          "key": "B",
+          "rationale_th": "deliver and set up your furniture for free",
+          "distractor_notes_th": {
+            "A": "ไม่ได้แจกเก้าอี้",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "30% ลดสำหรับทุกคน ไม่ใช่เพิ่ม"
+          },
+          "trick_th": "spend more than = over",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT01-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "When does the sale end?",
+          "options": {
+            "A": "At the end of December",
+            "B": "Next weekend",
+            "C": "In mid-January",
+            "D": "In February"
+          },
+          "key": "C",
+          "rationale_th": "until January 15 = กลางเดือนมกราคม",
+          "distractor_notes_th": {
+            "A": "new year ถูกพูดถึง แต่ไม่ใช่วันจบ",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "January 15 = mid-January (paraphrase)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B06-MT02",
+      "talk_type": "voicemail",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "UK"
+      },
+      "script": [
+        "Hi, this is Mei Lin from Crestview Printing, returning your call about the order for your store opening.",
+        "You asked for two hundred flyers, but our designer noticed that the file you sent is poster size.",
+        "If you'd like posters instead, the price will be higher, so please let me know which you prefer.",
+        "I'll hold the order until you confirm. My direct number is 555-0199."
+      ],
+      "graphic": {
+        "type": "price_list",
+        "title": "Printing Price List",
+        "columns": [
+          "Item",
+          "Price per 100"
+        ],
+        "rows": [
+          [
+            "Business cards",
+            "$25"
+          ],
+          [
+            "Flyers",
+            "$40"
+          ],
+          [
+            "Posters",
+            "$90"
+          ],
+          [
+            "Brochures",
+            "$120"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B06-MT02-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "What event is the listener preparing for?",
+          "options": {
+            "A": "A trade show",
+            "B": "A product launch",
+            "C": "A staff party",
+            "D": "A store opening"
+          },
+          "key": "D",
+          "rationale_th": "the order for your store opening",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังประโยคแรกที่บอกเรื่องที่โทรมา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT02-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K3",
+          "question": "Look at the graphic. How much would one hundred of the items in the listener's file cost?",
+          "options": {
+            "A": "$25",
+            "B": "$40",
+            "C": "$90",
+            "D": "$120"
+          },
+          "key": "C",
+          "rationale_th": "ไฟล์เป็นขนาดโปสเตอร์ → Posters $90",
+          "distractor_notes_th": {
+            "A": "นามบัตร",
+            "B": "ใบปลิวที่สั่งไว้ แต่ไฟล์เป็นโปสเตอร์",
+            "D": "โบรชัวร์"
+          },
+          "trick_th": "ระวัง: ที่สั่ง (flyers) ≠ ที่อยู่ในไฟล์ (poster)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT02-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K5",
+          "question": "What will the speaker do until the listener confirms?",
+          "options": {
+            "A": "Print the flyers",
+            "B": "Hold the order",
+            "C": "Send a sample",
+            "D": "Redesign the file"
+          },
+          "key": "B",
+          "rationale_th": "I'll hold the order until you confirm",
+          "distractor_notes_th": {
+            "A": "ยังไม่พิมพ์",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "until you confirm → ฟังประโยคที่มีคำนี้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B06-MT03",
+      "talk_type": "announcement",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "AU"
+      },
+      "script": [
+        "Good morning, everyone. As many of you know, the parking garage will be closed for repairs starting next Monday.",
+        "The work will take about two weeks.",
+        "During that time, staff can park in the lot behind the Riverside Mall, and a free shuttle bus will run from there every fifteen minutes.",
+        "If you prefer to take public transportation, the company will pay for your train tickets. Just keep your receipts and submit them to Human Resources."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B06-MT03-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "What is the announcement mainly about?",
+          "options": {
+            "A": "A new bus route to the mall",
+            "B": "A meeting for all staff members",
+            "C": "The opening of a shopping mall",
+            "D": "A temporary parking change"
+          },
+          "key": "D",
+          "rationale_th": "ที่จอดรถปิดซ่อม 2 สัปดาห์ = เปลี่ยนที่จอดชั่วคราว",
+          "distractor_notes_th": {
+            "A": "รถรับส่งเป็นรายละเอียด",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ห้างเป็นที่จอดรถ ไม่ได้เปิดใหม่"
+          },
+          "trick_th": "mainly about → ประโยคแรก + ระยะเวลา (two weeks = temporary)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT03-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "How often will the shuttle bus run?",
+          "options": {
+            "A": "Every fifteen minutes",
+            "B": "Every five minutes",
+            "C": "Every thirty minutes",
+            "D": "Every hour"
+          },
+          "key": "A",
+          "rationale_th": "every fifteen minutes",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "How often → every + เวลา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-MT03-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "request",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K5",
+          "question": "What should staff who take the train do?",
+          "options": {
+            "A": "Buy a monthly pass",
+            "B": "Park at the mall",
+            "C": "Keep their receipts",
+            "D": "Leave work early"
+          },
+          "key": "C",
+          "rationale_th": "Just keep your receipts and submit them",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "สำหรับคนขับรถ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Just... ท้ายทอล์ก = สิ่งที่ต้องทำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

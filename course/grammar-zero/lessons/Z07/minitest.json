@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z07-M",
+  "lesson": "Z07",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z07-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "They ______ already finished the work.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "did",
+        "D": "are"
+      },
+      "key": "A",
+      "rationale_th": "they + have + V3",
+      "distractor_notes_th": {
+        "B": "they ใช้ have",
+        "C": "did + V3 ผิด",
+        "D": "are + V3 ผิดความหมาย"
+      },
+      "trick_th": "have + already + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I have studied here ______ January.",
+      "options": {
+        "A": "since",
+        "B": "for",
+        "C": "in",
+        "D": "ago"
+      },
+      "key": "A",
+      "rationale_th": "จุดเวลา → since",
+      "distractor_notes_th": {
+        "B": "January เป็นจุดเวลา",
+        "C": "ใช้กับ Past Simple",
+        "D": "ago ใช้กับ V2"
+      },
+      "trick_th": "since + เดือน/ปี/วัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "We ______ a great time last weekend.",
+      "options": {
+        "A": "has had",
+        "B": "had",
+        "C": "have",
+        "D": "have had"
+      },
+      "key": "B",
+      "rationale_th": "last weekend → V2",
+      "distractor_notes_th": {
+        "A": "we ใช้ have และ last weekend ใช้ V2",
+        "C": "เป็นปัจจุบัน",
+        "D": "last weekend จบแล้ว"
+      },
+      "trick_th": "last → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Has the parcel arrived ______?",
+      "options": {
+        "A": "ever",
+        "B": "since",
+        "C": "yet",
+        "D": "already at"
+      },
+      "key": "C",
+      "rationale_th": "คำถาม + ท้ายประโยค → yet",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ถามประสบการณ์",
+        "B": "since ต้องตามด้วยจุดเวลา",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "...yet? = มาหรือยัง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I ______ to Korea twice. I loved it.",
+      "options": {
+        "A": "am going",
+        "B": "have gone",
+        "C": "was been",
+        "D": "have been"
+      },
+      "key": "D",
+      "rationale_th": "เคยไปแล้วกลับมา → have been",
+      "distractor_notes_th": {
+        "A": "ความหมายไม่เข้ากับ twice",
+        "B": "gone = ยังไม่กลับ แต่ผู้พูดกลับมาแล้ว",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "ประสบการณ์ไปที่ไหน → been to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She has worked as a nurse ______ five years.",
+      "options": {
+        "A": "ago",
+        "B": "from",
+        "C": "since",
+        "D": "for"
+      },
+      "key": "D",
+      "rationale_th": "ช่วงเวลา → for",
+      "distractor_notes_th": {
+        "A": "ago ใช้กับ V2",
+        "B": "ใช้คู่กับ to",
+        "C": "five years เป็นช่วงเวลา"
+      },
+      "trick_th": "for + จำนวน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I ______ my homework two hours ago.",
+      "options": {
+        "A": "have finish",
+        "B": "finish",
+        "C": "finished",
+        "D": "have finished"
+      },
+      "key": "C",
+      "rationale_th": "ago → V2",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ago เป็นอดีต",
+        "D": "ago ใช้ Past Simple"
+      },
+      "trick_th": "ago → V2 เสมอ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z07-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_perfect",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Oh no! I ______ my finger.",
+      "options": {
+        "A": "cut at",
+        "B": "have cut",
+        "C": "am cutting",
+        "D": "has cut"
+      },
+      "key": "B",
+      "rationale_th": "เพิ่งเกิดและผลยังอยู่ (เลือดยังออก)",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "ไม่ใช่กำลังทำ",
+        "D": "I ใช้ have"
+      },
+      "trick_th": "ผลยังอยู่ตอนนี้ → have + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

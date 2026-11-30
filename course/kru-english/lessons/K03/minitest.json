@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K03-M",
+  "lesson": "K03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K03-M01",
+      "section": "grammar",
+      "question_type": "relative_whom",
+      "rule": "RC1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "which",
+        "B": "whose",
+        "C": "whom",
+        "D": "what"
+      },
+      "key": "C",
+      "rationale_th": "ช่องเป็นกรรมของ recommended (I recommended him) ใช้ whom",
+      "distractor_notes_th": {
+        "A": "which ใช้กับสิ่งของ",
+        "B": "whose ต้องตามด้วยคำนาม",
+        "D": "what ไม่ใช้ต่อจากคำนาม"
+      },
+      "trick_th": "มีประธานใหม่ตามหลัง (I) → ช่องเป็นกรรม whom",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The student ______ I recommended for the scholarship has been accepted."
+    },
+    {
+      "item_id": "KRU-K03-M02",
+      "section": "grammar",
+      "question_type": "nondefining",
+      "rule": "RC2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "whom",
+        "D": "which"
+      },
+      "key": "B",
+      "rationale_th": "มีจุลภาคคั่น ใช้ who (คน เป็นประธานของ has taught)",
+      "distractor_notes_th": {
+        "A": "that ใช้หลังจุลภาคไม่ได้",
+        "C": "whom เป็นกรรม แต่ช่องนี้เป็นประธาน",
+        "D": "which ใช้กับสิ่งของ"
+      },
+      "trick_th": ", + คน + กริยา → who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "My mentor, ______ has taught for 20 years, gave me useful advice."
+    },
+    {
+      "item_id": "KRU-K03-M03",
+      "section": "grammar",
+      "question_type": "reduced_relative",
+      "rule": "RC3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "wished",
+        "B": "wishes",
+        "C": "wishing",
+        "D": "to wishing"
+      },
+      "key": "C",
+      "rationale_th": "ลดรูปจาก Anyone who wishes → wishing (ผู้กระทำ)",
+      "distractor_notes_th": {
+        "A": "V3 แปลว่าถูกกระทำ",
+        "B": "ซ้อนกริยาแท้กับ should sign",
+        "D": "to + V-ing ผิดโครงสร้าง"
+      },
+      "trick_th": "ประโยคมีกริยาแท้แล้ว → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Anyone ______ to join the trip should sign the form."
+    },
+    {
+      "item_id": "KRU-K03-M04",
+      "section": "grammar",
+      "question_type": "only_after",
+      "rule": "IV1",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "the students realised",
+        "B": "the students did realise",
+        "C": "realised the students",
+        "D": "did the students realise"
+      },
+      "key": "D",
+      "rationale_th": "Only after ... ขึ้นต้น → สลับในประโยคหลัก did + ประธาน + V1",
+      "distractor_notes_th": {
+        "A": "ไม่ได้สลับ",
+        "B": "ไม่ได้สลับ",
+        "C": "สลับกริยาแท้โดยไม่มี did ไม่ได้"
+      },
+      "trick_th": "Only after / Only when ขึ้นต้น → สลับในประโยคหลัก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Only after the results were announced ______ how well they had done."
+    },
+    {
+      "item_id": "KRU-K03-M05",
+      "section": "grammar",
+      "question_type": "seldom",
+      "rule": "IV1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "is Mr. Tom",
+        "B": "Mr. Tom is",
+        "C": "Mr. Tom was",
+        "D": "has Mr. Tom"
+      },
+      "key": "A",
+      "rationale_th": "Seldom ขึ้นต้น → is + ประธาน",
+      "distractor_notes_th": {
+        "B": "ไม่ได้สลับ",
+        "C": "ไม่ได้สลับ",
+        "D": "has + late ผิดโครงสร้าง ต้องเป็น has been"
+      },
+      "trick_th": "Seldom ขึ้นต้น → สลับ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Seldom ______ late for class."
+    },
+    {
+      "item_id": "KRU-K03-M06",
+      "section": "grammar",
+      "question_type": "either_or",
+      "rule": "AG1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "were",
+        "D": "has"
+      },
+      "key": "D",
+      "rationale_th": "either ... or → ผันตามคำนามที่ชิดกริยา (the teacher เอกพจน์)",
+      "distractor_notes_th": {
+        "A": "ผันตาม students ซึ่งอยู่ไกล",
+        "B": "are พหูพจน์ และ are to clean ไม่ใช่ความหมายนี้",
+        "C": "were พหูพจน์ และผิดกาล"
+      },
+      "trick_th": "either/neither ... or/nor → ดูตัวที่ชิดกริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Either the students or the teacher ______ to clean the board."
+    },
+    {
+      "item_id": "KRU-K03-M07",
+      "section": "grammar",
+      "question_type": "a_number_of",
+      "rule": "AG2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have raised",
+        "B": "has raised",
+        "C": "is raising",
+        "D": "raises"
+      },
+      "key": "A",
+      "rationale_th": "A number of + พหูพจน์ = หลาย ... → กริยาพหูพจน์",
+      "distractor_notes_th": {
+        "B": "has เอกพจน์ (ใช้กับ The number of)",
+        "C": "is เอกพจน์",
+        "D": "เติม s เอกพจน์"
+      },
+      "trick_th": "A number of → พหูพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A number of parents ______ concerns about the new homework policy."
+    },
+    {
+      "item_id": "KRU-K03-M08",
+      "section": "grammar",
+      "question_type": "so_that",
+      "rule": "IV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "such",
+        "B": "so",
+        "C": "too",
+        "D": "enough"
+      },
+      "key": "B",
+      "rationale_th": "so + คุณศัพท์ (clear) + that",
+      "distractor_notes_th": {
+        "A": "such ต้องตามด้วยคำนาม",
+        "C": "too ไม่ใช้คู่กับ that",
+        "D": "enough วางหลังคุณศัพท์ และไม่ใช้คู่กับ that"
+      },
+      "trick_th": "คุณศัพท์เดี่ยว + that → so",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The instructions were ______ clear that every student finished on time."
+    }
+  ]
+}

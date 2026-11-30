@@ -1,0 +1,526 @@
+{
+  "set_id": "P6-003",
+  "part": 6,
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Booster Full Mock (B16) set: Booster level (550 -> 750+), new items not used anywhere else.",
+  "start_number": 131,
+  "texts": [
+    {
+      "text_id": "P6-003-T01",
+      "text_type": "email",
+      "domain": "customer_service",
+      "heading": "To: All Brightline customers\nFrom: Brightline Internet\nSubject: Scheduled maintenance",
+      "body": "Dear Customer,\n\nWe are writing to let you know that Brightline Internet will carry out scheduled maintenance on Saturday, March 14, from 1:00 A.M. to 5:00 A.M. The work will allow us to increase speeds in your area by up to 30 percent. During this time, your internet service may be [1]. We have chosen these hours because very few customers are online overnight.\n\n[2] If you experience problems after 5:00 A.M., please restart your router. This simple step usually [3] the connection within a few minutes.\n\nWe apologize for any inconvenience and thank you for your [4].\n\nBrightline Customer Care",
+      "items": [
+        {
+          "item_id": "P6-003-01",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "word_form",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "C",
+          "distractor_types": {
+            "A": "word_form",
+            "B": "word_form",
+            "D": "word_form"
+          },
+          "rationale_th": "may be + V3 (passive) = อาจถูกขัดจังหวะ",
+          "distractor_notes_th": {
+            "A": "คำนาม",
+            "B": "V-ing ไม่เข้ากับ may be ในความหมายนี้",
+            "D": "กริยาเติม s"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 1,
+          "options": {
+            "A": "interruption",
+            "B": "interrupting",
+            "C": "interrupted",
+            "D": "interrupts"
+          }
+        },
+        {
+          "item_id": "P6-003-02",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ประโยคเชื่อมกับย่อหน้าที่บอกสิ่งที่ลูกค้าต้องทำ (หลังงานเสร็จค่อยรีสตาร์ต)",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยวกับการปรับปรุงระบบ",
+            "C": "ไม่เกี่ยวกับการปรับปรุงระบบ",
+            "D": "ไม่เกี่ยวกับลูกค้าอินเทอร์เน็ต"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 2,
+          "options": {
+            "A": "Our new office will open downtown next month.",
+            "B": "You do not need to take any action before the work begins.",
+            "C": "Please pay your bill by the end of the week.",
+            "D": "Thank you for applying for a position with us."
+          }
+        },
+        {
+          "item_id": "P6-003-03",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "tense_voice_agreement",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "A",
+          "distractor_types": {
+            "B": "grammar",
+            "C": "grammar",
+            "D": "grammar"
+          },
+          "rationale_th": "usually + ประธานเอกพจน์ → present simple",
+          "distractor_notes_th": {
+            "B": "อดีต",
+            "C": "passive แต่มีกรรม the connection",
+            "D": "ไม่ใช่กริยาแท้"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 3,
+          "options": {
+            "A": "restores",
+            "B": "restored",
+            "C": "will be restored",
+            "D": "restoring"
+          }
+        },
+        {
+          "item_id": "P6-003-04",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "vocabulary_collocation",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "thank you for your patience = ขอบคุณที่อดทนรอ",
+          "distractor_notes_th": {
+            "B": "ไม่เข้ากับการขอโทษ",
+            "C": "ไม่เข้าบริบท",
+            "D": "ไม่เข้าบริบท"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 4,
+          "options": {
+            "A": "patience",
+            "B": "payment",
+            "C": "preference",
+            "D": "presence"
+          }
+        }
+      ]
+    },
+    {
+      "text_id": "P6-003-T02",
+      "text_type": "notice",
+      "domain": "office_facilities",
+      "heading": "NOTICE TO ALL STAFF",
+      "body": "Starting Monday, May 4, the parking garage on Elm Street will be closed for resurfacing. The work is expected to take about three weeks. [1] this period, employees may park in the public lot on Cedar Avenue at no charge. Simply show your staff ID card [2] you leave the lot.\n\nPlease note that spaces in the Cedar Avenue lot are limited. [3] We therefore encourage staff to share rides or use public transportation whenever possible.\n\nWe will send another notice when the garage [4]. Thank you for your cooperation.\n\nFacilities Management",
+      "items": [
+        {
+          "item_id": "P6-003-05",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "preposition",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "key": "D",
+          "distractor_types": {
+            "A": "grammar",
+            "B": "grammar",
+            "C": "meaning"
+          },
+          "rationale_th": "During + ช่วงเวลา (คำนาม)",
+          "distractor_notes_th": {
+            "A": "While ตามด้วยประโยค",
+            "B": "Since ใช้กับจุดเริ่มต้น",
+            "C": "ท่ามกลาง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 1,
+          "options": {
+            "A": "While",
+            "B": "Since",
+            "C": "Among",
+            "D": "During"
+          }
+        },
+        {
+          "item_id": "P6-003-06",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "conjunction_connector",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "แสดงบัตรตอน (when) ออกจากลาน",
+          "distractor_notes_th": {
+            "B": "เงื่อนไขกลับกัน",
+            "C": "จุดประสงค์",
+            "D": "ขัดแย้ง"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 2,
+          "options": {
+            "A": "when",
+            "B": "unless",
+            "C": "so that",
+            "D": "even though"
+          }
+        },
+        {
+          "item_id": "P6-003-07",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "meaning",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ขยายประโยค spaces are limited และเชื่อมกับ therefore ที่ตามมา",
+          "distractor_notes_th": {
+            "A": "ไม่เชื่อมกับที่จอดจำกัด",
+            "B": "ไม่เชื่อมกับ therefore",
+            "C": "ไม่เกี่ยว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 3,
+          "options": {
+            "A": "The garage was built more than twenty years ago.",
+            "B": "Staff ID cards can be replaced at the security office.",
+            "C": "The cafeteria will also extend its opening hours.",
+            "D": "They are usually full by 8:30 A.M. on weekdays."
+          }
+        },
+        {
+          "item_id": "P6-003-08",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "tense_voice_agreement",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "key": "B",
+          "distractor_types": {
+            "A": "grammar",
+            "C": "grammar",
+            "D": "grammar"
+          },
+          "rationale_th": "when + อนาคต → present simple",
+          "distractor_notes_th": {
+            "A": "อดีต",
+            "C": "ไม่ใช่กริยาแท้",
+            "D": "ผิดกาล"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 4,
+          "options": {
+            "A": "reopened",
+            "B": "reopens",
+            "C": "reopening",
+            "D": "had reopened"
+          }
+        }
+      ]
+    },
+    {
+      "text_id": "P6-003-T03",
+      "text_type": "article",
+      "domain": "marketing_sales",
+      "heading": "Greenleaf Foods Launches Plant-Based Line",
+      "body": "BANGKOK — Greenleaf Foods announced on Tuesday that it will launch a new line of plant-based ready meals next month. The products, which include curries and noodle dishes, will be sold in more than 400 supermarkets nationwide.\n\nAccording to the company, demand for meat-free meals has grown [1] over the past three years, especially among customers under 35. [2] \"Our research showed that people want healthy food that is also quick to prepare,\" said marketing director Pim Chaiyaporn.\n\nGreenleaf plans to support the launch with an online advertising campaign and free tastings in stores. If the line is successful, the company [3] to export the meals to neighboring countries. Ms. Chaiyaporn added that all packaging will be fully [4].",
+      "items": [
+        {
+          "item_id": "P6-003-09",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "word_form",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "key": "C",
+          "distractor_types": {
+            "A": "word_form",
+            "B": "word_form",
+            "D": "word_form"
+          },
+          "rationale_th": "ขยายกริยา has grown → adverb",
+          "distractor_notes_th": {
+            "A": "คุณศัพท์",
+            "B": "คำนาม",
+            "D": "V2/V3"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 1,
+          "options": {
+            "A": "steady",
+            "B": "steadiness",
+            "C": "steadily",
+            "D": "steadied"
+          }
+        },
+        {
+          "item_id": "P6-003-10",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "contradiction"
+          },
+          "rationale_th": "สนับสนุนประโยคก่อนหน้าว่าความต้องการเพิ่มขึ้น",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยวกับความต้องการ",
+            "B": "ไม่เกี่ยว",
+            "C": "ขัดกับแนวโน้มที่กล่าว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 2,
+          "options": {
+            "A": "The company was founded by two brothers in 1998.",
+            "B": "Supermarket parking will be free during the holidays.",
+            "C": "Many customers prefer to eat meat at every meal.",
+            "D": "Sales of such products rose by 40 percent last year alone."
+          }
+        },
+        {
+          "item_id": "P6-003-11",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "tense_voice_agreement",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "key": "B",
+          "distractor_types": {
+            "A": "grammar",
+            "C": "grammar",
+            "D": "grammar"
+          },
+          "rationale_th": "If + present → ประโยคหลักปัจจุบัน/อนาคต: intends",
+          "distractor_notes_th": {
+            "A": "อดีต",
+            "C": "ไม่ใช่กริยาแท้",
+            "D": "ผิดกาล"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 3,
+          "options": {
+            "A": "intended",
+            "B": "intends",
+            "C": "intending",
+            "D": "had intended"
+          }
+        },
+        {
+          "item_id": "P6-003-12",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "vocabulary_collocation",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "key": "D",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "C": "meaning"
+          },
+          "rationale_th": "packaging + recyclable = รีไซเคิลได้",
+          "distractor_notes_th": {
+            "A": "เชื่อถือได้",
+            "B": "เข้าถึงได้",
+            "C": "อ่านได้"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 4,
+          "options": {
+            "A": "reliable",
+            "B": "reachable",
+            "C": "readable",
+            "D": "recyclable"
+          }
+        }
+      ]
+    },
+    {
+      "text_id": "P6-003-T04",
+      "text_type": "memo",
+      "domain": "hr_recruiting",
+      "heading": "MEMO\nTo: Department Managers\nFrom: Daniel Wu, Human Resources\nRe: Summer internship program",
+      "body": "This year, our summer internship program will run from June 15 to August 21. We have received over 300 applications, and we plan to offer twelve positions. [1] managers who would like to host an intern should complete the attached request form by May 1.\n\nEach intern will work on a real project and will be supervised by a member of your team. [2] The supervisor will also be responsible for completing a short evaluation at the end of the program.\n\nInterns will receive a monthly allowance, which will be paid by HR rather than from [3] department budgets. If you have questions about the program, please contact me [4] extension 2214.",
+      "items": [
+        {
+          "item_id": "P6-003-13",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "pronoun_determiner",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "C",
+          "distractor_types": {
+            "A": "grammar",
+            "B": "grammar",
+            "D": "grammar"
+          },
+          "rationale_th": "Any + นามพหูพจน์ (managers)",
+          "distractor_notes_th": {
+            "A": "Every ตามด้วยเอกพจน์",
+            "B": "Much ใช้กับนามนับไม่ได้",
+            "D": "Another ตามด้วยเอกพจน์"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 1,
+          "options": {
+            "A": "Every",
+            "B": "Much",
+            "C": "Any",
+            "D": "Another"
+          }
+        },
+        {
+          "item_id": "P6-003-14",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "hr_recruiting",
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ต่อจาก supervised by และนำไปสู่ The supervisor will also...",
+          "distractor_notes_th": {
+            "B": "ไม่เกี่ยวกับผู้ดูแล",
+            "C": "ไม่เกี่ยวกับผู้ดูแล",
+            "D": "ไม่เกี่ยว"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 2,
+          "options": {
+            "A": "We ask supervisors to meet with their intern at least once a week.",
+            "B": "Applications for next year's program are now closed.",
+            "C": "The cafeteria offers a discount for all interns.",
+            "D": "Most of our managers joined the company last year."
+          }
+        },
+        {
+          "item_id": "P6-003-15",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "word_form",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "hr_recruiting",
+          "key": "C",
+          "distractor_types": {
+            "A": "word_form",
+            "B": "word_form",
+            "D": "word_form"
+          },
+          "rationale_th": "หน้าคำนาม department budgets → คุณศัพท์",
+          "distractor_notes_th": {
+            "A": "กริยาวิเศษณ์",
+            "B": "คำนาม",
+            "D": "คำนามพหูพจน์"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 3,
+          "options": {
+            "A": "individually",
+            "B": "individuality",
+            "C": "individual",
+            "D": "individuals"
+          }
+        },
+        {
+          "item_id": "P6-003-16",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "preposition",
+          "difficulty_level": 6,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "key": "B",
+          "distractor_types": {
+            "A": "grammar",
+            "C": "grammar",
+            "D": "grammar"
+          },
+          "rationale_th": "contact me at + เบอร์/extension",
+          "distractor_notes_th": {
+            "A": "ไม่ใช้",
+            "C": "ไม่ใช้",
+            "D": "ไม่ใช้"
+          },
+          "status": "draft",
+          "pool": "booster_mock",
+          "blank": 4,
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "for",
+            "D": "to"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z11-P",
+  "lesson": "Z11",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z11-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "English ______ in many countries.",
+      "options": {
+        "A": "is spoken",
+        "B": "speaks",
+        "C": "is speaking",
+        "D": "spoken"
+      },
+      "key": "A",
+      "rationale_th": "ภาษาถูกพูด → is + V3",
+      "distractor_notes_th": {
+        "B": "ภาษาพูดเองไม่ได้ ต้องถูกพูด",
+        "C": "ความหมายคือภาษากำลังพูด ผิด",
+        "D": "ขาด is"
+      },
+      "trick_th": "ประธานทำเองไม่ได้ → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My bike ______ last night.",
+      "options": {
+        "A": "was stealing",
+        "B": "stolen",
+        "C": "was stolen",
+        "D": "stole"
+      },
+      "key": "C",
+      "rationale_th": "จักรยานถูกขโมย (อดีต) → was + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายคือจักรยานกำลังขโมย",
+        "B": "ขาด was",
+        "D": "จักรยานขโมยเองไม่ได้"
+      },
+      "trick_th": "สิ่งของ + ถูกทำ → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This bridge ______ in 1990.",
+      "options": {
+        "A": "was build",
+        "B": "was built",
+        "C": "built",
+        "D": "is built"
+      },
+      "key": "B",
+      "rationale_th": "สะพานถูกสร้างในอดีต → was + V3",
+      "distractor_notes_th": {
+        "A": "หลัง was ต้องใช้ V3",
+        "C": "สะพานสร้างตัวเองไม่ได้",
+        "D": "in 1990 เป็นอดีต"
+      },
+      "trick_th": "be ตาม tense (in 1990 → was) + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The windows ______ every week.",
+      "options": {
+        "A": "are cleaned",
+        "B": "clean",
+        "C": "is cleaned",
+        "D": "are cleaning"
+      },
+      "key": "A",
+      "rationale_th": "หน้าต่างถูกทำความสะอาดเป็นประจำ → are + V3",
+      "distractor_notes_th": {
+        "B": "หน้าต่างทำความสะอาดตัวเองไม่ได้",
+        "C": "the windows พหูพจน์",
+        "D": "ความหมายคือหน้าต่างกำลังทำความสะอาด"
+      },
+      "trick_th": "ประธานพหูพจน์ → are + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: Tom wrote this song.\nPassive: This song ______ by Tom.",
+      "options": {
+        "A": "was wrote",
+        "B": "is written",
+        "C": "wrote",
+        "D": "was written"
+      },
+      "key": "D",
+      "rationale_th": "wrote (อดีต) → was + written",
+      "distractor_notes_th": {
+        "A": "หลัง was ต้องใช้ V3",
+        "B": "wrote เป็นอดีต be ต้องเป็น was",
+        "C": "ต้องเปลี่ยนเป็น be + V3"
+      },
+      "trick_th": "Active V2 → Passive was / were + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Which sentence is passive?\n______",
+      "options": {
+        "A": "The cake looks good.",
+        "B": "The cake was eaten.",
+        "C": "The children are eating.",
+        "D": "The children ate the cake."
+      },
+      "key": "B",
+      "rationale_th": "The cake was eaten (by zombies) เข้าใจได้ → passive",
+      "distractor_notes_th": {
+        "A": "ไม่มี be + V3",
+        "C": "be + V-ing เป็น active",
+        "D": "ประธานเป็นผู้ทำ = active"
+      },
+      "trick_th": "เติม by zombies แล้วเข้าใจได้ = passive",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The accident ______ at 8 a.m.",
+      "options": {
+        "A": "happened",
+        "B": "is happened",
+        "C": "was happen",
+        "D": "was happened"
+      },
+      "key": "A",
+      "rationale_th": "happen เป็นกริยาไม่มีกรรม → active เท่านั้น",
+      "distractor_notes_th": {
+        "B": "happen ไม่มีกรรม",
+        "C": "ผิดรูป",
+        "D": "happen ไม่มีกรรม ทำเป็น passive ไม่ได้"
+      },
+      "trick_th": "happen / arrive / die → ห้าม passive",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: People grow rice in Thailand.\nPassive: Rice ______ in Thailand.",
+      "options": {
+        "A": "was grown",
+        "B": "is grew",
+        "C": "is grown",
+        "D": "grows"
+      },
+      "key": "C",
+      "rationale_th": "grow (ปัจจุบัน) → is + grown",
+      "distractor_notes_th": {
+        "A": "grow เป็นปัจจุบัน",
+        "B": "หลัง is ต้องใช้ V3",
+        "D": "ข้าวปลูกตัวเองไม่ได้"
+      },
+      "trick_th": "Active V1 → Passive is / are + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My wallet ______! I can't find it anywhere.",
+      "options": {
+        "A": "is stealing",
+        "B": "stole",
+        "C": "has stolen",
+        "D": "has been stolen"
+      },
+      "key": "D",
+      "rationale_th": "ถูกขโมยไปแล้ว ผลยังอยู่ → has been + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายผิด",
+        "B": "กระเป๋าขโมยเองไม่ได้",
+        "C": "กระเป๋าขโมยเองไม่ได้"
+      },
+      "trick_th": "ไม่รู้ว่าใครทำ → passive",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The letter ______ by my grandmother.",
+      "options": {
+        "A": "is send",
+        "B": "was sent",
+        "C": "sent",
+        "D": "was sending"
+      },
+      "key": "B",
+      "rationale_th": "มี by + ผู้ทำ → passive",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "the letter ส่งตัวเองไม่ได้",
+        "D": "ความหมายคือจดหมายกำลังส่ง"
+      },
+      "trick_th": "เห็น by + คน → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "These cars ______ in Japan.",
+      "options": {
+        "A": "are making",
+        "B": "are made",
+        "C": "make",
+        "D": "is made"
+      },
+      "key": "B",
+      "rationale_th": "รถถูกผลิต → are + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายคือรถกำลังผลิต",
+        "C": "รถสร้างตัวเองไม่ได้",
+        "D": "these cars พหูพจน์"
+      },
+      "trick_th": "made in ... → be made",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: The teacher checks our homework.\nPassive: Our homework ______ by the teacher.",
+      "options": {
+        "A": "was checked",
+        "B": "checks",
+        "C": "is checked",
+        "D": "are checked"
+      },
+      "key": "C",
+      "rationale_th": "checks (ปัจจุบัน) → is + checked",
+      "distractor_notes_th": {
+        "A": "checks เป็นปัจจุบัน",
+        "B": "ต้องเป็น be + V3",
+        "D": "our homework นับไม่ได้ ใช้ is"
+      },
+      "trick_th": "homework นับไม่ได้ → is",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The meeting ______ until next week.",
+      "options": {
+        "A": "has been postponed",
+        "B": "is postponing",
+        "C": "has postponed",
+        "D": "postponed at"
+      },
+      "key": "A",
+      "rationale_th": "การประชุมถูกเลื่อนแล้ว",
+      "distractor_notes_th": {
+        "B": "ความหมายผิด",
+        "C": "การประชุมเลื่อนตัวเองไม่ได้",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ประธานเป็นสิ่งของ + ถูกทำ → passive",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Dinner ______ at 7 p.m. in this hotel.",
+      "options": {
+        "A": "served at",
+        "B": "is serving",
+        "C": "serves",
+        "D": "is served"
+      },
+      "key": "D",
+      "rationale_th": "อาหารถูกเสิร์ฟเป็นประจำ → is + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ความหมายคืออาหารกำลังเสิร์ฟ",
+        "C": "อาหารเสิร์ฟตัวเองไม่ได้"
+      },
+      "trick_th": "is + V3 = ถูกทำเป็นประจำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

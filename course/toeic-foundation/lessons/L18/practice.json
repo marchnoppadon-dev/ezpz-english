@@ -1,0 +1,497 @@
+{
+ "set_id": "FND-L18-P",
+ "lesson": "L18",
+ "part": 4,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the 3 questions, play the talk (up to 2 times), answer, then see the transcript",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "talks": [
+  {
+   "talk_id": "FND-L18-PT01",
+   "talk_type": "meeting_excerpt",
+   "domain": "office_meetings",
+   "speaker": {
+    "gender": "F",
+    "accent": "US"
+   },
+   "script": [
+    "OK, everyone, let's get started. As you know, the company is moving to a new project management system next month.",
+    "I know some of you are worried about learning new software while we're this busy. But I tried it myself last weekend. It took me twenty minutes. Really, the basic features are very simple, and there's a short video guide on the company website.",
+    "I'd like everyone to watch it before Wednesday, when the IT team will hold a question-and-answer session in Room 3.",
+    "If you can't attend, you can send your questions to Mark in IT by email."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L18-P01",
+     "question_type": "implied_meaning",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "office_meetings",
+     "question": "Why does the speaker say, \"It took me twenty minutes\"?",
+     "options": {
+      "A": "To explain why she was late",
+      "B": "To complain that the software is slow",
+      "C": "To show that the system is easy to learn",
+      "D": "To ask for more training time"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "contradiction",
+      "D": "contradiction"
+     },
+     "rationale_th": "พูดต่อจากที่คนกังวลว่าต้องเรียนซอฟต์แวร์ใหม่ บอกว่าใช้แค่ 20 นาที = เรียนง่าย",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึงการมาสาย",
+      "B": "ความหมายกลับกัน 20 นาทีคือเร็ว",
+      "D": "เธอกำลังบอกว่าไม่ต้องใช้เวลามาก"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P02",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What will happen on Wednesday?",
+     "options": {
+      "A": "A question-and-answer session",
+      "B": "The new system will start",
+      "C": "A video will be recorded",
+      "D": "Mark will visit the office"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "wrong_time",
+      "C": "association",
+      "D": "mentioned_not_answer"
+     },
+     "rationale_th": "IT team will hold a question-and-answer session",
+     "distractor_notes_th": {
+      "B": "ระบบใหม่เริ่มเดือนหน้า",
+      "C": "วิดีโอมีอยู่แล้ว",
+      "D": "Mark รับคำถามทางอีเมล"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P03",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What are the listeners asked to do before Wednesday?",
+     "options": {
+      "A": "Book Room 3",
+      "B": "Email Mark",
+      "C": "Install new software",
+      "D": "Watch a video guide"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "mentioned_not_answer",
+      "C": "association"
+     },
+     "rationale_th": "watch it (video guide) before Wednesday",
+     "distractor_notes_th": {
+      "A": "ห้อง 3 คือที่จัด ไม่ต้องจอง",
+      "B": "ส่งอีเมลเฉพาะคนที่มาไม่ได้",
+      "C": "ยังไม่ได้ขอให้ติดตั้ง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L18-PT02",
+   "talk_type": "announcement",
+   "domain": "travel_hotels",
+   "speaker": {
+    "gender": "M",
+    "accent": "UK"
+   },
+   "script": [
+    "Good afternoon. This is an announcement for passengers traveling to Bath.",
+    "Because of repair work on the tracks, the three fifteen train to Bath will not leave from its usual platform today. Instead, it will depart from the same platform as the train to Cardiff, which leaves ten minutes earlier. Please check the sign on the front of the train before you get on, so you don't board the wrong train by mistake.",
+    "We also apologize that the cafe car will be closed on this service. Snacks and drinks are available from the shop near the main entrance.",
+    "Thank you for traveling with Central Rail."
+   ],
+   "graphic": {
+    "type": "schedule",
+    "title": "Central Rail: Afternoon Departures",
+    "columns": [
+     "Destination",
+     "Platform"
+    ],
+    "rows": [
+     [
+      "Oxford",
+      "Platform 1"
+     ],
+     [
+      "Cardiff",
+      "Platform 2"
+     ],
+     [
+      "Bath",
+      "Platform 3"
+     ],
+     [
+      "Bristol",
+      "Platform 4"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "FND-L18-P04",
+     "question_type": "graphic",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "travel_hotels",
+     "question": "Look at the graphic. Which platform should passengers for Bath go to?",
+     "options": {
+      "A": "Platform 1",
+      "B": "Platform 2",
+      "C": "Platform 3",
+      "D": "Platform 4"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rationale_th": "รถไป Bath ออกจากชานชาลาเดียวกับรถไป Cardiff ดูตารางคือ Platform 2",
+     "distractor_notes_th": {
+      "A": "ชานชาลาของ Oxford",
+      "C": "ชานชาลาปกติของ Bath ที่วันนี้ใช้ไม่ได้",
+      "D": "ชานชาลาของ Bristol"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P05",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "Why has the change been made?",
+     "options": {
+      "A": "A train is running late.",
+      "B": "Some tracks are being repaired.",
+      "C": "The weather is bad.",
+      "D": "A platform is too crowded."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "because of repair work on the tracks",
+     "distractor_notes_th": {
+      "A": "มีรถออกก่อน 10 นาที แต่ไม่ได้ล่าช้า",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P06",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What does the speaker say about the cafe car?",
+     "options": {
+      "A": "It accepts only cards.",
+      "B": "It sells new snacks.",
+      "C": "It is near the entrance.",
+      "D": "It will be closed."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "C": "mentioned_not_answer"
+     },
+     "rationale_th": "the cafe car will be closed",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ขนมขายที่ร้านอื่น",
+      "C": "ร้านใกล้ทางเข้าคืออีกที่หนึ่ง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L18-PT03",
+   "talk_type": "telephone_message",
+   "domain": "dining_catering",
+   "speaker": {
+    "gender": "M",
+    "accent": "AU"
+   },
+   "script": [
+    "Hi Sarah, it's Ben from Harbor Catering. I'm calling about the lunch for your board meeting on Friday.",
+    "You asked for sixty boxed lunches, but the room you booked holds thirty people. Are you sure about that number? I just want to make sure we don't prepare too much food.",
+    "Also, our chef suggested adding a fruit plate, since a few guests asked for healthier options last time. It's only forty dollars extra.",
+    "Could you call me back today and confirm the final number? We need to order the ingredients by tomorrow morning."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L18-P07",
+     "question_type": "implied_meaning",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "dining_catering",
+     "question": "Why does the speaker say, \"Are you sure about that number\"?",
+     "options": {
+      "A": "He thinks the order may be too large.",
+      "B": "He wants to increase the order.",
+      "C": "He did not hear the number clearly.",
+      "D": "He is offering a discount."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ห้องจุ 30 คนแต่สั่ง 60 กล่อง และเขาไม่อยากทำอาหารเกิน = คิดว่าสั่งมากไป",
+     "distractor_notes_th": {
+      "B": "กลับกัน เขาคิดว่าเยอะไป",
+      "C": "เขาพูดตัวเลข 60 ได้ถูก",
+      "D": "ไม่มีการพูดถึงส่วนลด"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P08",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What does the chef suggest?",
+     "options": {
+      "A": "Moving the meeting",
+      "B": "Changing the whole menu",
+      "C": "Adding a fruit plate",
+      "D": "Booking a larger room"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "chef suggested adding a fruit plate",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "เกี่ยวกับขนาดห้อง แต่ไม่ได้เสนอ"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P09",
+     "question_type": "detail",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "dining_catering",
+     "question": "Why does the speaker need a reply today?",
+     "options": {
+      "A": "The room must be reserved.",
+      "B": "The chef is going on vacation.",
+      "C": "Prices will increase tomorrow.",
+      "D": "Ingredients must be ordered soon."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ต้องสั่งวัตถุดิบภายในพรุ่งนี้เช้า",
+     "distractor_notes_th": {
+      "A": "ห้องจองไว้แล้ว",
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L18-PT04",
+   "talk_type": "tour_guide",
+   "domain": "entertainment_community",
+   "speaker": {
+    "gender": "F",
+    "accent": "CA"
+   },
+   "script": [
+    "Welcome to Lakeside Gardens, everyone. I'm Olivia, and I'll walk with you for the first part of your visit. We'll start by the main lake, then follow the path through the forest area.",
+    "Before we begin, I have a quick update about this afternoon's program. Unfortunately, the two o'clock activity has been canceled because our garden expert is sick today. All the other activities will take place as planned.",
+    "If you'd like to enter the photo contest, bring your best picture to the visitor center before closing time.",
+    "Finally, please stay on the marked paths, as some plants here are very delicate."
+   ],
+   "graphic": {
+    "type": "schedule",
+    "title": "Lakeside Gardens: Afternoon Activities",
+    "columns": [
+     "Time",
+     "Activity"
+    ],
+    "rows": [
+     [
+      "1:00 P.M.",
+      "Bird Walk"
+     ],
+     [
+      "2:00 P.M.",
+      "Rose Garden Talk"
+     ],
+     [
+      "3:00 P.M.",
+      "Pond Feeding"
+     ],
+     [
+      "4:00 P.M.",
+      "Photo Contest"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "FND-L18-P10",
+     "question_type": "speaker_or_audience",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "Who most likely is the speaker?",
+     "options": {
+      "A": "A garden expert",
+      "B": "A tour guide",
+      "C": "A photographer",
+      "D": "A visitor"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "I'll walk with you for the first part of your visit = ไกด์",
+     "distractor_notes_th": {
+      "A": "ผู้เชี่ยวชาญคือคนที่ป่วย",
+      "C": "การประกวดภาพถูกพูดถึงเท่านั้น",
+      "D": "เธอเป็นคนพาเที่ยว"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P11",
+     "question_type": "graphic",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "entertainment_community",
+     "question": "Look at the graphic. Which activity has been canceled?",
+     "options": {
+      "A": "Bird Walk",
+      "B": "Rose Garden Talk",
+      "C": "Pond Feeding",
+      "D": "Photo Contest"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "association",
+      "D": "mentioned_not_answer"
+     },
+     "rationale_th": "กิจกรรมบ่ายสองโมงถูกยกเลิก ดูตารางคือ Rose Garden Talk",
+     "distractor_notes_th": {
+      "A": "กิจกรรม 13:00",
+      "C": "กิจกรรม 15:00",
+      "D": "ประกวดภาพยังจัดตามปกติ"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L18-P12",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What does the speaker ask the listeners to do?",
+     "options": {
+      "A": "Keep to the marked paths",
+      "B": "Give their photos to her",
+      "C": "Feed the birds",
+      "D": "Visit the lake later"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "association",
+      "D": "contradiction"
+     },
+     "rationale_th": "please stay on the marked paths",
+     "distractor_notes_th": {
+      "B": "ให้ส่งภาพที่ศูนย์บริการนักท่องเที่ยว",
+      "C": "นกเป็นกิจกรรมในตาราง",
+      "D": "จะเริ่มที่ทะเลสาบเลย"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  }
+ ]
+}

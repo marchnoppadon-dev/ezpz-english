@@ -1,0 +1,247 @@
+{
+  "set_id": "ABR-A05-M",
+  "lesson": "A05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A05-M01",
+      "section": "vocabulary",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "demonstrates",
+        "B": "demonstration",
+        "C": "demonstrative",
+        "D": "demonstrator"
+      },
+      "key": "A",
+      "rationale_th": "ประธาน + กริยา",
+      "distractor_notes_th": {
+        "B": "คำนาม",
+        "C": "คุณศัพท์",
+        "D": "ผู้สาธิต"
+      },
+      "trick_th": "ประธาน + ___ + that → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The study ______ that students who read more also write better."
+    },
+    {
+      "item_id": "ABR-A05-M02",
+      "section": "vocabulary",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "access",
+        "B": "assess",
+        "C": "assist",
+        "D": "assume"
+      },
+      "key": "B",
+      "rationale_th": "assess = ประเมิน",
+      "distractor_notes_th": {
+        "A": "เข้าถึง",
+        "C": "ช่วย",
+        "D": "สันนิษฐาน"
+      },
+      "trick_th": "progress → assess",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Teachers need to ______ students' progress regularly."
+    },
+    {
+      "item_id": "ABR-A05-M03",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "appeal",
+        "B": "applause",
+        "C": "apparatus",
+        "D": "approach"
+      },
+      "key": "D",
+      "rationale_th": "approach to + V-ing = วิธีการ",
+      "distractor_notes_th": {
+        "A": "การร้องขอ/ดึงดูด",
+        "B": "การปรบมือ",
+        "C": "อุปกรณ์"
+      },
+      "trick_th": "one ___ to → approach",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Online learning is one ______ to reducing the cost of education."
+    },
+    {
+      "item_id": "ABR-A05-M04",
+      "section": "vocabulary",
+      "question_type": "verb_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "declined",
+        "B": "declining",
+        "C": "decline",
+        "D": "decliner"
+      },
+      "key": "A",
+      "rationale_th": "have + V3",
+      "distractor_notes_th": {
+        "B": "V-ing",
+        "C": "V1",
+        "D": "ไม่มีคำนี้ในความหมายนี้"
+      },
+      "trick_th": "have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Air pollution levels have ______ significantly since 2010."
+    },
+    {
+      "item_id": "ABR-A05-M05",
+      "section": "vocabulary",
+      "question_type": "linker_result",
+      "rule": "AV3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "however",
+        "B": "therefore",
+        "C": "otherwise",
+        "D": "instead"
+      },
+      "key": "B",
+      "rationale_th": "หลักฐานน้อย → จึงต้องวิจัยเพิ่ม (ผล)",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "C": "มิฉะนั้น",
+        "D": "แทนที่"
+      },
+      "trick_th": "สาเหตุ ; ___ ผล → therefore",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The evidence is limited; ______, further research is needed."
+    },
+    {
+      "item_id": "ABR-A05-M06",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "evident",
+        "B": "evidently",
+        "C": "evidence",
+        "D": "evidential"
+      },
+      "key": "C",
+      "rationale_th": "This + คำนาม",
+      "distractor_notes_th": {
+        "A": "คุณศัพท์",
+        "B": "กริยาวิเศษณ์",
+        "D": "คุณศัพท์"
+      },
+      "trick_th": "This ___ suggests → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "This ______ suggests that the drug has few side effects."
+    },
+    {
+      "item_id": "ABR-A05-M07",
+      "section": "vocabulary",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "involving",
+        "B": "involvement",
+        "C": "to involve",
+        "D": "involved"
+      },
+      "key": "D",
+      "rationale_th": "ประธาน + กริยาแท้ (V2)",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่กริยาแท้",
+        "B": "คำนาม",
+        "C": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "ประธาน + ___ + กรรม → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The survey ______ 2,000 people from five countries."
+    },
+    {
+      "item_id": "ABR-A05-M08",
+      "section": "vocabulary",
+      "question_type": "hedging",
+      "rule": "AV3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "possibility",
+        "B": "possibly",
+        "C": "possible",
+        "D": "possibilities"
+      },
+      "key": "C",
+      "rationale_th": "It is + adj + that",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "กริยาวิเศษณ์",
+        "D": "คำนามพหูพจน์"
+      },
+      "trick_th": "It is ___ that → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It is ______ that some participants did not answer honestly."
+    }
+  ]
+}

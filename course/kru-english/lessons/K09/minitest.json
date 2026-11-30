@@ -1,0 +1,278 @@
+{
+  "set_id": "KRU-K09-M",
+  "lesson": "K09",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 2 passages, 8 items, 10 min 0 s total (75 s per item); pass 6/8",
+  "part": 7,
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "KRU-K09-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The Flipped Classroom",
+          "body": "In a flipped classroom, the usual order of teaching is reversed. Students watch short video lectures or read materials at home, and class time is used for discussion, problem-solving and practice. In an English class, for instance, learners might study a grammar explanation online and then use the structure in role plays with the teacher's support.\n\nThe approach has clear attractions. Students can pause and replay the videos, and teachers can spend more time helping individuals. Yet the model depends on students actually completing the home preparation. In areas where many learners lack reliable internet access, teachers may need to provide printed materials or allow time at school to watch the videos."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KRU-K09-M01",
+          "section": "reading",
+          "question_type": "purpose",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "To argue that video lectures should replace teachers",
+            "B": "To compare two popular online learning platforms",
+            "C": "To describe the flipped classroom and a condition for its success",
+            "D": "To explain step by step how to make grammar videos"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า 1 อธิบายว่าคืออะไร ย่อหน้า 2 บอกข้อดีและเงื่อนไข (ต้องเตรียมตัวที่บ้าน)",
+          "distractor_notes_th": {
+            "A": "ครูยังช่วยในห้อง ไม่ได้ถูกแทน",
+            "B": "ไม่ได้เปรียบเทียบแพลตฟอร์ม",
+            "D": "ไม่ได้สอนทำวิดีโอ"
+          },
+          "trick_th": "purpose → ดูหน้าที่ของแต่ละย่อหน้า",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the passage?"
+        },
+        {
+          "item_id": "KRU-K09-M02",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "watching video lectures",
+            "B": "reading new materials alone",
+            "C": "taking long written tests",
+            "D": "discussion and practice"
+          },
+          "key": "D",
+          "rationale_th": "class time is used for discussion, problem-solving and practice",
+          "distractor_notes_th": {
+            "A": "ดูวิดีโอที่บ้าน",
+            "B": "อ่านที่บ้าน",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "class time → ประโยคแรก",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In a flipped classroom, class time is mainly used for ______."
+        },
+        {
+          "item_id": "KRU-K09-M03",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "RD3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "teachers have too much free time in class",
+            "B": "students cannot access the materials at home",
+            "C": "students ask the teacher too many questions",
+            "D": "the videos are shorter than ten minutes"
+          },
+          "key": "B",
+          "rationale_th": "depends on students completing home preparation ... lack reliable internet access",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Yet / depends on → เงื่อนไขหรือปัญหา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "The writer suggests that the flipped model may be difficult when ______."
+        },
+        {
+          "item_id": "KRU-K09-M04",
+          "section": "reading",
+          "question_type": "reference",
+          "rule": "RD4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "role play",
+            "B": "problem-solving",
+            "C": "online grammar study",
+            "D": "the flipped classroom"
+          },
+          "key": "D",
+          "rationale_th": "The approach ย้อนไปที่หัวข้อหลักของย่อหน้าก่อน คือ flipped classroom",
+          "distractor_notes_th": {
+            "A": "เป็นแค่ตัวอย่างกิจกรรม",
+            "B": "เป็นแค่กิจกรรมในห้อง",
+            "C": "เป็นแค่ส่วนหนึ่งของวิธีนี้"
+          },
+          "trick_th": "คำอ้างอิง → ย้อนหาคำนามหลักก่อนหน้า",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "In the second paragraph, \"The approach\" refers to ______."
+        }
+      ]
+    },
+    {
+      "group_id": "KRU-K09-MG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Two Kinds of Motivation",
+          "body": "Researchers often distinguish between two types of motivation for learning a language. Integrative motivation comes from a wish to connect with speakers of the language and their culture. Instrumental motivation, on the other hand, is linked to practical goals, such as passing an exam or getting a better job.\n\nEarly studies suggested that integrative motivation led to greater success. Later research in Asian contexts, however, found that instrumental goals can be just as powerful, especially when learners see a clear link between English and their future careers. Many teachers now aim to build both kinds of motivation, for example by combining exam preparation with projects that let students communicate with real people abroad."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KRU-K09-M05",
+          "section": "reading",
+          "question_type": "main_idea",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Integrative motivation is the only useful type of motivation.",
+            "B": "Learners in Asia are not motivated to learn English at all.",
+            "C": "Both integrative and instrumental motivation can support learning.",
+            "D": "Exam preparation should be removed from English lessons."
+          },
+          "key": "C",
+          "rationale_th": "งานวิจัยใหม่พบว่าแรงจูงใจทั้งสองแบบมีพลัง และครูสร้างทั้งสองแบบ",
+          "distractor_notes_th": {
+            "A": "ขัดกับงานวิจัยรุ่นหลัง",
+            "B": "ไม่มีข้อมูลนี้",
+            "D": "ครูยังรวมการเตรียมสอบไว้"
+          },
+          "trick_th": "summary → ตัดตัวเลือกที่สุดโต่ง (only, at all, removed)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement best summarises the passage?"
+        },
+        {
+          "item_id": "KRU-K09-M06",
+          "section": "reading",
+          "question_type": "example",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "learning English to get a job at an international hotel",
+            "B": "learning English to make friends with people abroad",
+            "C": "learning English to enjoy British culture and history",
+            "D": "learning English to feel part of a global community"
+          },
+          "key": "A",
+          "rationale_th": "instrumental = เป้าหมายเชิงปฏิบัติ เช่น งาน",
+          "distractor_notes_th": {
+            "B": "integrative (เชื่อมกับผู้คน)",
+            "C": "integrative (วัฒนธรรม)",
+            "D": "integrative (เป็นส่วนหนึ่งของชุมชน)"
+          },
+          "trick_th": "job / exam → instrumental · people / culture → integrative",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is an example of instrumental motivation?"
+        },
+        {
+          "item_id": "KRU-K09-M07",
+          "section": "reading",
+          "question_type": "vocab_in_context",
+          "rule": "RD4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "mix together",
+            "B": "tell the difference",
+            "C": "measure exactly",
+            "D": "remove completely"
+          },
+          "key": "B",
+          "rationale_th": "distinguish between two types = แยกความแตกต่างระหว่างสองแบบ",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม",
+            "C": "ไม่เข้ากับบริบท",
+            "D": "ไม่เข้ากับบริบท"
+          },
+          "trick_th": "distinguish between A and B → แยกแยะ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The word \"distinguish\" in the first sentence is closest in meaning to ______."
+        },
+        {
+          "item_id": "KRU-K09-M08",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "combine exam work with real communication projects",
+            "B": "focus only on integrative goals in class",
+            "C": "stop preparing their students for exams",
+            "D": "avoid talking about future careers"
+          },
+          "key": "A",
+          "rationale_th": "combining exam preparation with projects that let students communicate with real people abroad",
+          "distractor_notes_th": {
+            "B": "ครูสร้างทั้งสองแบบ",
+            "C": "ยังเตรียมสอบอยู่",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "now → ประโยคสุดท้าย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, what do many teachers now do?"
+        }
+      ]
+    }
+  ]
+}

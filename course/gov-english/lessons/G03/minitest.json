@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G03-M",
+  "lesson": "G03",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace of about 25 items in 20 minutes); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G03-M01",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The governor ______ the flood area yesterday.",
+      "options": {
+        "A": "visited",
+        "B": "visits",
+        "C": "has visited",
+        "D": "will visit"
+      },
+      "key": "A",
+      "rationale_th": "yesterday บอกอดีตที่จบแล้ว ใช้ past simple: visited",
+      "distractor_notes_th": {
+        "B": "present simple ขัดกับ yesterday",
+        "C": "present perfect ใช้กับ yesterday ไม่ได้",
+        "D": "อนาคต ขัดกับ yesterday"
+      },
+      "trick_th": "เห็น yesterday → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M02",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "SF",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "I have worked here ______ three months.",
+      "options": {
+        "A": "since",
+        "B": "ago",
+        "C": "for",
+        "D": "in"
+      },
+      "key": "C",
+      "rationale_th": "three months เป็นระยะเวลา ใช้ for",
+      "distractor_notes_th": {
+        "A": "since ต้องตามด้วยจุดเริ่มต้น",
+        "B": "ago ใช้กับ past simple และวางหลังระยะเวลา",
+        "D": "in ใช้กับปีหรือเดือน"
+      },
+      "trick_th": "ระยะเวลา (three months) → for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M03",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The bus to the city hall ______ every 20 minutes.",
+      "options": {
+        "A": "leave",
+        "B": "left",
+        "C": "has left",
+        "D": "leaves"
+      },
+      "key": "D",
+      "rationale_th": "every 20 minutes บอกตารางเวลาที่ทำซ้ำ ใช้ present simple ประธาน the bus เอกพจน์จึงเติม s: leaves",
+      "distractor_notes_th": {
+        "A": "ประธานเอกพจน์ต้องเติม s",
+        "B": "อดีต ขัดกับ every",
+        "C": "present perfect ไม่ใช้กับ every"
+      },
+      "trick_th": "every → present simple ประธานเอกพจน์ → เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M04",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "My sister ______ a teacher since 2018.",
+      "options": {
+        "A": "was",
+        "B": "has been",
+        "C": "is",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "since 2018 ใช้ present perfect ของ be: has been",
+      "distractor_notes_th": {
+        "A": "past simple ใช้กับ since ไม่ได้",
+        "C": "present simple ใช้กับ since ไม่ได้",
+        "D": "be ต้องผันตามประธาน"
+      },
+      "trick_th": "since → has/have + V3 (V3 ของ be คือ been)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M05",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The province ______ a new public library ten years ago.",
+      "options": {
+        "A": "builds",
+        "B": "has built",
+        "C": "built",
+        "D": "is building"
+      },
+      "key": "C",
+      "rationale_th": "ten years ago บอกอดีต ใช้ past simple: built",
+      "distractor_notes_th": {
+        "A": "present simple ขัดกับ ago",
+        "B": "present perfect ใช้กับ ago ไม่ได้",
+        "D": "กำลังสร้าง ขัดกับ ago"
+      },
+      "trick_th": "ago → V2 ตัด has + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M06",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "We ______ any complaints about the new system so far.",
+      "options": {
+        "A": "haven't received",
+        "B": "didn't receive",
+        "C": "don't receive",
+        "D": "won't receive"
+      },
+      "key": "A",
+      "rationale_th": "so far = จนถึงตอนนี้ ใช้ present perfect รูปปฏิเสธ: haven't received",
+      "distractor_notes_th": {
+        "B": "past simple ไม่ใช้กับ so far",
+        "C": "present simple ไม่ใช้กับ so far",
+        "D": "อนาคต ขัดกับ so far"
+      },
+      "trick_th": "so far → has/have (not) + V3 any ในประโยคบอกว่าเป็นรูปปฏิเสธ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M07",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Most government offices ______ on Saturdays and Sundays.",
+      "options": {
+        "A": "closed",
+        "B": "has closed",
+        "C": "is closing",
+        "D": "close"
+      },
+      "key": "D",
+      "rationale_th": "เป็นความจริงทั่วไปที่เกิดทุกสัปดาห์ ใช้ present simple ประธานพหูพจน์ (offices) จึงไม่เติม s: close",
+      "distractor_notes_th": {
+        "A": "อดีต แต่ประโยคบอกสิ่งที่เป็นประจำ",
+        "B": "has ใช้กับเอกพจน์ และ present perfect ไม่ใช้กับเรื่องประจำ",
+        "C": "is ใช้กับเอกพจน์ และไม่ใช่เรื่องที่กำลังเกิด"
+      },
+      "trick_th": "on Saturdays (ลงท้าย s = ทุกวันเสาร์) → present simple ประธาน offices พหูพจน์ → ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-M08",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Ms. Darin ______ in the finance division for ten years. She retired last year.",
+      "options": {
+        "A": "has worked",
+        "B": "worked",
+        "C": "works",
+        "D": "is working"
+      },
+      "key": "B",
+      "rationale_th": "เธอเกษียณไปแล้ว การทำงาน 10 ปีจึงจบในอดีต ใช้ past simple: worked",
+      "distractor_notes_th": {
+        "A": "has worked for ten years แปลว่ายังทำอยู่ ขัดกับ She retired",
+        "C": "present simple ขัดกับที่เกษียณแล้ว",
+        "D": "กำลังทำงาน ขัดกับที่เกษียณแล้ว"
+      },
+      "trick_th": "for + ระยะเวลา ไม่ได้แปลว่าต้อง has + V3 เสมอ ดูว่าเรื่องจบหรือยัง: retired last year = จบแล้ว → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

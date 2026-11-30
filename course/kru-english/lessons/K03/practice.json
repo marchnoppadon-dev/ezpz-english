@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K03-P",
+  "lesson": "K03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K03-P01",
+      "section": "grammar",
+      "question_type": "relative_whose",
+      "rule": "RC1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "who",
+        "B": "whom",
+        "C": "whose",
+        "D": "which"
+      },
+      "key": "C",
+      "rationale_th": "ช่องว่างตามด้วยคำนาม classroom แสดงความเป็นเจ้าของ ใช้ whose",
+      "distractor_notes_th": {
+        "A": "who ตามด้วยกริยา ไม่ใช่คำนาม",
+        "B": "whom เป็นกรรม ไม่ตามด้วยคำนาม",
+        "D": "which ใช้กับสิ่งของ"
+      },
+      "trick_th": "___ + คำนาม → whose",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The teacher ______ classroom we visited uses many group activities."
+    },
+    {
+      "item_id": "KRU-K03-P02",
+      "section": "grammar",
+      "question_type": "preposition_relative",
+      "rule": "RC2",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "whom",
+        "B": "who",
+        "C": "that",
+        "D": "which"
+      },
+      "key": "A",
+      "rationale_th": "หลังบุพบท (to) ใช้ whom สำหรับคน",
+      "distractor_notes_th": {
+        "B": "who ใช้หลังบุพบทไม่ได้",
+        "C": "that ใช้หลังบุพบทไม่ได้",
+        "D": "which ใช้กับสิ่งของ"
+      },
+      "trick_th": "บุพบท + คน → whom",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The professor to ______ I sent my thesis has not replied yet."
+    },
+    {
+      "item_id": "KRU-K03-P03",
+      "section": "grammar",
+      "question_type": "reduced_relative",
+      "rule": "RC3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "taking part",
+        "B": "took part",
+        "C": "are taking part",
+        "D": "take part"
+      },
+      "key": "A",
+      "rationale_th": "ลดรูปจาก Students who are taking part ... ผู้กระทำ → V-ing",
+      "distractor_notes_th": {
+        "B": "V2 ทำให้ประโยคมีกริยาแท้ 2 ตัว",
+        "C": "ซ้อนกริยาแท้กับ must register",
+        "D": "ซ้อนกริยาแท้กับ must register"
+      },
+      "trick_th": "ประโยคมีกริยาแท้แล้ว (must register) → ช่องเป็น V-ing / V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students ______ in the speech contest must register by Friday."
+    },
+    {
+      "item_id": "KRU-K03-P04",
+      "section": "grammar",
+      "question_type": "reduced_relative",
+      "rule": "RC3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "publishing",
+        "B": "which publishing",
+        "C": "published",
+        "D": "publishes"
+      },
+      "key": "C",
+      "rationale_th": "หนังสือถูกตีพิมพ์ (by the ministry) ลดรูปถูกกระทำ → V3",
+      "distractor_notes_th": {
+        "A": "V-ing เป็นผู้กระทำ แต่หนังสือไม่ได้ตีพิมพ์เอง",
+        "B": "which + V-ing ผิดโครงสร้าง",
+        "D": "ซ้อนกริยาแท้กับ is used"
+      },
+      "trick_th": "เห็น by + ผู้ทำ → V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The textbook ______ by the ministry is used in all schools."
+    },
+    {
+      "item_id": "KRU-K03-P05",
+      "section": "grammar",
+      "question_type": "inversion_never",
+      "rule": "IV1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "I have taught",
+        "B": "I taught",
+        "C": "have I taught",
+        "D": "did I taught"
+      },
+      "key": "C",
+      "rationale_th": "Never ขึ้นต้น → กริยาช่วยมาก่อนประธาน have I taught",
+      "distractor_notes_th": {
+        "A": "ไม่ได้สลับกริยาช่วย",
+        "B": "ไม่ได้สลับ",
+        "D": "did ต้องตามด้วย V1 ไม่ใช่ V2"
+      },
+      "trick_th": "Never / Seldom / Rarely ขึ้นต้น → สลับ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Never ______ such a motivated class."
+    },
+    {
+      "item_id": "KRU-K03-P06",
+      "section": "grammar",
+      "question_type": "inversion_not_only",
+      "rule": "IV1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "she teaches",
+        "B": "does she teach",
+        "C": "teaches she",
+        "D": "she does teach"
+      },
+      "key": "B",
+      "rationale_th": "Not only ขึ้นต้น → สลับ ใช้ does + ประธาน + V1",
+      "distractor_notes_th": {
+        "A": "ไม่ได้สลับ",
+        "C": "สลับกริยาแท้โดยไม่มีกริยาช่วยไม่ได้",
+        "D": "ไม่ได้สลับ (does อยู่หลังประธาน)"
+      },
+      "trick_th": "Not only ขึ้นต้น → do/does/did + ประธาน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Not only ______ English, but she also teaches French."
+    },
+    {
+      "item_id": "KRU-K03-P07",
+      "section": "grammar",
+      "question_type": "no_sooner_than",
+      "rule": "IV1",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "when",
+        "B": "than",
+        "C": "then",
+        "D": "that"
+      },
+      "key": "B",
+      "rationale_th": "No sooner ... than เป็นคู่คงที่",
+      "distractor_notes_th": {
+        "A": "when ใช้คู่กับ Hardly / Scarcely",
+        "C": "then ไม่ใช่คำเชื่อมในโครงสร้างนี้",
+        "D": "that ไม่ใช้คู่กับ No sooner"
+      },
+      "trick_th": "No sooner → than · Hardly → when",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "No sooner had the bell rung ______ the students rushed out."
+    },
+    {
+      "item_id": "KRU-K03-P08",
+      "section": "grammar",
+      "question_type": "so_that",
+      "rule": "IV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "so",
+        "B": "such",
+        "C": "too",
+        "D": "very"
+      },
+      "key": "A",
+      "rationale_th": "so + คุณศัพท์ (difficult) + that",
+      "distractor_notes_th": {
+        "B": "such ต้องตามด้วยคำนาม",
+        "C": "too ไม่ใช้คู่กับ that",
+        "D": "very ไม่ใช้คู่กับ that แสดงผล"
+      },
+      "trick_th": "คุณศัพท์เดี่ยว + that → so",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The test was ______ difficult that half of the class failed."
+    },
+    {
+      "item_id": "KRU-K03-P09",
+      "section": "grammar",
+      "question_type": "such_that",
+      "rule": "IV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "so",
+        "B": "such",
+        "C": "too",
+        "D": "very"
+      },
+      "key": "B",
+      "rationale_th": "such + a/an + คุณศัพท์ + คำนาม + that",
+      "distractor_notes_th": {
+        "A": "so ไม่วางหน้า a/an + คำนาม",
+        "C": "too ไม่ใช้คู่กับ that",
+        "D": "very ไม่วางหน้า a/an"
+      },
+      "trick_th": "มี a/an + คำนาม → such",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It was ______ an interesting lecture that nobody left early."
+    },
+    {
+      "item_id": "KRU-K03-P10",
+      "section": "grammar",
+      "question_type": "the_number_of",
+      "rule": "AG2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "were",
+        "D": "has"
+      },
+      "key": "D",
+      "rationale_th": "The number of ... ประธานคือ number (เอกพจน์) ใช้ has",
+      "distractor_notes_th": {
+        "A": "have ผันตาม students ซึ่งไม่ใช่ประธาน",
+        "B": "are ไม่เข้ากับ increased (ต้องเป็น has/have)",
+        "C": "were ผิดทั้งพจน์และรูป"
+      },
+      "trick_th": "The number of → เอกพจน์ · A number of → พหูพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The number of students in each class ______ increased this year."
+    },
+    {
+      "item_id": "KRU-K03-P11",
+      "section": "grammar",
+      "question_type": "as_well_as",
+      "rule": "AG3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "have",
+        "D": "is"
+      },
+      "key": "D",
+      "rationale_th": "as well as ไม่นับรวม ผันตามประธานตัวหน้า (the principal เอกพจน์)",
+      "distractor_notes_th": {
+        "A": "ผันตาม teachers ซึ่งเป็นส่วนเสริม",
+        "B": "ผันตาม teachers และผิดกาล",
+        "C": "have + attending ผิดโครงสร้าง"
+      },
+      "trick_th": "as well as / along with → ดูตัวหน้า",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The principal, as well as the teachers, ______ attending the seminar."
+    },
+    {
+      "item_id": "KRU-K03-P12",
+      "section": "grammar",
+      "question_type": "each_of",
+      "rule": "AG1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "receive",
+        "B": "are receiving",
+        "C": "have received",
+        "D": "receives"
+      },
+      "key": "D",
+      "rationale_th": "Each of + พหูพจน์ → กริยาเอกพจน์",
+      "distractor_notes_th": {
+        "A": "ไม่เติม s ทั้งที่ประธานคือ each",
+        "B": "are เป็นพหูพจน์",
+        "C": "have เป็นพหูพจน์"
+      },
+      "trick_th": "each / every / one of → เอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Each of the new teachers ______ a mentor during the first year."
+    }
+  ]
+}

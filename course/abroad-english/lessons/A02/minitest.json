@@ -1,0 +1,261 @@
+{
+  "set_id": "ABR-A02-M",
+  "lesson": "A02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 1 passage, 8 items, 12 min 0 s total (IELTS pace: about 20 min per 13-item passage); pass 6/8",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A02-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "A Short History of the Bicycle",
+          "body": "A. The first bicycle-like machine, built in Germany in 1817, had no pedals. Riders sat on a wooden frame and pushed themselves along with their feet. It was called a \"running machine\" and was mainly a toy for wealthy young men.\n\nB. Pedals were added in the 1860s, but they were attached directly to the front wheel. To go faster, makers increased the size of this wheel, producing the famous \"penny-farthing\", whose front wheel could be 1.5 metres high. Falls were common and often serious.\n\nC. The modern design arrived in the 1880s with the \"safety bicycle\". It had two wheels of equal size and a chain that drove the back wheel. Air-filled rubber tyres, introduced soon after, made riding much more comfortable.\n\nD. The safety bicycle changed society. It gave ordinary workers a cheap way to travel to jobs further from home, and it gave many women a new sense of independence. Some historians argue that the bicycle did more for women's freedom in the 1890s than any law."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A02-M01",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "An early machine without pedals",
+            "B": "A dangerous design",
+            "C": "The arrival of the modern bicycle",
+            "D": "The bicycle's effect on society"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า A: เครื่องแรกไม่มีบันได",
+          "distractor_notes_th": {
+            "B": "ย่อหน้า B",
+            "C": "ย่อหน้า C",
+            "D": "ย่อหน้า D"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph A?"
+        },
+        {
+          "item_id": "ABR-A02-M02",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "A dangerous design",
+            "B": "An early machine without pedals",
+            "C": "Rubber tyres and comfort",
+            "D": "Bicycles for workers"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า B: penny-farthing ล้อสูง ล้มบ่อยและรุนแรง",
+          "distractor_notes_th": {
+            "B": "ย่อหน้า A",
+            "C": "รายละเอียดในย่อหน้า C",
+            "D": "รายละเอียดในย่อหน้า D"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph B?"
+        },
+        {
+          "item_id": "ABR-A02-M03",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "A dangerous design",
+            "B": "Toys for rich young men",
+            "C": "Women and independence",
+            "D": "The arrival of the modern bicycle"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า C: safety bicycle แบบสมัยใหม่",
+          "distractor_notes_th": {
+            "A": "ย่อหน้า B",
+            "B": "รายละเอียดในย่อหน้า A",
+            "C": "รายละเอียดในย่อหน้า D"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph C?"
+        },
+        {
+          "item_id": "ABR-A02-M04",
+          "section": "reading",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "The arrival of the modern bicycle",
+            "B": "How bicycle chains work",
+            "C": "The bicycle's effect on society",
+            "D": "Bicycle prices in the 1890s"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า D: changed society คนงานและผู้หญิง",
+          "distractor_notes_th": {
+            "A": "ย่อหน้า C",
+            "B": "ไม่ได้อธิบาย",
+            "D": "ไม่ได้กล่าวถึงราคา"
+          },
+          "trick_th": "heading = ใจความรวมของทั้งย่อหน้า ไม่ใช่รายละเอียดเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which heading best fits paragraph D?"
+        },
+        {
+          "item_id": "ABR-A02-M05",
+          "section": "reading",
+          "question_type": "scan_number",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "1860",
+            "B": "1880",
+            "C": "1817",
+            "D": "1890"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า A: built in Germany in 1817",
+          "distractor_notes_th": {
+            "A": "1860s มีบันได",
+            "B": "1880s safety bicycle",
+            "D": "1890s ผลต่อผู้หญิง"
+          },
+          "trick_th": "scan ปี",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "In which year was the first bicycle-like machine built?"
+        },
+        {
+          "item_id": "ABR-A02-M06",
+          "section": "reading",
+          "question_type": "scan_number",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "1 metre",
+            "B": "2 metres",
+            "C": "0.5 metres",
+            "D": "1.5 metres"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า B: could be 1.5 metres high",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan ตัวเลข + metres",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "How high could the front wheel of a penny-farthing be?"
+        },
+        {
+          "item_id": "ABR-A02-M07",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "the rider's feet on the ground",
+            "B": "a chain",
+            "C": "the large front wheel",
+            "D": "a small engine"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้า C: a chain that drove the back wheel",
+          "distractor_notes_th": {
+            "A": "เป็นแบบ 1817",
+            "C": "pedals ติดล้อหน้าเป็นแบบ 1860s",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "drove the back wheel → paraphrase",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "What drove the back wheel of the safety bicycle?"
+        },
+        {
+          "item_id": "ABR-A02-M08",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "To prove that laws were not useful at all",
+            "B": "To show how important the bicycle was for women",
+            "C": "To explain who invented the safety bicycle",
+            "D": "To compare bicycles with early cars"
+          },
+          "key": "B",
+          "rationale_th": "ยกความเห็นนักประวัติศาสตร์เพื่อย้ำความสำคัญต่ออิสรภาพของผู้หญิง",
+          "distractor_notes_th": {
+            "A": "เกินจากที่บทความบอก",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Why mention X → ดูประโยคก่อนหน้า X",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention historians in paragraph D?"
+        }
+      ]
+    }
+  ]
+}

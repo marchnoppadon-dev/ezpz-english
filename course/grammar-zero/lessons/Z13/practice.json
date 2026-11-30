@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z13-P",
+  "lesson": "Z13",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z13-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My son can ______ very fast.",
+      "options": {
+        "A": "run",
+        "B": "to run",
+        "C": "running",
+        "D": "runs"
+      },
+      "key": "A",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "B": "หลัง can ไม่มี to",
+        "C": "หลัง can ใช้ V1",
+        "D": "หลัง can ใช้ V1 ไม่เติม s"
+      },
+      "trick_th": "modal + V1 (ไม่ s ไม่ to ไม่ ing)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "You look tired. You ______ go to bed early.",
+      "options": {
+        "A": "don't",
+        "B": "can't",
+        "C": "should",
+        "D": "mustn't"
+      },
+      "key": "C",
+      "rationale_th": "แนะนำ → should",
+      "distractor_notes_th": {
+        "A": "don't go = อย่าไป ขัดความหมาย",
+        "B": "can't = ทำไม่ได้ ไม่เข้ากับคำแนะนำ",
+        "D": "mustn't = ห้าม ขัดกับความหมาย"
+      },
+      "trick_th": "ให้คำแนะนำ → should",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ you help me with this box, please?",
+      "options": {
+        "A": "Must",
+        "B": "Could",
+        "C": "Should",
+        "D": "Have"
+      },
+      "key": "B",
+      "rationale_th": "ขอร้องสุภาพ → Could you ...?",
+      "distractor_notes_th": {
+        "A": "must ไม่ใช้ขอร้อง",
+        "C": "should ใช้ถามขอคำแนะนำ",
+        "D": "Have you help ผิด"
+      },
+      "trick_th": "ขอร้องสุภาพ → Could you",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "You ______ smoke in the hospital. It's not allowed.",
+      "options": {
+        "A": "might",
+        "B": "mustn't",
+        "C": "should",
+        "D": "don't have to"
+      },
+      "key": "B",
+      "rationale_th": "not allowed = ห้าม → mustn't",
+      "distractor_notes_th": {
+        "A": "might = อาจจะ",
+        "C": "ความหมายตรงข้าม",
+        "D": "= ไม่จำเป็นต้อง ไม่ใช่ห้าม"
+      },
+      "trick_th": "ห้าม → mustn't",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Tomorrow is Sunday, so I ______ get up early.",
+      "options": {
+        "A": "can't",
+        "B": "don't have to",
+        "C": "have to",
+        "D": "mustn't"
+      },
+      "key": "B",
+      "rationale_th": "วันหยุด = ไม่จำเป็นต้องตื่นเช้า",
+      "distractor_notes_th": {
+        "A": "= ตื่นไม่ได้ ความหมายผิด",
+        "C": "วันอาทิตย์ไม่ต้องตื่นเช้า",
+        "D": "= ห้ามตื่นเช้า ความหมายแปลก"
+      },
+      "trick_th": "don't have to = ไม่จำเป็น · mustn't = ห้าม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She ______ wear a uniform at work.",
+      "options": {
+        "A": "has to",
+        "B": "has",
+        "C": "have to",
+        "D": "must to"
+      },
+      "key": "A",
+      "rationale_th": "she + has to + V1",
+      "distractor_notes_th": {
+        "B": "ขาด to",
+        "C": "she ใช้ has to",
+        "D": "must ไม่มี to"
+      },
+      "trick_th": "have to ผันตามประธาน → has to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Take an umbrella. It ______ rain later.",
+      "options": {
+        "A": "might",
+        "B": "must",
+        "C": "should to",
+        "D": "can't"
+      },
+      "key": "A",
+      "rationale_th": "ไม่แน่ใจว่าฝนจะตก → might",
+      "distractor_notes_th": {
+        "B": "ไม่แน่ใจ ไม่ใช่ต้อง",
+        "C": "ผิดรูป",
+        "D": "ขัดกับการให้เอาร่มไป"
+      },
+      "trick_th": "อาจจะ → may / might",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "When I was five, I ______ swim.",
+      "options": {
+        "A": "should",
+        "B": "could",
+        "C": "can",
+        "D": "must"
+      },
+      "key": "B",
+      "rationale_th": "ทำได้ในอดีต → could",
+      "distractor_notes_th": {
+        "A": "ความหมายไม่เข้า",
+        "C": "When I was five เป็นอดีต",
+        "D": "ความหมายไม่เข้า"
+      },
+      "trick_th": "can ในอดีต → could",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Yesterday I ______ work late because of a meeting.",
+      "options": {
+        "A": "has to",
+        "B": "must",
+        "C": "have to",
+        "D": "had to"
+      },
+      "key": "D",
+      "rationale_th": "ต้องในอดีต → had to",
+      "distractor_notes_th": {
+        "A": "I ใช้ had to ในอดีต",
+        "B": "must ไม่มีรูปอดีต ใช้ had to",
+        "C": "yesterday เป็นอดีต"
+      },
+      "trick_th": "must ในอดีต → had to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He has worked for 12 hours. He ______ be very tired.",
+      "options": {
+        "A": "shouldn't",
+        "B": "mustn't",
+        "C": "must",
+        "D": "can't"
+      },
+      "key": "C",
+      "rationale_th": "เดาอย่างมั่นใจ → must be",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่คำแนะนำ",
+        "B": "mustn't = ห้าม",
+        "D": "ทำงานมา 12 ชม. เหนื่อยแน่"
+      },
+      "trick_th": "มีหลักฐานชัด → must be (ต้องเป็นแน่ๆ)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She ______ speak three languages.",
+      "options": {
+        "A": "is can",
+        "B": "cans",
+        "C": "can",
+        "D": "can to"
+      },
+      "key": "C",
+      "rationale_th": "she + can + V1",
+      "distractor_notes_th": {
+        "A": "ห้ามมี is หน้า modal",
+        "B": "modal ไม่เติม s",
+        "D": "can ไม่มี to"
+      },
+      "trick_th": "modal ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "That ______ be Tom. He's in Japan this week.",
+      "options": {
+        "A": "might",
+        "B": "should",
+        "C": "must",
+        "D": "can't"
+      },
+      "key": "D",
+      "rationale_th": "เป็นไปไม่ได้ → can't be",
+      "distractor_notes_th": {
+        "A": "มีหลักฐานชัดว่าไม่ใช่",
+        "B": "ความหมายไม่เข้า",
+        "C": "เขาอยู่ญี่ปุ่น เป็นไปไม่ได้ที่จะเป็น Tom"
+      },
+      "trick_th": "เป็นไปไม่ได้ → can't be",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "All passengers ______ show their passports.",
+      "options": {
+        "A": "don't have to",
+        "B": "could",
+        "C": "might",
+        "D": "must"
+      },
+      "key": "D",
+      "rationale_th": "กฎ → must",
+      "distractor_notes_th": {
+        "A": "ขัดกับกฎการเดินทาง",
+        "B": "ไม่ใช่การขอร้อง",
+        "C": "เป็นกฎ ไม่ใช่อาจจะ"
+      },
+      "trick_th": "กฎ / ประกาศ → must",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We might ______ late tonight.",
+      "options": {
+        "A": "be",
+        "B": "being",
+        "C": "are",
+        "D": "to be"
+      },
+      "key": "A",
+      "rationale_th": "might + be",
+      "distractor_notes_th": {
+        "B": "หลัง modal ใช้ V1",
+        "C": "หลัง modal ใช้ be (V1)",
+        "D": "might ไม่มี to"
+      },
+      "trick_th": "modal + be",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

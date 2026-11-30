@@ -1,0 +1,407 @@
+{
+  "set_id": "BST-B04-M",
+  "lesson": "B04",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 3: 8 s to read the questions, the conversation plays once, 8 s per question (12 s for graphic); pass 6/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "BST-B04-MC01",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Tom, my laptop keeps freezing whenever I open the sales database."
+        },
+        {
+          "speaker": "M",
+          "text": "You're the third person today. We installed an update last night, and I think that's what's causing it."
+        },
+        {
+          "speaker": "W",
+          "text": "I have a client presentation at two. I really need those figures."
+        },
+        {
+          "speaker": "M",
+          "text": "I can lend you a spare laptop until we fix it. It already has the database installed."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B04-MC01-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "speaker_job",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "Who most likely is the man?",
+          "options": {
+            "A": "A sales manager",
+            "B": "An IT technician",
+            "C": "A client",
+            "D": "A trainer"
+          },
+          "key": "B",
+          "rationale_th": "ติดตั้งอัปเดตและจะซ่อม = ฝ่ายไอที",
+          "distractor_notes_th": {
+            "A": "ผู้หญิงใช้ฐานข้อมูลการขาย",
+            "C": "ลูกค้าคือคนที่ฟังพรีเซนต์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "installed an update / fix it → IT",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC01-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F1",
+          "question": "Why does the man say, \"You're the third person today\"?",
+          "options": {
+            "A": "To show the problem is common",
+            "B": "To complain about his workload",
+            "C": "To ask her to wait in line",
+            "D": "To praise her for reporting it"
+          },
+          "key": "A",
+          "rationale_th": "มีคนเจอแล้ว 3 คน และเขารู้สาเหตุ = ปัญหาเกิดกับหลายคน",
+          "distractor_notes_th": {
+            "B": "ไม่ได้บ่น",
+            "C": "เขาเสนอช่วยทันที ไม่ได้ให้รอ",
+            "D": "ไม่ได้ชม"
+          },
+          "trick_th": "ประโยคต่อมาอธิบายสาเหตุ → ปัญหาเกิดกับทุกคน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC01-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What will the man probably do next?",
+          "options": {
+            "A": "Cancel the presentation",
+            "B": "Install another update",
+            "C": "Lend the woman a laptop",
+            "D": "Call the client"
+          },
+          "key": "C",
+          "rationale_th": "I can lend you a spare laptop",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ยกเลิก",
+            "B": "อัปเดตคือสาเหตุ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ประโยคสุดท้าย → สิ่งที่จะทำต่อ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B04-MC02",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, this is Leo from Brightline Events. I'm calling about the lunch order for Friday's seminar."
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, Mr. Grant. We have you down for forty sandwiches and salads."
+        },
+        {
+          "speaker": "M",
+          "text": "Actually, registration closed yesterday, and we have fifty-five people now."
+        },
+        {
+          "speaker": "W",
+          "text": "No problem, but we'll need the final number by Wednesday noon to prepare everything."
+        },
+        {
+          "speaker": "M",
+          "text": "Understood. I'll e-mail it to you this afternoon."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B04-MC02-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "Why is the man calling?",
+          "options": {
+            "A": "To cancel an order",
+            "B": "To book a venue",
+            "C": "To update an order",
+            "D": "To complain about food"
+          },
+          "key": "C",
+          "rationale_th": "สั่งไว้ 40 แต่ตอนนี้มี 55 คน = แก้คำสั่งซื้อ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ยกเลิก",
+            "B": "ไม่ได้จองสถานที่",
+            "D": "ไม่ได้บ่นอาหาร"
+          },
+          "trick_th": "Why is X calling → ประโยค I'm calling about... + ประโยคถัดไป",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC02-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F2",
+          "question": "What does the man imply about the seminar?",
+          "options": {
+            "A": "It has been moved to another venue",
+            "B": "More people will attend than expected",
+            "C": "It will start later than planned",
+            "D": "It needs a new keynote speaker"
+          },
+          "key": "B",
+          "rationale_th": "จาก 40 เป็น 55 คน = คนมากกว่าที่คาด",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ย้าย",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "imply → รวมตัวเลข 2 ตัวที่ได้ยิน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC02-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What does the man say he will do this afternoon?",
+          "options": {
+            "A": "Visit the restaurant",
+            "B": "Pay a deposit",
+            "C": "Close registration",
+            "D": "Send an e-mail"
+          },
+          "key": "D",
+          "rationale_th": "I'll e-mail it to you this afternoon",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ปิดไปแล้วเมื่อวาน"
+          },
+          "trick_th": "this afternoon → ฟังประโยคที่มีคำนี้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B04-MC03",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "We need to be in Hua Hin by one o'clock for the hotel inspection."
+        },
+        {
+          "speaker": "M",
+          "text": "The seven-ten train is too early for me. I have to drop my son at school at seven thirty."
+        },
+        {
+          "speaker": "W",
+          "text": "Then let's take the next one after that. It still gets us there before one."
+        },
+        {
+          "speaker": "M",
+          "text": "Great. I'll buy the tickets online now."
+        }
+      ],
+      "graphic": {
+        "type": "timetable",
+        "title": "Bangkok – Hua Hin Trains",
+        "columns": [
+          "Departs",
+          "Arrives"
+        ],
+        "rows": [
+          [
+            "7:10",
+            "10:55"
+          ],
+          [
+            "8:30",
+            "12:15"
+          ],
+          [
+            "9:45",
+            "13:20"
+          ],
+          [
+            "11:05",
+            "14:50"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B04-MC03-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "Why are the speakers going to Hua Hin?",
+          "options": {
+            "A": "To inspect a hotel",
+            "B": "To meet a client",
+            "C": "To attend a wedding",
+            "D": "To visit the man's son"
+          },
+          "key": "A",
+          "rationale_th": "for the hotel inspection",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ลูกชายไปโรงเรียน"
+          },
+          "trick_th": "Why going → ฟัง for... ในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC03-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F6",
+          "question": "Look at the graphic. What time will the speakers' train arrive?",
+          "options": {
+            "A": "10:55",
+            "B": "12:15",
+            "C": "13:20",
+            "D": "14:50"
+          },
+          "key": "B",
+          "rationale_th": "ขบวนถัดจาก 7:10 คือ 8:30 ถึง 12:15",
+          "distractor_notes_th": {
+            "A": "ขบวน 7:10 ที่เช้าเกินไป",
+            "C": "ขบวน 9:45 ไม่ใช่ขบวนถัดไป และถึงหลังบ่ายโมง",
+            "D": "ถึงหลังบ่ายโมง"
+          },
+          "trick_th": "ได้ยินเวลาออก → ตอบเวลาถึงจากอีกคอลัมน์",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-MC03-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What will the man do next?",
+          "options": {
+            "A": "Call the hotel",
+            "B": "Drop off his son",
+            "C": "Check the weather",
+            "D": "Buy tickets"
+          },
+          "key": "D",
+          "rationale_th": "I'll buy the tickets online now",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ทำตอนเช้า ไม่ใช่ตอนนี้",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "now → สิ่งที่จะทำต่อ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

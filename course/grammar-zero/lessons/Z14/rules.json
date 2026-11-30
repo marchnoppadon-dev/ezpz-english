@@ -1,0 +1,7 @@
+{
+  "R1": "ทริคย้ายตัวช่วยตัวแรก: ประโยคมีตัวช่วย (am/is/are/was/were/have/has/had/will/can ...) → ย้ายตัวแรกไปหน้าประธาน: She is working. → Is she working?",
+  "R2": "ไม่มีตัวช่วย (Present / Past Simple) → ยืม do / does / did แล้วกริยากลับเป็น V1: She works. → Does she work? · They went. → Did they go?",
+  "R3": "ปฏิเสธ: ใส่ not หลังตัวช่วยตัวแรก (isn't, hasn't been, won't, can't) · ไม่มีตัวช่วย → don't / doesn't / didn't + V1",
+  "R4": "Wh- question: Wh- + ตัวช่วย + ประธาน + กริยา (Where do you live? What are you doing? How long have you worked here?)",
+  "R5": "ถามหาประธาน (Who / What เป็นผู้ทำ) ไม่ต้องยืม do: Who called you? (ไม่ใช่ Who did call you?) · Who broke the window?"
+}

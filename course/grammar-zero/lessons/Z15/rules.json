@@ -1,0 +1,7 @@
+{
+  "R1": "If แบบ 0 (ความจริง): If + V1, V1 · If you heat ice, it melts.",
+  "R2": "If แบบ 1 (เป็นไปได้จริงในอนาคต): If + V1/V-s, will + V1 · If it rains, I will stay home. (หลัง If ห้าม will)",
+  "R3": "If แบบ 2 (สมมติ ฝัน ไม่จริงตอนนี้): If + V2, would + V1 · If I had money, I would buy a car. · be ใช้ were กับทุกประธาน (If I were you ...)",
+  "R4": "If แบบ 3 (เสียดายอดีต): If + had V3, would have + V3 · If I had studied, I would have passed.",
+  "R5": "ทริคถอยหลัง 1 ขั้น: ยิ่งไม่จริง ยิ่งถอย tense · unless = if ... not · สลับประโยคได้ ถ้า If ขึ้นก่อนใส่ comma"
+}

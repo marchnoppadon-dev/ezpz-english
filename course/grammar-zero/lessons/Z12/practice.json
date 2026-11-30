@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z12-P",
+  "lesson": "Z12",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z12-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The road ______ at the moment, so we can't use it.",
+      "options": {
+        "A": "is being repaired",
+        "B": "is repairing",
+        "C": "repairs",
+        "D": "is repaired at"
+      },
+      "key": "A",
+      "rationale_th": "กำลังถูกซ่อม → is being + V3",
+      "distractor_notes_th": {
+        "B": "ถนนซ่อมตัวเองไม่ได้",
+        "C": "ถนนซ่อมตัวเองไม่ได้",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "กำลังถูกทำ → be being V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The report ______ already. You can read it now.",
+      "options": {
+        "A": "is finishing",
+        "B": "was finish",
+        "C": "has been finished",
+        "D": "has finished"
+      },
+      "key": "C",
+      "rationale_th": "ถูกทำเสร็จแล้ว → has been + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายผิด",
+        "B": "ผิดรูป",
+        "D": "รายงานทำตัวเองไม่ได้"
+      },
+      "trick_th": "have + V3 → have been + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The new hospital ______ next year.",
+      "options": {
+        "A": "will open at",
+        "B": "will be opened",
+        "C": "will be open by",
+        "D": "is opened"
+      },
+      "key": "B",
+      "rationale_th": "อนาคต + ถูกทำ → will be + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "ผิดรูป",
+        "D": "next year เป็นอนาคต"
+      },
+      "trick_th": "will → will be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "This form must ______ in black ink.",
+      "options": {
+        "A": "completed",
+        "B": "being completed",
+        "C": "complete",
+        "D": "be completed"
+      },
+      "key": "D",
+      "rationale_th": "modal + be + V3",
+      "distractor_notes_th": {
+        "A": "หลัง must ต้องมี be",
+        "B": "หลัง must ใช้ be + V3",
+        "C": "แบบฟอร์มกรอกตัวเองไม่ได้"
+      },
+      "trick_th": "must / can / should + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "When I arrived, the guests ______ to their rooms.",
+      "options": {
+        "A": "were being shown",
+        "B": "are being shown",
+        "C": "were showing",
+        "D": "was being shown"
+      },
+      "key": "A",
+      "rationale_th": "อดีต + กำลังถูกพา + พหูพจน์ → were being + V3",
+      "distractor_notes_th": {
+        "B": "arrived เป็นอดีต",
+        "C": "แขกไม่ได้เป็นผู้พาเอง",
+        "D": "guests พหูพจน์"
+      },
+      "trick_th": "was/were being + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "By the time we got there, all the tickets ______.",
+      "options": {
+        "A": "were selling",
+        "B": "had been sold",
+        "C": "had sold",
+        "D": "have been sold"
+      },
+      "key": "B",
+      "rationale_th": "ถูกขายหมดก่อนเราไปถึง → had been + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายผิด",
+        "C": "ตั๋วขายตัวเองไม่ได้",
+        "D": "got เป็นอดีต"
+      },
+      "trick_th": "had + V3 → had been + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Mobile phones can't ______ during the exam.",
+      "options": {
+        "A": "use",
+        "B": "be used",
+        "C": "using",
+        "D": "used"
+      },
+      "key": "B",
+      "rationale_th": "can't + be + V3",
+      "distractor_notes_th": {
+        "A": "โทรศัพท์ใช้ตัวเองไม่ได้",
+        "C": "ผิดรูป",
+        "D": "หลัง can't ต้องมี be"
+      },
+      "trick_th": "modal + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "______ this photo taken in Japan?",
+      "options": {
+        "A": "Did",
+        "B": "Has",
+        "C": "Is",
+        "D": "Was"
+      },
+      "key": "D",
+      "rationale_th": "คำถาม passive อดีต → Was + S + V3",
+      "distractor_notes_th": {
+        "A": "taken เป็น V3 ต้องใช้ be",
+        "B": "ต้องมี been ถ้าใช้ has",
+        "C": "this photo ถ่ายไปแล้ว เป็นอดีต"
+      },
+      "trick_th": "คำถาม passive → ย้าย be ไปหน้า",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Active: They are building a new school.\nPassive: A new school ______.",
+      "options": {
+        "A": "is built at",
+        "B": "is building",
+        "C": "is being built",
+        "D": "was being built"
+      },
+      "key": "C",
+      "rationale_th": "are building → is being + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "โรงเรียนสร้างตัวเองไม่ได้",
+        "D": "are building เป็นปัจจุบัน"
+      },
+      "trick_th": "be + ing → be being + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: Someone has stolen my car.\nPassive: My car ______.",
+      "options": {
+        "A": "has been stolen",
+        "B": "has stolen",
+        "C": "have been stolen",
+        "D": "was stealing"
+      },
+      "key": "A",
+      "rationale_th": "has stolen → has been + V3",
+      "distractor_notes_th": {
+        "B": "รถขโมยตัวเองไม่ได้",
+        "C": "my car เอกพจน์",
+        "D": "ความหมายผิด"
+      },
+      "trick_th": "have V3 → have been V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He ______ fired because he was always late.",
+      "options": {
+        "A": "got",
+        "B": "has",
+        "C": "get",
+        "D": "was get"
+      },
+      "key": "A",
+      "rationale_th": "get + V3 = ถูก (ภาษาพูด) อดีต → got",
+      "distractor_notes_th": {
+        "B": "has fired ความหมายคือเขาไล่คนอื่นออก",
+        "C": "เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "got + V3 = ถูก...",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The rooms should ______ before the guests arrive.",
+      "options": {
+        "A": "been cleaned",
+        "B": "be cleaned",
+        "C": "clean",
+        "D": "cleaned"
+      },
+      "key": "B",
+      "rationale_th": "should + be + V3",
+      "distractor_notes_th": {
+        "A": "หลัง should ใช้ be ไม่ใช่ been",
+        "C": "ห้องทำความสะอาดตัวเองไม่ได้",
+        "D": "หลัง should ต้องมี be"
+      },
+      "trick_th": "modal + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "By next month, the project ______.",
+      "options": {
+        "A": "will have completed",
+        "B": "has been completed",
+        "C": "will be completing",
+        "D": "will have been completed"
+      },
+      "key": "D",
+      "rationale_th": "จะถูกทำเสร็จก่อนจุดอนาคต → will have been + V3",
+      "distractor_notes_th": {
+        "A": "โปรเจกต์ทำตัวเองไม่ได้",
+        "B": "next month เป็นอนาคต",
+        "C": "ความหมายผิด"
+      },
+      "trick_th": "will have V3 → will have been V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z12-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "passive_tenses",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Has the package ______ yet?",
+      "options": {
+        "A": "delivered by",
+        "B": "be delivered",
+        "C": "been delivered",
+        "D": "being delivered"
+      },
+      "key": "C",
+      "rationale_th": "Has + S + been + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "หลัง has ใช้ been",
+        "D": "หลัง has ใช้ been"
+      },
+      "trick_th": "has → been + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

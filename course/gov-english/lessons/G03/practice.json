@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G03-P",
+  "lesson": "G03",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G03-P01",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The office ______ at 8:30 a.m. every day.",
+      "options": {
+        "A": "open",
+        "B": "opens",
+        "C": "opened",
+        "D": "has opened"
+      },
+      "key": "B",
+      "rationale_th": "every day บอกสิ่งที่ทำเป็นประจำ ใช้ present simple และ office เป็นเอกพจน์ จึงเติม s: opens",
+      "distractor_notes_th": {
+        "A": "ประธานเอกพจน์ (the office) ต้องเติม s",
+        "C": "อดีต ขัดกับ every day",
+        "D": "present perfect ไม่ใช้กับ every day"
+      },
+      "trick_th": "เห็น every day → present simple ประธานเอกพจน์ → เติม s ตัดตัวที่ไม่เติม s และตัวที่เป็นอดีต เหลือ opens",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P02",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The minister ______ the new hospital last week.",
+      "options": {
+        "A": "visits",
+        "B": "has visited",
+        "C": "visited",
+        "D": "visit"
+      },
+      "key": "C",
+      "rationale_th": "last week บอกอดีตที่จบแล้ว ใช้ past simple: visited",
+      "distractor_notes_th": {
+        "A": "present simple ขัดกับ last week",
+        "B": "present perfect ใช้กับเวลาที่ระบุในอดีต (last week) ไม่ได้",
+        "D": "รูปปัจจุบันและไม่เติม s"
+      },
+      "trick_th": "เห็น last → อดีต V2 ตัด has + V3 (ห้ามใช้กับ last/ago/yesterday) เหลือ visited",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P03",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "She ______ at the district office since 2019.",
+      "options": {
+        "A": "has worked",
+        "B": "works",
+        "C": "worked",
+        "D": "is work"
+      },
+      "key": "A",
+      "rationale_th": "since 2019 = ตั้งแต่ปี 2019 จนถึงตอนนี้ ใช้ present perfect: has worked",
+      "distractor_notes_th": {
+        "B": "present simple ใช้กับ since ไม่ได้",
+        "C": "past simple บอกว่าจบแล้ว แต่ since บอกว่ายังทำอยู่",
+        "D": "is + กริยาช่อง 1 ผิดไวยากรณ์"
+      },
+      "trick_th": "เห็น since → has/have + V3 เท่านั้น ตัดอีก 3 ตัวได้ทันทีโดยไม่ต้องแปล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P04",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "SF",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Mr. Anan has been the head of the department ______ five years.",
+      "options": {
+        "A": "since",
+        "B": "ago",
+        "C": "in",
+        "D": "for"
+      },
+      "key": "D",
+      "rationale_th": "five years เป็นระยะเวลา ใช้ for",
+      "distractor_notes_th": {
+        "A": "since ต้องตามด้วยจุดเริ่มต้น เช่น since 2020",
+        "B": "ago ใช้กับ past simple และวางหลังระยะเวลา (five years ago)",
+        "C": "in ใช้กับปีหรือเดือน (in 2020)"
+      },
+      "trick_th": "หลังช่องเป็นระยะเวลา (five years) → for ถ้าเป็นจุดเวลา (2020, Monday) → since",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P05",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "SF",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "We have lived in Khon Kaen ______ 2015.",
+      "options": {
+        "A": "for",
+        "B": "since",
+        "C": "ago",
+        "D": "during"
+      },
+      "key": "B",
+      "rationale_th": "2015 เป็นจุดเริ่มต้น ใช้ since",
+      "distractor_notes_th": {
+        "A": "for ต้องตามด้วยระยะเวลา เช่น for ten years",
+        "C": "ago ใช้กับ past simple และวางหลังระยะเวลา",
+        "D": "during ตามด้วยช่วงเหตุการณ์ เช่น during the meeting"
+      },
+      "trick_th": "หลังช่องเป็นปี (จุดเวลา) และมี have + V3 → since",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P06",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The department ______ to its new building two years ago.",
+      "options": {
+        "A": "has moved",
+        "B": "moves",
+        "C": "moved",
+        "D": "is moving"
+      },
+      "key": "C",
+      "rationale_th": "two years ago บอกอดีตที่จบแล้ว ใช้ past simple: moved",
+      "distractor_notes_th": {
+        "A": "present perfect ใช้กับ ago ไม่ได้",
+        "B": "present simple ขัดกับ ago",
+        "D": "กำลังย้าย ขัดกับ ago"
+      },
+      "trick_th": "เห็น ago → V2 ตัด has + V3 ทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P07",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Government officers usually ______ a uniform on Mondays.",
+      "options": {
+        "A": "wear",
+        "B": "wears",
+        "C": "wore",
+        "D": "have worn"
+      },
+      "key": "A",
+      "rationale_th": "usually บอกนิสัยหรือสิ่งที่ทำประจำ ใช้ present simple ประธานพหูพจน์ (officers) จึงไม่เติม s: wear",
+      "distractor_notes_th": {
+        "B": "เติม s ใช้กับประธานเอกพจน์ แต่ officers เป็นพหูพจน์",
+        "C": "อดีต ขัดกับ usually",
+        "D": "present perfect ไม่ใช้กับ usually"
+      },
+      "trick_th": "เห็น usually → present simple แล้วดูประธาน officers ลงท้าย s (พหูพจน์) → กริยาไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P08",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "We ______ the documents to the provincial office already.",
+      "options": {
+        "A": "send",
+        "B": "have sent",
+        "C": "will send",
+        "D": "are sending"
+      },
+      "key": "B",
+      "rationale_th": "already = เรียบร้อยแล้ว ใช้กับ present perfect: have sent",
+      "distractor_notes_th": {
+        "A": "present simple ไม่ใช้กับ already ในความหมายทำเสร็จแล้ว",
+        "C": "will ใช้กับอนาคต ขัดกับ already",
+        "D": "กำลังส่ง ขัดกับที่ส่งเรียบร้อยแล้ว"
+      },
+      "trick_th": "เห็น already / just / yet / so far → has/have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P09",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Our office ______ its first online exam in 2021.",
+      "options": {
+        "A": "holds",
+        "B": "has held",
+        "C": "is holding",
+        "D": "held"
+      },
+      "key": "D",
+      "rationale_th": "in 2021 คือปีที่ผ่านไปแล้วและระบุชัด ใช้ past simple: held",
+      "distractor_notes_th": {
+        "A": "present simple ขัดกับปีที่ผ่านแล้ว",
+        "B": "present perfect ใช้กับเวลาที่ระบุชัดในอดีต (in 2021) ไม่ได้",
+        "C": "กำลังจัด ขัดกับปี 2021"
+      },
+      "trick_th": "in + ปีที่ผ่านแล้ว → V2 ระวัง: since 2021 → has + V3 แต่ in 2021 → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P10",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "So far, more than 300 people ______ for the position.",
+      "options": {
+        "A": "have applied",
+        "B": "applied",
+        "C": "apply",
+        "D": "are applying"
+      },
+      "key": "A",
+      "rationale_th": "So far = จนถึงตอนนี้ ใช้ present perfect: have applied",
+      "distractor_notes_th": {
+        "B": "past simple บอกว่าจบแล้ว แต่ so far นับถึงปัจจุบัน",
+        "C": "present simple ไม่ใช้กับ so far",
+        "D": "continuous ไม่ใช้กับจำนวนที่นับถึงตอนนี้"
+      },
+      "trick_th": "เห็น So far → has/have + V3 ประธาน people พหูพจน์ → have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P11",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The director often ______ the staff meeting on Friday afternoons.",
+      "options": {
+        "A": "attend",
+        "B": "attended",
+        "C": "attends",
+        "D": "is attend"
+      },
+      "key": "C",
+      "rationale_th": "often บอกความถี่ ใช้ present simple และ the director เป็นเอกพจน์ จึงเติม s: attends",
+      "distractor_notes_th": {
+        "A": "ประธานเอกพจน์ต้องเติม s",
+        "B": "อดีต ขัดกับ often และ afternoons ที่บอกว่าทำประจำ",
+        "D": "is + กริยาช่อง 1 ผิดไวยากรณ์"
+      },
+      "trick_th": "เห็น often / usually / always → present simple ประธานเอกพจน์ → เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P12",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Since he joined the ministry, Somchai ______ three training courses.",
+      "options": {
+        "A": "completed",
+        "B": "has completed",
+        "C": "completes",
+        "D": "was completing"
+      },
+      "key": "B",
+      "rationale_th": "Since + จุดเริ่มต้น (he joined the ministry) ประโยคหลักใช้ present perfect: has completed",
+      "distractor_notes_th": {
+        "A": "past simple ใช้กับประโยคหลักที่มี since ไม่ได้ ตัวลวงคือ joined ที่เป็นอดีต",
+        "C": "present simple ขัดกับ since",
+        "D": "past continuous ไม่ใช้กับ since"
+      },
+      "trick_th": "Since + ประโยคอดีต (he joined) → ประโยคหลักยังเป็น has/have + V3 อย่าตามกริยาอดีตในประโยค since",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P13",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "When I ______ in Bangkok, I took the BTS to work every day.",
+      "options": {
+        "A": "live",
+        "B": "have lived",
+        "C": "am living",
+        "D": "lived"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังใช้ took (อดีต) จึงเป็นเรื่องในอดีต ประโยค when ก็ใช้อดีต: lived",
+      "distractor_notes_th": {
+        "A": "present simple ไม่เข้ากับ took ที่เป็นอดีต",
+        "B": "present perfect ใช้กับ when ที่เล่าเรื่องในอดีตไม่ได้",
+        "C": "กำลังอยู่ ขัดกับ took"
+      },
+      "trick_th": "ดูกริยาอีกประโยค took = อดีต → ช่องก็ต้องเป็นอดีต (V2) ทั้งสองฝั่งของ when ใช้เวลาเดียวกัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G03-P14",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The road ______ closed for two weeks, and it is still closed now.",
+      "options": {
+        "A": "has been",
+        "B": "was",
+        "C": "is",
+        "D": "will be"
+      },
+      "key": "A",
+      "rationale_th": "for two weeks และ still closed now แปลว่าปิดมา 2 สัปดาห์และยังปิดอยู่ ใช้ present perfect: has been",
+      "distractor_notes_th": {
+        "B": "was ... for two weeks แปลว่าปิดไปแล้วและเปิดแล้ว ขัดกับ still closed now",
+        "C": "is ใช้กับ for + ระยะเวลาที่นับถึงตอนนี้ไม่ได้",
+        "D": "อนาคต ขัดกับ still ... now"
+      },
+      "trick_th": "for + ระยะเวลา + ยังเป็นอยู่ (still ... now) → has/have been ถ้าจบไปแล้วถึงใช้ was",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

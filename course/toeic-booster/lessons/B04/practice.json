@@ -1,0 +1,540 @@
+{
+  "set_id": "BST-B04-P",
+  "lesson": "B04",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the 3 questions, play the conversation (up to 2 times), answer, then see the transcript",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "BST-B04-PC01",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi Raj, the movers are coming on Saturday to pack up the second floor. Have you labeled your boxes yet?"
+        },
+        {
+          "speaker": "M",
+          "text": "Not yet. I've been on calls with the Singapore office all week."
+        },
+        {
+          "speaker": "W",
+          "text": "Well, the movers won't take anything that isn't labeled. And we're running low on stickers."
+        },
+        {
+          "speaker": "M",
+          "text": "I'll stay late tonight, then. Could you leave a few stickers on my desk?"
+        },
+        {
+          "speaker": "W",
+          "text": "Sure. I'll also send you the floor plan, so you know which room your boxes should go to."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B04-PC01-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "What is the conversation mainly about?",
+          "options": {
+            "A": "An office move",
+            "B": "A sales meeting",
+            "C": "A delivery problem",
+            "D": "A job interview"
+          },
+          "key": "A",
+          "rationale_th": "movers, pack up, boxes = ย้ายออฟฟิศ",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงการขาย",
+            "C": "ไม่มีปัญหาการส่งของ",
+            "D": "ไม่ได้สัมภาษณ์งาน"
+          },
+          "trick_th": "หัวข้อหลักอยู่ใน 1–2 ประโยคแรก (movers, pack up)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC01-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F1",
+          "question": "Why does the man say, \"I've been on calls with the Singapore office all week\"?",
+          "options": {
+            "A": "To suggest a meeting time",
+            "B": "To explain why he hasn't finished a task",
+            "C": "To ask for a business trip",
+            "D": "To complain about a client"
+          },
+          "key": "B",
+          "rationale_th": "ตอบคำถามว่าติดป้ายกล่องหรือยัง: Not yet + เหตุผลว่ายุ่งทั้งสัปดาห์",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เสนอเวลา",
+            "C": "ไม่ได้ขอไปสิงคโปร์",
+            "D": "ไม่ได้บ่นลูกค้า"
+          },
+          "trick_th": "ประโยคที่ถามมักตามหลัง Not yet / No → เป็นการให้เหตุผล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC01-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What will the woman send the man?",
+          "options": {
+            "A": "A list of movers",
+            "B": "Some packing boxes",
+            "C": "A floor plan",
+            "D": "A new schedule"
+          },
+          "key": "C",
+          "rationale_th": "I'll also send you the floor plan",
+          "distractor_notes_th": {
+            "A": "พูดถึง movers แต่ไม่ได้ส่งรายชื่อ",
+            "B": "ให้สติกเกอร์ ไม่ใช่กล่อง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "What will X do / send → ฟัง I'll... ของคนนั้นท้ายบทสนทนา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B04-PC02",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Good evening. I have a reservation under Daniel Moss. Three nights."
+        },
+        {
+          "speaker": "W",
+          "text": "Welcome, Mr. Moss. I see you requested a room with a city view. Unfortunately, those are all taken tonight because of the trade fair."
+        },
+        {
+          "speaker": "M",
+          "text": "Oh. Well, I'll be working most of the time anyway."
+        },
+        {
+          "speaker": "W",
+          "text": "Thank you for understanding. We can move you to a city-view room tomorrow, and breakfast is included at no extra charge."
+        },
+        {
+          "speaker": "M",
+          "text": "That's very kind. What time does breakfast start?"
+        },
+        {
+          "speaker": "W",
+          "text": "At six thirty, in the restaurant on the ground floor."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B04-PC02-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "location",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "Where most likely are the speakers?",
+          "options": {
+            "A": "At a trade fair",
+            "B": "At an airport",
+            "C": "At a restaurant",
+            "D": "At a hotel"
+          },
+          "key": "D",
+          "rationale_th": "reservation, three nights, room = โรงแรม",
+          "distractor_notes_th": {
+            "A": "งานแสดงสินค้าเป็นเหตุผลที่ห้องเต็ม",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ร้านอาหารเป็นที่กินมื้อเช้า"
+          },
+          "trick_th": "ศัพท์เฉพาะสถานที่ (reservation, nights, room) บอกสถานที่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC02-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F1",
+          "question": "What does the man mean when he says, \"I'll be working most of the time anyway\"?",
+          "options": {
+            "A": "He is unhappy with his job",
+            "B": "He does not mind the change",
+            "C": "He wants a quieter room",
+            "D": "He needs a desk in the room"
+          },
+          "key": "B",
+          "rationale_th": "ไม่ได้ห้องวิวเมืองก็ไม่เป็นไร เพราะส่วนใหญ่ทำงานอยู่ดี และพนักงานตอบ Thank you for understanding",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บ่นงาน",
+            "C": "ไม่ได้ขอห้องเงียบ",
+            "D": "ไม่ได้ขอโต๊ะ"
+          },
+          "trick_th": "ประโยคถัดไปของอีกคน (Thank you for understanding) ยืนยันความหมาย = ยอมรับ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC02-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F5",
+          "question": "What does the woman offer the man?",
+          "options": {
+            "A": "A late checkout",
+            "B": "A discount on his room",
+            "C": "A ticket to the trade fair",
+            "D": "Free breakfast"
+          },
+          "key": "D",
+          "rationale_th": "breakfast is included at no extra charge = อาหารเช้าฟรี",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้ลดราคาห้อง",
+            "C": "งานแสดงสินค้าถูกพูดถึงแต่ไม่ได้ให้ตั๋ว"
+          },
+          "trick_th": "at no extra charge = free (paraphrase)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B04-PC03",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "CA"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Kevin, did you see the numbers from the online ad campaign? We had twice as many website visits as last quarter."
+        },
+        {
+          "speaker": "M",
+          "text": "That's great. But did sales go up as well?"
+        },
+        {
+          "speaker": "W",
+          "text": "Only slightly. People are visiting, but they're leaving before they buy anything."
+        },
+        {
+          "speaker": "M",
+          "text": "Hmm. Maybe the checkout page is the problem. The last time I ordered something on our site, it took me five steps."
+        },
+        {
+          "speaker": "W",
+          "text": "Good point. I'll ask the web team to test a shorter version next week."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B04-PC03-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F4",
+          "question": "What are the speakers discussing?",
+          "options": {
+            "A": "The results of an advertising campaign",
+            "B": "A new product design",
+            "C": "A hiring plan",
+            "D": "Problems with a delivery"
+          },
+          "key": "A",
+          "rationale_th": "numbers from the online ad campaign",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ออกแบบสินค้า",
+            "C": "ไม่ได้จ้างคน",
+            "D": "ไม่ได้พูดถึงการส่งของ"
+          },
+          "trick_th": "ad campaign = advertising campaign",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC03-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F2",
+          "question": "What does the man suggest about the checkout page?",
+          "options": {
+            "A": "It looks old-fashioned",
+            "B": "It is too slow to load",
+            "C": "It has too many steps",
+            "D": "It is not secure"
+          },
+          "key": "C",
+          "rationale_th": "it took me five steps = ขั้นตอนเยอะเกินไป",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงหน้าตา",
+            "B": "ไม่ได้พูดถึงความเร็ว",
+            "D": "ไม่ได้พูดถึงความปลอดภัย"
+          },
+          "trick_th": "suggest = บอกเป็นนัย ต้องแปลงข้อมูล (five steps → too many steps)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC03-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What will the woman do next week?",
+          "options": {
+            "A": "Hire a designer",
+            "B": "Meet with the sales team",
+            "C": "Increase the ad budget",
+            "D": "Have a simpler page tested"
+          },
+          "key": "D",
+          "rationale_th": "ask the web team to test a shorter version = ให้ทดสอบหน้าที่สั้นลง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้จ้าง",
+            "B": "ไม่ได้นัดทีมขาย",
+            "C": "ไม่ได้เพิ่มงบ"
+          },
+          "trick_th": "shorter version = simpler page · ask someone to test = have it tested",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B04-PC04",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi Anna, are you going to the workshops in Room 4 tomorrow?"
+        },
+        {
+          "speaker": "W",
+          "text": "I signed up for the customer service one, but my flight from Osaka doesn't land until eleven."
+        },
+        {
+          "speaker": "M",
+          "text": "Then you'll miss it. Why don't you go to the session right after lunch instead? It's about protecting company data, and our department needs someone to attend anyway."
+        },
+        {
+          "speaker": "W",
+          "text": "Good idea. I'll change my registration tonight."
+        }
+      ],
+      "graphic": {
+        "type": "schedule",
+        "title": "Workshop Schedule – Room 4",
+        "columns": [
+          "Time",
+          "Session"
+        ],
+        "rows": [
+          [
+            "9:00",
+            "Digital Marketing"
+          ],
+          [
+            "10:30",
+            "Customer Service"
+          ],
+          [
+            "1:00",
+            "Data Security"
+          ],
+          [
+            "2:30",
+            "Team Leadership"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B04-PC04-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "F2",
+          "question": "What problem does the woman mention?",
+          "options": {
+            "A": "Her flight arrives late",
+            "B": "Her room is too small",
+            "C": "She lost her registration",
+            "D": "She has to work late"
+          },
+          "key": "A",
+          "rationale_th": "flight doesn't land until eleven",
+          "distractor_notes_th": {
+            "B": "Room 4 คือห้องเวิร์กช็อป",
+            "C": "จะเปลี่ยนการลงทะเบียน ไม่ได้ทำหาย",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "problem → ฟัง but... หลังประโยคแรกของคนนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC04-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F6",
+          "question": "Look at the graphic. What time will the woman most likely attend a session?",
+          "options": {
+            "A": "9:00",
+            "B": "10:30",
+            "C": "1:00",
+            "D": "2:30"
+          },
+          "key": "C",
+          "rationale_th": "หลังพักเที่ยง เรื่องปกป้องข้อมูล = Data Security เวลา 1:00",
+          "distractor_notes_th": {
+            "A": "Digital Marketing",
+            "B": "Customer Service ที่เธอจะพลาด",
+            "D": "Team Leadership"
+          },
+          "trick_th": "ได้ยินชื่อหัวข้อ (protecting data) → ตอบเวลาจากอีกคอลัมน์",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B04-PC04-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "F3",
+          "question": "What will the woman do tonight?",
+          "options": {
+            "A": "Book a new flight",
+            "B": "Change her registration",
+            "C": "Call the speaker",
+            "D": "Prepare a presentation"
+          },
+          "key": "B",
+          "rationale_th": "I'll change my registration tonight",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เปลี่ยนเที่ยวบิน",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "tonight / tomorrow ในคำถาม → ประโยค I'll... ที่มีคำนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

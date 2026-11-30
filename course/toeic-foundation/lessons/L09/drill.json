@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L09-D",
+  "lesson": "L09",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "หูแยกคำเสียงคล้าย",
+      "prompt_th": "ได้ยินคำไหน",
+      "instructions_th": "ฟังประโยคแล้วเลือกคำที่ได้ยินจริง คู่นี้คือกับดักเสียงคล้ายที่ Part 2 ใช้บ่อย",
+      "items": [
+        {"id": "FND-L09-D01", "accent": "US", "text": "Could you make a copy of this?", "answer": "copy", "other": "coffee"},
+        {"id": "FND-L09-D02", "accent": "UK", "text": "The prices are higher this year.", "answer": "higher", "other": "hire"},
+        {"id": "FND-L09-D03", "accent": "AU", "text": "The station isn't far from here.", "answer": "far", "other": "fare"},
+        {"id": "FND-L09-D04", "accent": "CA", "text": "Please update the contact list.", "answer": "contact", "other": "contract"},
+        {"id": "FND-L09-D05", "accent": "US", "text": "The rent goes up next month.", "answer": "rent", "other": "tent"},
+        {"id": "FND-L09-D06", "accent": "UK", "text": "He's walking to the bus stop.", "answer": "walking", "other": "working"},
+        {"id": "FND-L09-D07", "accent": "AU", "text": "Put the stuff in the storage room.", "answer": "stuff", "other": "staff"},
+        {"id": "FND-L09-D08", "accent": "CA", "text": "Where do you live now?", "answer": "live", "other": "leave"},
+        {"id": "FND-L09-D09", "accent": "US", "text": "The new manager is very tall.", "answer": "tall", "other": "call"},
+        {"id": "FND-L09-D10", "accent": "UK", "text": "I noticed a mistake in the report.", "answer": "noticed", "other": "notes"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: คำซ้ำคนละความหมาย",
+      "instructions_th": "ฟังประโยคแล้วพิมพ์คำที่หายไป คำเหล่านี้มีหลายความหมาย ดูโน้ตหลังตอบว่าในประโยคนี้แปลว่าอะไร",
+      "items": [
+        {"id": "FND-L09-D11", "accent": "CA", "text": "The files are in alphabetical order.", "gap": "The files are in alphabetical ______.", "answer": "order", "note_th": "order ในที่นี้ = ลำดับ (อีกความหมาย: สั่งซื้อ)"},
+        {"id": "FND-L09-D12", "accent": "US", "text": "Please be patient while we fix the problem.", "gap": "Please be ______ while we fix the problem.", "answer": "patient", "note_th": "patient (adj.) = อดทน (คำนาม = ผู้ป่วย)"},
+        {"id": "FND-L09-D13", "accent": "UK", "text": "The flight was canceled due to the storm.", "gap": "The flight was canceled ______ the storm.", "answer": "due to", "note_th": "due to = เนื่องจาก (due = ครบกำหนด)"},
+        {"id": "FND-L09-D14", "accent": "AU", "text": "The restroom is down the hall.", "gap": "The restroom is ______ the hall.", "answer": "down", "note_th": "down the hall = ไปตามทางเดิน (down = ล่ม)"},
+        {"id": "FND-L09-D15", "accent": "CA", "text": "There's a sign on the front door.", "gap": "There's a ______ on the front door.", "answer": "sign", "note_th": "sign (n.) = ป้าย (v. = ลงนาม)"},
+        {"id": "FND-L09-D16", "accent": "US", "text": "She stayed home with a cold.", "gap": "She stayed home with a ______.", "answer": "cold", "note_th": "a cold = หวัด (cold adj. = เย็น)"},
+        {"id": "FND-L09-D17", "accent": "UK", "text": "Please drop off the keys at reception.", "gap": "Please ______ the keys at reception.", "answer": "drop off", "note_th": "drop off = นำไปวาง/ส่ง (drop = ลดลง)"},
+        {"id": "FND-L09-D18", "accent": "AU", "text": "The bill comes to forty dollars.", "gap": "The ______ comes to forty dollars.", "answer": "bill", "note_th": "bill = ใบเรียกเก็บเงิน"},
+        {"id": "FND-L09-D19", "accent": "CA", "text": "Could you fill the tank before returning the car?", "gap": "Could you ______ the tank before returning the car?", "answer": "fill", "note_th": "fill = เติมให้เต็ม"},
+        {"id": "FND-L09-D20", "accent": "US", "text": "I'll take the minutes at the meeting.", "gap": "I'll take the ______ at the meeting.", "answer": "minutes", "note_th": "minutes = บันทึกการประชุม (ไม่ใช่นาที)"}
+      ]
+    }
+  ]
+}

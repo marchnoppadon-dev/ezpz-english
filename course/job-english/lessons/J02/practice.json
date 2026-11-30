@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J02-P",
+  "lesson": "J02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J02-P01",
+      "section": "interview",
+      "question_type": "star",
+      "rule": "IN3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Answer",
+        "B": "Attitude",
+        "C": "Action",
+        "D": "Ability"
+      },
+      "key": "C",
+      "rationale_th": "STAR = Situation, Task, Action, Result",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ส่วนของ STAR",
+        "B": "ไม่ใช่ส่วนของ STAR",
+        "D": "ไม่ใช่ส่วนของ STAR"
+      },
+      "trick_th": "S-T-A-R = สถานการณ์ หน้าที่ การกระทำ ผล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the STAR method, the \"A\" stands for ______."
+    },
+    {
+      "item_id": "JOB-J02-P02",
+      "section": "interview",
+      "question_type": "star",
+      "rule": "IN3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Situation",
+        "B": "Result",
+        "C": "Task",
+        "D": "Action"
+      },
+      "key": "B",
+      "rationale_th": "As a result + ตัวเลข = ผลลัพธ์",
+      "distractor_notes_th": {
+        "A": "Situation คือพื้นหลัง",
+        "C": "Task คือหน้าที่ที่ได้รับ",
+        "D": "Action คือสิ่งที่ทำ"
+      },
+      "trick_th": "As a result → Result",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which part of a STAR answer is this?\n\"As a result, customer complaints fell by 30 percent.\""
+    },
+    {
+      "item_id": "JOB-J02-P03",
+      "section": "interview",
+      "question_type": "weakness",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I honestly don't have any weaknesses at all.",
+        "B": "I sometimes spend too long on details, so now I set time limits.",
+        "C": "I'm always late, but that's just who I am.",
+        "D": "My weakness is that I'm too perfect for most jobs."
+      },
+      "key": "B",
+      "rationale_th": "บอกจุดอ่อนจริงที่ไม่ร้ายแรง และบอกวิธีแก้",
+      "distractor_notes_th": {
+        "A": "ไม่น่าเชื่อ",
+        "C": "จุดอ่อนร้ายแรงและไม่แก้",
+        "D": "หยิ่งและไม่ตอบคำถาม"
+      },
+      "trick_th": "จุดอ่อน + so now I... (วิธีแก้)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best answer to \"What is your greatest weakness?\""
+    },
+    {
+      "item_id": "JOB-J02-P04",
+      "section": "interview",
+      "question_type": "strength_evidence",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I'm organised; I planned a 200-person event with no delays.",
+        "B": "I'm the most organised person in the whole world.",
+        "C": "People say I'm organised, I think, sometimes.",
+        "D": "Being organised is my strength because I like it."
+      },
+      "key": "A",
+      "rationale_th": "จุดแข็ง + ตัวอย่างที่วัดได้",
+      "distractor_notes_th": {
+        "B": "เกินจริงและไม่มีหลักฐาน",
+        "C": "ไม่มั่นใจและไม่มีตัวอย่าง",
+        "D": "ไม่มีหลักฐาน"
+      },
+      "trick_th": "strength + ตัวอย่างจริง/ตัวเลข",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which answer best shows a strength with evidence?"
+    },
+    {
+      "item_id": "JOB-J02-P05",
+      "section": "interview",
+      "question_type": "past_simple",
+      "rule": "IN5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "have led",
+        "B": "lead",
+        "C": "was leading",
+        "D": "led"
+      },
+      "key": "D",
+      "rationale_th": "Last year = อดีตที่จบแล้ว → past simple",
+      "distractor_notes_th": {
+        "A": "present perfect ใช้กับ last year ไม่ได้",
+        "B": "ปัจจุบัน ขัดกับ last year",
+        "C": "continuous ไม่เหมาะกับเรื่องที่จบแล้วทั้งปี"
+      },
+      "trick_th": "last year → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Last year I ______ a team of five volunteers."
+    },
+    {
+      "item_id": "JOB-J02-P06",
+      "section": "interview",
+      "question_type": "present_perfect",
+      "rule": "IN5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "have worked",
+        "B": "worked",
+        "C": "work",
+        "D": "had worked"
+      },
+      "key": "A",
+      "rationale_th": "for three years + still = ยังทำอยู่ → present perfect",
+      "distractor_notes_th": {
+        "B": "V2 = จบแล้ว ขัดกับ still",
+        "C": "ไม่บอกระยะเวลา",
+        "D": "past perfect ต้องมีอดีตอ้างอิง"
+      },
+      "trick_th": "for + ยังทำอยู่ → have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I ______ in hotels for three years, and I still enjoy it."
+    },
+    {
+      "item_id": "JOB-J02-P07",
+      "section": "interview",
+      "question_type": "future_plans",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I don't really plan that far ahead.",
+        "B": "I hope to grow into a team-leader role in this department.",
+        "C": "Probably working at a different company.",
+        "D": "I'd like to have your job, actually."
+      },
+      "key": "B",
+      "rationale_th": "แสดงเป้าหมายที่เติบโตไปกับบริษัท",
+      "distractor_notes_th": {
+        "A": "ไม่มีเป้าหมาย",
+        "C": "บอกว่าจะลาออก",
+        "D": "ฟังดูท้าทายผู้สัมภาษณ์"
+      },
+      "trick_th": "อนาคต = โตในบริษัทนี้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Where do you see yourself in five years?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J02-P08",
+      "section": "interview",
+      "question_type": "leaving_job",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "My boss was impossible to work with.",
+        "B": "They didn't pay me enough, so I left.",
+        "C": "I got bored there after a few months.",
+        "D": "I wanted more chances to use my English and grow."
+      },
+      "key": "D",
+      "rationale_th": "เหตุผลเชิงบวก มองไปข้างหน้า",
+      "distractor_notes_th": {
+        "A": "ว่าร้ายหัวหน้าเก่า",
+        "B": "เน้นเงินอย่างเดียว",
+        "C": "แสดงว่าเบื่อง่าย"
+      },
+      "trick_th": "ไม่พูดร้ายงานเก่า → เหตุผลเพื่อเติบโต",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Why did you leave your last job?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J02-P09",
+      "section": "interview",
+      "question_type": "collocation",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "weight",
+        "B": "force",
+        "C": "pressure",
+        "D": "push"
+      },
+      "key": "C",
+      "rationale_th": "work well under pressure = ทำงานภายใต้ความกดดันได้ดี",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ collocation นี้",
+        "B": "ไม่ใช้ collocation นี้",
+        "D": "ไม่ใช้ collocation นี้"
+      },
+      "trick_th": "under pressure",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I work well under ______, for example when deadlines are tight."
+    },
+    {
+      "item_id": "JOB-J02-P10",
+      "section": "interview",
+      "question_type": "word_form",
+      "rule": "IN4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "learning",
+        "B": "learned",
+        "C": "learner",
+        "D": "learn"
+      },
+      "key": "C",
+      "rationale_th": "a fast + คำนาม (คน) → learner",
+      "distractor_notes_th": {
+        "A": "เป็น V-ing",
+        "B": "เป็น V3",
+        "D": "เป็นกริยา"
+      },
+      "trick_th": "a + adj + ___ → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm a fast ______; I learned the new booking system in two days."
+    },
+    {
+      "item_id": "JOB-J02-P11",
+      "section": "interview",
+      "question_type": "why_hire",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Because I really need a job right now.",
+        "B": "Because I live very close to your office.",
+        "C": "Because I'm better than all the other candidates.",
+        "D": "My sales experience and English skills match what this role needs."
+      },
+      "key": "D",
+      "rationale_th": "เชื่อมทักษะกับความต้องการของตำแหน่ง",
+      "distractor_notes_th": {
+        "A": "เหตุผลส่วนตัว",
+        "B": "ไม่เกี่ยวกับความสามารถ",
+        "C": "อวดโดยไม่มีหลักฐาน"
+      },
+      "trick_th": "ทักษะของฉัน = สิ่งที่งานต้องการ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Why should we hire you?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J02-P12",
+      "section": "interview",
+      "question_type": "preposition",
+      "rule": "IN4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "with"
+      },
+      "key": "A",
+      "rationale_th": "good at + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้ good in ในความหมายนี้",
+        "C": "ไม่ใช้",
+        "D": "good with ใช้กับคน/เครื่องมือ"
+      },
+      "trick_th": "good at",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm good ______ explaining complex information clearly."
+    }
+  ]
+}

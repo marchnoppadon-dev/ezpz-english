@@ -1,0 +1,58 @@
+{
+  "course_id": "UNI-ENG",
+  "title_th": "ภาษาอังกฤษสอบเข้ามหาวิทยาลัย: TGAT1 + A-Level ใน 8 สัปดาห์",
+  "title_en": "English for Thai University Admission (TCAS)",
+  "version": 1,
+  "status": "draft",
+  "research": "research.md",
+  "target": {
+    "exams": ["tcas_tgat1_english", "tcas_a_level_82_english"],
+    "entry_level": [3, 5],
+    "exit_goal": "TGAT1 ภาษาอังกฤษ 60+ จาก 100 (ค่าเฉลี่ยประเทศปี 2569 = 40.17) และ A-Level ภาษาอังกฤษ 55+",
+    "cefr": "A2/B1 -> B1/B2"
+  },
+  "length": {"weeks": 8, "lessons": 16, "per_week": 2, "minutes_per_lesson": 45},
+  "tracks": {
+    "tgat1": ["U01", "U02", "U03", "U04", "U05", "U06", "U07", "U08", "U15", "U16"],
+    "tgat1_alevel": "all"
+  },
+  "exam_blueprint": {
+    "tgat1": {"items": 60, "minutes": 60, "score": 100, "options": 4,
+      "sections": [
+        {"id": "speaking", "items": 30, "points": 50, "parts": ["question_response 10", "short_conversations 3 sets 10", "long_conversations 2 sets 10"]},
+        {"id": "reading", "items": 30, "points": 50, "parts": ["text_completion 2 passages 15", "reading_comprehension 3 passages 15 (100-200 words)"]}
+      ],
+      "source": "https://mytcas.com/blueprint/tgat1-91/"},
+    "a_level_82": {"items": 80, "minutes": 90, "score": 100, "options": 4,
+      "sections": [
+        {"id": "listening_speaking", "items": 20, "points": 25, "parts": ["short_conversations 3", "long_conversation 1"]},
+        {"id": "reading", "items": 40, "points": 50, "parts": ["advertisements 2", "review 1", "news 1", "texts_with_visuals 2", "articles 500-600 words 2"]},
+        {"id": "writing", "items": 20, "points": 25, "parts": ["text_completion 3 passages", "paragraph_organization 5"]}
+      ],
+      "source": "https://mytcas.com/blueprint/a-level-82-eng/"}
+  },
+  "lesson_template": {
+    "video": "วิดีโอสั้น 8-10 นาที: หลัก 1 เรื่อง + ทำข้อสอบ 3 ข้อแบบคิดออกเสียง",
+    "sheet": "สรุป 1-2 หน้า: กฎ ตาราง สำนวน จุดที่ข้อสอบชอบหลอก",
+    "practice": "แบบฝึก 14-16 ข้อ ไม่จับเวลา เฉลยทีละข้อ",
+    "mini_test": "8-10 ข้อ จับเวลาตามความเร็วข้อสอบจริง (TGAT1 ข้อละ 1 นาที) ผ่าน 70%"
+  },
+  "lessons": [
+    {"id": "U01", "week": 1, "skill": "strategy", "exam": "both", "title_th": "รู้จัก TGAT1 และ A-Level อังกฤษ + แบบทดสอบ 30 ข้อ + ตั้งเป้าคะแนนตามคณะ", "focus": ["โครงสร้าง TGAT1 60 ข้อ และ A-Level 80 ข้อ", "ค่าเฉลี่ยประเทศ 40 คะแนน", "แบบทดสอบ UT-001 + เส้นทางเรียน"], "free_preview": true, "reuse": []},
+    {"id": "U02", "week": 1, "skill": "conversation", "exam": "tgat1", "title_th": "ถาม-ตอบ: สำนวนตอบโต้ 10 แบบ ไม่ต้องแปลทั้งข้อ", "focus": ["ขอบคุณ ขอโทษ ขอร้อง ขออนุญาต", "Would you mind / Why don't we", "ตัดตัวที่ทวนคำ"], "free_preview": true, "reuse": ["GOV-ENG/G02 C1-C6", "GOV-ENG/G07 C7-C11"]},
+    {"id": "U03", "week": 2, "skill": "conversation", "exam": "tgat1", "title_th": "เติมบทสนทนาสั้นและยาว: อ่านประโยคก่อน-หลังช่อง", "focus": ["ช่องว่างฝั่งไหนก็ได้", "ประโยคหลังช่องตัดสินคำตอบ", "บทสนทนายาว 5 ช่อง"], "free_preview": false, "reuse": ["GOV-ENG/G07"]},
+    {"id": "U04", "week": 2, "skill": "grammar", "exam": "tgat1", "title_th": "เติมข้อความ 1: tense ชนิดของคำ ประธาน-กริยาในย่อหน้า", "focus": ["ดูเวลาของทั้งย่อหน้า", "ตำแหน่งคำนาม/คำคุณศัพท์", "ประธานอยู่ไกลช่อง"], "free_preview": false, "reuse": ["TOEIC-FND/L03", "TOEIC-FND/L05", "GOV-ENG/G03", "GOV-ENG/G04"]},
+    {"id": "U05", "week": 3, "skill": "grammar", "exam": "tgat1", "title_th": "เติมข้อความ 2: คำเชื่อมและคำศัพท์ในบริบท", "focus": ["however / therefore / although / despite", "ดูความสัมพันธ์ 2 ประโยค", "collocation ในย่อหน้า"], "free_preview": false, "reuse": ["TOEIC-FND/L11", "GOV-ENG/G09"]},
+    {"id": "U06", "week": 3, "skill": "vocabulary", "exam": "both", "title_th": "ศัพท์ B1-B2 ที่ออกบ่อย 80 คำ + collocation + prefix", "focus": ["ศัพท์การศึกษา สุขภาพ สิ่งแวดล้อม เทคโนโลยี", "prefix un-/dis-/re-/mis-", "เดาจากบริบท"], "free_preview": false, "reuse": ["GOV-ENG/G05", "GOV-ENG/G09"]},
+    {"id": "U07", "week": 4, "skill": "reading", "exam": "tgat1", "title_th": "อ่านจับใจความ 1: จุดประสงค์ ใจความหลัก ชื่อเรื่อง", "focus": ["อ่านคำถามก่อน", "skim ย่อหน้าแรก", "ตัดรายละเอียดย่อย"], "free_preview": false, "reuse": ["TOEIC-FND/L19", "GOV-ENG/G06"]},
+    {"id": "U08", "week": 4, "skill": "reading", "exam": "tgat1", "title_th": "อ่านจับใจความ 2: TRUE/NOT อนุมาน คำอ้างอิง", "focus": ["ข้อ TRUE หาหลักฐาน", "ข้อ NOT ตัดทีละตัว", "it / they / this หมายถึงอะไร"], "free_preview": false, "reuse": ["TOEIC-FND/L20", "GOV-ENG/G10"]},
+    {"id": "U09", "week": 5, "skill": "grammar", "exam": "a_level", "title_th": "เติมข้อความแบบ A-Level: relative clause, passive, participle", "focus": ["who / which / whose / where", "be + V3", "V-ing / V3 ขยายคำนาม"], "free_preview": false, "reuse": ["TOEIC-FND/L14", "GOV-ENG/G04", "GOV-ENG/G08"]},
+    {"id": "U10", "week": 5, "skill": "writing", "exam": "a_level", "title_th": "เรียงประโยคเป็นย่อหน้า", "focus": ["หาประโยคแรก (ไม่มีคำโยง)", "this / these / however / then", "ลำดับเวลาและเหตุ-ผล"], "free_preview": false, "reuse": ["tricks P6-INSERT"]},
+    {"id": "U11", "week": 6, "skill": "reading", "exam": "a_level", "title_th": "โฆษณา รีวิว และข่าว", "focus": ["ข้อมูลราคา เงื่อนไข ส่วนลด", "ทัศนคติผู้รีวิว", "พาดหัวข่าว"], "free_preview": false, "reuse": ["TOEIC-FND/L21"]},
+    {"id": "U12", "week": 6, "skill": "reading", "exam": "a_level", "title_th": "ข้อความพร้อมกราฟ ตาราง แผนภูมิ", "focus": ["อ่านแกนและหน่วย", "เทียบตัวเลข เพิ่ม-ลด", "โยงกราฟกับข้อความ"], "free_preview": false, "reuse": ["tricks GROUP-GRAPHIC"]},
+    {"id": "U13", "week": 7, "skill": "reading", "exam": "a_level", "title_th": "บทความยาว 500-600 คำ: อ่านทีละย่อหน้า ทัศนคติผู้เขียน", "focus": ["จดใจความทีละย่อหน้า", "ข้อถามย่อหน้าไหน", "tone / attitude"], "free_preview": false, "reuse": []},
+    {"id": "U14", "week": 7, "skill": "conversation", "exam": "a_level", "title_th": "ฟัง-พูดแบบ A-Level: บทสนทนาสั้นและยาว สำนวน B1-B2", "focus": ["สำนวนที่แปลตรงตัวไม่ได้", "ท่าทีของผู้พูด", "เสนอและประนีประนอม"], "free_preview": false, "reuse": ["UNI-ENG/U03 D1-D2"], "note": "ตัวอย่างใน Blueprint เป็นบทสนทนาเติมช่องว่าง ไม่มีไฟล์เสียง [ต้องยืนยันว่าข้อสอบจริงมีเสียงหรือไม่]"},
+    {"id": "U15", "week": 8, "skill": "strategy", "exam": "both", "title_th": "บริหารเวลา: TGAT1 60 นาที และ A-Level 90 นาที", "focus": ["ลำดับทำส่วน", "งบเวลาต่อส่วน", "ห้ามเว้นว่าง"], "free_preview": false, "reuse": ["GOV-ENG/G11"]},
+    {"id": "U16", "week": 8, "skill": "strategy", "exam": "both", "title_th": "Mock TGAT1 60 ข้อ + Mock A-Level 80 ข้อ + แผน 14 วันก่อนสอบ", "focus": ["Mock UT-002 และ UA-001", "ผลแยกส่วน", "แผน 14 วัน"], "free_preview": false, "reuse": []}
+  ]
+}

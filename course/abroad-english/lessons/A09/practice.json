@@ -1,0 +1,355 @@
+{
+  "set_id": "ABR-A09-P",
+  "lesson": "A09",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A09-P01",
+      "section": "writing",
+      "question_type": "overview",
+      "rule": "W1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Overall, car use rose steadily, while bus use fell over the period.",
+        "B": "In 2005, exactly 25 percent of people used the bus to work.",
+        "C": "I think this graph is very interesting and quite useful.",
+        "D": "The graph has two lines in two different colours on it."
+      },
+      "key": "A",
+      "rationale_th": "overview = แนวโน้มหลัก ไม่มีตัวเลขละเอียด ไม่มีความเห็น",
+      "distractor_notes_th": {
+        "B": "เป็นรายละเอียด ไม่ใช่ภาพรวม",
+        "C": "เป็นความเห็น",
+        "D": "บรรยายหน้าตากราฟ ไม่ใช่ข้อมูล"
+      },
+      "trick_th": "Overall + แนวโน้มหลัก",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is the best overview for a Task 1 line graph?"
+    },
+    {
+      "item_id": "ABR-A09-P02",
+      "section": "writing",
+      "question_type": "trend_verb",
+      "rule": "W2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "increase",
+        "B": "increased",
+        "C": "increasing",
+        "D": "was increase"
+      },
+      "key": "B",
+      "rationale_th": "เหตุการณ์ในอดีต → V2",
+      "distractor_notes_th": {
+        "A": "ไม่ผัน",
+        "C": "ไม่ใช่กริยาแท้",
+        "D": "was + V1 ผิด"
+      },
+      "trick_th": "from 2010 to 2015 → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The number of tourists ______ steadily from 2010 to 2015."
+    },
+    {
+      "item_id": "ABR-A09-P03",
+      "section": "writing",
+      "question_type": "trend_noun",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "rose",
+        "B": "risen",
+        "C": "rise",
+        "D": "arise"
+      },
+      "key": "C",
+      "rationale_th": "a sharp + คำนาม → rise",
+      "distractor_notes_th": {
+        "A": "V2",
+        "B": "V3",
+        "D": "กริยา (เกิดขึ้น)"
+      },
+      "trick_th": "a + adj + ___ → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "There was a sharp ______ in sales in March."
+    },
+    {
+      "item_id": "ABR-A09-P04",
+      "section": "writing",
+      "question_type": "preposition",
+      "rule": "W4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "by",
+        "C": "to",
+        "D": "from"
+      },
+      "key": "B",
+      "rationale_th": "by + ผลต่าง (8 → 5 = ลดลง 3)",
+      "distractor_notes_th": {
+        "A": "ใช้กับจุดคงที่",
+        "C": "ใช้กับค่าปลายทาง",
+        "D": "ใช้กับค่าเริ่มต้น"
+      },
+      "trick_th": "ผลต่าง → by",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Unemployment fell ______ 3 percent, from 8 percent to 5 percent."
+    },
+    {
+      "item_id": "ABR-A09-P05",
+      "section": "writing",
+      "question_type": "peak",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "peak",
+        "B": "peaking",
+        "C": "were peak",
+        "D": "peaked"
+      },
+      "key": "D",
+      "rationale_th": "peak (กริยา) at = ขึ้นสูงสุดที่",
+      "distractor_notes_th": {
+        "A": "ไม่ผันกาล",
+        "B": "ไม่ใช่กริยาแท้",
+        "C": "ผิดโครงสร้าง"
+      },
+      "trick_th": "___ at + ค่าสูงสุด → peaked",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Prices ______ at $50 in 2019 and then began to fall."
+    },
+    {
+      "item_id": "ABR-A09-P06",
+      "section": "writing",
+      "question_type": "comparison",
+      "rule": "W3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "twice",
+        "B": "two",
+        "C": "double of",
+        "D": "second"
+      },
+      "key": "A",
+      "rationale_th": "twice as + adj + as = สองเท่า",
+      "distractor_notes_th": {
+        "B": "ตัวเลขใช้ไม่ได้ในโครงสร้างนี้",
+        "C": "double ไม่ตามด้วย of ในโครงสร้างนี้",
+        "D": "ลำดับที่"
+      },
+      "trick_th": "twice as ... as",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Coffee sales were ______ as high as tea sales in 2020."
+    },
+    {
+      "item_id": "ABR-A09-P07",
+      "section": "writing",
+      "question_type": "superlative",
+      "rule": "W3",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "high",
+        "B": "highest",
+        "C": "higher",
+        "D": "most high"
+      },
+      "key": "B",
+      "rationale_th": "the + superlative + of all",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ขั้นสูงสุด",
+        "C": "ขั้นกว่า",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "the ___ of all → -est",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Japan had the ______ number of visitors of all five countries."
+    },
+    {
+      "item_id": "ABR-A09-P08",
+      "section": "writing",
+      "question_type": "stable",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "stably",
+        "B": "stability",
+        "C": "stable",
+        "D": "stabilise"
+      },
+      "key": "C",
+      "rationale_th": "remain + adj",
+      "distractor_notes_th": {
+        "A": "adverb",
+        "B": "คำนาม",
+        "D": "กริยา"
+      },
+      "trick_th": "remain + adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Rice production remained ______ at around 2 million tonnes."
+    },
+    {
+      "item_id": "ABR-A09-P09",
+      "section": "writing",
+      "question_type": "fluctuate",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "fluctuate",
+        "B": "fluctuation",
+        "C": "fluctuated",
+        "D": "fluctuating"
+      },
+      "key": "C",
+      "rationale_th": "ขึ้นลงไม่แน่นอน → fluctuated (V2)",
+      "distractor_notes_th": {
+        "A": "ไม่ผันกาล",
+        "B": "คำนาม",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "between X and Y + ขึ้นลง → fluctuate",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The figures ______ between 20 and 30 percent throughout the decade."
+    },
+    {
+      "item_id": "ABR-A09-P10",
+      "section": "writing",
+      "question_type": "whereas",
+      "rule": "W3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "because",
+        "B": "so",
+        "C": "despite",
+        "D": "whereas"
+      },
+      "key": "D",
+      "rationale_th": "whereas = ในขณะที่ (เปรียบเทียบตรงข้าม)",
+      "distractor_notes_th": {
+        "A": "เหตุผล",
+        "B": "ผลลัพธ์",
+        "C": "ตามด้วยคำนาม"
+      },
+      "trick_th": "rose ↔ fell → whereas",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Spending on food rose, ______ spending on clothes fell."
+    },
+    {
+      "item_id": "ABR-A09-P11",
+      "section": "writing",
+      "question_type": "compared",
+      "rule": "W3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Comparing",
+        "B": "Compare",
+        "C": "Comparison",
+        "D": "Compared"
+      },
+      "key": "D",
+      "rationale_th": "Compared to/with + ปี",
+      "distractor_notes_th": {
+        "A": "ประธานไม่ได้เปรียบเทียบเอง",
+        "B": "กริยาไม่มีประธาน",
+        "C": "คำนาม"
+      },
+      "trick_th": "Compared to + ...",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ to 2010, the number of students in 2020 was much higher."
+    },
+    {
+      "item_id": "ABR-A09-P12",
+      "section": "writing",
+      "question_type": "intro_verb",
+      "rule": "W1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "illustrates",
+        "B": "illustrate",
+        "C": "illustration",
+        "D": "illustrating"
+      },
+      "key": "A",
+      "rationale_th": "The chart + V1+s",
+      "distractor_notes_th": {
+        "B": "ไม่เติม s",
+        "C": "คำนาม",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "The chart shows / illustrates",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The pie chart ______ how a typical household spends its income."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "set_id": "STR-S02-M",
+  "lesson": "S02",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 8 items; pass 6/8",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S02-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_time",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N2",
+      "prompt_text": "What time does the shop close?",
+      "responses": {
+        "A": "It's closed.",
+        "B": "At nine p.m.",
+        "C": "Every day."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ถามเวลาปิด ตอบ 3 ทุ่ม",
+      "distractor_notes_th": {
+        "A": "ทวนรากคำ close",
+        "C": "ตอบความถี่"
+      },
+      "trick_th": "What time → At + เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_much",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N3",
+      "prompt_text": "How much is the shirt?",
+      "responses": {
+        "A": "Three hundred baht.",
+        "B": "It's blue.",
+        "C": "A large one."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ถามราคา",
+      "distractor_notes_th": {
+        "B": "ตอบสี",
+        "C": "ตอบขนาด"
+      },
+      "trick_th": "How much → ราคา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "when",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N4",
+      "prompt_text": "When does the course start?",
+      "responses": {
+        "A": "In room five.",
+        "B": "For four weeks.",
+        "C": "On the first of July."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "When ถามวันเริ่ม",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่",
+        "B": "ตอบระยะเวลา"
+      },
+      "trick_th": "When → On + วันที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_many",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N5",
+      "prompt_text": "How many students are in the class?",
+      "responses": {
+        "A": "Twenty-two.",
+        "B": "At eight o'clock.",
+        "C": "In class two."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "How many ถามจำนวน",
+      "distractor_notes_th": {
+        "B": "ตอบเวลา",
+        "C": "ทวนคำ class บอกห้อง"
+      },
+      "trick_th": "How many → จำนวน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "when",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_numbers",
+      "rule": "N2",
+      "prompt_text": "When does your lunch break start?",
+      "responses": {
+        "A": "For one hour.",
+        "B": "At twelve thirty.",
+        "C": "In the canteen."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "When ถามเวลาเริ่มพัก",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา",
+        "C": "ตอบสถานที่"
+      },
+      "trick_th": "When → เวลา ตัดระยะเวลาและสถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N1",
+      "prompt_text": "Is it nineteen or ninety?",
+      "responses": {
+        "A": "Yes, it is.",
+        "B": "At nine o'clock.",
+        "C": "Ninety. Nine-zero."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "คำถามให้เลือก ตอบ 90 แล้วยืนยันทีละตัว",
+      "distractor_notes_th": {
+        "A": "คำถาม or ตอบ Yes ไม่ได้",
+        "B": "ตอบเวลา"
+      },
+      "trick_th": "A or B → เลือกหนึ่งตัว · -ty ยืนยันด้วย ...-zero",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "what_info",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N4",
+      "prompt_text": "What day is the party?",
+      "responses": {
+        "A": "It's on Saturday.",
+        "B": "It's a birthday party.",
+        "C": "At my house."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "What day ถามวัน",
+      "distractor_notes_th": {
+        "B": "ทวนคำ party บอกประเภทงาน",
+        "C": "ตอบสถานที่"
+      },
+      "trick_th": "What day → วันในสัปดาห์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S02-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "how_much",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_numbers",
+      "rule": "N3",
+      "prompt_text": "How much do I owe you?",
+      "responses": {
+        "A": "Yes, you do.",
+        "B": "Two hundred baht, please.",
+        "C": "I don't have one."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "How much do I owe you = ต้องจ่ายเท่าไร ตอบจำนวนเงิน",
+      "distractor_notes_th": {
+        "A": "คำถาม How ตอบ Yes ไม่ได้",
+        "C": "ไม่เกี่ยวกับจำนวนเงิน"
+      },
+      "trick_th": "How much → ราคา / จำนวนเงิน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

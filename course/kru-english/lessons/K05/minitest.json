@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K05-M",
+  "lesson": "K05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K05-M01",
+      "section": "vocabulary",
+      "question_type": "collocation",
+      "rule": "CO1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "put on",
+        "B": "make up",
+        "C": "set",
+        "D": "take"
+      },
+      "key": "C",
+      "rationale_th": "set goals = ตั้งเป้าหมาย",
+      "distractor_notes_th": {
+        "A": "put on = สวมใส่/จัดแสดง",
+        "B": "make up = แต่งเรื่อง/ชดเชย",
+        "D": "take goals ไม่ใช้"
+      },
+      "trick_th": "goals → set",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Teachers should ______ clear learning goals at the start of each lesson."
+    },
+    {
+      "item_id": "KRU-K05-M02",
+      "section": "vocabulary",
+      "question_type": "preposition",
+      "rule": "CO2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "on",
+        "B": "to",
+        "C": "at",
+        "D": "for"
+      },
+      "key": "A",
+      "rationale_th": "impact on / effect on = ผลกระทบต่อ",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้ impact to",
+        "C": "ไม่ใช้ impact at",
+        "D": "ไม่ใช้ impact for"
+      },
+      "trick_th": "impact / effect / influence → on",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The new policy will have a strong impact ______ rural schools."
+    },
+    {
+      "item_id": "KRU-K05-M03",
+      "section": "vocabulary",
+      "question_type": "phrasal_verb",
+      "rule": "CO3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "put off",
+        "B": "carry out",
+        "C": "run out of",
+        "D": "give away"
+      },
+      "key": "B",
+      "rationale_th": "carry out = ดำเนินการ",
+      "distractor_notes_th": {
+        "A": "put off = เลื่อน ขัดกับ To find out",
+        "C": "run out of = หมด",
+        "D": "give away = แจกให้"
+      },
+      "trick_th": "survey / research → carry out",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "To find out more about students' reading habits, the school decided to ______ a survey."
+    },
+    {
+      "item_id": "KRU-K05-M04",
+      "section": "vocabulary",
+      "question_type": "education_vocab",
+      "rule": "CO4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "accuracy",
+        "B": "mobility",
+        "C": "numeracy",
+        "D": "literacy"
+      },
+      "key": "D",
+      "rationale_th": "literacy = ความสามารถในการอ่านเขียน",
+      "distractor_notes_th": {
+        "A": "accuracy = ความแม่นยำ",
+        "B": "mobility = การเคลื่อนย้าย",
+        "C": "numeracy = ความสามารถด้านตัวเลข"
+      },
+      "trick_th": "read + write → literacy · numbers → numeracy",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students who can read and write well have a high level of ______."
+    },
+    {
+      "item_id": "KRU-K05-M05",
+      "section": "vocabulary",
+      "question_type": "education_vocab",
+      "rule": "CO4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "mentor",
+        "B": "mentee",
+        "C": "trainee",
+        "D": "candidate"
+      },
+      "key": "A",
+      "rationale_th": "mentor = ครูพี่เลี้ยง",
+      "distractor_notes_th": {
+        "B": "mentee = ผู้ได้รับการดูแล (ตรงข้าม)",
+        "C": "trainee = ผู้รับการฝึก",
+        "D": "candidate = ผู้สมัคร"
+      },
+      "trick_th": "experienced + guides → mentor",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "An experienced teacher who guides and supports a new teacher is called a ______."
+    },
+    {
+      "item_id": "KRU-K05-M06",
+      "section": "conversation",
+      "question_type": "response_apology",
+      "rule": "PR1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "You're welcome.",
+        "B": "Don't worry about it.",
+        "C": "Congratulations!",
+        "D": "I'm afraid so."
+      },
+      "key": "B",
+      "rationale_th": "ตอบคำขอโทษว่าไม่เป็นไร",
+      "distractor_notes_th": {
+        "A": "ใช้ตอบคำขอบคุณ",
+        "C": "ใช้แสดงความยินดี",
+        "D": "ใช้ยืนยันเรื่องไม่ดี"
+      },
+      "trick_th": "Sorry → Don't worry / That's OK",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I'm sorry I'm late. The traffic was terrible.\nB: ______ Take a seat; we're just getting ready."
+    },
+    {
+      "item_id": "KRU-K05-M07",
+      "section": "conversation",
+      "question_type": "decline_politely",
+      "rule": "PR2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "No. I don't want to go anywhere.",
+        "B": "Why would I ever go to that?",
+        "C": "Never invite me to anything again.",
+        "D": "I'd love to, but I already have plans."
+      },
+      "key": "D",
+      "rationale_th": "I'd love to, but... ปฏิเสธอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ปฏิเสธตรงเกินไป",
+        "B": "ประชด",
+        "C": "หยาบคาย"
+      },
+      "trick_th": "สุภาพ = แสดงความยินดีก่อน + but + เหตุผล",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which reply politely declines an invitation?"
+    },
+    {
+      "item_id": "KRU-K05-M08",
+      "section": "conversation",
+      "question_type": "implied_meaning",
+      "rule": "PR3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "was completely ordinary",
+        "B": "has not happened yet",
+        "C": "had some memorable problems",
+        "D": "was taught by someone else"
+      },
+      "key": "C",
+      "rationale_th": "Let's just say... + won't forget = มีเหตุการณ์ไม่คาดคิด (มักเป็นเรื่องไม่ราบรื่น)",
+      "distractor_notes_th": {
+        "A": "ขัดกับ won't forget",
+        "B": "ขัดกับ How did it go (เกิดขึ้นแล้ว)",
+        "D": "B สอนเอง"
+      },
+      "trick_th": "Let's just say = พูดอ้อมเรื่องที่ไม่ดี",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How did your demonstration lesson go?\nB: Let's just say I won't forget it any time soon.\nB suggests that the lesson ______."
+    }
+  ]
+}

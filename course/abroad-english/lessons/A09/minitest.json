@@ -1,0 +1,247 @@
+{
+  "set_id": "ABR-A09-M",
+  "lesson": "A09",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A09-M01",
+      "section": "writing",
+      "question_type": "overview",
+      "rule": "W1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Firstly",
+        "B": "For example",
+        "C": "In my opinion",
+        "D": "Overall"
+      },
+      "key": "D",
+      "rationale_th": "overview ขึ้นต้นด้วย Overall",
+      "distractor_notes_th": {
+        "A": "ใช้ลำดับ",
+        "B": "ใช้ยกตัวอย่าง",
+        "C": "Task 1 ไม่ใส่ความเห็น"
+      },
+      "trick_th": "overview → Overall",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"______, the use of solar energy increased dramatically.\" Which word best starts this overview?"
+    },
+    {
+      "item_id": "ABR-A09-M02",
+      "section": "writing",
+      "question_type": "adjective",
+      "rule": "W2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "gradual",
+        "B": "gradually",
+        "C": "gradualness",
+        "D": "graduate"
+      },
+      "key": "A",
+      "rationale_th": "a + adj + คำนาม",
+      "distractor_notes_th": {
+        "B": "adverb",
+        "C": "คำนาม",
+        "D": "บัณฑิต"
+      },
+      "trick_th": "a ___ decline → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "There was a ______ decline in newspaper sales."
+    },
+    {
+      "item_id": "ABR-A09-M03",
+      "section": "writing",
+      "question_type": "low_of",
+      "rule": "W4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "by",
+        "C": "of",
+        "D": "on"
+      },
+      "key": "C",
+      "rationale_th": "reach a low / a peak of + ตัวเลข",
+      "distractor_notes_th": {
+        "A": "ใช้กับกริยา peaked at",
+        "B": "ใช้กับผลต่าง",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "a low of / a peak of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Profits reached a low ______ $2 million in 2009."
+    },
+    {
+      "item_id": "ABR-A09-M04",
+      "section": "writing",
+      "question_type": "rise_raise",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "rose",
+        "B": "raised",
+        "C": "rise",
+        "D": "rising"
+      },
+      "key": "A",
+      "rationale_th": "rise (ไม่มีกรรม) → rose",
+      "distractor_notes_th": {
+        "B": "raise ต้องมีกรรม",
+        "C": "ไม่ผันกาล",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "ไม่มีกรรม → rise",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The number of cars ______ by 15% between 2000 and 2010."
+    },
+    {
+      "item_id": "ABR-A09-M05",
+      "section": "writing",
+      "question_type": "fraction",
+      "rule": "W3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "third",
+        "B": "a third",
+        "C": "the thirds",
+        "D": "one-three"
+      },
+      "key": "B",
+      "rationale_th": "เศษส่วน: a third / one third",
+      "distractor_notes_th": {
+        "A": "ขาด a",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "1/3 = a third",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Women made up ______ of the workforce in 1990."
+    },
+    {
+      "item_id": "ABR-A09-M06",
+      "section": "writing",
+      "question_type": "double",
+      "rule": "W2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "doubling",
+        "B": "doubled",
+        "C": "doubles",
+        "D": "double"
+      },
+      "key": "D",
+      "rationale_th": "is expected to + V1",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ V1",
+        "B": "V3",
+        "C": "เติม s"
+      },
+      "trick_th": "to + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The proportion of older people is expected to ______ by 2050."
+    },
+    {
+      "item_id": "ABR-A09-M07",
+      "section": "writing",
+      "question_type": "remain",
+      "rule": "W3",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "remain",
+        "B": "remained",
+        "C": "remaining",
+        "D": "was remain"
+      },
+      "key": "B",
+      "rationale_th": "ประธานเอกพจน์ + อดีต → remained",
+      "distractor_notes_th": {
+        "A": "ไม่ผัน",
+        "C": "ไม่ใช่กริยาแท้",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "อดีต → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In contrast, the figure for Germany ______ almost unchanged."
+    },
+    {
+      "item_id": "ABR-A09-M08",
+      "section": "writing",
+      "question_type": "comparative",
+      "rule": "W3",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "highest",
+        "B": "high",
+        "C": "higher",
+        "D": "more high"
+      },
+      "key": "C",
+      "rationale_th": "ขั้นกว่า + than",
+      "distractor_notes_th": {
+        "A": "ขั้นสูงสุด",
+        "B": "ไม่เปรียบเทียบ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "___ than → -er",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Electricity use was ______ in winter than in summer."
+    }
+  ]
+}

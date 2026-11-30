@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z06-M",
+  "lesson": "Z06",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z06-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "He ______ a new phone last month.",
+      "options": {
+        "A": "bought",
+        "B": "buyed",
+        "C": "buys",
+        "D": "was buy"
+      },
+      "key": "A",
+      "rationale_th": "last month → V2",
+      "distractor_notes_th": {
+        "B": "buy เป็นกริยาไม่ปกติ",
+        "C": "last month เป็นอดีต",
+        "D": "was + V1 ผิด"
+      },
+      "trick_th": "last → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Did she ______ the bus?",
+      "options": {
+        "A": "missing",
+        "B": "missed",
+        "C": "misses",
+        "D": "miss"
+      },
+      "key": "D",
+      "rationale_th": "Did + V1",
+      "distractor_notes_th": {
+        "A": "หลัง Did ใช้ V1",
+        "B": "หลัง Did ใช้ V1",
+        "C": "หลัง Did ใช้ V1"
+      },
+      "trick_th": "Did → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ to music when you called.",
+      "options": {
+        "A": "am listening",
+        "B": "listened",
+        "C": "was listening",
+        "D": "listen"
+      },
+      "key": "C",
+      "rationale_th": "เหตุการณ์ยาวที่ถูกขัด → was + ing",
+      "distractor_notes_th": {
+        "A": "called เป็นอดีต",
+        "B": "กำลังฟังอยู่ตอนที่โทรมา",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "ยาว → was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The phone rang while I ______ a bath.",
+      "options": {
+        "A": "am taking",
+        "B": "was taking",
+        "C": "took",
+        "D": "take"
+      },
+      "key": "B",
+      "rationale_th": "while + was + ing",
+      "distractor_notes_th": {
+        "A": "rang เป็นอดีต",
+        "C": "หลัง while ใช้เหตุการณ์ยาว",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "while + be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "They ______ the test because they didn't study.",
+      "options": {
+        "A": "were fail",
+        "B": "failed",
+        "C": "fail",
+        "D": "didn't failed"
+      },
+      "key": "B",
+      "rationale_th": "ไม่ได้อ่านหนังสือ จึงสอบตก (อดีต)",
+      "distractor_notes_th": {
+        "A": "were + V1 ผิด",
+        "C": "didn't study เป็นอดีต",
+        "D": "ไม่สอดคล้องความหมาย และหลัง didn't ใช้ V1"
+      },
+      "trick_th": "เหตุผลในอดีต → ผลก็อดีต",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She opened the door, ______ in and sat down.",
+      "options": {
+        "A": "walks",
+        "B": "walk",
+        "C": "walked",
+        "D": "was walking"
+      },
+      "key": "C",
+      "rationale_th": "ลำดับเหตุการณ์ → V2",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "ต้องเป็น V2",
+        "D": "เหตุการณ์ต่อกันเป็นลำดับ"
+      },
+      "trick_th": "V2, V2, V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We ______ at home yesterday evening.",
+      "options": {
+        "A": "were",
+        "B": "did",
+        "C": "was",
+        "D": "are"
+      },
+      "key": "A",
+      "rationale_th": "we + อดีต → were",
+      "distractor_notes_th": {
+        "B": "ไม่มีกริยาแท้ ใช้ be",
+        "C": "we ใช้ were",
+        "D": "yesterday เป็นอดีต"
+      },
+      "trick_th": "we / you / they → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "When the teacher came in, the students ______.",
+      "options": {
+        "A": "talked at",
+        "B": "talk",
+        "C": "are talking",
+        "D": "were talking"
+      },
+      "key": "D",
+      "rationale_th": "นักเรียนกำลังคุยกันอยู่ตอนครูเข้ามา",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "เป็นปัจจุบัน",
+        "C": "came เป็นอดีต"
+      },
+      "trick_th": "กำลังทำอยู่ตอนที่อีกเหตุการณ์เกิด → were + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

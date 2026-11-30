@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J03-P",
+  "lesson": "J03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J03-P01",
+      "section": "interview",
+      "question_type": "questions_to_ask",
+      "rule": "IN6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "How many holidays can I take in my first month?",
+        "B": "Do I really have to work every single day?",
+        "C": "Can I leave early on Fridays?",
+        "D": "What would a typical day in this role look like?"
+      },
+      "key": "D",
+      "rationale_th": "ถามเรื่องตัวงาน แสดงความสนใจ",
+      "distractor_notes_th": {
+        "A": "ถามสิทธิประโยชน์เร็วเกินไป",
+        "B": "แสดงว่าไม่อยากทำงาน",
+        "C": "ถามเรื่องเลิกงานเร็วเกินไป"
+      },
+      "trick_th": "ถามเรื่องงาน ทีม การพัฒนา",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best question to ask at the end of an interview?"
+    },
+    {
+      "item_id": "JOB-J03-P02",
+      "section": "interview",
+      "question_type": "indirect_question",
+      "rule": "IN7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "when can I expect to hear from you",
+        "B": "when will I hear from you?",
+        "C": "when I can expect to hear from you",
+        "D": "I can expect when to hear"
+      },
+      "key": "C",
+      "rationale_th": "คำถามอ้อม: wh- + ประธาน + กริยา (ไม่สลับ)",
+      "distractor_notes_th": {
+        "A": "สลับเหมือนคำถามตรง",
+        "B": "ลำดับคำถามตรงและมีเครื่องหมายคำถาม",
+        "D": "ลำดับคำผิด"
+      },
+      "trick_th": "Could you tell me + wh- + S + V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Could you tell me ______?"
+    },
+    {
+      "item_id": "JOB-J03-P03",
+      "section": "interview",
+      "question_type": "indirect_question",
+      "rule": "IN7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "how long does",
+        "B": "how long",
+        "C": "how long is it",
+        "D": "long how"
+      },
+      "key": "B",
+      "rationale_th": "Do you know how long + ประธาน + กริยา",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ does ในคำถามอ้อม",
+        "C": "ซ้อนประธาน",
+        "D": "ลำดับคำผิด"
+      },
+      "trick_th": "คำถามอ้อม → ตัด do/does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Do you know ______ the training programme lasts?"
+    },
+    {
+      "item_id": "JOB-J03-P04",
+      "section": "interview",
+      "question_type": "salary",
+      "rule": "IN8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Based on my experience and market rates, I'm looking for around 25,000 baht.",
+        "B": "As much as possible, please.",
+        "C": "I don't care about money at all.",
+        "D": "Whatever you paid the last person, plus 50 percent."
+      },
+      "key": "A",
+      "rationale_th": "ให้ตัวเลขพร้อมเหตุผล (ประสบการณ์ + ตลาด)",
+      "distractor_notes_th": {
+        "B": "ไม่ให้ข้อมูล",
+        "C": "ไม่น่าเชื่อ",
+        "D": "ไม่สุภาพ"
+      },
+      "trick_th": "Based on ... + ตัวเลข",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"What are your salary expectations?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J03-P05",
+      "section": "interview",
+      "question_type": "look_forward_to",
+      "rule": "IN9",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "hear",
+        "B": "hearing",
+        "C": "heard",
+        "D": "be hearing"
+      },
+      "key": "B",
+      "rationale_th": "look forward to + V-ing (to เป็นบุพบท)",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น V-ing",
+        "C": "V3 ไม่เข้าโครงสร้าง",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "look forward to → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Thank you for your time. I look forward to ______ from you."
+    },
+    {
+      "item_id": "JOB-J03-P06",
+      "section": "interview",
+      "question_type": "start_date",
+      "rule": "IN8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Whenever I feel ready, I suppose.",
+        "B": "I'm not sure; maybe sometime next year.",
+        "C": "I need to give my employer two weeks' notice, so from 1 July.",
+        "D": "Today, if you pay me in advance."
+      },
+      "key": "C",
+      "rationale_th": "บอกวันที่ชัดพร้อมเหตุผล (notice period)",
+      "distractor_notes_th": {
+        "A": "ไม่ชัดเจน",
+        "B": "ไม่ชัดเจน",
+        "D": "ไม่เป็นมืออาชีพ"
+      },
+      "trick_th": "วันที่ชัด + notice",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"When can you start?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J03-P07",
+      "section": "interview",
+      "question_type": "word_form",
+      "rule": "IN6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "developer",
+        "B": "develop",
+        "C": "developed",
+        "D": "development"
+      },
+      "key": "D",
+      "rationale_th": "career development = การพัฒนาสายอาชีพ (คำนาม)",
+      "distractor_notes_th": {
+        "A": "คนที่พัฒนา",
+        "B": "กริยา",
+        "C": "V3"
+      },
+      "trick_th": "career ___ → คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'd like to know more about opportunities for career ______."
+    },
+    {
+      "item_id": "JOB-J03-P08",
+      "section": "interview",
+      "question_type": "closing",
+      "rule": "IN9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Thank you for meeting me today. I'm very interested in this position.",
+        "B": "OK, bye now. Call me later and tell me the result, all right?",
+        "C": "Well, that's it, I think. I have to go to another interview now.",
+        "D": "Thanks a lot. I hope I get it, because I really need this job."
+      },
+      "key": "A",
+      "rationale_th": "ขอบคุณ + ย้ำความสนใจ",
+      "distractor_notes_th": {
+        "B": "ไม่เป็นทางการ",
+        "C": "ห้วนเกินไป",
+        "D": "ฟังดูขอร้อง"
+      },
+      "trick_th": "Thank you + interested",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which closing is the most professional?"
+    },
+    {
+      "item_id": "JOB-J03-P09",
+      "section": "interview",
+      "question_type": "verb_choice",
+      "rule": "IN6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "welcomed",
+        "B": "welcome",
+        "C": "be welcome",
+        "D": "welcoming"
+      },
+      "key": "B",
+      "rationale_th": "would + V1: welcome the chance = ยินดีรับโอกาส",
+      "distractor_notes_th": {
+        "A": "would ตามด้วย V1",
+        "C": "เปลี่ยนความหมาย",
+        "D": "would ตามด้วย V1"
+      },
+      "trick_th": "would + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I would ______ the chance to work with your international team."
+    },
+    {
+      "item_id": "JOB-J03-P10",
+      "section": "interview",
+      "question_type": "subject_line",
+      "rule": "IN9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Hi!!! Just checking in after yesterday",
+        "B": "Me again, writing one more time",
+        "C": "Thank you – Marketing Assistant interview, 28 November",
+        "D": "About the job thing we talked about"
+      },
+      "key": "C",
+      "rationale_th": "หัวเรื่องบอกจุดประสงค์ ตำแหน่ง และวันที่",
+      "distractor_notes_th": {
+        "A": "ไม่บอกอะไร",
+        "B": "ไม่บอกอะไร",
+        "D": "คลุมเครือ"
+      },
+      "trick_th": "subject = เรื่อง + ตำแหน่ง + วันที่",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best subject line for a thank-you email after an interview?"
+    },
+    {
+      "item_id": "JOB-J03-P11",
+      "section": "interview",
+      "question_type": "next_steps",
+      "rule": "IN6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "No. Can I go now?",
+        "B": "Yes. Did I pass the interview?",
+        "C": "No, nothing at all, really.",
+        "D": "Yes. What are the next steps in the process?"
+      },
+      "key": "D",
+      "rationale_th": "ถามขั้นตอนต่อไปแสดงความสนใจ",
+      "distractor_notes_th": {
+        "A": "ไม่สุภาพ",
+        "B": "ถามผลตรง ๆ ไม่เหมาะ",
+        "C": "พลาดโอกาสแสดงความสนใจ"
+      },
+      "trick_th": "ไม่มีคำถาม = เสียโอกาส",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Is there anything else you'd like to ask us?\" Which reply is best?"
+    },
+    {
+      "item_id": "JOB-J03-P12",
+      "section": "interview",
+      "question_type": "preposition",
+      "rule": "IN8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "about",
+        "B": "at",
+        "C": "of",
+        "D": "to"
+      },
+      "key": "A",
+      "rationale_th": "flexible about = ยืดหยุ่นเรื่อง ...",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "flexible about / with",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm flexible ______ working hours, including some weekends."
+    }
+  ]
+}

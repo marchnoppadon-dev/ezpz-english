@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z11-M",
+  "lesson": "Z11",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z11-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The room ______ every day.",
+      "options": {
+        "A": "cleaned at",
+        "B": "is cleaning",
+        "C": "is cleaned",
+        "D": "cleans"
+      },
+      "key": "C",
+      "rationale_th": "is + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ความหมายผิด",
+        "D": "ห้องทำความสะอาดตัวเองไม่ได้"
+      },
+      "trick_th": "สิ่งของ → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: Someone broke the window.\nPassive: The window ______.",
+      "options": {
+        "A": "was broken",
+        "B": "broke",
+        "C": "was broke",
+        "D": "is broken by"
+      },
+      "key": "A",
+      "rationale_th": "broke (อดีต) → was + broken",
+      "distractor_notes_th": {
+        "B": "หน้าต่างแตกเองไม่ใช่ความหมายนี้ ต้องเป็นถูกทำแตก",
+        "C": "หลัง was ใช้ V3",
+        "D": "ผิดรูปและผิด tense"
+      },
+      "trick_th": "อดีต → was + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "This picture ______ by a famous artist.",
+      "options": {
+        "A": "painted",
+        "B": "is paint",
+        "C": "was painting",
+        "D": "was painted"
+      },
+      "key": "D",
+      "rationale_th": "by + คน → passive",
+      "distractor_notes_th": {
+        "A": "ภาพวาดตัวเองไม่ได้",
+        "B": "ผิดรูป",
+        "C": "ความหมายผิด"
+      },
+      "trick_th": "by + คน → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Which sentence is passive?\n______",
+      "options": {
+        "A": "They are closing the road.",
+        "B": "The road is long.",
+        "C": "They closed the road.",
+        "D": "The road was closed."
+      },
+      "key": "D",
+      "rationale_th": "The road was closed (by zombies) ✓",
+      "distractor_notes_th": {
+        "A": "be + ing เป็น active",
+        "B": "ไม่มี V3",
+        "C": "ประธานเป็นผู้ทำ"
+      },
+      "trick_th": "by zombies test",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "The plane ______ on time.",
+      "options": {
+        "A": "was arrive",
+        "B": "arrived",
+        "C": "is arrived",
+        "D": "was arrived"
+      },
+      "key": "B",
+      "rationale_th": "arrive ทำ passive ไม่ได้",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "arrive ไม่มีกรรม",
+        "D": "arrive ไม่มีกรรม"
+      },
+      "trick_th": "arrive → active เท่านั้น",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: They sell tickets online.\nPassive: Tickets ______ online.",
+      "options": {
+        "A": "are sold",
+        "B": "sell",
+        "C": "are sell",
+        "D": "is sold"
+      },
+      "key": "A",
+      "rationale_th": "sell → are + sold",
+      "distractor_notes_th": {
+        "B": "ตั๋วขายตัวเองไม่ได้",
+        "C": "หลัง are ใช้ V3",
+        "D": "tickets พหูพจน์"
+      },
+      "trick_th": "พหูพจน์ → are + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Coffee ______ in the north of Thailand.",
+      "options": {
+        "A": "grew",
+        "B": "grows up",
+        "C": "is grown",
+        "D": "is growing at"
+      },
+      "key": "C",
+      "rationale_th": "กาแฟถูกปลูก (ไม่สำคัญว่าใครปลูก)",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "B": "ผิดความหมาย",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ไม่สนใจผู้ทำ → passive",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z11-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "active_passive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Active: The company has hired ten new staff.\nPassive: Ten new staff ______.",
+      "options": {
+        "A": "were hire",
+        "B": "have been hired",
+        "C": "has been hired",
+        "D": "have hired"
+      },
+      "key": "B",
+      "rationale_th": "has hired → have been + V3 (ประธานใหม่พหูพจน์)",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "ten new staff พหูพจน์",
+        "D": "พนักงานไม่ได้เป็นผู้จ้าง"
+      },
+      "trick_th": "have + V3 → have been + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

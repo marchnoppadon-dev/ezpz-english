@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G04-P",
+  "lesson": "G04",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G04-P01",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The list of documents ______ on the notice board.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "were",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "ประธานจริงคือ The list (เอกพจน์) ส่วน of documents เป็นวลีคั่น จึงใช้ is",
+      "distractor_notes_th": {
+        "A": "are ผันตาม documents ซึ่งเป็นแค่วลีคั่น",
+        "C": "were เป็นพหูพจน์ ผันตาม documents เช่นกัน",
+        "D": "be ต้องผันตามประธาน ใช้รูปเดิมไม่ได้"
+      },
+      "trick_th": "ตัดวลี of documents ออก เหลือ The list ___ → เอกพจน์ → is ไม่ต้องแปล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P02",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The office ______ every evening by the cleaning staff.",
+      "options": {
+        "A": "cleans",
+        "B": "is cleaning",
+        "C": "is cleaned",
+        "D": "clean"
+      },
+      "key": "C",
+      "rationale_th": "ห้องทำงานถูกทำความสะอาด (มี by the cleaning staff) และ every evening บอกเรื่องประจำ จึงใช้ passive ปัจจุบัน is cleaned",
+      "distractor_notes_th": {
+        "A": "active แปลว่าห้องทำความสะอาดเอง ขัดกับ by",
+        "B": "active continuous ห้องเป็นผู้ทำไม่ได้",
+        "D": "ไม่เติม s และเป็น active"
+      },
+      "trick_th": "เห็น by + คนทำ และหลังช่องไม่มีกรรม → be + V3 ตัดตัวที่ไม่มี be + V3 เหลือข้อเดียว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P03",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The officers in the planning division ______ a meeting every Monday.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "is having",
+        "D": "having"
+      },
+      "key": "A",
+      "rationale_th": "ประธานจริงคือ The officers (พหูพจน์) ส่วน in the planning division เป็นวลีคั่น every Monday ใช้ present simple: have",
+      "distractor_notes_th": {
+        "B": "has ผันตาม division ซึ่งอยู่ในวลีคั่น",
+        "C": "is เป็นเอกพจน์ และ continuous ไม่ใช้กับ every Monday",
+        "D": "V-ing อย่างเดียวเป็นกริยาแท้ไม่ได้"
+      },
+      "trick_th": "ตัด in the planning division ออก เหลือ The officers ___ → พหูพจน์ → have ระวังคำนามใกล้ช่อง (division) ที่เป็นตัวหลอก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P04",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "All applications must ______ before 30 June.",
+      "options": {
+        "A": "submit",
+        "B": "submitting",
+        "C": "submitted",
+        "D": "be submitted"
+      },
+      "key": "D",
+      "rationale_th": "ใบสมัครถูกยื่น (ไม่ได้ยื่นเอง) หลัง must จึงใช้ be + V3: be submitted",
+      "distractor_notes_th": {
+        "A": "active แปลว่าใบสมัครยื่นเอง และหลังช่องไม่มีกรรม",
+        "B": "หลัง must ต้องเป็นกริยาช่อง 1 ไม่ใช่ V-ing",
+        "C": "หลัง must ใช้ V3 ตรง ๆ ไม่ได้ ต้องมี be"
+      },
+      "trick_th": "must / should / can + ___ + ไม่มีกรรมตามหลัง → be + V3 ตัด 3 ตัวที่ไม่มี be ได้ทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P05",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Each applicant ______ a copy of his or her ID card.",
+      "options": {
+        "A": "need",
+        "B": "needs",
+        "C": "are needing",
+        "D": "have needed"
+      },
+      "key": "B",
+      "rationale_th": "Each + คำนามเอกพจน์ ใช้กริยาเอกพจน์: needs",
+      "distractor_notes_th": {
+        "A": "ไม่เติม s ใช้กับพหูพจน์",
+        "C": "are เป็นพหูพจน์ และ need ไม่ใช้รูป continuous",
+        "D": "have เป็นพหูพจน์"
+      },
+      "trick_th": "Each / Every → เอกพจน์เสมอ → กริยาเติม s ตัดตัวที่เป็นพหูพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P06",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The new regulations ______ last month.",
+      "options": {
+        "A": "announce",
+        "B": "have announced",
+        "C": "were announced",
+        "D": "are announcing"
+      },
+      "key": "C",
+      "rationale_th": "กฎระเบียบถูกประกาศ (ไม่ได้ประกาศเอง) และ last month บอกอดีต จึงใช้ were announced",
+      "distractor_notes_th": {
+        "A": "active และเป็นปัจจุบัน",
+        "B": "active และ has/have + V3 ใช้กับ last month ไม่ได้",
+        "D": "active continuous กฎระเบียบประกาศเองไม่ได้"
+      },
+      "trick_th": "หลังช่องไม่มีกรรม → passive + last month → อดีต → was/were + V3 ประธานพหูพจน์ → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P07",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Either the manager or his assistants ______ going to attend the seminar.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "has"
+      },
+      "key": "A",
+      "rationale_th": "either...or ให้กริยาตามคำนามที่ใกล้ช่องที่สุด คือ assistants (พหูพจน์): are",
+      "distractor_notes_th": {
+        "B": "is ผันตาม the manager ซึ่งอยู่ไกลช่อง",
+        "C": "was เป็นเอกพจน์และเป็นอดีต",
+        "D": "has ใช้กับ going ไม่ได้"
+      },
+      "trick_th": "either...or / neither...nor → ดูคำนามตัวที่ติดช่อง (assistants) → พหูพจน์ → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P08",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The results of the exam ______ on the website next Friday.",
+      "options": {
+        "A": "will post",
+        "B": "posted",
+        "C": "are posting",
+        "D": "will be posted"
+      },
+      "key": "D",
+      "rationale_th": "ผลสอบถูกประกาศ (ไม่ได้ประกาศเอง) และ next Friday เป็นอนาคต จึงใช้ will be posted",
+      "distractor_notes_th": {
+        "A": "active แปลว่าผลสอบโพสต์เอง",
+        "B": "อดีต ขัดกับ next Friday และเป็น active",
+        "C": "active ผลสอบเป็นผู้ทำไม่ได้"
+      },
+      "trick_th": "next Friday → will + หลังช่องไม่มีกรรม → will be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P09",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The number of applicants ______ increased this year.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
+      },
+      "key": "A",
+      "rationale_th": "The number of (จำนวน) เป็นเอกพจน์เสมอ จึงใช้ has increased",
+      "distractor_notes_th": {
+        "B": "have ผันตาม applicants ซึ่งอยู่ในวลีคั่น",
+        "C": "are ใช้กับ increased ในความหมายนี้ไม่ได้ และเป็นพหูพจน์",
+        "D": "were เป็นพหูพจน์และเป็นอดีต"
+      },
+      "trick_th": "The number of → เอกพจน์ (has / is) ส่วน A number of → พหูพจน์ (have / are) ดูแค่คำหน้า number",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P10",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The director, together with two deputy directors, ______ the province next week.",
+      "options": {
+        "A": "are visiting",
+        "B": "is visiting",
+        "C": "visit",
+        "D": "have visited"
+      },
+      "key": "B",
+      "rationale_th": "ประธานจริงคือ The director (เอกพจน์) ส่วน together with... เป็นวลีคั่นในเครื่องหมายจุลภาค จึงใช้ is visiting",
+      "distractor_notes_th": {
+        "A": "are ผันตาม two deputy directors ซึ่งอยู่ในวลีคั่น",
+        "C": "ไม่เติม s ใช้กับพหูพจน์",
+        "D": "have เป็นพหูพจน์และ present perfect ขัดกับ next week"
+      },
+      "trick_th": "together with / as well as / along with ในเครื่องหมาย , , คือวลีคั่น ตัดออก เหลือ The director → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P11",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Since 2020, more than 50 new schools ______ in the region.",
+      "options": {
+        "A": "have built",
+        "B": "built",
+        "C": "have been built",
+        "D": "are building"
+      },
+      "key": "C",
+      "rationale_th": "โรงเรียนถูกสร้าง (ไม่ได้สร้างเอง) และ Since 2020 ใช้ present perfect จึงเป็น have been built",
+      "distractor_notes_th": {
+        "A": "present perfect แต่เป็น active โรงเรียนสร้างเองไม่ได้",
+        "B": "อดีตใช้กับ since ไม่ได้ และเป็น active",
+        "D": "active continuous ขัดกับ since"
+      },
+      "trick_th": "Since → have + V3 และหลังช่องไม่มีกรรม → passive → have been + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P12",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Everyone in the department ______ to wear a name badge.",
+      "options": {
+        "A": "require",
+        "B": "are required",
+        "C": "requiring",
+        "D": "is required"
+      },
+      "key": "D",
+      "rationale_th": "Everyone เป็นเอกพจน์ และทุกคนถูกกำหนดให้ใส่ป้ายชื่อ จึงใช้ passive is required",
+      "distractor_notes_th": {
+        "A": "active และไม่เติม s",
+        "B": "are เป็นพหูพจน์ ผันผิดตาม department หรือความหมาย 'ทุกคน'",
+        "C": "V-ing อย่างเดียวเป็นกริยาแท้ไม่ได้"
+      },
+      "trick_th": "Everyone / Everybody → เอกพจน์ (is) + be required to = ถูกกำหนดให้ ตัด are ทิ้ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P13",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The committee ______ the budget plan after a long discussion.",
+      "options": {
+        "A": "approved",
+        "B": "was approved",
+        "C": "has been approved",
+        "D": "is approved"
+      },
+      "key": "A",
+      "rationale_th": "คณะกรรมการเป็นผู้อนุมัติเอง และหลังช่องมีกรรม (the budget plan) จึงใช้ active: approved",
+      "distractor_notes_th": {
+        "B": "passive แปลว่าคณะกรรมการถูกอนุมัติ และ passive ตามด้วยกรรมไม่ได้",
+        "C": "passive เช่นกัน",
+        "D": "passive เช่นกัน"
+      },
+      "trick_th": "หลังช่องมีกรรม (the budget plan) → active ตัดทุกตัวที่เป็น be + V3 ทิ้ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-P14",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Neither the form nor the documents ______ been checked yet.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "is",
+        "D": "was"
+      },
+      "key": "B",
+      "rationale_th": "neither...nor ให้กริยาตามคำนามที่ใกล้ที่สุด คือ the documents (พหูพจน์) และ been checked ต้องมี has/have นำ จึงใช้ have",
+      "distractor_notes_th": {
+        "A": "has ผันตาม the form ซึ่งอยู่ไกลช่อง",
+        "C": "is ใช้กับ been ไม่ได้",
+        "D": "was ใช้กับ been ไม่ได้"
+      },
+      "trick_th": "หลังช่องมี been → ต้องเป็น has/have ตัด is, was แล้วดูคำนามติดช่อง (documents) → have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

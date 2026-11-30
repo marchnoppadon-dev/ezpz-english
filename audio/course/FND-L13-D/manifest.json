@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L13-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L13-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "The copier on the third floor isn't working again.",
+      "file": "FND-L13-D01.mp3",
+      "slow_file": "FND-L13-D01_slow.mp3",
+      "sec": 3.17,
+      "slow_sec": 3.93
+    },
+    {
+      "id": "FND-L13-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "We've run out of paper cups for the event.",
+      "file": "FND-L13-D02.mp3",
+      "slow_file": "FND-L13-D02_slow.mp3",
+      "sec": 3.26,
+      "slow_sec": 4.05
+    },
+    {
+      "id": "FND-L13-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Could we move the meeting to Thursday?",
+      "file": "FND-L13-D03.mp3",
+      "slow_file": "FND-L13-D03_slow.mp3",
+      "sec": 3.0,
+      "slow_sec": 3.72
+    },
+    {
+      "id": "FND-L13-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "I'm calling to check on the status of my order.",
+      "file": "FND-L13-D04.mp3",
+      "slow_file": "FND-L13-D04_slow.mp3",
+      "sec": 3.17,
+      "slow_sec": 3.93
+    },
+    {
+      "id": "FND-L13-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Your table is ready. Please follow me.",
+      "file": "FND-L13-D05.mp3",
+      "slow_file": "FND-L13-D05_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L13-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "Your flight to Tokyo will board at gate twelve.",
+      "file": "FND-L13-D06.mp3",
+      "slow_file": "FND-L13-D06_slow.mp3",
+      "sec": 3.58,
+      "slow_sec": 4.44
+    },
+    {
+      "id": "FND-L13-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "I'll fix the leak in your kitchen sink this afternoon.",
+      "file": "FND-L13-D07.mp3",
+      "slow_file": "FND-L13-D07_slow.mp3",
+      "sec": 3.86,
+      "slow_sec": 4.8
+    },
+    {
+      "id": "FND-L13-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "The price went up by twenty percent this year.",
+      "file": "FND-L13-D08.mp3",
+      "slow_file": "FND-L13-D08_slow.mp3",
+      "sec": 3.12,
+      "slow_sec": 3.87
+    },
+    {
+      "id": "FND-L13-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "We hired three new people for the sales team.",
+      "file": "FND-L13-D09.mp3",
+      "slow_file": "FND-L13-D09_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L13-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Let me email you the updated schedule.",
+      "file": "FND-L13-D10.mp3",
+      "slow_file": "FND-L13-D10_slow.mp3",
+      "sec": 3.36,
+      "slow_sec": 4.17
+    },
+    {
+      "id": "FND-L13-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "I'm calling about the order I placed last week.",
+      "file": "FND-L13-D11.mp3",
+      "slow_file": "FND-L13-D11_slow.mp3",
+      "sec": 3.77,
+      "slow_sec": 4.68
+    },
+    {
+      "id": "FND-L13-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "I have a reservation under the name Diaz.",
+      "file": "FND-L13-D12.mp3",
+      "slow_file": "FND-L13-D12_slow.mp3",
+      "sec": 2.59,
+      "slow_sec": 3.21
+    },
+    {
+      "id": "FND-L13-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "I'd like to return this jacket.",
+      "file": "FND-L13-D13.mp3",
+      "slow_file": "FND-L13-D13_slow.mp3",
+      "sec": 2.52,
+      "slow_sec": 3.12
+    },
+    {
+      "id": "FND-L13-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Thanks for coming in for the interview.",
+      "file": "FND-L13-D14.mp3",
+      "slow_file": "FND-L13-D14_slow.mp3",
+      "sec": 2.42,
+      "slow_sec": 3.0
+    },
+    {
+      "id": "FND-L13-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Do you have a minute to talk about the budget?",
+      "file": "FND-L13-D15.mp3",
+      "slow_file": "FND-L13-D15_slow.mp3",
+      "sec": 3.26,
+      "slow_sec": 4.05
+    },
+    {
+      "id": "FND-L13-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "I'm having trouble with my laptop.",
+      "file": "FND-L13-D16.mp3",
+      "slow_file": "FND-L13-D16_slow.mp3",
+      "sec": 2.11,
+      "slow_sec": 2.61
+    },
+    {
+      "id": "FND-L13-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Is the conference room available this afternoon?",
+      "file": "FND-L13-D17.mp3",
+      "slow_file": "FND-L13-D17_slow.mp3",
+      "sec": 3.41,
+      "slow_sec": 4.23
+    },
+    {
+      "id": "FND-L13-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "We need to finalize the plans for the trade show.",
+      "file": "FND-L13-D18.mp3",
+      "slow_file": "FND-L13-D18_slow.mp3",
+      "sec": 3.24,
+      "slow_sec": 4.02
+    },
+    {
+      "id": "FND-L13-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Your package will be delivered tomorrow morning.",
+      "file": "FND-L13-D19.mp3",
+      "slow_file": "FND-L13-D19_slow.mp3",
+      "sec": 3.36,
+      "slow_sec": 4.17
+    },
+    {
+      "id": "FND-L13-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Welcome to Green Valley Pharmacy.",
+      "file": "FND-L13-D20.mp3",
+      "slow_file": "FND-L13-D20_slow.mp3",
+      "sec": 2.26,
+      "slow_sec": 2.79
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+ "set_id": "P5-002",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+ "items": [
+  {
+   "item_id": "P5-002-01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "The marketing team has prepared a ______ report on last year's customer survey results.",
+   "options": {
+    "A": "detail",
+    "B": "detailed",
+    "C": "detailing",
+    "D": "details"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "rationale_th": "ช่องว่างอยู่ระหว่าง a กับคำนาม report ต้องใช้คุณศัพท์ detailed = ละเอียด",
+   "distractor_notes_th": {
+    "A": "detail เป็นคำนามหรือกริยา",
+    "C": "detailing เป็น V-ing ไม่ใช้ขยายคำนามแบบนี้",
+    "D": "details เป็นคำนามพหูพจน์ ใช้กับ a ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "tense_voice_agreement",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Ms. Ruiz ______ this week's department meeting because the manager is away on a business trip.",
+   "options": {
+    "A": "have led",
+    "B": "to lead",
+    "C": "leading",
+    "D": "is leading"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ประโยคต้องมีกริยาแท้ และประธาน Ms. Ruiz เป็นเอกพจน์ is leading = กำลังจะเป็นผู้นำประชุม (ช่วงสัปดาห์นี้)",
+   "distractor_notes_th": {
+    "A": "have ใช้กับประธานพหูพจน์ Ms. Ruiz ต้องใช้ has",
+    "B": "to + V1 เป็นกริยาแท้ไม่ได้",
+    "C": "V-ing เป็นกริยาแท้ไม่ได้ถ้าไม่มี is"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "preposition",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "stem": "All online orders received ______ 3 P.M. will be shipped on the following business day.",
+   "options": {
+    "A": "after",
+    "B": "between",
+    "C": "during",
+    "D": "among"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "after 3 P.M. = หลังบ่ายสามโมง คำสั่งซื้อที่เข้ามาหลังเวลานี้จะส่งวันทำการถัดไป",
+   "distractor_notes_th": {
+    "B": "between ต้องมีสองจุด เช่น between 1 and 3 P.M.",
+    "C": "during ใช้กับช่วงเวลา ไม่ใช้กับเวลาจุดเดียว",
+    "D": "among ใช้กับกลุ่มของสิ่งของหรือคน"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "conjunction_connector",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "finance_budget",
+   "stem": "______ the cost of raw materials increased sharply, the company managed to keep its prices the same this year.",
+   "options": {
+    "A": "Despite",
+    "B": "Because",
+    "C": "Although",
+    "D": "Unless"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "สองประโยคขัดแย้งกัน (ต้นทุนขึ้น แต่ราคาเท่าเดิม) และตามด้วยประโยคเต็ม จึงใช้ Although",
+   "distractor_notes_th": {
+    "A": "Despite ตามด้วยคำนาม ไม่ตามด้วยประโยค",
+    "B": "Because บอกเหตุผล ความหมายไม่เข้ากัน",
+    "D": "Unless = ถ้าไม่ ความหมายไม่เข้ากัน"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "New employees should bring ______ signed contracts to the orientation session on Monday morning.",
+   "options": {
+    "A": "them",
+    "B": "their",
+    "C": "they",
+    "D": "theirs"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หน้าคำนาม contracts ต้องใช้คำแสดงความเป็นเจ้าของ their",
+   "distractor_notes_th": {
+    "A": "them เป็นกรรม ใช้หน้าคำนามไม่ได้",
+    "C": "they เป็นประธาน",
+    "D": "theirs ใช้แทนคำนาม ไม่วางหน้าคำนาม"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "technology_it",
+   "stem": "The upgraded software allows our support staff to handle customer requests much more ______ than before.",
+   "options": {
+    "A": "efficiencies",
+    "B": "efficient",
+    "C": "efficiency",
+    "D": "efficiently"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "rationale_th": "more ______ ขยายกริยา handle จึงต้องใช้กริยาวิเศษณ์ efficiently",
+   "distractor_notes_th": {
+    "A": "efficiencies เป็นคำนามพหูพจน์",
+    "B": "efficient เป็นคุณศัพท์ ขยายกริยาไม่ได้",
+    "C": "efficiency เป็นคำนาม"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P5-002-07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "difficulty_level": 8,
+   "cefr": "C1",
+   "domain": "health_clinic",
+   "stem": "Patients are asked to arrive fifteen minutes early so that they can ______ the necessary registration forms.",
+   "options": {
+    "A": "complete",
+    "B": "attend",
+    "C": "occupy",
+    "D": "achieve"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "complete a form = กรอกแบบฟอร์ม เป็นคำที่ใช้คู่กันเสมอ",
+   "distractor_notes_th": {
+    "B": "attend ใช้กับการเข้าร่วม เช่น attend a meeting",
+    "C": "occupy = ครอบครองพื้นที่",
+    "D": "achieve ใช้กับเป้าหมาย เช่น achieve a goal"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  }
+ ]
+}

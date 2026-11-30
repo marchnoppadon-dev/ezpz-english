@@ -1,0 +1,334 @@
+{
+ "set_id": "FND-L04-P",
+ "lesson": "L04",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L04-P01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "accent": "US",
+   "photo_brief": "An empty office desk against a plain wall. A closed laptop sits in the center, a desk lamp stands on the left corner, and a small potted plant sits on the right corner. A rolling chair is pushed under the desk. Nobody is in the room.",
+   "photo": "photos/FND-L04-P01.jpg",
+   "statements": {
+    "A": "A lamp has been placed on a desk.",
+    "B": "Someone is working on a laptop.",
+    "C": "A plant is being watered.",
+    "D": "The chair is next to a window."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "not_in_stimulus",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "มีโคมไฟวางอยู่บนโต๊ะ (has been placed = ถูกวางไว้แล้ว ภาพนิ่ง)",
+   "distractor_notes_th": {
+    "B": "ไม่มีคนในภาพ",
+    "C": "กับดัก being: ไม่มีใครรดน้ำต้นไม้",
+    "D": "ไม่มีหน้าต่างในภาพ เก้าอี้อยู่ใต้โต๊ะ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "accent": "UK",
+   "photo_brief": "Several round tables in an empty restaurant are set with white tablecloths, folded napkins, plates and wine glasses. All chairs are tucked in around the tables. Nobody is present.",
+   "photo": "photos/FND-L04-P02.jpg",
+   "statements": {
+    "A": "Diners are ordering some food.",
+    "B": "The tables have been set for a meal.",
+    "C": "Napkins are being folded.",
+    "D": "Chairs are stacked in a corner."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "โต๊ะถูกจัดเตรียมไว้แล้ว (have been set)",
+   "distractor_notes_th": {
+    "A": "ไม่มีคนในร้าน",
+    "C": "กับดัก being: ผ้าเช็ดปากพับไว้แล้ว ไม่มีใครกำลังพับ",
+    "D": "เก้าอี้อยู่รอบโต๊ะ ไม่ได้ซ้อนกันที่มุม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "shipping_logistics",
+   "accent": "AU",
+   "photo_brief": "In a warehouse aisle, sealed cardboard boxes are stacked on wooden pallets along both sides. A forklift is parked at the end of the aisle with nobody in the driver's seat. Tall metal shelves are filled with more boxes.",
+   "photo": "photos/FND-L04-P03.jpg",
+   "statements": {
+    "A": "A worker is lifting a box.",
+    "B": "A forklift is being driven.",
+    "C": "Boxes have been stacked on pallets.",
+    "D": "The shelves are empty."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "D": "contradiction"
+   },
+   "rationale_th": "กล่องถูกวางซ้อนบนพาเลทไว้แล้ว (have been stacked)",
+   "distractor_notes_th": {
+    "A": "ไม่มีคนในภาพ",
+    "B": "กับดัก being: รถยกจอดอยู่ ไม่มีคนขับ",
+    "D": "ชั้นวางมีกล่องเต็ม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P04",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "housing_property",
+   "accent": "CA",
+   "photo_brief": "A bright, empty apartment living room. Several sealed cardboard moving boxes sit on the wooden floor. The curtains are fully open, and a sofa stands against the wall. Nobody is in the room.",
+   "photo": "photos/FND-L04-P04.jpg",
+   "statements": {
+    "A": "Some boxes are being unpacked.",
+    "B": "People are moving furniture.",
+    "C": "The curtains are being closed.",
+    "D": "Some boxes have been left on the floor."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "not_in_stimulus",
+    "C": "meaning"
+   },
+   "rationale_th": "กล่องถูกวางทิ้งไว้บนพื้น (have been left)",
+   "distractor_notes_th": {
+    "A": "กับดัก being: กล่องยังปิดอยู่ ไม่มีใครแกะ",
+    "B": "ไม่มีคนในภาพ",
+    "C": "กับดัก being: ม่านเปิดอยู่และไม่มีใครปิด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P05",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "accent": "US",
+   "photo_brief": "A tidy hotel room. A closed suitcase rests on a folding luggage rack at the foot of a neatly made bed. A folded white towel lies on the bed beside two pillows. Nobody is in the room.",
+   "photo": "photos/FND-L04-P05.jpg",
+   "statements": {
+    "A": "A suitcase has been placed on a rack.",
+    "B": "A bed is being made.",
+    "C": "A guest is unpacking a bag.",
+    "D": "Towels are hanging in a bathroom."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "not_in_stimulus",
+    "D": "not_in_stimulus"
+   },
+   "rationale_th": "กระเป๋าถูกวางบนที่วางกระเป๋า (rack)",
+   "distractor_notes_th": {
+    "B": "กับดัก being: เตียงปูไว้แล้ว ไม่มีใครกำลังปู",
+    "C": "ไม่มีแขกในห้อง",
+    "D": "ผ้าขนหนูพับอยู่บนเตียง ไม่มีห้องน้ำในภาพ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P06",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "accent": "UK",
+   "photo_brief": "A quiet factory floor after work hours. A row of white safety helmets hangs on wall hooks beside large machines that are switched off. A yellow safety line is painted on the clean concrete floor. Nobody is present.",
+   "photo": "photos/FND-L04-P06.jpg",
+   "statements": {
+    "A": "Workers are putting on helmets.",
+    "B": "The machines are being repaired.",
+    "C": "Helmets are hanging on hooks.",
+    "D": "Some helmets are lying on a bench."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "หมวกนิรภัยแขวนอยู่บนตะขอ",
+   "distractor_notes_th": {
+    "A": "ไม่มีคนงานในภาพ",
+    "B": "กับดัก being: เครื่องปิดอยู่ ไม่มีใครซ่อม",
+    "D": "หมวกแขวนอยู่ ไม่ได้วางบนม้านั่ง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P07",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "entertainment_community",
+   "accent": "AU",
+   "photo_brief": "The reading area of a small community library. Books are lined up on tall wooden shelves, and a few books are stacked neatly on a low table between two empty armchairs. Nobody is present.",
+   "photo": "photos/FND-L04-P07.jpg",
+   "statements": {
+    "A": "Some readers are sitting in armchairs.",
+    "B": "Books have been stacked on a table.",
+    "C": "Shelves are being installed.",
+    "D": "A librarian is returning some books."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "C": "meaning",
+    "D": "not_in_stimulus"
+   },
+   "rationale_th": "หนังสือถูกวางซ้อนบนโต๊ะ (have been stacked)",
+   "distractor_notes_th": {
+    "A": "อาร์มแชร์ว่าง",
+    "C": "กับดัก being: ชั้นติดตั้งเสร็จแล้ว",
+    "D": "ไม่มีบรรณารักษ์ในภาพ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P08",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "technology_it",
+   "accent": "CA",
+   "photo_brief": "A clean server room with rows of tall server racks. Bundles of network cables are neatly tied together with cable ties and run along the top of the racks. Small status lights glow on the servers. Nobody is present.",
+   "photo": "photos/FND-L04-P08.jpg",
+   "statements": {
+    "A": "Cables are being plugged in.",
+    "B": "A technician is checking a monitor.",
+    "C": "The racks are empty.",
+    "D": "Cables have been tied together."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "not_in_stimulus",
+    "C": "contradiction"
+   },
+   "rationale_th": "สายเคเบิลถูกมัดรวมกันไว้แล้ว (have been tied together)",
+   "distractor_notes_th": {
+    "A": "กับดัก being: ไม่มีใครเสียบสาย",
+    "B": "ไม่มีช่างในภาพ",
+    "C": "ตู้มีเซิร์ฟเวอร์เต็ม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P09",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "accent": "US",
+   "photo_brief": "A clothing store display. Folded sweaters are arranged in neat piles by color on a long wooden table, each with a blank price tag. A tall mirror leans against the wall behind the table. Nobody is in the store.",
+   "photo": "photos/FND-L04-P09.jpg",
+   "statements": {
+    "A": "Some sweaters are being folded.",
+    "B": "Customers are trying on clothes.",
+    "C": "Clothing items have been arranged in piles.",
+    "D": "A mirror is hanging from the ceiling."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "not_in_stimulus",
+    "D": "meaning"
+   },
+   "rationale_th": "เสื้อผ้าถูกจัดเป็นกองๆ แล้ว (sweaters = clothing items)",
+   "distractor_notes_th": {
+    "A": "กับดัก being: เสื้อพับไว้แล้ว",
+    "B": "ไม่มีลูกค้า",
+    "D": "กระจกพิงผนัง ไม่ได้แขวนจากเพดาน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-P10",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "customer_service",
+   "accent": "UK",
+   "photo_brief": "A customer service lobby after closing time. Rows of empty waiting chairs face a long counter. Retractable belt barriers form an empty queue lane in front of the counter. The lights are on. Nobody is present.",
+   "photo": "photos/FND-L04-P10.jpg",
+   "statements": {
+    "A": "A waiting area is unoccupied.",
+    "B": "Customers are lined up at a counter.",
+    "C": "Chairs are being arranged in rows.",
+    "D": "The barriers have been taken down."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "not_in_stimulus",
+    "C": "meaning",
+    "D": "contradiction"
+   },
+   "rationale_th": "พื้นที่รอว่างเปล่า (unoccupied = ไม่มีคนอยู่)",
+   "distractor_notes_th": {
+    "B": "ช่องเข้าแถวว่าง ไม่มีลูกค้า",
+    "C": "กับดัก being: เก้าอี้จัดไว้แล้ว",
+    "D": "ที่กั้นยังตั้งอยู่"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "set_id": "FND-L21-M",
+ "lesson": "L21",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 10 items, 11 min 0 s total (multi-passage sets need a little more time); pass 7/10",
+ "sets": [
+  {
+   "group_id": "FND-L21-MG01",
+   "passage_kind": "double",
+   "domain": "shipping_logistics",
+   "passages": [
+    {
+     "passage_type": "invoice",
+     "title": "Order Confirmation: Brightwell Office Supply | Order #88412 | Date: October 3",
+     "body": "Customer: Rosa Lim, Harper & Lane Architects\n\nItem | Qty | Price\nA4 printer paper (box) | 10 | $280.00\nBlack ink cartridge | 6 | $150.00\nDesk lamp, model DL-2 | 4 | $120.00\nWhiteboard markers (pack) | 5 | $25.00\nTotal: $575.00\n\nStandard delivery (free): 3-5 business days. Damaged items must be reported within 7 days of delivery for a full refund or replacement."
+    },
+    {
+     "passage_type": "email",
+     "title": "To: support@brightwell.com | From: Rosa Lim | Date: October 9 | Subject: Order #88412",
+     "body": "Hello,\n\nOur order arrived yesterday, and everything was there except one item. Instead of desk lamps, we received four table fans. Since it is autumn, we have no use for them. Could you please send the correct items and arrange for the fans to be picked up?\n\nAlso, one of the ink cartridges was leaking when we opened the box. I would like a replacement for it rather than a refund.\n\nThank you,\nRosa Lim"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L21-M01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "main_idea_purpose",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "Why did Ms. Lim write the e-mail?",
+     "options": {
+      "A": "To place a new order",
+      "B": "To report problems with an order",
+      "C": "To cancel an order",
+      "D": "To complain about a late delivery"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X1",
+     "rationale_th": "ได้ของผิด และหมึกรั่ว = แจ้งปัญหาของคำสั่งซื้อ",
+     "distractor_notes_th": {
+      "A": "ขอของที่ถูกต้อง ไม่ใช่สั่งใหม่",
+      "C": "ไม่มีการยกเลิก",
+      "D": "ไม่ได้บ่นเรื่องส่งช้า"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "How much did the item that was not delivered cost?",
+     "options": {
+      "A": "$25",
+      "B": "$150",
+      "C": "$575",
+      "D": "$120"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "mentioned_not_answer",
+      "C": "mentioned_not_answer"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล: ไม่ได้โคมไฟ / ใบสั่ง: โคมไฟ $120",
+     "distractor_notes_th": {
+      "A": "ราคาปากกา",
+      "B": "ราคาหมึก",
+      "C": "ยอดรวม"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "shipping_logistics",
+     "question": "Why will Ms. Lim most likely receive a replacement cartridge?",
+     "options": {
+      "A": "She reported the damage within the time limit.",
+      "B": "She paid an extra fee.",
+      "C": "She returned all the cartridges.",
+      "D": "She ordered more than five cartridges."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rule": "X2",
+     "rationale_th": "ของมาถึง 8 ต.ค. แจ้งวันที่ 9 ต.ค. อยู่ในกำหนด 7 วัน",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "เปลี่ยนแค่ตลับเดียว",
+      "D": "จำนวนไม่ใช่เงื่อนไข"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "What does Ms. Lim want the company to do with the fans?",
+     "options": {
+      "A": "Refund them",
+      "B": "Send more of them",
+      "C": "Collect them",
+      "D": "Repair them"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X1",
+     "rationale_th": "arrange for the fans to be picked up",
+     "distractor_notes_th": {
+      "A": "คืนเงินเป็นเรื่องตลับหมึก (และเธอไม่เอา)",
+      "B": "เธอไม่ต้องการพัดลม",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "vocabulary_in_context",
+     "needs_passages": [
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "shipping_logistics",
+     "question": "In the e-mail, the word \"arrange\" in paragraph 1, line 4, is closest in meaning to",
+     "options": {
+      "A": "list",
+      "B": "decorate",
+      "C": "agree",
+      "D": "organize"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "meaning",
+      "C": "meaning"
+     },
+     "rule": "X1",
+     "rationale_th": "arrange for something = จัดการให้เกิด (organize)",
+     "distractor_notes_th": {
+      "A": "ความหมายไม่ตรง",
+      "B": "arrange flowers = จัดตกแต่ง ไม่ใช่ความหมายนี้",
+      "C": "ความหมายไม่ตรง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L21-MG02",
+   "passage_kind": "triple",
+   "domain": "entertainment_community",
+   "passages": [
+    {
+     "passage_type": "web_page",
+     "title": "Maple Valley Food Festival: Saturday, July 19",
+     "body": "Main Stage schedule:\n11:00 A.M. | Cooking demo: Summer Salads | Chef Lena Ortiz\n1:00 P.M. | Baking contest judging\n3:00 P.M. | Cooking demo: Grilling Fish | Chef Sam Burke\n5:00 P.M. | Live music: The Riverside Band\n\nEntry is free. Food tickets cost $1 each and can be bought at the information tent. Volunteers receive a free festival T-shirt and 10 food tickets."
+    },
+    {
+     "passage_type": "email",
+     "title": "To: volunteers@mvfoodfest.org | From: Jenna Cole | Date: July 2 | Subject: Volunteering",
+     "body": "Hello,\n\nI'd like to volunteer at this year's festival. I can help from 10:00 A.M. until 2:00 P.M., but I have to leave after that to pick up my son. I worked at the information tent last year, so I'm familiar with selling food tickets.\n\nI'm also a big fan of Chef Ortiz and would love to help with her demonstration if possible.\n\nJenna Cole"
+    },
+    {
+     "passage_type": "email",
+     "title": "To: Jenna Cole | From: Victor Hale, Volunteer Coordinator | Date: July 5 | Subject: RE: Volunteering",
+     "body": "Dear Ms. Cole,\n\nThank you for offering to help again. Because of your experience, I'd like you to work at the information tent from 10:00 A.M. to noon. After that, you can assist Chef Ortiz's team as they pack up their equipment. Unfortunately, her demonstration will already be over by then.\n\nPlease come to the volunteer check-in table at 9:45 A.M. to collect your T-shirt and food tickets.\n\nVictor Hale"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L21-M06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "detail",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What is indicated about the festival?",
+     "options": {
+      "A": "It lasts two days.",
+      "B": "All food is free.",
+      "C": "Visitors do not pay to enter.",
+      "D": "It is held indoors."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X1",
+     "rationale_th": "Entry is free",
+     "distractor_notes_th": {
+      "A": "จัดวันเสาร์วันเดียว",
+      "B": "อาหารต้องใช้ตั๋วราคา $1",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      2
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "Which event is Ms. Cole most interested in?",
+     "options": {
+      "A": "The 11:00 A.M. cooking demonstration",
+      "B": "The 1:00 P.M. baking contest",
+      "C": "The 3:00 P.M. cooking demonstration",
+      "D": "The 5:00 P.M. concert"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "mentioned_not_answer",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล: ชอบ Chef Ortiz / ตาราง: Chef Ortiz สาธิต 11 โมง",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "เป็นการสาธิตของ Chef Burke",
+      "D": "เธอกลับก่อน 2 โมง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      2,
+      3
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "Why most likely did Mr. Hale assign Ms. Cole to the information tent?",
+     "options": {
+      "A": "She asked to sell T-shirts.",
+      "B": "She did the same job before.",
+      "C": "She knows Chef Ortiz personally.",
+      "D": "The tent is near the main stage."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล 1: เคยทำที่เต็นท์ข้อมูลปีที่แล้ว / อีเมล 2: Because of your experience",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "เธอเป็นแฟน ไม่ได้รู้จักส่วนตัว",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      2,
+      3
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "entertainment_community",
+     "question": "What is suggested about Ms. Cole's request to help Chef Ortiz?",
+     "options": {
+      "A": "It means she will cook on stage.",
+      "B": "It has been fully accepted.",
+      "C": "It was rejected because of her schedule.",
+      "D": "It can only be partly met."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "contradiction",
+      "C": "contradiction"
+     },
+     "rule": "X2",
+     "rationale_th": "ช่วยเก็บของได้ แต่ช่วยตอนสาธิตไม่ได้ เพราะสาธิตจบก่อนแล้ว",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่ได้ช่วยตอนสาธิต",
+      "C": "ยังได้ช่วยทีมเชฟ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L21-M10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "cross_reference",
+     "needs_passages": [
+      1,
+      3
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "How many food tickets will Ms. Cole receive at 9:45 A.M.?",
+     "options": {
+      "A": "10",
+      "B": "1",
+      "C": "5",
+      "D": "19"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "mentioned_not_answer",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rule": "X2",
+     "rationale_th": "อีเมล 2: มารับตั๋วอาหาร 9:45 / เว็บ: อาสาสมัครได้ 10 ใบ",
+     "distractor_notes_th": {
+      "B": "ราคาตั๋วคือ $1",
+      "C": "ไม่มีการพูดถึง",
+      "D": "19 คือวันที่จัดงาน"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

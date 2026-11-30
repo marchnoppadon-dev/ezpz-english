@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G02-P",
+  "lesson": "G02",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G02-P01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Thank you for helping me carry these boxes.\nB: ______",
+      "options": {
+        "A": "You're welcome.",
+        "B": "Same to you.",
+        "C": "Never mind.",
+        "D": "Help yourself."
+      },
+      "key": "A",
+      "rationale_th": "A ขอบคุณ B ต้องตอบรับคำขอบคุณ You're welcome = ยินดีครับ/ค่ะ",
+      "distractor_notes_th": {
+        "B": "Same to you ใช้ตอบคำอวยพร เช่น Have a nice day",
+        "C": "Never mind ใช้ตอบคำขอโทษ",
+        "D": "Help yourself ใช้เชิญให้หยิบอาหารเอง"
+      },
+      "trick_th": "เห็น Thank you → หาคำตอบรับคำขอบคุณ (You're welcome / My pleasure / Don't mention it) ตัวเลือกอื่นเป็นสำนวนของสถานการณ์อื่นทั้งหมด",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P02",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: I'm sorry I'm late. The traffic was terrible.\nB: ______",
+      "options": {
+        "A": "You're welcome. Come in and sit down.",
+        "B": "That's all right. We haven't started yet.",
+        "C": "Congratulations! That's great news.",
+        "D": "Yes, I'm sorry too. I was late."
+      },
+      "key": "B",
+      "rationale_th": "A ขอโทษที่มาสาย B ต้องตอบรับคำขอโทษ That's all right = ไม่เป็นไร",
+      "distractor_notes_th": {
+        "A": "You're welcome ใช้ตอบคำขอบคุณ ไม่ใช่คำขอโทษ",
+        "C": "Congratulations ใช้แสดงความยินดี",
+        "D": "B ไม่ได้ทำผิด จึงไม่ต้องขอโทษ ตัวลวงทวนคำ sorry"
+      },
+      "trick_th": "เห็น I'm sorry → หาคำตอบรับคำขอโทษ (That's all right / Never mind / Don't worry) ตัวที่ทวนคำ sorry มักผิด",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P03",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Could you close the door, please?\nB: ______",
+      "options": {
+        "A": "Yes, I could.",
+        "B": "No, I don't mind.",
+        "C": "Sure. No problem.",
+        "D": "The door is closed."
+      },
+      "key": "C",
+      "rationale_th": "Could you...? เป็นการขอร้อง ไม่ได้ถามความสามารถ คำตอบที่เหมาะคือ Sure / No problem",
+      "distractor_notes_th": {
+        "A": "Yes, I could ตอบเรื่องความสามารถ แต่ Could you ในที่นี้คือขอร้อง จึงไม่เป็นธรรมชาติ",
+        "B": "No, I don't mind ใช้ตอบ Do you mind...? ไม่ใช่ Could you",
+        "D": "ถ้าประตูปิดอยู่แล้ว A จะไม่ขอให้ปิด"
+      },
+      "trick_th": "Could you / Can you + please = ขอร้อง → ตอบ Sure / Of course / Certainly ตัดตัวที่ตอบ Yes, I could (ตอบคำถามตรงตัวแบบนี้ผิดเสมอ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: May I use your phone for a minute?\nB: ______",
+      "options": {
+        "A": "Yes, you might.",
+        "B": "Thank you very much.",
+        "C": "No, I'm not using it.",
+        "D": "Of course. Here you are."
+      },
+      "key": "D",
+      "rationale_th": "May I...? เป็นการขออนุญาต ให้ยืมจึงตอบ Of course. Here you are (นี่ครับ/ค่ะ)",
+      "distractor_notes_th": {
+        "A": "ไม่มีใครตอบขออนุญาตด้วย you might",
+        "B": "Thank you เป็นคำพูดของคนที่ได้รับความช่วยเหลือ ไม่ใช่เจ้าของโทรศัพท์",
+        "C": "ขึ้นต้น No แปลว่าไม่ให้ แต่เหตุผลกลับบอกว่าไม่ได้ใช้ ขัดกันเอง"
+      },
+      "trick_th": "May I / Can I / Could I = ขออนุญาต → ให้: Of course / Sure, go ahead / Here you are ตัด Thank you (เป็นคำของคนขอ ไม่ใช่คนให้)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P05",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Do you mind if I sit here?\nB: ______ The seat is free.",
+      "options": {
+        "A": "Not at all.",
+        "B": "Yes, I do.",
+        "C": "Yes, please sit down.",
+        "D": "I mind it very much."
+      },
+      "key": "A",
+      "rationale_th": "Do you mind...? ถามว่า 'รังเกียจไหม' ประโยคหลังบอกว่าที่นั่งว่าง แปลว่ายอม จึงตอบ Not at all (ไม่รังเกียจเลย)",
+      "distractor_notes_th": {
+        "B": "Yes, I do = รังเกียจ ขัดกับ The seat is free",
+        "C": "ขึ้นต้น Yes = รังเกียจ แต่ตามด้วยเชิญนั่ง ขัดกันเอง",
+        "D": "I mind it very much = รังเกียจมาก ขัดกับประโยคหลัง"
+      },
+      "trick_th": "Do you mind / Would you mind → ยอมต้องตอบปฏิเสธ (No / Not at all / Of course not) ตัดทุกตัวที่ขึ้นต้นด้วย Yes ได้ทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P06",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Would you mind turning down the music? I'm trying to study.\nB: ______",
+      "options": {
+        "A": "Yes, I would. Let me turn it down.",
+        "B": "Oh, sorry. Of course not.",
+        "C": "No, I wouldn't like to.",
+        "D": "Yes, I mind the music."
+      },
+      "key": "B",
+      "rationale_th": "Would you mind + V-ing = ช่วย...ได้ไหม ถ้ายอมทำตอบ Of course not (ไม่รังเกียจ) พร้อมขอโทษที่เสียงดัง",
+      "distractor_notes_th": {
+        "A": "Yes, I would = รังเกียจ แต่กลับจะเบาเสียงให้ ขัดกันเอง",
+        "C": "wouldn't like to ใช้ตอบคำชวน Would you like to...?",
+        "D": "Yes, I mind = รังเกียจ และทวนคำ mind กับ music"
+      },
+      "trick_th": "Would you mind + V-ing → ยอมทำต้องตอบ No / Not at all / Of course not ตัดตัวที่ขึ้นต้น Yes และตัวที่ทวนคำ mind",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P07",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Would you like some more coffee?\nB: ______",
+      "options": {
+        "A": "Yes, I like coffee.",
+        "B": "Help yourself.",
+        "C": "No, thanks. I've had enough.",
+        "D": "Same to you."
+      },
+      "key": "C",
+      "rationale_th": "Would you like...? เป็นการเสนอ ตอบรับ Yes, please หรือปฏิเสธสุภาพ No, thanks",
+      "distractor_notes_th": {
+        "A": "Would you like (ต้องการไหม) ไม่ใช่ Do you like (ชอบไหม) ตัวลวงทวนคำ like",
+        "B": "Help yourself เป็นคำของเจ้าบ้าน ไม่ใช่คนที่ถูกเสนอ",
+        "D": "Same to you ใช้ตอบคำอวยพร"
+      },
+      "trick_th": "Would you like...? = เสนอ → Yes, please / No, thanks ตัดตัวที่ทวนคำ like (I like...) เพราะตอบคำถาม Do you like",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P08",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Please help yourself to the snacks on the table.\nB: ______",
+      "options": {
+        "A": "You're welcome.",
+        "B": "No, I can help myself.",
+        "C": "Never mind.",
+        "D": "Thanks. They look delicious."
+      },
+      "key": "D",
+      "rationale_th": "Help yourself = เชิญหยิบเองตามสบาย เป็นการเชิญ จึงตอบด้วยการขอบคุณ",
+      "distractor_notes_th": {
+        "A": "You're welcome ใช้ตอบคำขอบคุณ แต่ A ไม่ได้ขอบคุณ",
+        "B": "ทวนคำ help และแปลตรงตัวว่าช่วยตัวเอง ซึ่งผิดความหมาย",
+        "C": "Never mind ใช้ตอบคำขอโทษ"
+      },
+      "trick_th": "Help yourself ไม่ได้แปลว่า 'ช่วยตัวเอง' แต่คือ 'เชิญหยิบเอง' → ตอบ Thanks / Thank you ตัดตัวที่ทวนคำ help",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P09",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Have a nice weekend!\nB: ______",
+      "options": {
+        "A": "Same to you!",
+        "B": "Yes, I have.",
+        "C": "It was my pleasure.",
+        "D": "Never mind."
+      },
+      "key": "A",
+      "rationale_th": "Have a nice weekend เป็นคำอวยพร ตอบ Same to you / You too (ขอให้คุณเช่นกัน)",
+      "distractor_notes_th": {
+        "B": "Have ในที่นี้ไม่ใช่คำถามว่ามีไหม ตอบ Yes, I have จึงผิด",
+        "C": "It was my pleasure ใช้ตอบคำขอบคุณ",
+        "D": "Never mind ใช้ตอบคำขอโทษ"
+      },
+      "trick_th": "Have a nice... / Good luck / Happy... = คำอวยพร → Same to you / You too / Thanks ตัด Yes, I have ที่แปลตรงตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P10",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: I'm afraid I broke your pen. I'm really sorry.\nB: ______",
+      "options": {
+        "A": "I'm afraid of pens too, actually.",
+        "B": "Don't worry about it. I have another one.",
+        "C": "You're welcome. Any time at all.",
+        "D": "Yes, you're sorry. That's right."
+      },
+      "key": "B",
+      "rationale_th": "A ขอโทษที่ทำปากกาพัง B ตอบรับคำขอโทษ Don't worry about it = ไม่ต้องห่วง",
+      "distractor_notes_th": {
+        "A": "I'm afraid ในประโยค A แปลว่า 'เสียใจที่ต้องบอก' ไม่ใช่ 'กลัว' ตัวลวงทวนคำ afraid",
+        "C": "You're welcome ใช้ตอบคำขอบคุณ",
+        "D": "ไม่ใช่สำนวนตอบคำขอโทษ และฟังดูไม่สุภาพ"
+      },
+      "trick_th": "I'm afraid... = 'เสียใจที่ต้องบอกว่า' + I'm sorry → หาคำตอบรับคำขอโทษ ตัดตัวที่ทวนคำ afraid",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P11",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could you send me the report by Friday?\nB: ______ I'm on leave until Monday.",
+      "options": {
+        "A": "Sure, I'll send it tomorrow.",
+        "B": "Yes, I could send it.",
+        "C": "I'm sorry, but I can't.",
+        "D": "Not at all."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังช่องบอกว่าลางานถึงวันจันทร์ จึงส่งภายในวันศุกร์ไม่ได้ ต้องปฏิเสธอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ตอบรับว่าจะส่งพรุ่งนี้ ขัดกับที่บอกว่าลางานถึงวันจันทร์",
+        "B": "Yes, I could ตอบเรื่องความสามารถ และขัดกับประโยคหลัง",
+        "D": "Not at all ใช้ตอบ Would you mind หรือคำขอบคุณ"
+      },
+      "trick_th": "อ่านประโยคหลังช่องก่อน: on leave (ลางาน) = ทำให้ไม่ได้ → หาคำปฏิเสธสุภาพ I'm sorry, but... / I'm afraid I can't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P12",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Can I park my car here?\nB: ______ This space is for the director only.",
+      "options": {
+        "A": "Of course. Go ahead.",
+        "B": "Yes, you can drive.",
+        "C": "Thank you for asking.",
+        "D": "I'm afraid not."
+      },
+      "key": "D",
+      "rationale_th": "ที่จอดสงวนไว้ให้ผู้อำนวยการ จึงไม่อนุญาต I'm afraid not = เสียใจด้วย ไม่ได้",
+      "distractor_notes_th": {
+        "A": "อนุญาตให้จอด ขัดกับประโยคหลังที่บอกว่าเป็นที่ของผู้อำนวยการ",
+        "B": "ตอบเรื่องขับรถได้ ไม่ใช่เรื่องที่จอด",
+        "C": "ไม่ได้ตอบว่าอนุญาตหรือไม่"
+      },
+      "trick_th": "ประโยคหลังช่องบอกว่า 'for the director only' → ไม่อนุญาต ตัด Of course / Go ahead เหลือ I'm afraid not",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P13",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Thank you for inviting me to the meeting.\nB: ______",
+      "options": {
+        "A": "It was my pleasure. I'm glad you came.",
+        "B": "Never mind. It happens to everyone.",
+        "C": "I'm sorry to hear that.",
+        "D": "Help yourself to the meeting."
+      },
+      "key": "A",
+      "rationale_th": "ตอบคำขอบคุณ It was my pleasure = ยินดีครับ/ค่ะ แล้วบอกว่าดีใจที่มา",
+      "distractor_notes_th": {
+        "B": "Never mind ใช้ตอบคำขอโทษ",
+        "C": "I'm sorry to hear that ใช้เมื่อได้ยินข่าวร้าย",
+        "D": "Help yourself ใช้กับอาหารหรือของ ไม่ใช้กับการประชุม"
+      },
+      "trick_th": "Thank you for... → My pleasure / You're welcome ตัด I'm sorry to hear that (ข่าวร้าย) และ Never mind (คำขอโทษ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G02-P14",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: How about meeting at 10 o'clock tomorrow?\nB: ______ I have a training session in the morning.",
+      "options": {
+        "A": "That sounds great.",
+        "B": "Sorry, I can't make it then.",
+        "C": "How about 10 o'clock.",
+        "D": "I'm on my way."
+      },
+      "key": "B",
+      "rationale_th": "How about...? เป็นการชวน ประโยคหลังบอกว่าตอนเช้ามีอบรม จึงต้องปฏิเสธ can't make it = ไปไม่ได้",
+      "distractor_notes_th": {
+        "A": "ตอบรับคำชวน ขัดกับที่บอกว่าตอนเช้าติดอบรม",
+        "C": "ทวนคำถามของ A ไม่ได้ตอบ",
+        "D": "I'm on my way = กำลังไป ใช้ตอนนัดเริ่มแล้ว"
+      },
+      "trick_th": "How about / Why don't we = ชวน → ดูประโยคหลังช่อง ติดธุระ = ปฏิเสธ (Sorry, I can't make it) ตัดตัวที่ทวนคำถาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "set_id": "P1-003",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "P1-003-01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "accent": "US",
+   "photo_brief": "A male chef in a white uniform stands at a stainless-steel kitchen counter, slicing carrots on a wooden cutting board with a knife. A large pot sits on the stove behind him, and two bowls of chopped vegetables are on the counter to his left. No sink visible.",
+   "photo": "photos/P1-003-01.jpg",
+   "statements": {
+    "A": "He's washing some bowls in a sink.",
+    "B": "He's stirring something in a large pot.",
+    "C": "He's cutting vegetables on a board.",
+    "D": "He's tying an apron around his waist."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "เชฟกำลังหั่นแครอทบนเขียง (slicing carrots = cutting vegetables)",
+   "distractor_notes_th": {
+    "A": "ไม่มีอ่างล้างจานในภาพ และไม่ได้ล้างชาม",
+    "B": "มีหม้อบนเตาจริง แต่เขาไม่ได้คนอาหาร",
+    "D": "เขาใส่ชุดเชฟอยู่แล้ว ไม่ได้กำลังผูกผ้ากันเปื้อน"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P1-003-02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "accent": "UK",
+   "photo_brief": "Two women and one man sit at a round table in a bright meeting room, all looking at a laptop screen that one woman is pointing to. Coffee cups and printed documents lie on the table, and a blank whiteboard hangs on the wall behind them.",
+   "photo": "photos/P1-003-02.jpg",
+   "statements": {
+    "A": "They're looking at a computer screen together.",
+    "B": "They're writing on a whiteboard.",
+    "C": "One of the women is pouring some coffee.",
+    "D": "They're shaking hands across the table."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "association",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ทั้งสามคนกำลังดูจอแล็ปท็อปด้วยกัน (laptop = computer)",
+   "distractor_notes_th": {
+    "B": "มีไวท์บอร์ดบนผนัง แต่ไม่มีใครเขียน",
+    "C": "มีแก้วกาแฟบนโต๊ะ แต่ไม่มีใครกำลังรินกาแฟ",
+    "D": "ทุกคนนั่งดูจอ ไม่ได้จับมือกัน"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  },
+  {
+   "item_id": "P1-003-03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "travel_hotels",
+   "accent": "AU",
+   "photo_brief": "An empty hotel lobby with three suitcases standing in a row against the front of a long wooden reception desk. A tall potted plant stands at one end of the desk, and a framed painting hangs on the wall behind it. No people anywhere.",
+   "photo": "photos/P1-003-03.jpg",
+   "statements": {
+    "A": "Some plants are being watered.",
+    "B": "Some suitcases are being carried up the stairs.",
+    "C": "A painting is being hung on the wall.",
+    "D": "Some luggage has been placed next to a counter."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "association",
+    "B": "not_in_stimulus",
+    "C": "meaning"
+   },
+   "rationale_th": "กระเป๋าเดินทางถูกวางไว้ข้างเคาน์เตอร์ต้อนรับ has been placed บอกสภาพที่วางอยู่แล้ว (luggage = suitcases, counter = desk)",
+   "distractor_notes_th": {
+    "A": "มีต้นไม้จริง แต่ไม่มีใครรดน้ำ",
+    "B": "ไม่มีคนและไม่มีบันได กับดัก being + V3 ต้องมีคนกำลังทำอยู่",
+    "C": "ภาพแขวนอยู่แล้ว ไม่มีคนกำลังแขวน"
+   },
+   "status": "draft",
+   "pool": "free_short"
+  }
+ ]
+}

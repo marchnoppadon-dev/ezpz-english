@@ -1,0 +1,81 @@
+{
+  "set_id": "P1-001",
+  "part": 1,
+  "version": 1,
+  "created": "2026-11-23",
+  "audio": {"start_number": 1, "gap_after_item_sec": 5},
+  "items": [
+    {
+      "item_id": "P1-001-01", "part": 1, "skill": "listening", "question_type": "person_action",
+      "difficulty_level": 3, "cefr": "A2", "domain": "shipping_logistics", "accent": "US",
+      "photo_brief": "A woman in a high-visibility vest stands in a warehouse aisle, holding a handheld scanner to the barcode label on a cardboard box on a waist-high shelf. Tall metal shelves stacked with boxes fill the background. No trucks or loading dock visible.",
+      "photo": "photos/P1-001-01.jpg",
+      "statements": {"A": "She's lifting a box onto a shelf.", "B": "She's scanning a label on a package.", "C": "Some boxes are being loaded onto a truck.", "D": "She's assembling some shelves."},
+      "key": "B",
+      "distractor_types": {"A": "meaning", "C": "not_in_stimulus", "D": "meaning"},
+      "rationale_th": "ผู้หญิงกำลังสแกนบาร์โค้ดบนกล่อง (barcode label = label, box = package)",
+      "distractor_notes_th": {"A": "มีกล่องและชั้นวางจริง แต่เธอไม่ได้ยกกล่อง", "C": "ไม่มีรถบรรทุกในภาพ และเป็นกับดัก being", "D": "มีชั้นวางจริง แต่ไม่ได้กำลังประกอบ"},
+      "status": "draft", "pool": "member_new"
+    },
+    {
+      "item_id": "P1-001-02", "part": 1, "skill": "listening", "question_type": "people_action",
+      "difficulty_level": 4, "cefr": "B1", "domain": "office_meetings", "accent": "UK",
+      "photo_brief": "Two men in a small meeting room. One stands beside a large wall-mounted screen showing a bar chart and points at it. The other sits at the table typing notes on a laptop. Chairs are already arranged around the table; nobody is shaking hands.",
+      "photo": "photos/P1-001-02.jpg",
+      "statements": {"A": "The two men are shaking hands.", "B": "One of the men is turning off a screen.", "C": "They're arranging some chairs.", "D": "One of the men is pointing at a display."},
+      "key": "D",
+      "distractor_types": {"A": "meaning", "B": "meaning", "C": "meaning"},
+      "rationale_th": "ชายคนหนึ่งชี้ไปที่กราฟบนจอ (screen = display)",
+      "distractor_notes_th": {"A": "ไม่มีใครจับมือกัน", "B": "มีจอจริงในภาพ แต่ไม่ได้กำลังปิด", "C": "มีเก้าอี้ในภาพ แต่วางเรียบร้อยแล้ว ไม่มีใครกำลังจัด"},
+      "status": "draft", "pool": "member_new"
+    },
+    {
+      "item_id": "P1-001-03", "part": 1, "skill": "listening", "question_type": "object_position",
+      "difficulty_level": 5, "cefr": "B1", "domain": "travel_hotels", "accent": "AU",
+      "photo_brief": "An empty hotel lobby with no people. Four armchairs are arranged around a low round coffee table with a vase of fresh flowers on it. An unstaffed reception counter is in the background. No watering can, no stacked furniture.",
+      "photo": "photos/P1-001-03.jpg",
+      "statements": {"A": "Some chairs have been placed around a table.", "B": "Some flowers are being watered.", "C": "A receptionist is greeting some guests.", "D": "The armchairs are stacked against a wall."},
+      "key": "A",
+      "distractor_types": {"B": "not_in_stimulus", "C": "not_in_stimulus", "D": "contradiction"},
+      "rationale_th": "เก้าอี้ถูกวางรอบโต๊ะไว้แล้ว (Present Perfect Passive: have been placed บอกสภาพที่เห็นในภาพ)",
+      "distractor_notes_th": {"B": "มีดอกไม้ แต่ไม่มีคนรดน้ำ (กับดัก being: ภาพนิ่งที่ไม่มีคน)", "C": "มีเคาน์เตอร์ แต่ไม่มีพนักงานหรือแขก", "D": "เก้าอี้วางรอบโต๊ะ ไม่ได้ซ้อนกันชิดผนัง"},
+      "status": "draft", "pool": "member_new"
+    },
+    {
+      "item_id": "P1-001-04", "part": 1, "skill": "listening", "question_type": "person_action",
+      "difficulty_level": 5, "cefr": "B1", "domain": "dining_catering", "accent": "CA",
+      "photo_brief": "A chef already wearing a white apron and hat slices carrots on a cutting board in a restaurant kitchen. Pots sit on the stove behind him, but he is not touching them. The sink is empty and not in use.",
+      "photo": "photos/P1-001-04.jpg",
+      "statements": {"A": "He's washing some dishes.", "B": "He's stirring a pot.", "C": "He's cutting some food.", "D": "He's putting on an apron."},
+      "key": "C",
+      "distractor_types": {"A": "meaning", "B": "meaning", "D": "meaning"},
+      "rationale_th": "พ่อครัวกำลังหั่นแครอท (slicing carrots = cutting food)",
+      "distractor_notes_th": {"A": "อ่างล้างจานว่าง ไม่มีใครล้างจาน", "B": "มีหม้ออยู่จริง แต่เขาไม่ได้คน", "D": "กับดักคลาสสิก: เขาใส่ผ้ากันเปื้อนอยู่แล้ว (wearing) ไม่ได้กำลังใส่ (putting on)"},
+      "status": "draft", "pool": "member_new"
+    },
+    {
+      "item_id": "P1-001-05", "part": 1, "skill": "listening", "question_type": "people_action",
+      "difficulty_level": 6, "cefr": "B2", "domain": "travel_hotels", "accent": "US",
+      "photo_brief": "Several commuters stand on a train platform behind the yellow safety line, waiting. A train is visible in the distance, approaching but not yet stopped; its doors are closed. One woman looks at her phone. Nobody is on the tracks, and no workers are present.",
+      "photo": "photos/P1-001-05.jpg",
+      "statements": {"A": "Some passengers are boarding a train.", "B": "A train is being repaired.", "C": "People are walking across the tracks.", "D": "Some people are waiting on a platform."},
+      "key": "D",
+      "distractor_types": {"A": "wrong_time", "B": "not_in_stimulus", "C": "contradiction"},
+      "rationale_th": "ผู้คนยืนรอรถไฟบนชานชาลา",
+      "distractor_notes_th": {"A": "รถไฟยังไม่จอดและประตูยังปิด จึงยังขึ้นรถไม่ได้ (การกระทำที่ยังไม่เกิด)", "B": "ไม่มีช่างซ่อม", "C": "ทุกคนยืนอยู่หลังเส้นเหลือง"},
+      "status": "draft", "pool": "member_new"
+    },
+    {
+      "item_id": "P1-001-06", "part": 1, "skill": "listening", "question_type": "object_state",
+      "difficulty_level": 7, "cefr": "B2", "domain": "office_facilities", "accent": "UK",
+      "photo_brief": "An empty open-plan office in the evening. Every desk is clear of papers, all chairs are pushed in under the desks, computer monitors are switched off, and the window blinds are half closed and still. No people.",
+      "photo": "photos/P1-001-06.jpg",
+      "statements": {"A": "Chairs have been pushed under the desks.", "B": "Some monitors are being installed.", "C": "Some blinds are being lowered.", "D": "Some documents have been left on the desks."},
+      "key": "A",
+      "distractor_types": {"B": "not_in_stimulus", "C": "not_in_stimulus", "D": "contradiction"},
+      "rationale_th": "เก้าอี้ถูกดันเข้าใต้โต๊ะเรียบร้อยแล้ว (have been pushed บอกสภาพที่เห็น)",
+      "distractor_notes_th": {"B": "กับดัก being: ไม่มีคนกำลังติดตั้งจอ", "C": "กับดัก being: มู่ลี่อยู่นิ่ง ไม่มีใครกำลังดึงลง", "D": "โต๊ะว่างเปล่า ไม่มีเอกสาร"},
+      "status": "draft", "pool": "member_new"
+    }
+  ]
+}

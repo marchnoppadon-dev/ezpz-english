@@ -1,0 +1,7 @@
+{
+  "O1": "ประโยคแรก: บอกหัวข้อกว้าง ไม่มีคำโยงไปข้างหน้า (this, they, these, however, then, also)",
+  "O2": "คำโยงอ้างถึงสิ่งก่อนหน้า: this / these / such / it / they / the + คำที่เคยพูดถึง → ต้องมาหลังประโยคที่มีสิ่งนั้น",
+  "O3": "คำบอกลำดับ: First → Then / After that → Finally · Before / During / By the end of",
+  "O4": "คำเชื่อม: However / Unfortunately ตามหลังเรื่องที่ขัดกัน · As a result ตามหลังสาเหตุ · For example ตามหลังประโยคหลัก",
+  "O5": "ประโยคท้าย: ทางแก้ ข้อสรุป หรือผลสุดท้าย (To avoid this, By the end of the day, Despite this)"
+}

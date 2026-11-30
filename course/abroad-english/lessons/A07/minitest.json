@@ -1,0 +1,330 @@
+{
+  "set_id": "ABR-A07-M",
+  "lesson": "A07",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed like IELTS Listening: 8 s to read the questions, the recording plays once, 8 s per question; pass 7/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "ABR-A07-MT01",
+      "talk_type": "announcement",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Registration for second-semester courses opens on Monday the fifteenth of January at nine a.m.",
+        "Each student can register for a maximum of five courses. If you want to take a sixth course, you'll need written permission from your academic adviser.",
+        "The deadline to change courses is the end of week two. After that, there's a fee of twenty-five dollars for each change.",
+        "Please note that the registration website will be closed for maintenance on Sunday night."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-MT01-1",
+          "section": "listening",
+          "question_type": "date",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Monday, 15 January",
+            "B": "Sunday, 15 January",
+            "C": "Monday, 5 January",
+            "D": "Friday, 15 June"
+          },
+          "key": "A",
+          "rationale_th": "opens on Monday the fifteenth of January",
+          "distractor_notes_th": {
+            "B": "วันอาทิตย์เว็บปิด",
+            "C": "fifteenth ≠ fifth",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังทั้งวันและวันที่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "When does registration open?"
+        },
+        {
+          "item_id": "ABR-A07-MT01-2",
+          "section": "listening",
+          "question_type": "requirement",
+          "rule": "LN3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "written permission from an academic adviser",
+            "B": "an extra fee of twenty-five dollars",
+            "C": "a high grade point average",
+            "D": "a form from the library"
+          },
+          "key": "A",
+          "rationale_th": "you'll need written permission from your academic adviser",
+          "distractor_notes_th": {
+            "B": "ค่าธรรมเนียมเปลี่ยนวิชา",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "sixth course → ประโยค If you want",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is needed to take a sixth course?"
+        },
+        {
+          "item_id": "ABR-A07-MT01-3",
+          "section": "listening",
+          "question_type": "rule",
+          "rule": "LN1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Each change costs $25.",
+            "B": "Courses cannot be changed at all.",
+            "C": "The website closes for good.",
+            "D": "Students pay for all courses again."
+          },
+          "key": "A",
+          "rationale_th": "After that, there's a fee of twenty-five dollars for each change",
+          "distractor_notes_th": {
+            "B": "ยังเปลี่ยนได้แต่เสียค่าธรรมเนียม",
+            "C": "เว็บปิดแค่คืนวันอาทิตย์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "After that → ฟังประโยคต่อไป",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What happens after the end of week two?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A07-MT02",
+      "talk_type": "announcement",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Right, some details about Friday's field trip to the coast. The coach leaves from outside the geography building at seven thirty, so please be there by seven fifteen.",
+        "We'll spend about four hours collecting rock samples, so bring strong boots and a waterproof jacket.",
+        "Lunch is not provided, but there's a café near the beach. The coach will return at around five p.m.",
+        "The trip costs eighteen pounds, which you can pay at the department office until Wednesday."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-MT02-1",
+          "section": "listening",
+          "question_type": "time",
+          "rule": "LN3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "7:30",
+            "B": "7:50",
+            "C": "7:15",
+            "D": "5:00"
+          },
+          "key": "C",
+          "rationale_th": "please be there by seven fifteen",
+          "distractor_notes_th": {
+            "A": "เวลารถออก",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "เวลากลับ"
+          },
+          "trick_th": "should arrive ≠ leaves → ฟังคำว่า be there by",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What time should students arrive for the coach?"
+        },
+        {
+          "item_id": "ABR-A07-MT02-2",
+          "section": "listening",
+          "question_type": "items",
+          "rule": "LN3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "their own lunch box and a drink",
+            "B": "strong boots and a waterproof jacket",
+            "C": "a camera and a small notebook",
+            "D": "a rock hammer and some gloves"
+          },
+          "key": "B",
+          "rationale_th": "bring strong boots and a waterproof jacket",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกให้นำ (มีคาเฟ่)",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "bring → คำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What should students bring?"
+        },
+        {
+          "item_id": "ABR-A07-MT02-3",
+          "section": "listening",
+          "question_type": "price",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "£80",
+            "B": "£18",
+            "C": "£8",
+            "D": "£15"
+          },
+          "key": "B",
+          "rationale_th": "costs eighteen pounds",
+          "distractor_notes_th": {
+            "A": "eighty ≠ eighteen",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "-teen เน้นพยางค์หลัง / -ty เน้นพยางค์หน้า",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How much does the trip cost?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A07-MT03",
+      "talk_type": "announcement",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "The campus health centre is in Building C, opposite the main library. It's open Monday to Friday, eight thirty to five.",
+        "Appointments with a doctor are free for students, but you'll need to bring your student card.",
+        "For urgent problems outside opening hours, call the after-hours number on the back of your card, not the main university number.",
+        "We also offer free counselling sessions; you can book up to six sessions per semester."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-MT03-1",
+          "section": "listening",
+          "question_type": "location",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Building B, by the sports centre",
+            "B": "inside the main library",
+            "C": "Building D, behind the car park",
+            "D": "Building C, opposite the library"
+          },
+          "key": "D",
+          "rationale_th": "in Building C, opposite the main library",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ห้องสมุดอยู่ตรงข้าม ไม่ใช่ข้างใน",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังชื่ออาคาร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Where is the health centre?"
+        },
+        {
+          "item_id": "ABR-A07-MT03-2",
+          "section": "listening",
+          "question_type": "requirement",
+          "rule": "LN3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "a payment of twenty dollars",
+            "B": "a letter from a tutor",
+            "C": "their student card",
+            "D": "their passport"
+          },
+          "key": "C",
+          "rationale_th": "you'll need to bring your student card",
+          "distractor_notes_th": {
+            "A": "ฟรีสำหรับนักศึกษา",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "need to bring → คำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What do students need for a doctor's appointment?"
+        },
+        {
+          "item_id": "ABR-A07-MT03-3",
+          "section": "listening",
+          "question_type": "number",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "up to two",
+            "B": "up to sixteen",
+            "C": "an unlimited number",
+            "D": "up to six"
+          },
+          "key": "D",
+          "rationale_th": "you can book up to six sessions per semester",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "sixteen ≠ six",
+            "C": "มีจำกัด"
+          },
+          "trick_th": "ฟังตัวเลขหลัง up to",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How many counselling sessions can a student book per semester?"
+        }
+      ]
+    }
+  ]
+}

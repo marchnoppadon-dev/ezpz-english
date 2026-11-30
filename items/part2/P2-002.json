@@ -1,0 +1,164 @@
+{
+  "set_id": "P2-002",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5,
+    "start_number": 4
+  },
+  "items": [
+    {
+      "item_id": "P2-002-01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "purchasing_orders",
+      "prompt_text": "When is the new printer being delivered?",
+      "responses": {
+        "A": "To the second floor.",
+        "B": "Sometime on Thursday morning.",
+        "C": "I'll print it for you."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "sound_alike"
+      },
+      "rationale_th": "ถาม When ต้องตอบเวลา: เช้าวันพฤหัสบดี",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่ เหมือนคำถาม Where",
+        "C": "print เสียงคล้าย printer แต่ไม่ได้ตอบเวลา"
+      },
+      "status": "draft",
+      "pool": "free_short"
+    },
+    {
+      "item_id": "P2-002-02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "hr_recruiting",
+      "prompt_text": "Who's leading tomorrow's training session?",
+      "responses": {
+        "A": "Check the schedule on the intranet.",
+        "B": "It's leading to the main road.",
+        "C": "Yes, it was very useful."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: ไม่บอกชื่อ แต่บอกว่าดูได้ในตารางบนอินทราเน็ต",
+      "distractor_notes_th": {
+        "B": "leading ซ้ำแต่หมายถึงถนนที่นำไปสู่",
+        "C": "ตอบ Yes ใช้กับคำถาม Who ไม่ได้ และเป็นอดีต"
+      },
+      "status": "draft",
+      "pool": "free_short"
+    },
+    {
+      "item_id": "P2-002-03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "technology_it",
+      "prompt_text": "Have you updated the software on your laptop?",
+      "responses": {
+        "A": "At the IT help desk.",
+        "B": "A newer laptop model.",
+        "C": "Not yet. I'll do it after lunch."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ถาม Have you...? ตอบ Not yet = ยังไม่ได้ทำ แล้วบอกว่าจะทำหลังมื้อเที่ยง",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่ เหมือนคำถาม Where",
+        "B": "laptop ซ้ำแต่ไม่ได้ตอบคำถาม"
+      },
+      "status": "draft",
+      "pool": "free_short"
+    },
+    {
+      "item_id": "P2-002-04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "dining_catering",
+      "prompt_text": "Should we order lunch in or eat at the café?",
+      "responses": {
+        "A": "I ordered it online last week, I think.",
+        "B": "It's nice out, so let's go to the café.",
+        "C": "Yes, at about twelve thirty today."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": true,
+      "key": "B",
+      "distractor_types": {
+        "A": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "คำถามแบบเลือก A or B ตอบเลือกไปคาเฟ่ พร้อมเหตุผลว่าอากาศดี",
+      "distractor_notes_th": {
+        "A": "order ซ้ำแต่เป็นเรื่องที่สั่งไปแล้ว",
+        "C": "คำถาม or ตอบ Yes ไม่ได้"
+      },
+      "status": "draft",
+      "pool": "free_short"
+    },
+    {
+      "item_id": "P2-002-05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "finance_budget",
+      "prompt_text": "The quarterly budget report still has a few errors.",
+      "responses": {
+        "A": "I'll go over the figures again this afternoon.",
+        "B": "A quarterly magazine subscription.",
+        "C": "It was reported in the news."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "repeated_word"
+      },
+      "rationale_th": "เป็นประโยคบอกเล่าว่ารายงานยังมีข้อผิดพลาด คำตอบที่เหมาะคือจะตรวจตัวเลขอีกรอบบ่ายนี้",
+      "distractor_notes_th": {
+        "B": "quarterly ซ้ำแต่เป็นนิตยสารรายไตรมาส",
+        "C": "reported เสียงคล้าย report แต่เป็นเรื่องข่าว"
+      },
+      "status": "draft",
+      "pool": "free_short"
+    }
+  ]
+}

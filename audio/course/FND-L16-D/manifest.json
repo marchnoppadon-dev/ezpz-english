@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L16-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L16-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "Hello, this message is for Ms. Rivera. This is Paul calling from City Dental.",
+      "file": "FND-L16-D01.mp3",
+      "slow_file": "FND-L16-D01_slow.mp3",
+      "sec": 5.64,
+      "slow_sec": 7.02
+    },
+    {
+      "id": "FND-L16-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "Attention, shoppers. The store will close in fifteen minutes.",
+      "file": "FND-L16-D02.mp3",
+      "slow_file": "FND-L16-D02_slow.mp3",
+      "sec": 5.81,
+      "slow_sec": 7.23
+    },
+    {
+      "id": "FND-L16-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Are you tired of slow internet? Then try Starlink Home Plus.",
+      "file": "FND-L16-D03.mp3",
+      "slow_file": "FND-L16-D03_slow.mp3",
+      "sec": 6.0,
+      "slow_sec": 7.47
+    },
+    {
+      "id": "FND-L16-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "Welcome to the Old Town Museum. I'll be your guide this morning.",
+      "file": "FND-L16-D04.mp3",
+      "slow_file": "FND-L16-D04_slow.mp3",
+      "sec": 5.02,
+      "slow_sec": 6.24
+    },
+    {
+      "id": "FND-L16-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "This is Morning Radio with your local business news.",
+      "file": "FND-L16-D05.mp3",
+      "slow_file": "FND-L16-D05_slow.mp3",
+      "sec": 3.29,
+      "slow_sec": 4.08
+    },
+    {
+      "id": "FND-L16-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "Before we finish today's meeting, I'd like to discuss the budget.",
+      "file": "FND-L16-D06.mp3",
+      "slow_file": "FND-L16-D06_slow.mp3",
+      "sec": 4.58,
+      "slow_sec": 5.7
+    },
+    {
+      "id": "FND-L16-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Our next speaker has worked in hotel management for twenty years.",
+      "file": "FND-L16-D07.mp3",
+      "slow_file": "FND-L16-D07_slow.mp3",
+      "sec": 5.33,
+      "slow_sec": 6.63
+    },
+    {
+      "id": "FND-L16-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "Hi Tom, it's Grace. I'm returning your call about the apartment.",
+      "file": "FND-L16-D08.mp3",
+      "slow_file": "FND-L16-D08_slow.mp3",
+      "sec": 5.33,
+      "slow_sec": 6.63
+    },
+    {
+      "id": "FND-L16-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "Attention, passengers on the five fifteen train to Boston.",
+      "file": "FND-L16-D09.mp3",
+      "slow_file": "FND-L16-D09_slow.mp3",
+      "sec": 3.84,
+      "slow_sec": 4.77
+    },
+    {
+      "id": "FND-L16-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Looking for a gift for someone special? Visit Rosewood Jewelers this weekend.",
+      "file": "FND-L16-D10.mp3",
+      "slow_file": "FND-L16-D10_slow.mp3",
+      "sec": 5.98,
+      "slow_sec": 7.44
+    },
+    {
+      "id": "FND-L16-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Please call me back by Thursday.",
+      "file": "FND-L16-D11.mp3",
+      "slow_file": "FND-L16-D11_slow.mp3",
+      "sec": 2.93,
+      "slow_sec": 3.63
+    },
+    {
+      "id": "FND-L16-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Please have your boarding pass ready.",
+      "file": "FND-L16-D12.mp3",
+      "slow_file": "FND-L16-D12_slow.mp3",
+      "sec": 2.09,
+      "slow_sec": 2.58
+    },
+    {
+      "id": "FND-L16-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "I'd like each of you to sign up by Friday.",
+      "file": "FND-L16-D13.mp3",
+      "slow_file": "FND-L16-D13_slow.mp3",
+      "sec": 3.14,
+      "slow_sec": 3.9
+    },
+    {
+      "id": "FND-L16-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Make sure you stay behind the yellow lines.",
+      "file": "FND-L16-D14.mp3",
+      "slow_file": "FND-L16-D14_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L16-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Remember to bring your insurance card.",
+      "file": "FND-L16-D15.mp3",
+      "slow_file": "FND-L16-D15_slow.mp3",
+      "sec": 3.1,
+      "slow_sec": 3.84
+    },
+    {
+      "id": "FND-L16-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Visit our website to see all our services.",
+      "file": "FND-L16-D16.mp3",
+      "slow_file": "FND-L16-D16_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L16-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Drivers are advised to use Hill Street instead.",
+      "file": "FND-L16-D17.mp3",
+      "slow_file": "FND-L16-D17_slow.mp3",
+      "sec": 3.62,
+      "slow_sec": 4.5
+    },
+    {
+      "id": "FND-L16-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Please write your questions on the cards.",
+      "file": "FND-L16-D18.mp3",
+      "slow_file": "FND-L16-D18_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L16-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Don't forget to turn off your phones.",
+      "file": "FND-L16-D19.mp3",
+      "slow_file": "FND-L16-D19_slow.mp3",
+      "sec": 3.14,
+      "slow_sec": 3.9
+    },
+    {
+      "id": "FND-L16-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Please join me in welcoming Dr. Helen Cho.",
+      "file": "FND-L16-D20.mp3",
+      "slow_file": "FND-L16-D20_slow.mp3",
+      "sec": 2.83,
+      "slow_sec": 3.51
+    }
+  ]
+}

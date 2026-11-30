@@ -1,0 +1,621 @@
+<meta charset="utf-8">
+<title>EZPZ Club</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Kanit:wght@500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a club lobby. Sticky top bar with coins + avatar, tab nav, then one view at a time:
+   lobby (avatar, tonight's Live, daily challenge, games), a game screen, or the avatar shop.
+   Same light system as the EZPZ lesson page (navy buttons, pink/mint/yellow accents). */
+:root {
+  --bg: #f6f8fb; --card: #ffffff; --card-2: #eef2f8; --line: #d9e0ea;
+  --ink: #18213a; --muted: #5a6680; --navy: #1d3a8a; --navy-ink: #ffffff;
+  --pink: #e8508a; --pink-soft: #ffe3ee; --mint: #16967c; --mint-soft: #dcf5ee;
+  --yellow: #f2b630; --yellow-soft: #fff3d1; --bad: #c2362f; --bad-soft: #fde2df;
+  --f-head: "Kanit", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1522; --card: #172033; --card-2: #1f2a40; --line: #2d3a55;
+  --ink: #e8edf7; --muted: #9aa7c2; --navy: #7c9cf0; --navy-ink: #0f1522;
+  --pink: #ff7fae; --pink-soft: #45203a; --mint: #4fd1b2; --mint-soft: #173b35;
+  --yellow: #ffcf5c; --yellow-soft: #3e3218; --bad: #ff8a80; --bad-soft: #452222; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0f1522; --card: #172033; --card-2: #1f2a40; --line: #2d3a55;
+  --ink: #e8edf7; --muted: #9aa7c2; --navy: #7c9cf0; --navy-ink: #0f1522;
+  --pink: #ff7fae; --pink-soft: #45203a; --mint: #4fd1b2; --mint-soft: #173b35;
+  --yellow: #ffcf5c; --yellow-soft: #3e3218; --bad: #ff8a80; --bad-soft: #452222; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--card); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 600; margin: 0; text-wrap: balance; letter-spacing: .005em; }
+h2 { font-size: 1.35rem; } h3 { font-size: 1.05rem; }
+p { margin: 0; }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* top bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--card); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 12px; padding-block: 10px; flex-wrap: wrap; }
+.brand { font-family: var(--f-head); font-weight: 700; font-size: 1.2rem; display: flex; align-items: baseline; gap: 6px; margin-right: auto; }
+.brand b { color: var(--pink); } .brand i { font-style: normal; color: var(--mint); }
+.brand small { font: 500 .72rem var(--f-body); color: var(--muted); border: 1px solid var(--line); border-radius: 20px; padding: 1px 8px; }
+.coins { display: inline-flex; align-items: center; gap: 6px; background: var(--yellow-soft); border-radius: 20px; padding: 3px 12px 3px 4px; font-weight: 600; }
+.coin { width: 22px; height: 22px; border-radius: 50%; background: var(--yellow); color: #5a3d00; display: grid; place-items: center; font: 700 .7rem var(--f-head); flex: none; }
+.me-mini { width: 36px; height: 36px; border-radius: 50%; overflow: hidden; border: 0; padding: 0; background: none; }
+nav.tabs { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 8px; }
+nav.tabs a { text-decoration: none; color: var(--muted); padding: 6px 14px; border-radius: 20px; white-space: nowrap; font-weight: 500; }
+nav.tabs a[aria-current="page"] { background: var(--navy); color: var(--navy-ink); }
+
+main { padding-block: 20px 56px; display: grid; gap: 18px; }
+.note { background: var(--card-2); border-radius: 10px; padding: 8px 12px; font-size: .86rem; color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; min-width: 0; }
+.grid { display: grid; gap: 16px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.g3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.btn { border: 0; border-radius: 10px; padding: 9px 18px; font-weight: 600; background: var(--navy); color: var(--navy-ink); display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+.btn.ghost { background: var(--card); color: var(--ink); border: 1.5px solid var(--line); }
+.btn.pink { background: var(--pink); color: #fff; }
+.btn:disabled { opacity: .45; cursor: default; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.eyebrow { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.pill { font-size: .78rem; padding: 2px 10px; border-radius: 20px; background: var(--card-2); color: var(--muted); white-space: nowrap; }
+.pill.mint { background: var(--mint-soft); color: var(--mint); } .pill.pink { background: var(--pink-soft); color: var(--pink); }
+.pill.yellow { background: var(--yellow-soft); color: var(--ink); }
+
+/* lobby */
+.me { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: center; }
+.me label { font-size: .8rem; color: var(--muted); }
+.me input { width: 100%; max-width: 240px; border: 1.5px solid var(--line); border-radius: 8px; padding: 6px 10px; background: var(--card); }
+.meter { height: 8px; border-radius: 4px; background: var(--card-2); overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--yellow); }
+.live { background: var(--navy); color: var(--navy-ink); border: 0; }
+.live .eyebrow, .live .muted { color: inherit; opacity: .8; }
+.count { font: 600 2.1rem/1.1 var(--f-mono); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.live .btn { background: var(--yellow); color: #3b2a00; }
+.game { display: grid; gap: 10px; align-content: start; }
+.game .art { height: 86px; border-radius: 10px; display: grid; place-items: center; font: 700 1.6rem var(--f-head); }
+.ledger { display: grid; gap: 6px; font-size: .9rem; }
+.ledger div { display: grid; grid-template-columns: 1fr auto; gap: 10px; border-bottom: 1px dashed var(--line); padding-bottom: 6px; }
+.plus { color: var(--mint); font-weight: 600; } .minus { color: var(--pink); font-weight: 600; }
+
+/* quiz */
+.quiz-head { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; }
+.player { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.player.right { flex-direction: row-reverse; text-align: right; }
+.player .av { width: 46px; height: 46px; border-radius: 50%; overflow: hidden; flex: none; }
+.player b { display: block; font-family: var(--f-head); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.score { font: 600 1.25rem var(--f-mono); font-variant-numeric: tabular-nums; }
+.vs { font: 700 1rem var(--f-head); color: var(--muted); }
+.tbar { height: 10px; background: var(--card-2); border-radius: 5px; overflow: hidden; }
+.tbar i { display: block; height: 100%; background: var(--mint); transition: width .1s linear; }
+.tbar i.low { background: var(--pink); }
+.qtext { font: 500 1.2rem/1.5 var(--f-body); }
+.opts { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.opt { text-align: left; border: 1.5px solid var(--line); background: var(--card); border-radius: 12px; padding: 12px 14px; display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: center; }
+.opt:hover:not(:disabled) { border-color: var(--navy); }
+.opt .l { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--muted); display: grid; place-items: center; font: 600 .8rem var(--f-mono); color: var(--muted); }
+.opt.ok { border-color: var(--mint); background: var(--mint-soft); }
+.opt.ok .l { background: var(--mint); border-color: var(--mint); color: #fff; }
+.opt.no { border-color: var(--bad); background: var(--bad-soft); }
+.opt:disabled { cursor: default; }
+.why { border-left: 3px solid var(--mint); background: var(--card-2); border-radius: 0 10px 10px 0; padding: 10px 12px; }
+.status { font-size: .88rem; color: var(--muted); min-height: 1.5em; }
+.result-big { font: 700 2rem var(--f-head); }
+.review { display: grid; gap: 8px; }
+.review details { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.review summary { cursor: pointer; }
+.crowd { height: 10px; border-radius: 5px; background: var(--card-2); overflow: hidden; } .crowd i { display: block; height: 100%; background: var(--yellow); }
+
+/* match */
+.board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.tile { min-height: 72px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); font-weight: 600; padding: 8px; overflow-wrap: anywhere; }
+.tile.v { border-style: solid; border-color: var(--navy); color: var(--navy); }
+.tile.n { border-color: var(--mint); color: var(--mint); }
+.tile[aria-pressed="true"] { background: var(--yellow-soft); border-color: var(--yellow); color: var(--ink); }
+.tile.done { background: var(--card-2); border-color: transparent; color: var(--muted); font-weight: 500; cursor: default; }
+.tile.shake { animation: shake .3s; }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.toast { border-radius: 10px; padding: 8px 12px; background: var(--card-2); min-height: 2.5em; }
+.toast.ok { background: var(--mint-soft); } .toast.no { background: var(--bad-soft); } .toast.alt { background: var(--yellow-soft); }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .82rem; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; border: 1.5px solid var(--navy); vertical-align: -1px; }
+.legend span.n::before { border-color: var(--mint); }
+
+/* hangman */
+.slots { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.slot { width: 38px; height: 48px; border-bottom: 3px solid var(--ink); display: grid; place-items: center; font: 600 1.5rem var(--f-mono); text-transform: uppercase; }
+.slot.miss { color: var(--pink); }
+.keys { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; }
+.key { height: 44px; border-radius: 8px; border: 1.5px solid var(--line); background: var(--card); font: 600 1rem var(--f-mono); text-transform: uppercase; }
+.key.hit { background: var(--mint-soft); border-color: var(--mint); color: var(--mint); }
+.key.miss { background: var(--card-2); color: var(--muted); text-decoration: line-through; }
+.balloons svg { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; }
+.turns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.turn { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; display: flex; justify-content: space-between; }
+.turn.on { border-color: var(--pink); background: var(--pink-soft); }
+
+/* shop */
+.shop { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 760px) { .shop { grid-template-columns: minmax(0, 1fr); } .me { grid-template-columns: 84px minmax(0, 1fr); } }
+.preview { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 110px); display: grid; gap: 12px; justify-items: center; text-align: center; }
+.preview .big { width: 200px; max-width: 100%; aspect-ratio: 1; }
+.cats { display: flex; gap: 6px; flex-wrap: wrap; }
+.cat { border: 1.5px solid var(--line); background: var(--card); border-radius: 20px; padding: 4px 12px; }
+.cat[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--navy-ink); }
+.items { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.item { border: 1.5px solid var(--line); border-radius: 12px; padding: 10px; display: grid; gap: 6px; justify-items: center; text-align: center; background: var(--card); }
+.item[data-try="true"] { border-color: var(--yellow); }
+.item .mini { width: 84px; aspect-ratio: 1; }
+.item .nm { font-weight: 600; font-size: .9rem; }
+.item .btn { padding: 5px 12px; font-size: .85rem; width: 100%; }
+.modal { position: fixed; inset: 0; background: rgb(10 15 30 / .5); display: grid; place-items: center; z-index: 20; padding: 16px; }
+.modal .card { max-width: 440px; width: 100%; display: grid; gap: 12px; }
+.code { font: 600 1.8rem var(--f-mono); letter-spacing: .25em; text-align: center; background: var(--card-2); border-radius: 10px; padding: 8px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">EZ<b>P</b><i>Z</i> Club <small>ต้นแบบ</small></div>
+    <span class="coins" id="coins" aria-label="เหรียญ"><span class="coin">EZ</span><span class="mono" id="coin-n">0</span></span>
+    <button class="me-mini" id="me-mini" type="button" aria-label="แต่ง Avatar"></button>
+  </div>
+  <div class="wrap">
+    <nav class="tabs" aria-label="เมนู">
+      <a href="#club">Club</a><a href="#duel">Duel</a><a href="#match">Collocation Match</a><a href="#hangman">Hangman</a><a href="#shop">ร้าน Avatar</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+
+<script src="content.js"></script>
+<script>
+(() => {
+  const C = window.CLUB_CONTENT;
+  const $ = (s, r = document) => r.querySelector(s);
+  const h = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "html") n.innerHTML = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const k of kids.flat()) if (k != null && k !== false) n.append(k.nodeType ? k : document.createTextNode(k));
+    return n;
+  };
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const bkk = () => new Date(Date.now() + 7 * 3600e3);           // Bangkok wall clock in UTC fields
+  const today = () => bkk().toISOString().slice(0, 10);
+
+  // ---------- state (this browser only; the real app keeps it on the server) ----------
+  const KEY = "ezpz-club-proto";
+  const fresh = () => ({ coins: 300, name: "ฉัน", owned: ["h-short", "hc-black", "s-navy", "hat-none", "gl-none", "pet-none", "bg-sky", "fr-none"],
+    equip: { hair: "h-short", hc: "hc-black", shirt: "s-navy", hat: "hat-none", glasses: "gl-none", pet: "pet-none", bg: "bg-sky", frame: "fr-none" },
+    ledger: [{ at: Date.now(), amt: 300, why: "โบนัสต้อนรับสมาชิก Club (ต้นแบบ)" }], day: { date: today(), earned: 0, games: 0, daily: false }, best: {} });
+  let S;
+  try { S = JSON.parse(localStorage.getItem(KEY)) || fresh(); } catch { S = fresh(); }
+  if (!S.day || S.day.date !== today()) S.day = { date: today(), earned: 0, games: 0, daily: false };
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+  const DAY_CAP = 250, GAME_CAP = 50;
+  function earn(amt, why, isGame) {
+    let a = Math.min(amt, DAY_CAP - S.day.earned);
+    if (isGame) a = Math.min(a, GAME_CAP - S.day.games);
+    a = Math.max(0, a);
+    if (a > 0) { S.coins += a; S.day.earned += a; if (isGame) S.day.games += a; S.ledger.unshift({ at: Date.now(), amt: a, why }); S.ledger = S.ledger.slice(0, 30); save(); paintTop(); }
+    return a;
+  }
+  function spend(amt, why) { S.coins -= amt; S.ledger.unshift({ at: Date.now(), amt: -amt, why }); save(); paintTop(); }
+  const coinNote = (got, amt) => got > 0 ? `+${got} เหรียญ` : amt > 0 ? "วันนี้เก็บเหรียญครบเพดานแล้ว (ได้ 0)" : "";
+
+  // ---------- avatar ----------
+  const SHOP = [
+    { id: "h-short", cat: "hair", name: "ผมสั้น", price: 0 }, { id: "h-bun", cat: "hair", name: "ผมมวย", price: 80 },
+    { id: "h-curly", cat: "hair", name: "ผมหยิก", price: 120 }, { id: "h-long", cat: "hair", name: "ผมยาว", price: 150 },
+    { id: "hc-black", cat: "hc", name: "ดำ", price: 0, c: "#2a2233" }, { id: "hc-brown", cat: "hc", name: "น้ำตาล", price: 50, c: "#7a4a2a" },
+    { id: "hc-pink", cat: "hc", name: "ชมพู", price: 200, c: "#ee6fa3" }, { id: "hc-mint", cat: "hc", name: "มิ้นต์", price: 200, c: "#35bfa0" },
+    { id: "s-navy", cat: "shirt", name: "เสื้อกรม", price: 0, c: "#1d3a8a" }, { id: "s-mint", cat: "shirt", name: "เสื้อมิ้นต์", price: 60, c: "#2bb59a" },
+    { id: "s-pink", cat: "shirt", name: "เสื้อชมพู", price: 60, c: "#e8508a" }, { id: "s-yellow", cat: "shirt", name: "เสื้อเหลือง", price: 60, c: "#f2b630" },
+    { id: "s-jersey", cat: "shirt", name: "เสื้อทีม EZPZ", price: 300, c: "#18213a" },
+    { id: "hat-none", cat: "hat", name: "ไม่ใส่หมวก", price: 0 }, { id: "hat-cap", cat: "hat", name: "หมวกแก๊ป", price: 150 },
+    { id: "hat-beanie", cat: "hat", name: "หมวกไหมพรม", price: 120 }, { id: "hat-grad", cat: "hat", name: "หมวกบัณฑิต", price: 400 },
+    { id: "gl-none", cat: "glasses", name: "ไม่ใส่แว่น", price: 0 }, { id: "gl-round", cat: "glasses", name: "แว่นกลม", price: 100 },
+    { id: "gl-sun", cat: "glasses", name: "แว่นกันแดด", price: 180 },
+    { id: "pet-none", cat: "pet", name: "ไม่มีสัตว์เลี้ยง", price: 0 }, { id: "pet-bird", cat: "pet", name: "นกน้อย", price: 350 },
+    { id: "pet-cat", cat: "pet", name: "แมวส้ม", price: 500 },
+    { id: "bg-sky", cat: "bg", name: "ฟ้า", price: 0, c: "#bfe1ff" }, { id: "bg-mint", cat: "bg", name: "มิ้นต์", price: 80, c: "#c4efe2" },
+    { id: "bg-pink", cat: "bg", name: "ชมพู", price: 80, c: "#ffd6e6" }, { id: "bg-stars", cat: "bg", name: "ท้องฟ้ากลางคืน", price: 250, c: "#1d3a8a" },
+    { id: "fr-none", cat: "frame", name: "ไม่มีกรอบ", price: 0 }, { id: "fr-gold", cat: "frame", name: "กรอบทอง", price: 600 },
+    { id: "fr-cup", cat: "frame", name: "กรอบ Weekend Cup", price: null, earned: "ได้จากการติดอันดับ 1–4 ใน Weekend Cup เท่านั้น" },
+  ];
+  const CATS = [["hair", "ทรงผม"], ["hc", "สีผม"], ["shirt", "เสื้อ"], ["hat", "หมวก"], ["glasses", "แว่น"], ["pet", "สัตว์เลี้ยง"], ["bg", "พื้นหลัง"], ["frame", "กรอบ"]];
+  const item = (id) => SHOP.find(x => x.id === id);
+  let uid = 0;
+  function avatarSVG(eq) {
+    const k = "a" + (++uid), hc = item(eq.hc).c, sc = item(eq.shirt).c, bg = item(eq.bg).c, skin = "#f2c6a0", ink = "#1b2440";
+    const hairTop = `<path d="M35 56 Q34 27 60 27 Q86 27 85 56 Q79 39 60 39 Q41 39 35 56Z" fill="${hc}"/>`;
+    const hair = {
+      "h-short": hairTop,
+      "h-bun": `<circle cx="60" cy="23" r="9" fill="${hc}"/>` + hairTop,
+      "h-curly": [[38, 46, 9], [46, 35, 10], [60, 30, 11], [74, 35, 10], [82, 46, 9]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${hc}"/>`).join(""),
+      "h-long": `<path d="M35 50 Q30 82 38 92 L47 92 Q41 72 42 50Z M85 50 Q90 82 82 92 L73 92 Q79 72 78 50Z" fill="${hc}"/>` + hairTop,
+    }[eq.hair];
+    const hat = {
+      "hat-none": "",
+      "hat-cap": `<path d="M35 44 Q36 24 60 24 Q84 24 85 44Z" fill="#e8505b"/><path d="M58 42 Q80 40 98 46 Q80 50 58 46Z" fill="#c23a46"/>`,
+      "hat-beanie": `<path d="M34 46 Q34 20 60 20 Q86 20 86 46Z" fill="#2bb59a"/><rect x="32" y="40" width="56" height="9" rx="4" fill="#1d8f78"/><circle cx="60" cy="18" r="5" fill="#f2b630"/>`,
+      "hat-grad": `<rect x="44" y="30" width="32" height="12" rx="3" fill="#18213a"/><path d="M28 30 L60 19 L92 30 L60 41Z" fill="#232f55"/><path d="M88 31 L90 48" stroke="#f2b630" stroke-width="2.5"/><circle cx="90" cy="49" r="3" fill="#f2b630"/>`,
+    }[eq.hat];
+    const glasses = {
+      "gl-none": "",
+      "gl-round": `<g fill="none" stroke="${ink}" stroke-width="2"><circle cx="51" cy="58" r="7"/><circle cx="69" cy="58" r="7"/><path d="M58 58h4"/></g>`,
+      "gl-sun": `<rect x="42" y="53" width="16" height="10" rx="4" fill="${ink}"/><rect x="62" y="53" width="16" height="10" rx="4" fill="${ink}"/><path d="M58 57h4" stroke="${ink}" stroke-width="2"/>`,
+    }[eq.glasses];
+    const pet = {
+      "pet-none": "",
+      "pet-bird": `<circle cx="96" cy="100" r="9" fill="#f2b630"/><path d="M104 99 L111 101 L104 103Z" fill="#e8505b"/><circle cx="99" cy="97" r="1.6" fill="${ink}"/><path d="M89 102 Q93 108 99 105" fill="none" stroke="#c98d10" stroke-width="2"/>`,
+      "pet-cat": `<path d="M86 94 L88 83 L94 90Z M106 94 L104 83 L98 90Z" fill="#f08a3c"/><circle cx="96" cy="100" r="11" fill="#f08a3c"/><circle cx="92" cy="99" r="1.6" fill="${ink}"/><circle cx="100" cy="99" r="1.6" fill="${ink}"/><path d="M94 104 Q96 106 98 104" fill="none" stroke="${ink}" stroke-width="1.4"/>`,
+    }[eq.pet];
+    const stars = eq.bg === "bg-stars" ? [[24, 30], [92, 22], [30, 84], [98, 70], [70, 14], [16, 58]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.8" fill="#fff"/>`).join("") : "";
+    const frame = { "fr-none": "", "fr-gold": `<circle cx="60" cy="60" r="56.5" fill="none" stroke="#e2b23c" stroke-width="5"/>`,
+      "fr-cup": `<defs><linearGradient id="${k}g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e8508a"/><stop offset="1" stop-color="#2bb59a"/></linearGradient></defs><circle cx="60" cy="60" r="56.5" fill="none" stroke="url(#${k}g)" stroke-width="6"/><path d="M60 2 l3 6 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z" fill="#f2b630"/>` }[eq.frame];
+    const jersey = eq.shirt === "s-jersey" ? `<text x="60" y="112" text-anchor="middle" font-family="Kanit, sans-serif" font-weight="700" font-size="13" fill="#ff7fae">EZ</text>` : "";
+    return `<svg viewBox="0 0 120 120" role="img" aria-label="Avatar" xmlns="http://www.w3.org/2000/svg">
+      <defs><clipPath id="${k}"><circle cx="60" cy="60" r="58"/></clipPath></defs>
+      <circle cx="60" cy="60" r="58" fill="${bg}"/><g clip-path="url(#${k})">${stars}
+      <path d="M18 124 Q20 90 60 87 Q100 90 102 124Z" fill="${sc}"/>${jersey}
+      <rect x="54" y="74" width="12" height="12" rx="4" fill="${skin}"/>
+      ${eq.hair === "h-long" ? hair.split("<path")[0] + `<path d="M35 50 Q30 82 38 92 L47 92 Q41 72 42 50Z M85 50 Q90 82 82 92 L73 92 Q79 72 78 50Z" fill="${hc}"/>` : ""}
+      <circle cx="60" cy="56" r="24" fill="${skin}"/>
+      <circle cx="47" cy="64" r="4" fill="#f59ab8" opacity=".55"/><circle cx="73" cy="64" r="4" fill="#f59ab8" opacity=".55"/>
+      <circle cx="51" cy="58" r="2.6" fill="${ink}"/><circle cx="69" cy="58" r="2.6" fill="${ink}"/>
+      <path d="M52 67 Q60 73 68 67" fill="none" stroke="${ink}" stroke-width="2" stroke-linecap="round"/>
+      ${eq.hair === "h-long" ? hairTop : hair}${glasses}${hat}${pet}</g>${frame}</svg>`;
+  }
+  const BOT = { name: "Mint", eq: { hair: "h-curly", hc: "hc-mint", shirt: "s-pink", hat: "hat-none", glasses: "gl-round", pet: "pet-none", bg: "bg-mint", frame: "fr-none" } };
+
+  function paintTop() {
+    $("#coin-n").textContent = S.coins.toLocaleString();
+    $("#me-mini").innerHTML = avatarSVG(S.equip);
+  }
+  $("#me-mini").onclick = () => { location.hash = "#shop"; };
+
+  // ---------- router ----------
+  let cleanup = null;
+  const ROUTES = { club: viewClub, duel: viewDuel, match: viewMatch, hangman: viewHangman, shop: viewShop };
+  function route(e, keepScroll) {
+    if (cleanup) { cleanup(); cleanup = null; }
+    const r = location.hash.slice(1);
+    const name = ROUTES[r] ? r : "club";
+    document.querySelectorAll("nav.tabs a").forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === "#" + name ? "page" : "false"));
+    const v = $("#view"); v.replaceChildren(); ROUTES[name](v); if (!keepScroll) window.scrollTo({ top: 0 });
+  }
+  const redraw = () => route(null, true);
+  window.addEventListener("hashchange", route);
+
+  // ---------- lobby ----------
+  function liveState() {
+    const n = bkk(), start = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate(), 20), end = start + 15 * 60e3, t = n.getTime();
+    if (t >= start && t < end) return { live: true, left: end - t };
+    return { live: false, left: (t < start ? start : start + 864e5) - t };
+  }
+  const hms = (ms) => { const s = Math.max(0, Math.floor(ms / 1000)); return [s / 3600, (s % 3600) / 60, s % 60].map(x => String(Math.floor(x)).padStart(2, "0")).join(":"); };
+
+  function viewClub(v) {
+    v.append(h("p", { class: "note" }, "ต้นแบบสำหรับทดสอบ: ถือว่าคุณเรียนจบคอร์ส TOEIC Foundation แล้ว · ทุกเกมเล่นกับบอทหรือเล่น 2 คนบนเครื่องเดียว · เหรียญเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"));
+    const name = h("input", { id: "nick", value: S.name, maxlength: 16, "aria-label": "ชื่อเล่น", oninput: (e) => { S.name = e.target.value.trim() || "ฉัน"; save(); } });
+    const pct = Math.round(S.day.earned / DAY_CAP * 100);
+    const me = h("section", { class: "card me" },
+      h("div", { html: avatarSVG(S.equip), style: "cursor:pointer", onclick: () => { location.hash = "#shop"; } }),
+      h("div", { class: "grid", style: "gap:8px" },
+        h("label", { for: "nick" }, "ชื่อเล่นที่เพื่อนเห็น"), name,
+        h("div", { class: "row" }, h("span", { class: "pill mint" }, "จบคอร์ส TOEIC Foundation"), h("span", { class: "pill" }, "Season 1 · สัปดาห์ที่ 3")),
+        h("div", { class: "row", style: "justify-content:space-between;font-size:.85rem" }, h("span", { class: "muted" }, "เหรียญที่เก็บวันนี้"), h("span", { class: "mono" }, `${S.day.earned}/${DAY_CAP}`)),
+        h("div", { class: "meter" }, h("i", { style: `width:${pct}%` }))));
+    const cnt = h("div", { class: "count" }), lbl = h("p", { class: "muted" });
+    const live = h("section", { class: "card live grid", style: "gap:10px" },
+      h("p", { class: "eyebrow" }, "EZPZ Live · ทุกวัน 20:00 น."),
+      h("h2", null, "ธีมสัปดาห์นี้: ศัพท์ที่ทำงาน"), lbl, cnt,
+      h("p", { class: "muted", style: "font-size:.88rem" }, "10 ข้อ ข้อละ 10 วินาที ทุกคนตอบพร้อมกัน · เข้าร่วมได้ 20 เหรียญ ท็อป 10% ได้ 100"),
+      h("div", { class: "row" }, h("button", { class: "btn", type: "button", onclick: () => startQuiz({ mode: "crowd" }) }, "ลองรอบซ้อม")));
+    const tick = () => { const s = liveState(); lbl.textContent = s.live ? "กำลังจัดอยู่ จบใน" : "เริ่มในอีก"; cnt.textContent = hms(s.left); };
+    tick(); const iv = setInterval(tick, 1000); cleanup = () => clearInterval(iv);
+
+    const daily = h("section", { class: "card grid", style: "gap:10px" },
+      h("p", { class: "eyebrow" }, "Daily Challenge"), h("h2", null, "5 ข้อของวันนี้"),
+      h("p", { class: "muted" }, "ทุกคนได้ชุดเดียวกันทั้งวัน · 10 เหรียญ ตอบถูกครบ 5 ข้อได้อีก 10"),
+      S.day.daily ? h("p", { class: "pill mint", style: "justify-self:start" }, "วันนี้ทำแล้ว กลับมาใหม่พรุ่งนี้")
+        : h("button", { class: "btn pink", type: "button", style: "justify-self:start", onclick: () => startQuiz({ mode: "daily" }) }, "เริ่ม Daily Challenge"));
+
+    const games = [
+      ["Duel 1v1", "ตอบ 10 ข้อแข่งกับเพื่อน ถูกและเร็วกว่าชนะ", "#duel", "var(--pink-soft)", "var(--pink)", "VS"],
+      ["Collocation Match", "จับคู่คำที่ใช้คู่กัน แข่งกับเวลา", "#match", "var(--mint-soft)", "var(--mint)", "make + ?"],
+      ["Hangman", "ทายคำทีละตัวอักษร ก่อนลูกโป่งแตกหมด", "#hangman", "var(--yellow-soft)", "var(--ink)", "_ _ A _"],
+    ].map(([t, d, href, bg, fg, art]) => h("a", { class: "card game", href, style: "text-decoration:none;color:inherit" },
+      h("div", { class: "art", style: `background:${bg};color:${fg}` }, art), h("h3", null, t), h("p", { class: "muted", style: "font-size:.9rem" }, d)));
+
+    const ledger = h("section", { class: "card grid", style: "gap:10px" }, h("h3", null, "รายการเหรียญล่าสุด"),
+      h("div", { class: "ledger" }, S.ledger.slice(0, 6).map(l => h("div", null,
+        h("span", null, l.why, h("span", { class: "muted", style: "font-size:.8rem" }, " · " + new Date(l.at).toLocaleString("th-TH", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))),
+        h("span", { class: "mono " + (l.amt > 0 ? "plus" : "minus") }, (l.amt > 0 ? "+" : "") + l.amt)))));
+
+    v.append(h("div", { class: "grid g2" }, me, live), h("div", { class: "grid g2" }, daily, ledger),
+      h("h2", null, "เกม"), h("div", { class: "grid g3" }, games));
+  }
+
+  // ---------- quiz engine (Duel vs bot, Daily, Live practice) ----------
+  function pickQs(n, seed) {
+    if (seed == null) return shuffle(C.quiz).slice(0, n);
+    let s = [...seed].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const r = () => (s = (s * 1103515245 + 12345) >>> 0) / 2 ** 32;
+    const a = [...C.quiz]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a.slice(0, n);
+  }
+  function viewDuel(v) {
+    v.append(h("section", { class: "card grid", style: "gap:14px" },
+      h("p", { class: "eyebrow" }, "Duel 1v1"), h("h2", null, "ตอบ 10 ข้อแข่งกัน ถูกได้ 100 แต้ม บวกแต้มความเร็ว"),
+      h("p", { class: "muted" }, "ข้อละ 15 วินาที เหลือเวลากี่วินาทีได้เพิ่มวินาทีละ 5 แต้ม · ชนะได้ 5 เหรียญ · จบแล้วดูเฉลยและเหตุผลได้ทุกข้อ"),
+      h("div", { class: "row" },
+        h("button", { class: "btn pink", type: "button", onclick: () => startQuiz({ mode: "bot" }) }, "เล่นกับบอท Mint"),
+        h("button", { class: "btn ghost", type: "button", onclick: invite }, "ชวนเพื่อน (ดูตัวอย่าง)"))));
+  }
+  function invite() {
+    const code = Array.from({ length: 6 }, () => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 32)]).join("");
+    const msg = `มาเล่น Duel ภาษาอังกฤษกับ ${S.name} ใน EZPZ Club! รหัสห้อง ${code}`;
+    const st = h("p", { class: "status" });
+    const m = h("div", { class: "modal", onclick: (e) => { if (e.target === m) m.remove(); } }, h("div", { class: "card" },
+      h("h2", null, "ชวนเพื่อนมาเล่น"), h("div", { class: "code", "aria-label": "รหัสห้อง" }, code),
+      h("p", { class: "muted" }, "ในแอปจริง เพื่อนกดลิงก์หรือพิมพ์รหัสนี้เพื่อเข้าห้อง แล้วเล่นพร้อมกันได้ทันที เพื่อนที่ยังไม่ได้ซื้อคอร์สเล่นได้วันละ 3 เกม"),
+      h("p", { class: "note" }, "ต้นแบบนี้ยังไม่มีเซิร์ฟเวอร์ รหัสนี้จึงยังใช้เข้าห้องไม่ได้ ระหว่างนี้เล่นกับบอทแทน"),
+      h("div", { class: "row" },
+        h("button", { class: "btn", type: "button", onclick: () => navigator.clipboard.writeText(msg).then(() => { st.textContent = "คัดลอกข้อความชวนแล้ว"; }, () => { st.textContent = msg; }) }, "คัดลอกข้อความชวน"),
+        h("button", { class: "btn ghost", type: "button", onclick: () => m.remove() }, "ปิด")), st));
+    document.body.append(m);
+  }
+
+  function startQuiz({ mode }) {
+    if (cleanup) { cleanup(); cleanup = null; }
+    const v = $("#view"); v.replaceChildren();
+    const cfg = { bot: { n: 10, sec: 15, title: "Duel กับ Mint" }, daily: { n: 5, sec: 20, title: "Daily Challenge" }, crowd: { n: 10, sec: 10, title: "EZPZ Live · รอบซ้อม" } }[mode];
+    const qs = (mode === "daily" ? pickQs(5, today()) : pickQs(cfg.n)).map(q => {
+      const order = shuffle([0, 1, 2, 3]); return { ...q, opts: order.map(i => q.o[i]), key: order.indexOf(0) };
+    });
+    let i = 0, me = 0, bot = 0, timer = null, answered = false;
+    const log = [];
+    const meScore = h("span", { class: "score" }, "0"), botScore = h("span", { class: "score" }, "0");
+    const head = mode === "bot" ? h("div", { class: "quiz-head" },
+      h("div", { class: "player" }, h("div", { class: "av", html: avatarSVG(S.equip) }), h("div", null, h("b", null, S.name), meScore)),
+      h("span", { class: "vs" }, "VS"),
+      h("div", { class: "player right" }, h("div", { class: "av", html: avatarSVG(BOT.eq) }), h("div", null, h("b", null, BOT.name + " (บอท)"), botScore)))
+      : h("div", { class: "row", style: "justify-content:space-between" }, h("h2", null, cfg.title), h("span", null, "แต้ม ", meScore));
+    const qno = h("p", { class: "eyebrow" }), bar = h("i", { style: "width:100%" }), qt = h("p", { class: "qtext" }), opts = h("div", { class: "opts" }),
+      status = h("p", { class: "status" }), after = h("div", { class: "grid", style: "gap:10px" });
+    const box = h("section", { class: "card grid", style: "gap:14px" }, head, qno, h("div", { class: "tbar" }, bar), qt, opts, status, after);
+    v.append(box);
+    cleanup = () => clearInterval(timer);
+
+    function show() {
+      answered = false; after.replaceChildren(); status.textContent = "";
+      const q = qs[i]; qno.textContent = `ข้อ ${i + 1} จาก ${qs.length}`; qt.textContent = q.q;
+      q.botT = rand(3, 13); q.botOk = Math.random() < 0.68;
+      opts.replaceChildren(...q.opts.map((t, k) => h("button", { class: "opt", type: "button", onclick: () => answer(k) }, h("span", { class: "l" }, "ABCD"[k]), h("span", null, t))));
+      const t0 = performance.now(); let botShown = false;
+      clearInterval(timer);
+      timer = setInterval(() => {
+        const el = (performance.now() - t0) / 1000, left = Math.max(0, cfg.sec - el);
+        bar.style.width = (left / cfg.sec * 100) + "%"; bar.classList.toggle("low", left < 4);
+        if (mode === "bot" && !botShown && el > q.botT && q.botT < cfg.sec) { botShown = true; status.textContent = "Mint ตอบแล้ว"; }
+        q.left = left;
+        if (left <= 0) answer(null);
+      }, 100);
+    }
+    function answer(k) {
+      if (answered) return; answered = true; clearInterval(timer);
+      const q = qs[i], left = q.left ?? cfg.sec, ok = k === q.key;
+      const pts = ok ? 100 + Math.round(left) * 5 : 0; me += pts;
+      let bpts = 0;
+      if (mode === "bot") { const bl = cfg.sec - q.botT; bpts = q.botT < cfg.sec && q.botOk ? 100 + Math.round(bl) * 5 : 0; bot += bpts; }
+      log.push({ q, k, ok });
+      [...opts.children].forEach((b, j) => { b.disabled = true; if (j === q.key) b.classList.add("ok"); else if (j === k) b.classList.add("no"); });
+      meScore.textContent = me; botScore.textContent = bot;
+      status.textContent = (k == null ? "หมดเวลา" : ok ? `ถูก! +${pts}` : "ยังไม่ถูก") + (mode === "bot" ? ` · Mint ${bpts ? "ตอบถูก +" + bpts : q.botT >= cfg.sec ? "ตอบไม่ทัน" : "ตอบผิด"}` : "");
+      after.append(h("p", { class: "why" }, q.why));
+      if (mode === "crowd") { const p = Math.round(rand(35, 85)); after.append(h("p", { class: "muted", style: "font-size:.85rem" }, `ผู้เล่นที่ตอบถูก ${p}% (ตัวเลขจำลอง)`), h("div", { class: "crowd" }, h("i", { style: `width:${p}%` }))); }
+      after.append(h("div", { class: "row" }, h("button", { class: "btn", type: "button", onclick: () => { i++; i < qs.length ? show() : finish(); } }, i < qs.length - 1 ? "ข้อต่อไป →" : "ดูผล →")));
+      after.querySelector("button").focus();
+    }
+    function finish() {
+      clearInterval(timer);
+      const right = log.filter(x => x.ok).length;
+      let title, coinLine = "";
+      if (mode === "bot") {
+        title = me > bot ? "คุณชนะ!" : me < bot ? "Mint ชนะรอบนี้" : "เสมอ";
+        if (me > bot) { const g = earn(5, "ชนะ Duel", true); coinLine = coinNote(g, 5); }
+      } else if (mode === "daily") {
+        S.day.daily = true; save();
+        const amt = right === 5 ? 20 : 10; const g = earn(amt, right === 5 ? "Daily Challenge (ถูกครบ 5 ข้อ)" : "Daily Challenge", false);
+        title = `ถูก ${right} จาก 5 ข้อ`; coinLine = coinNote(g, amt);
+      } else {
+        const top = right >= 9; title = `ถูก ${right} จาก 10 ข้อ`;
+        coinLine = `ใน Live จริงจะได้ 20 เหรียญ${top ? " + โบนัสท็อป 10%" : ""} · รอบซ้อมไม่ได้เหรียญ`;
+      }
+      const v2 = $("#view"); v2.replaceChildren(h("section", { class: "card grid", style: "gap:14px" },
+        h("p", { class: "eyebrow" }, cfg.title), h("p", { class: "result-big" }, title),
+        mode === "bot" ? h("p", null, `${S.name} ${me} · Mint ${bot} แต้ม · คุณตอบถูก ${right}/${qs.length}`) : h("p", null, `แต้มรวม ${me}`),
+        coinLine ? h("p", { class: "pill yellow", style: "justify-self:start" }, coinLine) : null,
+        h("div", { class: "row" },
+          mode === "daily" ? h("a", { class: "btn", href: "#club" }, "กลับ Club") : h("button", { class: "btn pink", type: "button", onclick: () => startQuiz({ mode }) }, mode === "bot" ? "Rematch" : "เล่นอีกรอบ"),
+          mode !== "daily" ? h("a", { class: "btn ghost", href: "#club" }, "กลับ Club") : null),
+        h("h3", null, "เฉลยและเหตุผล"),
+        h("div", { class: "review" }, log.map((x, n) => h("details", null,
+          h("summary", null, `${x.ok ? "✓" : "✗"} ข้อ ${n + 1}: ${x.q.q}`),
+          h("p", { style: "margin-top:6px" }, "คำตอบ: ", h("b", null, x.q.opts[x.q.key]), x.k != null && !x.ok ? ` · คุณตอบ: ${x.q.opts[x.k]}` : x.k == null ? " · หมดเวลา" : ""),
+          h("p", { class: "why", style: "margin-top:6px" }, x.q.why))))));
+    }
+    show();
+  }
+
+  // ---------- Collocation Match ----------
+  function viewMatch(v) {
+    const bi = (S.best.lastBoard = ((S.best.lastBoard ?? -1) + 1) % C.boards.length); save();
+    const B = C.boards[bi];
+    const tiles = shuffle(B.pairs.flatMap((p, n) => [{ w: p[0], side: "v", n }, { w: p[1], side: "n", n }]));
+    let sel = null, done = 0, pen = 0, t0 = performance.now(), fin = false;
+    const clock = h("span", { class: "mono", style: "font-size:1.3rem;font-weight:600" }, "0.0 วิ");
+    const toast = h("p", { class: "toast" }, "แตะคำซ้ายมือ (กรอบน้ำเงิน) แล้วแตะคำที่ใช้คู่กัน (กรอบเขียว)");
+    const found = h("div", { class: "ledger" });
+    const board = h("div", { class: "board" });
+    const iv = setInterval(() => { if (!fin) clock.textContent = (((performance.now() - t0) / 1000) + pen).toFixed(1) + " วิ"; }, 100);
+    cleanup = () => clearInterval(iv);
+    tiles.forEach(t => {
+      t.el = h("button", { class: "tile " + t.side, type: "button", "aria-pressed": "false", onclick: () => tap(t) }, t.w);
+      board.append(t.el);
+    });
+    function tap(t) {
+      if (t.done || fin) return;
+      if (!sel || sel.side === t.side) { if (sel) sel.el.setAttribute("aria-pressed", "false"); sel = sel === t ? null : t; if (sel) sel.el.setAttribute("aria-pressed", "true"); return; }
+      const v1 = sel.side === "v" ? sel : t, n1 = sel.side === "v" ? t : sel; sel.el.setAttribute("aria-pressed", "false"); sel = null;
+      const key = `${v1.w}|${n1.w}`;
+      if (v1.n === n1.n) {
+        v1.done = n1.done = true; [v1, n1].forEach(x => { x.el.classList.add("done"); x.el.disabled = true; });
+        const p = B.pairs[v1.n]; done++;
+        toast.className = "toast ok"; toast.textContent = `${p[0]} ${p[1]} = ${p[2]}`;
+        found.prepend(h("div", null, h("span", null, h("b", null, `${p[0]} ${p[1]}`)), h("span", { class: "muted" }, p[2])));
+        if (done === B.pairs.length) end();
+      } else if (B.alt[key]) {
+        toast.className = "toast alt"; toast.textContent = `${v1.w} ${n1.w}: ${B.alt[key]} แต่ในกระดานนี้ ${v1.w} มีคู่อื่นที่ลงตัวกว่า ลองหาใหม่ (ไม่เสียเวลา)`;
+      } else {
+        pen += 3; [v1, n1].forEach(x => { x.el.classList.remove("shake"); void x.el.offsetWidth; x.el.classList.add("shake"); });
+        toast.className = "toast no"; toast.textContent = `${v1.w} ${n1.w} ไม่ใช้คู่กัน${B.trap[key] ? ": " + B.trap[key] : ""} (+3 วินาที)`;
+      }
+    }
+    function end() {
+      fin = true; clearInterval(iv);
+      const secs = (performance.now() - t0) / 1000 + pen, k = "match" + bi, best = S.best[k];
+      if (!best || secs < best) S.best[k] = secs; save();
+      const g = earn(5, "จบ Collocation Match", true);
+      clock.textContent = secs.toFixed(1) + " วิ";
+      toast.className = "toast ok"; toast.textContent = `ครบ 8 คู่ใน ${secs.toFixed(1)} วินาที${best && secs < best ? " · สถิติใหม่!" : best ? ` · สถิติเดิม ${best.toFixed(1)} วิ` : ""} · ${coinNote(g, 5)}`;
+      ctrl.replaceChildren(h("button", { class: "btn pink", type: "button", onclick: () => route() }, "กระดานถัดไป →"), h("a", { class: "btn ghost", href: "#club" }, "กลับ Club"));
+    }
+    const ctrl = h("div", { class: "row" }, h("button", { class: "btn ghost", type: "button", onclick: () => route() }, "เปลี่ยนกระดาน"));
+    v.append(h("section", { class: "card grid", style: "gap:14px" },
+      h("div", { class: "row", style: "justify-content:space-between" }, h("div", null, h("p", { class: "eyebrow" }, "Collocation Match"), h("h2", null, `กระดาน: ${B.name}`)), clock),
+      h("div", { class: "legend" }, h("span", null, "คำกริยา"), h("span", { class: "n" }, "คำที่ใช้คู่กัน")),
+      board, toast, ctrl),
+      h("section", { class: "card grid", style: "gap:10px" }, h("h3", null, "คู่ที่เจอแล้ว"), found));
+  }
+
+  // ---------- Hangman ----------
+  const usedWords = [];
+  function viewHangman(v, mode = "solo") {
+    let pool = C.words.filter(w => !usedWords.includes(w[0])); if (!pool.length) { usedWords.length = 0; pool = C.words; }
+    const [word, th, ex] = pool[Math.floor(Math.random() * pool.length)]; usedWords.push(word);
+    const MAX = 6, guessed = new Set(); let miss = 0, over = false, turn = 0;
+    const pts = [0, 0], names = ["ผู้เล่น 1", "ผู้เล่น 2"];
+    const slots = h("div", { class: "slots", "aria-live": "polite" }), keys = h("div", { class: "keys" }), balloons = h("div", { class: "balloons" });
+    const hint = h("div", { class: "grid", style: "gap:6px" }), msg = h("p", { class: "toast" }), turns = h("div", { class: "turns" });
+    const ctrl = h("div", { class: "row" });
+    const COLORS = ["#e8508a", "#2bb59a", "#f2b630", "#7c9cf0", "#f08a3c", "#a678e8"];
+    function paint() {
+      slots.replaceChildren(...[...word].map(c => h("span", { class: "slot" + (over && !guessed.has(c) ? " miss" : "") }, guessed.has(c) || over ? c : "")));
+      balloons.innerHTML = `<svg viewBox="0 0 360 150" role="img" aria-label="ลูกโป่งเหลือ ${MAX - miss} ลูก">` + COLORS.map((c, n) => {
+        const x = 35 + n * 58, popped = n >= MAX - miss;
+        return popped ? `<g opacity=".55"><path d="M${x - 10} 58 l8 6 -4 8 10 -4 8 6 -2 -10 8 -6" fill="none" stroke="${c}" stroke-width="3"/><path d="M${x} 74 Q${x + 6} 105 ${x} 140" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".5"/></g>`
+          : `<path d="M${x} 74 Q${x + 6} 105 ${x} 140" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".6"/><ellipse cx="${x}" cy="48" rx="21" ry="26" fill="${c}"/><path d="M${x - 4} 74 h8 l-4 -5z" fill="${c}"/><ellipse cx="${x - 7}" cy="38" rx="5" ry="8" fill="#fff" opacity=".35"/>`;
+      }).join("") + `</svg>`;
+      hint.replaceChildren();
+      if (miss >= 3 || over) hint.append(h("p", { class: "pill yellow", style: "justify-self:start" }, "คำใบ้"), h("p", null, "ความหมาย: ", h("b", null, th)), h("p", { class: "muted" }, ex));
+      else hint.append(h("p", { class: "muted", style: "font-size:.88rem" }, `ผิดครบ 3 ครั้งจะได้คำใบ้ · คำนี้มี ${word.length} ตัวอักษร`));
+      if (mode === "duo") turns.replaceChildren(...names.map((n, k) => h("div", { class: "turn" + (k === turn && !over ? " on" : "") }, h("b", null, n), h("span", { class: "mono" }, pts[k] + " แต้ม"))));
+    }
+    function guess(c) {
+      if (over || guessed.has(c)) return;
+      guessed.add(c);
+      const kb = keys.querySelector(`[data-k="${c}"]`); kb.disabled = true;
+      const hits = [...word].filter(x => x === c).length;
+      if (hits) {
+        kb.classList.add("hit");
+        const solved = [...word].every(x => guessed.has(x));
+        if (mode === "duo") { pts[turn] += hits * 10 + (solved ? 30 : 0); msg.className = "toast ok"; msg.textContent = `${names[turn]} เจอ ${c.toUpperCase()} ${hits} ตัว +${hits * 10}${solved ? " และเปิดตัวสุดท้าย +30" : " · ทายต่อได้"}`; }
+        else { msg.className = "toast ok"; msg.textContent = `มี ${c.toUpperCase()} ${hits} ตัว`; }
+        if (solved) return end(true);
+      } else {
+        kb.classList.add("miss"); miss++;
+        msg.className = "toast no"; msg.textContent = `ไม่มี ${c.toUpperCase()} · ลูกโป่งแตก 1 ลูก` + (mode === "duo" ? ` · ตาของ${names[1 - turn]}` : "");
+        if (mode === "duo") turn = 1 - turn;
+        if (miss >= MAX) return end(false);
+      }
+      paint();
+    }
+    function end(won) {
+      over = true; paint();
+      keys.querySelectorAll("button").forEach(b => { b.disabled = true; });
+      let line;
+      if (mode === "duo") {
+        const w = pts[0] === pts[1] ? "เสมอ" : (pts[0] > pts[1] ? names[0] : names[1]) + " ชนะ";
+        line = won ? `เปิดคำครบ! ${w} (${pts[0]} : ${pts[1]})` : `ลูกโป่งแตกหมด คำนี้คือ ${word.toUpperCase()} · ${w} (${pts[0]} : ${pts[1]})`;
+      } else line = won ? `ถูกต้อง! ${word.toUpperCase()} = ${th}` : `ลูกโป่งแตกหมด คำนี้คือ ${word.toUpperCase()} = ${th}`;
+      const g = won ? earn(5, "ชนะ Hangman", true) : 0;
+      msg.className = "toast " + (won ? "ok" : "no"); msg.textContent = line + (won ? " · " + coinNote(g, 5) : "");
+      ctrl.replaceChildren(h("button", { class: "btn pink", type: "button", onclick: () => restart(mode) }, "คำถัดไป →"), h("a", { class: "btn ghost", href: "#club" }, "กลับ Club"));
+      ctrl.querySelector("button").focus();
+    }
+    "abcdefghijklmnopqrstuvwxyz".split("").forEach(c => keys.append(h("button", { class: "key", type: "button", "data-k": c, "aria-label": "ตัวอักษร " + c.toUpperCase(), onclick: () => guess(c) }, c)));
+    const onKey = (e) => { if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest("input")) return; const c = e.key.toLowerCase(); if (/^[a-z]$/.test(c)) guess(c); };
+    document.addEventListener("keydown", onKey);
+    cleanup = () => document.removeEventListener("keydown", onKey);
+    function restart(m) { if (cleanup) { cleanup(); cleanup = null; } const vv = $("#view"); vv.replaceChildren(); viewHangman(vv, m); }
+    const modes = h("div", { class: "row" },
+      h("button", { class: mode === "solo" ? "btn" : "btn ghost", type: "button", "aria-pressed": String(mode === "solo"), onclick: () => restart("solo") }, "เล่นคนเดียว"),
+      h("button", { class: mode === "duo" ? "btn" : "btn ghost", type: "button", "aria-pressed": String(mode === "duo"), onclick: () => restart("duo") }, "2 คน เครื่องเดียว"));
+    ctrl.append(h("button", { class: "btn ghost", type: "button", onclick: () => restart(mode) }, "ข้ามคำนี้"));
+    msg.textContent = mode === "duo" ? "ผลัดกันทายทีละตัว ทายถูกได้ตัวละ 10 แต้มและทายต่อ ผิดเสียตา คนที่เปิดตัวสุดท้ายได้อีก 30" : "แตะตัวอักษร หรือพิมพ์จากคีย์บอร์ด · ผิดได้ 6 ครั้ง";
+    v.append(h("section", { class: "card grid", style: "gap:14px" },
+      h("div", { class: "row", style: "justify-content:space-between" }, h("div", null, h("p", { class: "eyebrow" }, "Hangman"), h("h2", null, "ทายคำศัพท์จากคอร์ส")), modes),
+      mode === "duo" ? turns : null, balloons, slots, hint, keys, msg, ctrl),
+      h("p", { class: "note" }, "ในแอปจริง โหมดเพื่อนเล่นผ่านห้องออนไลน์ และให้เพื่อนคนหนึ่งเลือกคำจากรายการศัพท์ในคอร์สให้อีกคนทายได้"));
+    paint();
+  }
+
+  // ---------- Avatar shop ----------
+  let shopCat = "hair", tryOn = {};
+  function viewShop(v) {
+    const eq = { ...S.equip, ...tryOn };
+    const big = h("div", { class: "big", html: avatarSVG(eq) });
+    const tried = Object.keys(tryOn).length;
+    const preview = h("section", { class: "card preview" }, big, h("b", null, S.name),
+      tried ? h("p", { class: "muted", style: "font-size:.85rem" }, "กำลังลองใส่ ยังไม่ได้ซื้อ") : h("p", { class: "muted", style: "font-size:.85rem" }, "ชุดที่ใส่อยู่"),
+      tried ? h("button", { class: "btn ghost", type: "button", onclick: () => { tryOn = {}; redraw(); } }, "ถอดของที่ลอง") : null,
+      h("p", { class: "note", style: "text-align:left" }, "ได้เหรียญจากการเล่นเท่านั้น ซื้อด้วยเงินไม่ได้ · ไม่มีกล่องสุ่ม ทุกชิ้นเห็นก่อนซื้อ"));
+    const cats = h("div", { class: "cats" }, CATS.map(([id, th]) => h("button", { class: "cat", type: "button", "aria-pressed": String(id === shopCat), onclick: () => { shopCat = id; redraw(); } }, th)));
+    const list = h("div", { class: "items" }, SHOP.filter(x => x.cat === shopCat).map(it => {
+      const owned = S.owned.includes(it.id), on = S.equip[it.cat] === it.id;
+      let btn;
+      if (on) btn = h("button", { class: "btn ghost", type: "button", disabled: true }, "ใส่อยู่");
+      else if (owned) btn = h("button", { class: "btn", type: "button", onclick: () => { S.equip[it.cat] = it.id; delete tryOn[it.cat]; save(); paintTop(); redraw(); } }, "ใส่");
+      else if (it.price == null) btn = h("p", { class: "muted", style: "font-size:.78rem" }, it.earned);
+      else btn = h("button", { class: "btn pink", type: "button", disabled: S.coins < it.price, onclick: () => {
+        spend(it.price, `ซื้อ ${it.name}`); S.owned.push(it.id); S.equip[it.cat] = it.id; delete tryOn[it.cat]; save(); paintTop(); redraw(); } },
+        h("span", { class: "coin", style: "width:18px;height:18px;font-size:.55rem" }, "EZ"), it.price.toLocaleString());
+      return h("div", { class: "item", "data-try": String(tryOn[it.cat] === it.id) },
+        h("button", { class: "mini", type: "button", style: "border:0;background:none;padding:0", "aria-label": "ลองใส่ " + it.name,
+          html: avatarSVG({ ...S.equip, [it.cat]: it.id }), onclick: () => { if (on) delete tryOn[it.cat]; else tryOn[it.cat] = it.id; redraw(); } }),
+        h("span", { class: "nm" }, it.name),
+        h("span", { class: "muted", style: "font-size:.78rem" }, on ? "ใส่อยู่" : owned ? "มีแล้ว" : it.price == null ? "ของรางวัล" : it.price === 0 ? "ฟรี" : `${it.price} เหรียญ`),
+        btn);
+    }));
+    v.append(h("div", null, h("p", { class: "eyebrow" }, "ร้าน Avatar"), h("h2", null, "แตะรูปเพื่อลองใส่ก่อนซื้อ")),
+      h("div", { class: "shop" }, preview, h("section", { class: "card grid", style: "gap:14px" }, cats, list)));
+  }
+
+  paintTop(); route();
+})();
+</script>

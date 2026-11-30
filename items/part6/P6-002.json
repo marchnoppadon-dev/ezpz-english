@@ -1,0 +1,139 @@
+{
+ "set_id": "P6-002",
+ "part": 6,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+ "start_number": 28,
+ "texts": [
+  {
+   "text_id": "P6-002-T01",
+   "text_type": "notice",
+   "domain": "office_facilities",
+   "heading": "Notice to All Tenants: Harbor View Office Tower",
+   "body": "Please be advised that the main elevators in the Harbor View Office Tower will be [1] on Saturday, October 12, from 8:00 A.M. to 6:00 P.M. Technicians will replace the control systems in all four elevators. [2]\n\nDuring this time, tenants who need to enter the building may use the service elevator located [3] the loading dock on Bay Street. We recognize that this work may cause some inconvenience, and we appreciate your patience. Once the work is finished, the elevators will be faster and more [4].\n\nIf you have any questions, please contact the building management office at extension 200.",
+   "items": [
+    {
+     "item_id": "P6-002-01",
+     "part": 6,
+     "skill": "reading",
+     "question_type": "vocabulary_collocation",
+     "blank": 1,
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_facilities",
+     "options": {
+      "A": "uncertain",
+      "B": "unemployed",
+      "C": "unavailable",
+      "D": "unfinished"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "ลิฟต์จะใช้ไม่ได้ในวันที่ซ่อม unavailable = ไม่พร้อมใช้งาน",
+     "distractor_notes_th": {
+      "A": "uncertain = ไม่แน่นอน ไม่เข้ากับวันเวลาที่ระบุชัดเจน",
+      "B": "unemployed = ตกงาน ใช้กับคน",
+      "D": "unfinished = ยังไม่เสร็จ ใช้กับงาน ไม่ใช่ลิฟต์"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P6-002-02",
+     "part": 6,
+     "skill": "reading",
+     "question_type": "sentence_insertion",
+     "blank": 2,
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "office_facilities",
+     "options": {
+      "A": "The elevators were installed only last month.",
+      "B": "The work is expected to take the entire day.",
+      "C": "All tenants must move out of their offices by Friday.",
+      "D": "Visitors may park in the garage free of charge."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "contradiction",
+      "C": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ประโยคก่อนหน้าพูดถึงงานเปลี่ยนระบบควบคุมลิฟต์ และระบุเวลา 8:00-18:00 ประโยคที่บอกว่างานจะใช้เวลาทั้งวันจึงต่อเนื่องที่สุด",
+     "distractor_notes_th": {
+      "A": "ถ้าลิฟต์เพิ่งติดตั้งเดือนที่แล้ว ก็ไม่ต้องเปลี่ยนระบบใหม่",
+      "C": "ผู้เช่ายังเข้าอาคารได้ทางลิฟต์ขนของ ไม่ต้องย้ายออก",
+      "D": "ไม่มีเรื่องที่จอดรถในประกาศ"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P6-002-03",
+     "part": 6,
+     "skill": "reading",
+     "question_type": "preposition",
+     "blank": 3,
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_facilities",
+     "options": {
+      "A": "near",
+      "B": "among",
+      "C": "during",
+      "D": "onto"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "grammar",
+      "C": "grammar",
+      "D": "grammar"
+     },
+     "rationale_th": "located near the loading dock = ตั้งอยู่ใกล้ลานขนถ่ายสินค้า",
+     "distractor_notes_th": {
+      "B": "among ใช้กับกลุ่มหลายสิ่ง",
+      "C": "during ใช้กับช่วงเวลา",
+      "D": "onto ใช้กับการเคลื่อนขึ้นไปบนบางสิ่ง"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P6-002-04",
+     "part": 6,
+     "skill": "reading",
+     "question_type": "word_form",
+     "blank": 4,
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "office_facilities",
+     "options": {
+      "A": "reliability",
+      "B": "reliably",
+      "C": "rely",
+      "D": "reliable"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "word_form",
+      "B": "word_form",
+      "C": "word_form"
+     },
+     "rationale_th": "faster and more ______ ต่อจาก will be ต้องใช้คุณศัพท์คู่กับ faster จึงเป็น reliable",
+     "distractor_notes_th": {
+      "A": "reliability เป็นคำนาม ใช้กับ more ในรูปนี้ไม่ได้",
+      "B": "reliably เป็นกริยาวิเศษณ์ ใช้หลัง be แบบนี้ไม่ได้",
+      "C": "rely เป็นกริยา"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    }
+   ]
+  }
+ ]
+}

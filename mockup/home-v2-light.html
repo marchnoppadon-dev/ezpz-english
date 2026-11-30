@@ -1,0 +1,897 @@
+<meta charset="utf-8">
+<title>EZPZ English</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Kanit:wght@500;600;700&display=swap">
+<style>
+/* Layout: a calm study-desk page for working adults. Navy for trust, white paper cards, the EZPZ pink and
+   mint kept as small accents. Product shown as real UI (result card, lesson map) instead of decoration. */
+:root {
+  --bg: #f6f8fb;        /* page */
+  --surface: #ffffff;   /* cards */
+  --tint: #eef3fb;      /* soft blue panels */
+  --line: #e1e7f0;
+  --ink: #0f1b33;       /* text */
+  --muted: #55627a;
+  --brand: #1d3a8a;     /* navy: buttons, headings accents */
+  --brand-2: #2f55c4;
+  --accent: #e5487f;    /* EZPZ pink */
+  --mint: #109a78;      /* success */
+  --sun: #ffc53d;       /* highlight */
+  --sky: #3b7bf6;       /* listening */
+  --bad: #d23c5a;
+  --f-head: "Kanit", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", "Kanit", system-ui, sans-serif;
+  --r: 16px;
+  --shadow: 0 1px 2px rgb(15 27 51 / .05), 0 8px 24px rgb(15 27 51 / .06);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.7 var(--f-body); overflow-x: hidden; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+a { color: var(--brand-2); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 600; margin: 0; text-wrap: balance; line-height: 1.25; letter-spacing: -.005em; }
+.wrap { max-width: 1140px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-size: .82rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-2); }
+.muted { color: var(--muted); }
+.fine { font-size: .82rem; color: var(--muted); }
+
+/* Buttons */
+.btn { --c: var(--brand); --t: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--c); background: var(--c); color: var(--t);
+  font-weight: 600; font-size: 1rem; padding: 12px 22px; border-radius: 12px; text-decoration: none; transition: background .15s, border-color .15s, transform .15s, box-shadow .15s; }
+.btn:hover:not(:disabled) { --c: var(--brand-2); transform: translateY(-1px); box-shadow: 0 6px 16px rgb(29 58 138 / .22); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.ghost { --t: var(--brand); background: var(--surface); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--brand-2); box-shadow: none; }
+.btn.mint { --c: var(--mint); }
+.btn.mint:hover { --c: #0c8566; }
+.btn .arrow { transition: transform .2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* Nav */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgb(255 255 255 / .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+.logo { font-family: var(--f-head); font-weight: 700; font-size: 1.5rem; letter-spacing: .02em; text-decoration: none; color: var(--ink); display: flex; align-items: baseline; gap: 8px; }
+.logo b { font-weight: 700; }
+.logo b span:nth-child(1) { color: var(--accent); } .logo b span:nth-child(2) { color: var(--mint); }
+.logo b span:nth-child(3) { color: #e8a300; } .logo b span:nth-child(4) { color: var(--sky); }
+.logo small { font-family: var(--f-body); font-weight: 500; font-size: .95rem; color: var(--ink); }
+.links { display: flex; gap: 28px; }
+.links a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: .97rem; }
+.links a:hover { color: var(--ink); }
+.nav .btn { padding: 9px 16px; font-size: .95rem; }
+@media (max-width: 900px) { .links { display: none; } }
+
+/* Hero */
+.hero { padding-block: 56px 48px; background: linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(2rem, 4.4vw, 3.15rem); margin-top: 10px; }
+.hero h1 em { font-style: normal; color: var(--brand); background: linear-gradient(transparent 62%, #ffe6a3 62%); padding: 0 2px; }
+.hero .lead { font-size: 1.12rem; color: var(--muted); margin: 18px 0 24px; max-width: 34em; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.checks { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 8px; color: var(--muted); font-size: .98rem; }
+.checks li { display: flex; gap: 10px; align-items: baseline; }
+.checks li::before { content: "✓"; color: var(--mint); font-weight: 700; }
+@media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+
+/* Product preview card (sample result) */
+.preview { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); padding: 24px; }
+.preview .tag { position: absolute; top: -12px; right: 18px; background: var(--sun); color: var(--ink); font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.preview .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.preview .k { font-size: .82rem; color: var(--muted); }
+.preview .big { font-family: var(--f-head); font-weight: 700; font-size: 2.8rem; line-height: 1; color: var(--brand); }
+.preview .score { text-align: right; }
+.preview .score b { font-family: var(--f-head); font-size: 1.5rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sbars { display: grid; gap: 10px; margin: 20px 0; }
+.sbar { display: grid; grid-template-columns: 6.5em minmax(0, 1fr) 2.4em; gap: 10px; align-items: center; font-size: .92rem; }
+.sbar .tr { height: 8px; background: var(--tint); border-radius: 999px; overflow: hidden; }
+.sbar .tr i { display: block; height: 100%; border-radius: 999px; }
+.sbar b { text-align: right; font-weight: 600; }
+.advice { display: flex; gap: 12px; align-items: center; background: var(--tint); border-radius: 12px; padding: 12px 14px; font-size: .94rem; }
+.advice .mascot { flex: none; width: 44px; height: 44px; }
+
+/* Facts strip */
+.facts { padding-block: 28px; }
+.facts .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; }
+.fact b { display: block; font-family: var(--f-head); font-size: 1.6rem; font-weight: 600; color: var(--brand); line-height: 1.2; }
+.fact span { font-size: .9rem; color: var(--muted); }
+@media (max-width: 760px) { .facts .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Sections */
+section.block { padding-block: 64px 8px; }
+.sec-head { display: grid; gap: 8px; margin-bottom: 28px; max-width: 46em; }
+.sec-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.sec-head p { margin: 0; color: var(--muted); }
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; }
+.step .n { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--tint); color: var(--brand); font-family: var(--f-head); font-weight: 700; margin-bottom: 12px; }
+.step h3 { font-size: 1.12rem; }
+.step p { margin: 6px 0 0; color: var(--muted); font-size: .96rem; }
+.picker { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 24px; }
+@media (max-width: 1100px) { .picker { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pick { display: grid; gap: 8px; align-content: start; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 20px; color: inherit; text-decoration: none; }
+.pick:hover { border-color: var(--brand); }
+.pick .k { font-size: .84rem; color: var(--muted); }
+.pick h3 { font-size: 1.14rem; }
+.pick p { margin: 0; color: var(--muted); font-size: .94rem; }
+.pick .go { color: var(--brand); font-weight: 600; font-size: .94rem; }
+@media (max-width: 860px) { .picker { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 860px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+
+/* Goal cards */
+.goals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 1100px) { .goals { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.goal { --c: var(--brand); text-align: left; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r); padding: 18px; transition: border-color .15s, box-shadow .15s, transform .15s; min-width: 0; }
+.goal:hover { border-color: var(--c); transform: translateY(-2px); box-shadow: var(--shadow); }
+.goal .ico { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 12%, white); margin-bottom: 12px; }
+.goal .ico svg { width: 22px; height: 22px; }
+.goal h3 { font-size: 1.08rem; }
+.goal p { margin: 4px 0 10px; color: var(--muted); font-size: .92rem; }
+.goal .go { font-size: .9rem; font-weight: 600; color: var(--c); }
+.goal[aria-pressed="true"] { border-color: var(--c); background: color-mix(in srgb, var(--c) 6%, white); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 18%, transparent); }
+.goal[aria-pressed="true"] .go::after { content: " · เลือกแล้ว ✓"; }
+.goal-note { margin: 12px 0 0; font-size: .9rem; color: var(--muted); }
+.goal-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.goal-cta[hidden] { display: none; }
+.gov-weeks { display: grid; gap: 10px; margin-top: 12px; }
+.gov-weeks div { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: start; padding: 10px 12px; border-radius: 12px; background: var(--tint); }
+.gov-weeks b { font-family: var(--f-head); color: var(--brand); }
+.gov-weeks span { font-size: .92rem; }
+@media (max-width: 960px) { .goals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Placement test */
+.demo { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+.paper { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; box-shadow: var(--shadow); min-width: 0; }
+.paper .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-size: .88rem; color: var(--muted); }
+.paper .meta b { font-family: var(--f-head); font-weight: 600; color: var(--ink); font-size: 1.02rem; }
+.paper .lvl { background: var(--tint); color: var(--brand); padding: 2px 10px; border-radius: 999px; font-weight: 500; }
+.intro-h { font-size: 1.5rem; margin: 14px 0 10px; }
+.intro-list { margin: 0 0 22px; padding-left: 20px; display: grid; gap: 6px; color: var(--muted); }
+.qtags { display: flex; gap: 6px; flex-wrap: wrap; }
+.skill { background: #fff4d6; color: #7a5300; padding: 2px 10px; border-radius: 999px; font-size: .82rem; font-weight: 500; }
+.qbar { height: 6px; background: var(--tint); border-radius: 999px; margin-top: 12px; overflow: hidden; }
+.qbar i { display: block; height: 100%; width: 0; background: var(--brand-2); transition: width .35s ease; }
+.stem { font-size: 1.2rem; margin: 20px 0; line-height: 1.6; }
+.stem .blank { display: inline-block; min-width: 110px; border-bottom: 2.5px solid var(--brand-2); color: var(--brand); font-weight: 600; text-align: center; }
+.opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 520px) { .opts { grid-template-columns: minmax(0, 1fr); } }
+.opt { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 11px 14px; color: var(--ink); font-size: 1.02rem; transition: border-color .15s, background .15s; }
+.opt:hover:not(:disabled) { border-color: var(--brand-2); background: #f7faff; }
+.opt .dot { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-weight: 600; font-size: .9rem; color: var(--muted); }
+.opt.right { background: #e7f7f1; border-color: var(--mint); } .opt.right .dot { background: var(--mint); border-color: var(--mint); color: #fff; }
+.opt.wrong { background: #fdecef; border-color: var(--bad); } .opt.wrong .dot { background: var(--bad); border-color: var(--bad); color: #fff; }
+.opt:disabled { cursor: default; }
+.opts.letters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.opts.letters.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opts.letters .opt { justify-content: center; }
+.opts.letters .opt .dot { width: 38px; height: 38px; font-size: 1.05rem; }
+.feedback { min-height: 3em; margin-top: 16px; font-size: .98rem; }
+.feedback b { font-family: var(--f-head); font-weight: 600; }
+.paper-foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-top: 8px; }
+.demo-note { font-size: .82rem; color: var(--muted); }
+.skip { background: none; border: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; padding: 6px 0; }
+.skip:hover { color: var(--ink); }
+.media { margin-top: 18px; display: grid; gap: 12px; }
+.media img { border-radius: 12px; border: 1px solid var(--line); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; max-height: 320px; }
+.play { display: inline-flex; align-items: center; gap: 10px; justify-self: start; background: var(--brand); color: #fff; border: 0; border-radius: 999px; padding: 10px 18px; font-weight: 500; }
+.play:disabled { opacity: .45; cursor: default; }
+.play .eq { display: inline-flex; gap: 2px; align-items: end; height: 14px; }
+.play .eq i { width: 3px; background: var(--sun); height: 40%; border-radius: 2px; }
+.play.on .eq i { animation: eq .8s ease-in-out infinite; } .play.on .eq i:nth-child(2) { animation-delay: .2s; } .play.on .eq i:nth-child(3) { animation-delay: .4s; }
+@keyframes eq { 50% { height: 100%; } }
+.listen-hint { font-size: .88rem; color: var(--muted); margin: 0; }
+.transcript { margin-top: 8px; font-size: .9rem; color: var(--muted); background: var(--tint); border-radius: 10px; padding: 8px 12px; }
+
+.meter { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.meter h3 { font-size: 1.1rem; }
+.meter p { margin: 0; color: var(--muted); font-size: .92rem; }
+.stairs { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); align-items: end; gap: 5px; height: 130px; }
+.stairs i { display: block; border-radius: 6px 6px 2px 2px; background: var(--tint); transition: background .3s, transform .3s; position: relative; }
+.stairs i.on { background: #b9cbf3; }
+.stairs i.band { background: #d6e1f8; }
+.stairs i.cur { background: var(--brand-2); transform: translateY(-4px); }
+.stairs i.cur::after { content: "คุณ"; position: absolute; top: -24px; left: 50%; transform: translateX(-50%); color: var(--brand); font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.scale { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); }
+.conf { border-top: 1px solid var(--line); padding-top: 12px; display: grid; gap: 6px; }
+.confbar { height: 8px; border-radius: 999px; background: var(--tint); overflow: hidden; }
+.confbar i { display: block; height: 100%; width: 0; background: var(--mint); transition: width .4s ease; }
+
+/* Result */
+.res-top { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: end; margin-top: 14px; }
+.res-cefr { font-family: var(--f-head); font-weight: 700; font-size: 3.6rem; line-height: 1; color: var(--brand); }
+.res-toeic b { font-family: var(--f-head); font-weight: 600; font-size: 1.6rem; display: block; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.res-toeic span { font-size: .85rem; color: var(--muted); }
+.skills { display: grid; gap: 10px; margin: 20px 0; }
+.srow { display: grid; grid-template-columns: 120px minmax(0, 1fr) 56px; gap: 10px; align-items: center; font-size: .94rem; }
+.srow .track { height: 10px; background: var(--tint); border-radius: 999px; overflow: hidden; }
+.srow .track i { display: block; height: 100%; border-radius: 999px; }
+.srow b { text-align: right; font-weight: 600; }
+.res-note { font-size: .86rem; color: var(--muted); margin: 0 0 16px; }
+.res-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.review { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+.review summary { cursor: pointer; font-weight: 500; color: var(--brand); }
+.review ol { margin: 10px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: .9rem; }
+.review li span { color: var(--muted); }
+.mark-r { color: var(--mint); font-weight: 700; } .mark-w { color: var(--bad); font-weight: 700; } .mark-s { color: var(--muted); font-weight: 700; }
+
+/* Course feature */
+.course-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+@media (max-width: 900px) { .course-feature { grid-template-columns: minmax(0, 1fr); } }
+.inside { list-style: none; padding: 0; margin: 18px 0 24px; display: grid; gap: 12px; }
+.inside li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: start; }
+.inside .i { width: 40px; height: 40px; border-radius: 10px; background: var(--tint); display: grid; place-items: center; color: var(--brand); font-weight: 700; font-family: var(--f-head); }
+.inside b { display: block; font-weight: 600; }
+.inside span { color: var(--muted); font-size: .94rem; }
+.mapcard { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 22px; box-shadow: var(--shadow); }
+.mapcard .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; }
+.mapcard .head b { font-family: var(--f-head); font-weight: 600; font-size: 1.1rem; }
+.weeks { display: grid; gap: 8px; }
+.wk { display: grid; grid-template-columns: 4em repeat(3, minmax(0, 1fr)); gap: 8px; align-items: center; font-size: .85rem; }
+.wk > span { color: var(--muted); }
+.ls { border-radius: 8px; padding: 6px 8px; font-size: .8rem; line-height: 1.3; border: 1px solid var(--line); background: var(--bg); color: var(--muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ls.ready { background: #eef8f4; border-color: #bfe6d8; color: #0b6b53; }
+.ls.free { background: #fff4d6; border-color: #ffd977; color: #6f4c00; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; font-size: .82rem; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+
+.soon { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+@media (max-width: 860px) { .soon { grid-template-columns: minmax(0, 1fr); } }
+.soon article { background: var(--surface); border: 1px dashed #c9d3e3; border-radius: var(--r); padding: 18px; }
+.soon h3 { font-size: 1.02rem; }
+.soon p { margin: 4px 0 0; font-size: .9rem; color: var(--muted); }
+.soon a.open { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid #c9d3e3; border-radius: var(--r); padding: 18px; }
+.soon a.open:hover { border-color: var(--brand); }
+.soon a.open .pill { color: #0d6b52; background: #d7f2e8; }
+.soon a.open .go { display: inline-block; margin-top: 8px; font-size: .88rem; font-weight: 600; color: var(--brand); }
+.soon .pill { display: inline-block; margin-bottom: 8px; font-size: .75rem; font-weight: 600; color: var(--muted); background: var(--tint); padding: 2px 8px; border-radius: 999px; }
+
+/* Plans */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 760px) { .plans { grid-template-columns: minmax(0, 1fr); } }
+.plan { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; min-width: 0; }
+.plan.pro { border: 2px solid var(--brand); box-shadow: var(--shadow); position: relative; }
+.plan.pro::before { content: "เปิดเร็วๆ นี้"; position: absolute; top: -12px; right: 20px; background: var(--brand); color: #fff; font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.plan h3 { font-size: 1.35rem; }
+.plan .sub { margin: 2px 0 14px; color: var(--muted); }
+.plan ul { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 8px; }
+.plan li { display: flex; gap: 10px; align-items: baseline; }
+.plan li::before { content: "✓"; color: var(--mint); font-weight: 700; }
+.plan li.no { color: var(--muted); } .plan li.no::before { content: "–"; color: var(--muted); }
+
+/* FAQ */
+.faq { display: grid; gap: 10px; max-width: 52em; }
+.faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; }
+.faq summary { cursor: pointer; font-weight: 600; padding: 12px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--brand); font-size: 1.3rem; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { margin: 0 0 14px; color: var(--muted); }
+
+/* Final CTA */
+.final { margin-block: 72px 0; background: var(--brand); color: #fff; border-radius: 24px; padding: 40px 32px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; }
+.final h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.final p { margin: 8px 0 0; color: #d6def3; }
+.final .btn { --c: #fff; --t: var(--brand); }
+.final .btn:hover { --c: #fff; box-shadow: 0 6px 16px rgb(0 0 0 / .2); }
+@media (max-width: 760px) { .final { grid-template-columns: minmax(0, 1fr); } }
+
+footer { margin-top: 56px; border-top: 1px solid var(--line); background: var(--surface); padding-block: 28px 40px; font-size: .88rem; color: var(--muted); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
+footer nav a { color: var(--muted); text-decoration: none; }
+footer nav a:hover { color: var(--ink); }
+@media (max-width: 760px) { footer .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="EZPZ English หน้าแรก"><b><span>E</span><span>Z</span><span>P</span><span>Z</span></b><small>English</small></a>
+    <nav class="links" aria-label="เมนูหลัก">
+      <a href="#test">วัดระดับ</a><a href="#course">คอร์ส TOEIC</a><a href="#gov-course">คอร์สสอบราชการ</a><a href="#plans">ฟรีและสมาชิก</a><a href="#faq">คำถามที่พบบ่อย</a>
+    </nav>
+    <a class="btn" href="#test">วัดระดับฟรี</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">แบบทดสอบและคอร์ส TOEIC สำหรับคนไทย</span>
+        <h1>รู้ระดับภาษาอังกฤษของคุณใน 8 นาที แล้วเรียน <em>ตรงจุดที่ต้องเสริม</em></h1>
+        <p class="lead">แบบทดสอบ 15 ข้อปรับความยากตามคำตอบของคุณ บอกระดับ CEFR ช่วงคะแนน TOEIC และทักษะที่ควรเน้น แล้วจัดเส้นทางเรียนให้เฉพาะคุณ</p>
+        <div class="cta">
+          <a class="btn" href="#test">เริ่มวัดระดับฟรี <span class="arrow">→</span></a>
+          <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX" target="_blank" rel="noopener">ลองเรียนบทฟรี</a>
+        </div>
+        <ul class="checks">
+          <li>ไม่ต้องสมัครสมาชิก ไม่มีค่าใช้จ่าย</li>
+          <li>มีข้อ Listening พร้อมเสียงสำเนียง US, UK, AU และ CA</li>
+          <li>ในคอร์สมีเฉลยภาษาไทยทุกข้อ พร้อมเหตุผลว่าทำไมตัวเลือกอื่นผิด</li>
+        </ul>
+      </div>
+      <aside class="preview" aria-label="ตัวอย่างหน้าผลวัดระดับ">
+        <span class="tag">ตัวอย่างผลลัพธ์</span>
+        <div class="row">
+          <div><div class="k">ระดับ CEFR</div><div class="big">B1</div></div>
+          <div class="score"><div class="k">คะแนน TOEIC โดยประมาณ</div><b>420–520</b></div>
+        </div>
+        <div class="sbars">
+          <div class="sbar"><span>Grammar</span><div class="tr"><i style="width:60%;background:var(--accent)"></i></div><b>B1</b></div>
+          <div class="sbar"><span>คำศัพท์</span><div class="tr"><i style="width:52%;background:#e8a300"></i></div><b>B1</b></div>
+          <div class="sbar"><span>Listening</span><div class="tr"><i style="width:30%;background:var(--sky)"></i></div><b>A2</b></div>
+        </div>
+        <div class="advice">
+          <svg class="mascot" viewBox="0 0 320 320" aria-hidden="true"><path d="M70 70 Q 70 46 96 46 L 228 46 Q 258 46 258 76 L 258 196 Q 258 224 228 224 L 128 224 L 82 266 L 96 224 Q 70 224 70 196 Z" fill="#3ef2c2" stroke="#0f1b33" stroke-width="10" stroke-linejoin="round"/><path d="M118 126 Q 132 112 146 126" fill="none" stroke="#0f1b33" stroke-width="10" stroke-linecap="round"/><ellipse cx="200" cy="124" rx="14" ry="17" fill="#0f1b33"/><path d="M136 152 Q 166 196 196 152 Z" fill="#0f1b33"/></svg>
+          <span><b>ควรเน้นการฟัง</b> เริ่มที่บท L02 Part 1 ภาพคน แล้วบทไวยากรณ์ที่คุณทำได้ดีอยู่แล้วข้ามได้ถ้าผ่าน Mini Test</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="ข้อมูลโดยย่อ">
+    <div class="wrap">
+      <div class="fact"><b>15 ข้อ</b><span>วัดระดับแบบปรับความยาก</span></div>
+      <div class="fact"><b>4 สำเนียง</b><span>US, UK, AU, CA ในข้อฟัง</span></div>
+      <div class="fact"><b>24 บท</b><span>คอร์ส TOEIC Foundation 8 สัปดาห์</span></div>
+      <div class="fact"><b>3 บทแรก</b><span>เรียนฟรี ไม่ต้องสมัคร</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">เริ่มอย่างไร</span><h2>3 ขั้น จากไม่รู้ระดับ ไปถึงมีแผนเรียนของตัวเอง</h2></div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>วัดระดับฟรี 8 นาที</h3><p>Grammar, คำศัพท์ และ Listening 15 ข้อ ระบบปรับความยากตามคำตอบ ผลจึงแม่นกว่าการนับข้อถูก</p></div>
+        <div class="step"><div class="n">2</div><h3>ได้เส้นทางเรียนเฉพาะคุณ</h3><p>รู้ว่าบทไหนควรเน้น บทไหนข้ามได้ และใช้เวลาเรียนประมาณกี่ชั่วโมง</p></div>
+        <div class="step"><div class="n">3</div><h3>เรียน ฝึก สอบย่อยทุกบท</h3><p>วิดีโอสั้น เอกสารสรุป ฝึกหู แบบฝึก และ Mini Test จับเวลาเหมือนจริง เห็นความคืบหน้าทุกสัปดาห์</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="goals">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">เป้าหมายของคุณ</span><h2>อยากใช้ภาษาอังกฤษเพื่ออะไร</h2><p>เราแบ่งตามเป้าหมาย ไม่ใช่ตามอายุ เลือกเป้าหมายก่อนทำแบบทดสอบ แล้วแผนเรียนจะตรงกับคุณมากขึ้น</p></div>
+      <div class="goals">
+        <button class="goal" type="button" id="goal-toeic" style="--c: var(--brand)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="color:var(--brand)"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
+          <h3>สอบ TOEIC</h3><p>ข้อสอบแนว TOEIC ครบ 7 Part และคอร์ส Foundation</p><span class="go">เปิดให้แล้ว</span>
+        </button>
+        <button class="goal" type="button" id="goal-uni" style="--c: var(--accent)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" style="color:var(--accent)"><path d="M2 9 L12 4 L22 9 L12 14 Z"/><path d="M6 11 V16 C6 17.5 9 19 12 19 C15 19 18 17.5 18 16 V11"/><path d="M22 9 V14"/></svg></span>
+          <h3>สอบเข้ามหาวิทยาลัย</h3><p>TGAT1 ภาษาอังกฤษ และ A-Level อังกฤษ ในระบบ TCAS</p><span class="go">คอร์ส 16 บทเปิดแล้ว</span>
+        </button>
+        <button class="goal" type="button" id="goal-abroad" style="--c: var(--mint)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="color:var(--mint)"><path d="M3 14 L21 6 L17 20 L12 15 L9 20 L9 14 Z"/></svg></span>
+          <h3>ไปเรียนต่อ</h3><p>อ่านบทความวิชาการ ฟังเลกเชอร์ แนว IELTS Academic</p><span class="go">คอร์ส 12 บทเปิดแล้ว</span>
+        </button>
+        <button class="goal" type="button" id="goal-speak" style="--c: var(--accent)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="color:var(--accent)"><path d="M4 5 H20 V16 H11 L6 20 V16 H4 Z"/></svg></span>
+          <h3>พูดให้คล่อง</h3><p>ออกเสียงที่คนไทยมักพลาด และฝึกพูดทุกวัน</p><span class="go">เร็วๆ นี้</span>
+        </button>
+        <button class="goal" type="button" id="goal-job" style="--c: var(--sky)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="color:var(--sky)"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8 V5 H15 V8"/></svg></span>
+          <h3>สมัครงาน</h3><p>สัมภาษณ์งาน อีเมล และ CV ภาษาอังกฤษ</p><span class="go">คอร์ส 8 บทเปิดแล้ว</span>
+        </button>
+        <button class="goal" type="button" id="goal-gov" style="--c: var(--brand)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" style="color:var(--brand)"><path d="M3 9 L12 4 L21 9 Z"/><path d="M5 9 V18 M9.5 9 V18 M14.5 9 V18 M19 9 V18 M3 20 H21"/></svg></span>
+          <h3>สอบราชการ</h3><p>ภาษาอังกฤษ ภาค ก ของ ก.พ. ท้องถิ่น และครูผู้ช่วย</p><span class="go">คอร์ส 12 บทเปิดแล้ว</span>
+        </button>
+        <button class="goal" type="button" id="goal-kru" style="--c: var(--mint)" aria-pressed="false">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" style="color:var(--mint)"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 9 H13 M7 12 H11"/><path d="M8 20 L12 16 L16 20"/></svg></span>
+          <h3>สอบครูผู้ช่วย</h3><p>วิชาเอกภาษาอังกฤษ ภาค ข: ไวยากรณ์ขั้นสูง สัทศาสตร์ วิธีสอน การวัดผล</p><span class="go">คอร์ส 10 บทเปิดแล้ว</span>
+        </button>
+      </div>
+      <div class="goal-cta" id="uni-cta" hidden>
+        <a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#tgat" target="_blank" rel="noopener">ทำแบบทดสอบ TGAT1 แบบสั้น 30 ข้อ <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#alevel" target="_blank" rel="noopener">A-Level แบบสั้น 30 ข้อ ↗</a>
+        <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#uni" target="_blank" rel="noopener">เปิดคอร์ส TGAT1 + A-Level (16 บท)</a>
+      </div>
+      <div class="goal-cta" id="gov-cta" hidden>
+        <a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#gov" target="_blank" rel="noopener">เปิดคอร์สสอบราชการ <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#kp" target="_blank" rel="noopener">ทำแบบทดสอบ ก.พ. 25 ข้อก่อน</a>
+      </div>
+      <div class="goal-cta" id="abroad-cta" hidden>
+        <a class="btn" href="https://claude.ai/artifact/8xWY5PSyAdnRrey2e3QnTt" target="_blank" rel="noopener">เปิดคอร์สไปเรียนต่อ (12 บท) <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="https://claude.ai/artifact/8xWY5PSyAdnRrey2e3QnTt#abroadtest" target="_blank" rel="noopener">ทำแบบวัดพื้นฐาน 24 ข้อก่อน</a>
+      </div>
+      <div class="goal-cta" id="job-cta" hidden>
+        <a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#job" target="_blank" rel="noopener">เปิดคอร์ส Job Ready English (8 บท) <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#j01" target="_blank" rel="noopener">เรียนบทแรกฟรี: แนะนำตัวในการสัมภาษณ์</a>
+      </div>
+      <div class="goal-cta" id="kru-cta" hidden>
+        <a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#kru" target="_blank" rel="noopener">เปิดคอร์สครูผู้ช่วย วิชาเอกอังกฤษ (10 บท) <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#krutest" target="_blank" rel="noopener">ทำแบบวัดพื้นฐาน 30 ข้อก่อน</a>
+      </div>
+      <p class="goal-note">ตอนนี้เปิดคอร์สแล้ว 6 เส้นทาง: สอบ TOEIC สอบราชการ สอบครูผู้ช่วย (วิชาเอกอังกฤษ) สอบเข้ามหาวิทยาลัย (TGAT1 + A-Level) สมัครงาน และไปเรียนต่อ เป้าหมายอื่นจะตามมา เลือกไว้ได้เลย เราจะแจ้งเมื่อเปิด</p>
+    </div>
+  </section>
+
+  <section class="block" id="test">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">เลือกแบบทดสอบ</span><h2>แบบทดสอบฟรี 8 แบบ ไม่ต้องสมัคร</h2><p>ตอบถูก ข้อต่อไปจะยากเท่าเดิมหรือยากขึ้น ตอบผิด ข้อต่อไปจะง่ายลง ระบบคำนวณระดับใหม่ทุกข้อ ผลจึงไม่ได้มาจากการนับข้อถูกอย่างเดียว</p></div>
+      <div class="picker" aria-label="เลือกแบบทดสอบ">
+        <a class="pick" href="#paper">
+          <span class="k">เร็ว · 15 ข้อ · ประมาณ 8 นาที</span>
+          <h3>วัดระดับ CEFR + TOEIC โดยประมาณ</h3>
+          <p>Grammar, คำศัพท์ และ Listening ปรับความยากตามคำตอบ เหมาะสำหรับรู้ระดับคร่าวๆ และรับเส้นทางเรียน</p>
+          <span class="go">ทำด้านล่างนี้ ↓</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#short" target="_blank" rel="noopener">
+          <span class="k">กลาง · 40 ข้อ · ประมาณ 30 นาที</span>
+          <h3>TOEIC แบบสั้น ครบ 7 Part</h3>
+          <p>Listening 20 ข้อ และ Reading 20 ข้อ รูปแบบเหมือนข้อสอบจริง ได้คะแนน TOEIC โดยประมาณ พร้อมช่วงคะแนนและ Part ที่ควรทวน</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#l24" target="_blank" rel="noopener">
+          <span class="k">เต็ม · 200 ข้อ · ประมาณ 2 ชั่วโมง</span>
+          <h3>TOEIC Full Mock ครบ 7 Part</h3>
+          <p>Listening 100 ข้อ ฟังได้ครั้งเดียว และ Reading 100 ข้อ จับเวลา 75 นาที ได้คะแนน L/R โดยประมาณและ Part ที่ควรทวน</p>
+          <span class="go">เปิดในหน้าบทเรียน ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#tgat" target="_blank" rel="noopener">
+          <span class="k">สอบเข้ามหาวิทยาลัย · 30 ข้อ · 30 นาที</span>
+          <h3>TGAT1 ภาษาอังกฤษ แบบสั้น</h3>
+          <p>ถาม-ตอบ บทสนทนา เติมข้อความ และอ่านจับใจความ ครบทุกแบบข้อของ TGAT1 ได้คะแนนโดยประมาณจาก 100 เทียบกับค่าเฉลี่ยประเทศ 40 คะแนน</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#alevel" target="_blank" rel="noopener">
+          <span class="k">สอบเข้ามหาวิทยาลัย · 30 ข้อ · 35 นาที</span>
+          <h3>A-Level ภาษาอังกฤษ แบบสั้น</h3>
+          <p>ฟัง-พูด อ่าน (โฆษณา รีวิว ตาราง บทความยาว) และเขียน (เติมข้อความ เรียงประโยค) ได้คะแนนโดยประมาณจาก 100 เทียบกับค่าเฉลี่ยประเทศ 42 คะแนน</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#kp" target="_blank" rel="noopener">
+          <span class="k">สอบราชการ · 25 ข้อ · 30 นาที</span>
+          <h3>ภาษาอังกฤษแนวสอบ ก.พ.</h3>
+          <p>บทสนทนา ไวยากรณ์ คำศัพท์ และการอ่าน 4 หมวดเหมือนภาค ก รู้ว่าห่างเกณฑ์ผ่าน 13 ข้อแค่ไหน และหมวดไหนควรทวน ต่อด้วยคอร์สสอบราชการ 12 บท</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#krutest" target="_blank" rel="noopener">
+          <span class="k">สอบครูผู้ช่วย · 30 ข้อ · 40 นาที</span>
+          <h3>ครูผู้ช่วย วิชาเอกภาษาอังกฤษ</h3>
+          <p>ไวยากรณ์ขั้นสูง คำศัพท์ สัทศาสตร์ วิธีสอนและการวัดผล บทสนทนา และการอ่านเชิงวิชาการ แนวภาค ข รู้ว่าห่างเกณฑ์ 60% แค่ไหน ต่อด้วยคอร์ส 10 บท</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+        <a class="pick" href="https://claude.ai/artifact/8xWY5PSyAdnRrey2e3QnTt#abroadtest" target="_blank" rel="noopener">
+          <span class="k">ไปเรียนต่อ · 24 ข้อ · 30 นาที</span>
+          <h3>อ่านวิชาการแนว IELTS</h3>
+          <p>บทความวิชาการ (True/False/Not Given, heading) คำศัพท์วิชาการ และภาษาสำหรับเขียน รู้ว่าพร้อมเริ่มเตรียม IELTS 6.0+ หรือยัง ต่อด้วยคอร์ส 12 บท</p>
+          <span class="go">เปิดแบบทดสอบ ↗</span>
+        </a>
+      </div>
+      <div class="demo">
+        <div class="paper" id="paper">
+          <div id="pt-intro">
+            <div class="meta"><b>Placement test</b><span class="lvl">15 ข้อ · ประมาณ 8 นาที</span></div>
+            <h3 class="intro-h">รู้ระดับภาษาอังกฤษของคุณใน 8 นาที</h3>
+            <ul class="intro-list">
+              <li>Grammar 6 ข้อ, คำศัพท์ 3 ข้อ และ Listening 6 ข้อ คละกัน</li>
+              <li>ข้อ Listening ฟังได้ 2 ครั้ง ใส่หูฟังจะชัดที่สุด</li>
+              <li>ถ้าไม่รู้จริงๆ กด "ไม่รู้ ข้ามไป" ได้ ผลจะแม่นกว่าการเดา</li>
+            </ul>
+            <div class="paper-foot"><span class="demo-note">ข้อสอบแนว TOEIC ที่ EZPZ เขียนขึ้นเอง</span><button class="btn" type="button" id="pt-start">เริ่มทำแบบทดสอบ <span class="arrow">→</span></button></div>
+          </div>
+          <div id="pt-q" hidden>
+            <div class="meta"><b id="q-no">ข้อ 1 / 15</b><span class="qtags"><span class="skill" id="q-skill"></span><span class="lvl" id="q-lvl"></span></span></div>
+            <div class="qbar"><i id="q-bar"></i></div>
+            <div id="q-media"></div>
+            <p class="stem" id="q-stem"></p>
+            <div class="opts" id="q-opts" role="group" aria-label="ตัวเลือกคำตอบ"></div>
+            <div class="feedback" id="q-feedback" aria-live="polite"></div>
+            <div class="paper-foot">
+              <button class="skip" type="button" id="q-skip">ไม่รู้ ข้ามไป</button>
+              <button class="btn" type="button" id="q-next" hidden>ข้อต่อไป <span class="arrow">→</span></button>
+            </div>
+          </div>
+          <div id="pt-result" hidden></div>
+        </div>
+        <aside class="meter" aria-label="ระดับระหว่างทำแบบทดสอบ">
+          <h3>ระดับของคุณตอนนี้</h3>
+          <div class="stairs" id="stairs"></div>
+          <div class="scale"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span></div>
+          <p id="meter-msg">ระบบเริ่มที่ระดับ B1 แล้วขยับตามคำตอบของคุณทุกข้อ</p>
+          <div class="conf"><span class="fine">ความแม่นยำของผล</span><div class="confbar"><i id="conf-bar"></i></div><span class="fine" id="conf-text">ยังไม่มีข้อมูล</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="course">
+    <div class="wrap">
+      <div class="course-feature">
+        <div>
+          <span class="eyebrow">คอร์สแรกของ EZPZ</span>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:6px">TOEIC Foundation</h2>
+          <p style="margin:6px 0 0;font-size:1.12rem;font-weight:500">ปูพื้นให้แน่น ก่อนลุยคะแนน</p>
+          <p class="muted" style="margin:10px 0 0">สำหรับคนที่ได้ระดับ A2 ถึงต้น B1 (TOEIC ประมาณ 250–540) และอยากได้ 550 ขึ้นไป 8 สัปดาห์ สัปดาห์ละ 3 บท บทละประมาณ 45 นาที</p>
+          <ul class="inside">
+            <li><span class="i">▶</span><div><b>วิดีโอสั้น 8–12 นาที</b><span>อธิบายวิธีคิด และสาธิตทำข้อสอบจับเวลาจริง</span></div></li>
+            <li><span class="i">≡</span><div><b>เอกสารสรุป 1–2 หน้า</b><span>กฎ ตาราง และคำศัพท์ ไว้เปิดทบทวนก่อนสอบ</span></div></li>
+            <li><span class="i">♪</span><div><b>ฝึกหู ปรับความเร็วได้</b><span>แยกเสียงคล้าย ฟังแล้วพิมพ์ตาม ทั้ง 1.0x และ 0.8x</span></div></li>
+            <li><span class="i">✓</span><div><b>แบบฝึกปรับระดับ + Mini Test</b><span>เฉลยทันทีทีละข้อ แล้วสอบย่อยจับเวลา ผ่านแล้วไปบทต่อไป</span></div></li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX" target="_blank" rel="noopener">เปิดคอร์สและเรียนบทฟรี <span class="arrow">→</span></a></div>
+        </div>
+        <div class="mapcard" aria-label="แผนที่คอร์ส 8 สัปดาห์">
+          <div class="head"><b>แผนที่คอร์ส 8 สัปดาห์</b><span class="fine">เปิดครบ 24 บท</span></div>
+          <div class="weeks" id="weeks"></div>
+          <div class="legend"><span><i style="background:#ffd977"></i>เรียนฟรี</span><span><i style="background:#bfe6d8"></i>เปิดให้ลองแล้ว</span></div>
+        </div>
+      </div>
+
+      <div class="course-feature" id="gov-course" style="margin-top:48px">
+        <div>
+          <span class="eyebrow">คอร์สใหม่</span>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:6px">ภาษาอังกฤษสอบราชการ</h2>
+          <p style="margin:6px 0 0;font-size:1.12rem;font-weight:500">ก.พ. ท้องถิ่น ครูผู้ช่วย ผ่านเกณฑ์ใน 4 สัปดาห์</p>
+          <p class="muted" style="margin:10px 0 0">ภาษาอังกฤษภาค ก ต้องถูก 13 จาก 25 ข้อ และต้องผ่านแยกจากวิชาอื่น คอร์สนี้ตั้งเป้า 16 ข้อเพื่อให้มีระยะเผื่อ 12 บท บทละประมาณ 40 นาที</p>
+          <ul class="inside">
+            <li><span class="i">⚡</span><div><b>ทริคทำข้อสอบโดยไม่ต้องแปลทั้งข้อ</b><span>ข้อบทสนทนาและไวยากรณ์ตอบได้จากสำนวนตายตัวและโครงสร้างประโยค</span></div></li>
+            <li><span class="i">✓</span><div><b>เฉลยทุกตัวเลือก</b><span>บอกว่าทำไมข้อที่ถูกถึงถูก และทำไมแต่ละตัวที่เหลือถึงผิด</span></div></li>
+            <li><span class="i">≡</span><div><b>ศัพท์ราชการ 60 คำ</b><span>เอกสาร งบประมาณ การประชุม และบุคลากร</span></div></li>
+            <li><span class="i">◷</span><div><b>Mock 25 ข้อ 2 ชุด + แผน 7 วันก่อนสอบ</b><span>จับเวลา 30 นาทีเหมือนจริง พร้อมผลแยกหมวด</span></div></li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#gov" target="_blank" rel="noopener">เปิดคอร์สและเรียนบทฟรี <span class="arrow">→</span></a>
+            <a class="btn ghost" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#kp" target="_blank" rel="noopener">ทำแบบทดสอบ 25 ข้อก่อน</a></div>
+        </div>
+        <div class="mapcard" aria-label="แผนคอร์ส 4 สัปดาห์">
+          <div class="head"><b>แผนคอร์ส 4 สัปดาห์</b><span class="fine">เปิดครบ 12 บท · G01–G02 ฟรี</span></div>
+          <div class="gov-weeks">
+            <div><b>W1</b><span>รู้จักข้อสอบ + แบบทดสอบก่อนเรียน · บทสนทนา 1 · Tense</span></div>
+            <div><b>W2</b><span>ประธาน-กริยาและ passive · ศัพท์ราชการ 60 คำ · อ่านประกาศและอีเมล</span></div>
+            <div><b>W3</b><span>บทสนทนา 2 · If, modal, who/which · เดาความหมายศัพท์</span></div>
+            <div><b>W4</b><span>อ่านลึก · บริหารเวลา · Mock 2 ชุด + แผน 7 วัน</span></div>
+          </div>
+          <p class="fine" style="margin:12px 0 0">ข้อสอบทุกข้อ EZPZ แต่งขึ้นใหม่ตามขอบเขตเนื้อหา ไม่ใช่ข้อสอบจริงของสำนักงาน ก.พ.</p>
+        </div>
+      </div>
+
+      <div class="soon" aria-label="คอร์สก่อนและหลัง TOEIC Foundation">
+        <a class="open" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#starter" target="_blank" rel="noopener"><span class="pill">เปิดแล้ว · ก่อน Foundation</span><h3>EZPZ Starter</h3><p>12 บท 4 สัปดาห์ สำหรับคนที่ผลวัดระดับต่ำกว่า A2 ปูพื้น tense ตัวเลข คำถามสั้น และศัพท์ที่ทำงาน ปิดท้ายด้วยแบบทดสอบ 30 ข้อ</p><span class="go">เรียน S01–S02 ฟรี ↗</span></a>
+        <a class="open" href="https://claude.ai/artifact/VX2jemmTfvgYBxTba9C3hL" target="_blank" rel="noopener"><span class="pill">เปิดแล้ว · หลัง Foundation</span><h3>TOEIC Booster 550 → 750+</h3><p>16 บท 8 สัปดาห์ แก้คะแนนรั่ว: Part 2 ตอบอ้อม ข้ออนุมาน ข้อกราฟิก ไวยากรณ์ B2 และ Part 7 ให้ทันเวลา</p><span class="go">เรียน B01–B02 ฟรี ↗</span></a>
+        <a class="open" href="https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#job" target="_blank" rel="noopener"><span class="pill">เปิดแล้ว · ต่อยอดหลังเรียน</span><h3>Job Ready English</h3><p>8 บท 4 สัปดาห์ แนะนำตัว STAR คุยเงินเดือน อีเมลงาน cover letter ภาษาใน CV และโทรศัพท์/ประชุม</p><span class="go">เรียน J01–J02 ฟรี ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="plans">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">ฟรีและสมาชิก</span><h2>เริ่มฟรีได้เลย อัปเกรดเมื่อพร้อมสอบจริง</h2></div>
+      <div class="plans">
+        <div class="plan">
+          <h3>ฟรี</h3><p class="sub">ฝึกสบายๆ ไม่จับเวลา</p>
+          <ul>
+            <li>แบบทดสอบวัดระดับแบบปรับระดับ</li>
+            <li>บทเรียน TOEIC Foundation 3 บทแรก</li>
+            <li>ข้อสอบแนว TOEIC ชุดก่อนๆ พร้อมเฉลยภาษาไทย</li>
+            <li class="no">ข้อสอบชุดใหม่ จับเวลาจริง</li>
+            <li class="no">Full Mock 200 ข้อ</li>
+          </ul>
+          <a class="btn ghost" href="#test">เริ่มฟรี</a>
+        </div>
+        <div class="plan pro">
+          <h3>สมาชิก</h3><p class="sub">ซ้อมให้เหมือนวันสอบจริง</p>
+          <ul>
+            <li>คอร์ส TOEIC Foundation ครบ 24 บท</li>
+            <li>ข้อสอบชุดใหม่ทุกเดือน จับเวลาจริง</li>
+            <li>Full Mock 200 ข้อ ประเมินคะแนน 10–990</li>
+            <li>Listening ฟังได้ครั้งเดียว เหมือนห้องสอบ</li>
+            <li>ดูพัฒนาการรายสัปดาห์</li>
+          </ul>
+          <span class="fine">ช่วงทดลองนี้ยังไม่เปิดขาย ผู้ทดสอบที่ส่งผลจะได้รับแจ้งก่อนใคร</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">คำถามที่พบบ่อย</span><h2>ก่อนเริ่ม อาจอยากรู้เรื่องนี้</h2></div>
+      <div class="faq">
+        <details><summary>ข้อสอบนี้เป็นข้อสอบ TOEIC จริงไหม</summary><p>ไม่ใช่ครับ เป็นข้อสอบแนว TOEIC ที่ EZPZ เขียนขึ้นใหม่ทั้งหมด รูปแบบ ความยาก และเวลาเลียนแบบข้อสอบจริง แต่ไม่ได้ใช้ข้อสอบหรือเนื้อหาของ ETS และ EZPZ ไม่ได้เกี่ยวข้องกับ ETS</p></details>
+        <details><summary>ผลวัดระดับแม่นแค่ไหน</summary><p>จากการจำลองผู้สอบ 2,800 คน ประมาณ 85% ได้ผลห่างจากระดับจริงไม่เกิน 1 ขั้น ช่วงคะแนน TOEIC ที่แสดงจึงเป็นช่วง ไม่ใช่ตัวเลขเดียว ระหว่างช่วงทดลองเราจะใช้ผลของผู้ทดสอบจริงปรับความยากของแต่ละข้อให้แม่นขึ้น</p></details>
+        <details><summary>ต้องสมัครสมาชิกหรือจ่ายเงินไหม</summary><p>ไม่ต้อง วัดระดับและเรียน 3 บทแรกได้ฟรี ถ้าอยากได้ผลละเอียดและแผนเรียนส่วนตัว กดปุ่ม "รับผลละเอียด + แผนเรียน" ในหน้าผล แล้วกรอกช่องทางติดต่อ</p></details>
+        <details><summary>ข้อมูลของฉันถูกเก็บอย่างไร</summary><p>หน้าเว็บไม่เก็บข้อมูลส่วนตัวของคุณ ความคืบหน้าการเรียนเก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น ข้อมูลที่ส่งมาให้เรามีเฉพาะสิ่งที่คุณกรอกในแบบฟอร์มเอง โดยต้องติ๊กยินยอมก่อน และถอนความยินยอมได้ทุกเมื่อ</p></details>
+        <details><summary>เปิดเสียงข้อ Listening ไม่ได้ ทำอย่างไร</summary><p>ลองกดปุ่มเล่นเสียงอีกครั้ง เช็กว่ามือถือไม่ได้เปิดโหมดเงียบ หรือลองเปิดในเบราว์เซอร์อื่น ถ้ายังไม่ได้ แจ้งเราในแบบฟอร์มพร้อมบอกรุ่นมือถือ</p></details>
+      </div>
+
+      <div class="final">
+        <div><h2>พร้อมแล้ว เริ่มจากรู้ระดับของตัวเอง</h2><p>ใช้เวลา 8 นาที ฟรี และได้เส้นทางเรียนเฉพาะคุณทันที</p></div>
+        <a class="btn" href="#test">เริ่มวัดระดับฟรี <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top" style="font-size:1.2rem"><b><span>E</span><span>Z</span><span>P</span><span>Z</span></b><small>English</small></a>
+      <p style="margin:8px 0 0">ภาษาอังกฤษง่ายนิดเดียว มาเรียนด้วยกัน · เว็บไซต์ต้นแบบช่วงทดลอง</p>
+      <p style="margin:6px 0 0">TOEIC is a registered trademark of ETS. EZPZ is not affiliated with ETS.</p>
+    </div>
+    <nav aria-label="ลิงก์ท้ายหน้า"><a href="#test">วัดระดับ</a><a href="#course">คอร์ส</a><a href="#gov-course">คอร์สสอบราชการ</a><a href="#plans">ฟรีและสมาชิก</a><a href="#faq">คำถามที่พบบ่อย</a></nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Goal cards: remember the pick (sent with the result)
+  document.querySelectorAll(".goal").forEach(card => card.addEventListener("click", () => {
+    document.querySelectorAll(".goal").forEach(c => c.setAttribute("aria-pressed", String(c === card)));
+    document.getElementById("gov-cta").hidden = card.id !== "goal-gov"; // the ก.พ. goal has its own course
+    document.getElementById("uni-cta").hidden = card.id !== "goal-uni"; // TCAS goal: free TGAT1 test (course in progress)
+    document.getElementById("kru-cta").hidden = card.id !== "goal-kru"; // ครูผู้ช่วย วิชาเอกอังกฤษ course + free diagnostic
+    document.getElementById("job-cta").hidden = card.id !== "goal-job"; // Job Ready English course
+    document.getElementById("abroad-cta").hidden = card.id !== "goal-abroad"; // Study Abroad course (own artifact)
+  }));
+
+  // Course map preview (8 weeks x 3 lessons): free / ready / in progress
+  const LESSONS = ["รู้จัก TOEIC", "Part 1 ภาพคน", "ชนิดของคำ", "Part 1 สิ่งของ", "Tense", "ศัพท์ออฟฟิศ 1", "Part 2 Wh-", "ประธาน-กริยา", "Part 2 กับดัก",
+    "Part 2 Yes/No", "บุพบท-คำเชื่อม", "ศัพท์ออฟฟิศ 2", "Part 3 ใจความ", "Relative clause", "Part 3 รายละเอียด", "Part 4 ประเภททอล์ก", "Part 6 ย่อหน้า", "Part 4 ความหมายแฝง",
+    "Part 7 อ่านเร็ว", "Part 7 NOT/อนุมาน", "Part 7 หลายบทความ", "Paraphrase", "บริหารเวลา", "Full Mock"];
+  const weeks = document.getElementById("weeks");
+  for (let w = 0; w < 8; w++) {
+    const row = document.createElement("div"); row.className = "wk";
+    const lab = document.createElement("span"); lab.textContent = `สัปดาห์ ${w + 1}`; row.append(lab);
+    for (let k = 0; k < 3; k++) {
+      const n = w * 3 + k; const c = document.createElement("span");
+      c.className = "ls" + (n < 3 ? " free" : n < 24 ? " ready" : "");
+      c.textContent = `L${String(n + 1).padStart(2, "0")} ${LESSONS[n]}`; c.title = c.textContent;
+      row.append(c);
+    }
+    weeks.append(row);
+  }
+
+  // ---------- Placement test: 15 adaptive items ----------
+  // Scoring: a 3-parameter IRT model over a grid of abilities (EAP estimate after every answer).
+  // Item difficulty comes from the item's level (1-9). Guessing is built in (25-33% chance),
+  // "I don't know" counts as wrong without the guessing allowance, and very fast answers count half.
+  const $ = (id) => document.getElementById(id);
+  const PLAN = ["grammar", "listening", "grammar", "vocab", "listening", "grammar", "listening", "grammar",
+                "vocab", "listening", "grammar", "listening", "grammar", "vocab", "listening"];
+  const SKILL_TH = { grammar: "Grammar", vocab: "คำศัพท์", listening: "Listening" };
+  const SKILL_COLOR = { grammar: "var(--accent)", vocab: "#e8a300", listening: "var(--sky)" };
+  const A = 1.3, START_LEVEL = 4;
+  const bOf = (L) => (L - 5) * 0.8;
+  const GRID = []; for (let t = -4; t <= 4.0001; t += 0.05) GRID.push(t);
+  const PRIOR = GRID.map(t => Math.exp(-0.5 * ((t - bOf(START_LEVEL) - 0.4) / 1.5) ** 2));
+  const guess = (it) => (it.options.length === 3 ? 0.27 : 0.2);
+  const p3 = (t, it) => guess(it) + (1 - guess(it)) / (1 + Math.exp(-A * (t - bOf(it.level))));
+  const p2 = (t, it) => 1 / (1 + Math.exp(-A * (t - bOf(it.level))));
+
+  function estimate(rs) {
+    const post = PRIOR.slice();
+    rs.forEach(r => GRID.forEach((t, i) => {
+      const p = r.result === "right" ? p3(t, r.item) : r.result === "wrong" ? 1 - p3(t, r.item) : 1 - p2(t, r.item);
+      post[i] *= Math.pow(Math.max(p, 1e-9), r.w);
+    }));
+    const z = post.reduce((s, v) => s + v, 0);
+    const m = post.reduce((s, v, i) => s + v * GRID[i], 0) / z;
+    const sd = Math.sqrt(post.reduce((s, v, i) => s + v * (GRID[i] - m) ** 2, 0) / z);
+    return { level: Math.min(9, Math.max(1, m / 0.8 + 5)), sdLevel: sd / 0.8 };
+  }
+  const cefrOf = (L) => L < 1.5 ? "A1" : L < 3.5 ? "A2" : L < 5.5 ? "B1" : L < 7.5 ? "B2" : "C1";
+  const TOEIC = [[1, 100], [2, 200], [3, 300], [4, 450], [5, 550], [6, 650], [7, 785], [8, 900], [9, 970]];
+  function toeicOf(L) {
+    L = Math.min(9, Math.max(1, L));
+    for (let i = 0; i < TOEIC.length - 1; i++) {
+      const [l0, s0] = TOEIC[i], [l1, s1] = TOEIC[i + 1];
+      if (L <= l1) return Math.round((s0 + (s1 - s0) * (L - l0) / (l1 - l0)) / 5) * 5;
+    }
+    return 970;
+  }
+
+  let pool = [], rs = [], used = new Set(), cur = null, shownAt = 0, plays = 0, answered = false, audio = null;
+  const stairs = $("stairs");
+  for (let i = 1; i <= 9; i++) { const b = document.createElement("i"); b.style.height = `${12 + i * 9}%`; stairs.append(b); }
+  function paintMeter() {
+    const est = rs.length ? estimate(rs) : { level: START_LEVEL, sdLevel: 2.2 };
+    const c = Math.round(est.level);
+    [...stairs.children].forEach((b, i) => {
+      const L = i + 1;
+      b.className = L === c ? "cur" : Math.abs(L - est.level) <= est.sdLevel ? "band" : L < c ? "on" : "";
+    });
+    const conf = Math.max(0, Math.min(1, (2.2 - est.sdLevel) / 1.6));
+    $("conf-bar").style.width = `${Math.round(conf * 100)}%`;
+    const ended = rs.length >= PLAN.length;
+    $("conf-text").textContent = !rs.length ? "ยังไม่มีข้อมูล"
+      : est.sdLevel < 0.75 ? "สูง ผลค่อนข้างนิ่งแล้ว"
+      : est.sdLevel < 1.15 ? (ended ? "ปานกลาง ผลจริงอาจคลาดได้ประมาณครึ่งระดับ" : "ปานกลาง ทำต่ออีกนิดจะแม่นขึ้น")
+      : (ended ? "ค่อนข้างต่ำ คำตอบยังขึ้นลง ลองทำใหม่อีกรอบ" : "ยังต่ำ ระบบกำลังหาระดับของคุณ");
+    return est;
+  }
+
+  function pick(skill) {
+    let cands = pool.filter(it => it.skill === skill && !used.has(it.id));
+    const target = rs.length ? estimate(rs).level : START_LEVEL;
+    const last = rs[rs.length - 1];
+    if (last) {
+      const L = last.item.level;
+      const dir = last.result === "right" ? cands.filter(c => c.level >= L) : cands.filter(c => c.level < L);
+      if (dir.length) cands = dir;
+      else cands = [cands.reduce((a, b) => (last.result === "right" ? (b.level > a.level ? b : a) : (b.level < a.level ? b : a)))];
+    }
+    cands.sort((x, y) => Math.abs(x.level - target) - Math.abs(y.level - target));
+    const best = Math.abs(cands[0].level - target);
+    const top = cands.filter(c => Math.abs(c.level - target) <= best + 0.5).slice(0, 3);
+    return top[Math.floor(Math.random() * top.length)];
+  }
+
+  function start() {
+    rs = []; used = new Set();
+    $("pt-intro").hidden = true; $("pt-result").hidden = true; $("pt-q").hidden = false;
+    $("meter-msg").textContent = "ระบบเริ่มที่ระดับ B1 แล้วขยับตามคำตอบของคุณทุกข้อ";
+    next();
+  }
+
+  function next() {
+    if (audio) { audio.pause(); audio = null; }
+    const n = rs.length;
+    if (n >= PLAN.length) return finish();
+    cur = pick(PLAN[n]); used.add(cur.id); answered = false; plays = 0;
+    $("q-no").textContent = `ข้อ ${n + 1} / ${PLAN.length}`;
+    $("q-skill").textContent = SKILL_TH[cur.skill];
+    $("q-lvl").textContent = `ความยาก ${cur.cefr}`;
+    $("q-bar").style.width = `${(n / PLAN.length) * 100}%`;
+    $("q-feedback").replaceChildren();
+    $("q-next").hidden = true; $("q-skip").hidden = false;
+    const media = $("q-media"); media.replaceChildren(); media.className = "";
+    const stem = $("q-stem"); stem.replaceChildren();
+    const box = $("q-opts"); box.replaceChildren();
+    const isListen = cur.skill === "listening";
+    box.className = "opts" + (isListen ? " letters" + (cur.options.length === 3 ? " three" : "") : "");
+
+    if (isListen) {
+      media.className = "media";
+      if (cur.photo) { const img = document.createElement("img"); img.src = cur.photo; img.alt = "ภาพประกอบโจทย์"; media.append(img); }
+      const play = document.createElement("button"); play.type = "button"; play.className = "play"; play.id = "q-play";
+      const eq = document.createElement("span"); eq.className = "eq"; eq.append(document.createElement("i"), document.createElement("i"), document.createElement("i"));
+      const label = document.createElement("span");
+      play.append(eq, label);
+      const setLabel = () => { label.textContent = plays === 0 ? "กดฟังโจทย์ (ฟังได้ 2 ครั้ง)" : plays === 1 ? "ฟังอีกครั้ง (เหลือ 1 ครั้ง)" : "ฟังครบแล้ว"; play.disabled = plays >= 2; };
+      setLabel();
+      play.addEventListener("click", () => {
+        if (plays >= 2 || (audio && !audio.paused)) return;
+        audio = new Audio(cur.audio); plays++; setLabel(); play.classList.add("on"); play.disabled = true;
+        audio.addEventListener("ended", () => { play.classList.remove("on"); setLabel(); unlock(); shownAt = performance.now(); });
+        audio.play().catch(() => { play.classList.remove("on"); plays--; setLabel(); });
+      });
+      const hint = document.createElement("p"); hint.className = "listen-hint";
+      hint.textContent = cur.kind === "photo" ? "ฟัง 4 ประโยค แล้วเลือกประโยคที่บรรยายภาพได้ตรงที่สุด" : "ฟังคำถาม 1 ประโยค แล้วเลือกคำตอบที่เหมาะที่สุดจาก 3 ข้อ";
+      media.append(play, hint);
+      stem.hidden = true;
+    } else {
+      stem.hidden = false;
+      const [a, b] = cur.stem.split("______");
+      const blank = document.createElement("span"); blank.className = "blank"; blank.id = "q-blank"; blank.textContent = " ";
+      stem.append(document.createTextNode(a), blank, document.createTextNode(b));
+    }
+    cur.options.forEach((o, i) => {
+      const btn = document.createElement("button"); btn.type = "button"; btn.className = "opt"; btn.id = `opt-${i}`;
+      const dot = document.createElement("span"); dot.className = "dot"; dot.textContent = "ABCD"[i];
+      btn.append(dot); if (!isListen) btn.append(document.createTextNode(o));
+      btn.disabled = isListen;
+      btn.addEventListener("click", () => answer(i));
+      box.append(btn);
+    });
+    $("q-skip").disabled = isListen;
+    shownAt = performance.now();
+  }
+  function unlock() { if (!answered) { document.querySelectorAll("#q-opts .opt").forEach(b => { b.disabled = false; }); $("q-skip").disabled = false; } }
+
+  function answer(i) {
+    if (answered) return; answered = true;
+    if (audio) audio.pause();
+    const secs = (performance.now() - shownAt) / 1000;
+    const result = i === null ? "skip" : i === cur.key ? "right" : "wrong";
+    const tooFast = result !== "skip" && cur.skill !== "listening" && secs < 2.5;
+    rs.push({ item: cur, result, w: tooFast ? 0.5 : 1, choice: i, sec: Math.round(secs) });
+    document.querySelectorAll("#q-opts .opt").forEach((b, j) => { b.disabled = true; if (j === cur.key) b.classList.add("right"); if (j === i && result === "wrong") b.classList.add("wrong"); });
+    const blank = $("q-blank"); if (blank) blank.textContent = cur.options[cur.key];
+    const play = $("q-play"); if (play) play.disabled = true;
+    const fb = $("q-feedback"); fb.replaceChildren();
+    const head = document.createElement("b");
+    head.textContent = result === "right" ? "ถูกต้อง! " : result === "wrong" ? "ยังไม่ใช่ " : "ข้ามไปแล้ว ";
+    // Free test: placement-items.json carries no explanations or transcripts (export_placement_pool.py strips them)
+    fb.append(head);
+    if (cur.why) fb.append(document.createTextNode(cur.why));
+    if (cur.transcript) {
+      const tr = document.createElement("div"); tr.className = "transcript";
+      const lines = (cur.transcript.prompt ? [`Q: ${cur.transcript.prompt}`] : []).concat(cur.transcript.responses.map((r, k) => `(${"ABCD"[k]}) ${r}`));
+      tr.textContent = lines.join("   ");
+      fb.append(tr);
+    }
+    if (tooFast) { const s = document.createElement("p"); s.className = "fine"; s.textContent = "ตอบเร็วมาก ระบบจึงให้น้ำหนักข้อนี้น้อยลงครึ่งหนึ่ง"; fb.append(s); }
+    $("q-skip").hidden = true;
+    const nb = $("q-next"); nb.hidden = false;
+    nb.firstChild.textContent = rs.length >= PLAN.length ? "ดูผลลัพธ์ " : "ข้อต่อไป ";
+    const est = paintMeter();
+    $("meter-msg").textContent = rs.length >= PLAN.length ? "ครบ 15 ข้อแล้ว กดดูผลลัพธ์ได้เลย"
+      : result === "right" ? `ตอบถูกข้อระดับ ${cur.cefr} ข้อต่อไปจะยากเท่าเดิมหรือยากขึ้น (ตอนนี้ประมาณ ${cefrOf(est.level)})`
+      : `ข้อต่อไปจะง่ายกว่าระดับ ${cur.cefr} เพื่อหาจุดที่พอดีกับคุณ (ตอนนี้ประมาณ ${cefrOf(est.level)})`;
+  }
+
+  function finish() {
+    const est = paintMeter();
+    $("pt-q").hidden = true;
+    const box = $("pt-result"); box.hidden = false; box.replaceChildren();
+    const el = (t, c, txt) => { const n = document.createElement(t); if (c) n.className = c; if (txt != null) n.textContent = txt; return n; };
+    const meta = el("div", "meta"); meta.append(el("b", null, "ผลการวัดระดับ"), el("span", "lvl", `15 ข้อ · ถูก ${rs.filter(r => r.result === "right").length} ข้อ`));
+    const lo = toeicOf(est.level - est.sdLevel), hi = toeicOf(est.level + est.sdLevel);
+    const top = el("div", "res-top");
+    const cefr = el("div"); cefr.append(el("span", "fine", "ระดับ CEFR"), el("div", "res-cefr", cefrOf(est.level)));
+    const toe = el("div", "res-toeic"); toe.append(el("span", null, "คะแนน TOEIC โดยประมาณ"), el("b", null, `${lo}–${hi}`));
+    top.append(cefr, toe);
+    const skills = el("div", "skills");
+    const skLevel = {};
+    ["grammar", "vocab", "listening"].forEach(s => {
+      const sub = rs.filter(r => r.item.skill === s);
+      const e = estimate(sub);
+      skLevel[s] = e.level;
+      const row = el("div", "srow"); const tr = el("div", "track"); const bar = el("i");
+      bar.style.width = `${Math.round((e.level - 1) / 8 * 100)}%`; bar.style.background = SKILL_COLOR[s]; tr.append(bar);
+      row.append(el("span", null, `${SKILL_TH[s]} (${sub.length})`), tr, el("b", null, cefrOf(e.level)));
+      skills.append(row);
+    });
+    const note = el("p", "res-note", `ช่วงคะแนนกว้างเท่ากับความคลาดเคลื่อนของการวัด 15 ข้อ ผลรายทักษะที่มีข้อน้อย (เช่น คำศัพท์ 3 ข้อ) ยังเป็นค่าคร่าวๆ ถ้าอยากได้คะแนน TOEIC ที่ใกล้เคียงกว่านี้ ลองทำ Full Mock 200 ข้อ (ประมาณ 2 ชั่วโมง) ในหน้าบทเรียน`);
+    const cta = el("div", "res-cta");
+    // Send the result to the trial Google Form (prefilled; the person adds contact details + PDPA consent there).
+    // Data code: ezpz1;src=pt;o;g;v;l (levels);sd;ans=<item>:<r|w|s>:<seconds>,...  (tools/summarize_responses.py reads it)
+    const GOALS = { "goal-toeic": "สอบ TOEIC", "goal-uni": "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)", "goal-abroad": "เรียนต่อต่างประเทศ", "goal-speak": "พูดให้คล่อง", "goal-job": "สมัครงาน", "goal-gov": "สอบราชการ / ก.พ.", "goal-kru": "สอบครูผู้ช่วย" };
+    const picked = document.querySelector('.goal[aria-pressed="true"]');
+    const code = [`ezpz1`, `src=pt`, `o=${est.level.toFixed(2)}`, `g=${skLevel.grammar.toFixed(2)}`, `v=${skLevel.vocab.toFixed(2)}`,
+      `l=${skLevel.listening.toFixed(2)}`, `sd=${est.sdLevel.toFixed(2)}`,
+      `ans=` + rs.map(r => `${r.item.id}:${r.result[0]}:${r.sec}`).join(",")].join(";");
+    const q = new URLSearchParams({ usp: "pp_url", "entry.1686644908": code });
+    if (picked && GOALS[picked.id]) q.set("entry.1778048767", GOALS[picked.id]);
+    const save = el("a", "btn", "รับผลละเอียด + แผนเรียน (ฟรี)");
+    save.href = "https://docs.google.com/forms/d/e/1FAIpQLSebVSOb8dE3ahSPj7ffkpCIl2IEiVMejlE0Z2oaQruIVCdehQ/viewform?" + q;
+    save.target = "_blank"; save.rel = "noopener";
+    // Hand the result to the course prototype as #p-<overall>-<grammar>-<vocab>-<listening> (levels x10)
+    const two = (L) => String(Math.round(Math.max(1, Math.min(9, L)) * 10)).padStart(2, "0");
+    const path = el("a", "btn mint", "ดูเส้นทางเรียนของฉัน");
+    path.href = `https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#p-${two(est.level)}-${two(skLevel.grammar)}-${two(skLevel.vocab)}-${two(skLevel.listening)}`;
+    path.target = "_blank"; path.rel = "noopener";
+    const again = el("button", "btn ghost", "ทำใหม่"); again.type = "button"; again.addEventListener("click", start);
+    cta.append(path, save, again);
+    // Course ladder (same cut-offs as tools/course_path.py): < 2.5 → Starter first, >= 5.5 → Booster
+    const ladder = est.level < 2.5 ? ["แนะนำให้เริ่มที่ EZPZ Starter (ฟรี 2 บท)", "https://claude.ai/artifact/XxT76552xF42R5NRUwJTHX#starter"]
+      : est.level >= 5.5 ? ["ระดับนี้แนะนำ TOEIC Booster 550 → 750+", "https://claude.ai/artifact/VX2jemmTfvgYBxTba9C3hL"] : null;
+    if (ladder) { const a = el("a", "btn ghost", ladder[0] + " ↗"); a.href = ladder[1]; a.target = "_blank"; a.rel = "noopener"; cta.prepend(a); }
+    const rev = el("details", "review"); rev.append(el("summary", null, "ดูคำตอบทั้ง 15 ข้อ"));
+    const ol = el("ol");
+    rs.forEach(r => {
+      const li = el("li");
+      const mark = r.result === "right" ? el("span", "mark-r", "✓ ") : r.result === "wrong" ? el("span", "mark-w", "✗ ") : el("span", "mark-s", "– ");
+      const text = r.item.stem ? r.item.stem.replace("______", `[${r.item.options[r.item.key]}]`) : (r.item.transcript.prompt || r.item.transcript.responses[r.item.key]);
+      li.append(mark, document.createTextNode(text + " "), el("span", null, `(${SKILL_TH[r.item.skill]} · ${r.item.cefr})`));
+      ol.append(li);
+    });
+    rev.append(ol);
+    box.append(meta, top, skills, note, cta, rev);
+    $("meter-msg").textContent = `ระดับโดยรวมประมาณ ${cefrOf(est.level)} จาก 15 ข้อ`;
+    box.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
+  }
+
+  $("pt-start").addEventListener("click", () => { if (pool.length) start(); });
+  $("q-skip").addEventListener("click", () => answer(null));
+  $("q-next").addEventListener("click", next);
+  fetch("placement-items.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(items => { pool = items; })
+    .catch(() => { const s = $("pt-start"); s.disabled = true; s.firstChild.textContent = "โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้า "; });
+  paintMeter();
+})();
+</script>

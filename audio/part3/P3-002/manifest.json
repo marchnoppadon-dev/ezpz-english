@@ -1,0 +1,221 @@
+{
+  "set_id": "P3-002",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_directions": 2.0,
+    "after_intro": 1.0,
+    "between_turns": 0.3,
+    "after_conversation": 1.5,
+    "after_number": 0.3,
+    "after_question": 8,
+    "after_graphic_question": 12
+  },
+  "exam_file": "P3-002_exam.mp3",
+  "exam_duration_sec": 201.6,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 22.22
+    },
+    {
+      "segment": "P3-002-C01:intro",
+      "start": 24.22,
+      "end": 28.95
+    },
+    {
+      "segment": "P3-002-C01:line0",
+      "start": 29.95,
+      "end": 39.0,
+      "speaker": "W"
+    },
+    {
+      "segment": "P3-002-C01:line1",
+      "start": 39.3,
+      "end": 49.45,
+      "speaker": "M"
+    },
+    {
+      "segment": "P3-002-C01:line2",
+      "start": 49.75,
+      "end": 54.86,
+      "speaker": "W"
+    },
+    {
+      "segment": "P3-002-C01:line3",
+      "start": 55.16,
+      "end": 63.49,
+      "speaker": "M"
+    },
+    {
+      "segment": "P3-002-C01:line4",
+      "start": 63.79,
+      "end": 67.49,
+      "speaker": "W"
+    },
+    {
+      "segment": "P3-002-01:question",
+      "start": 68.99,
+      "end": 73.64,
+      "number": 9
+    },
+    {
+      "segment": "P3-002-02:question",
+      "start": 81.64,
+      "end": 87.14,
+      "number": 10
+    },
+    {
+      "segment": "P3-002-03:question",
+      "start": 95.14,
+      "end": 100.49,
+      "number": 11
+    },
+    {
+      "segment": "P3-002-C02:intro",
+      "start": 108.49,
+      "end": 114.04
+    },
+    {
+      "segment": "P3-002-C02:line0",
+      "start": 115.04,
+      "end": 120.36,
+      "speaker": "M"
+    },
+    {
+      "segment": "P3-002-C02:line1",
+      "start": 120.66,
+      "end": 128.85,
+      "speaker": "W"
+    },
+    {
+      "segment": "P3-002-C02:line2",
+      "start": 129.15,
+      "end": 138.22,
+      "speaker": "M"
+    },
+    {
+      "segment": "P3-002-C02:line3",
+      "start": 138.52,
+      "end": 148.65,
+      "speaker": "W"
+    },
+    {
+      "segment": "P3-002-C02:line4",
+      "start": 148.95,
+      "end": 154.97,
+      "speaker": "M"
+    },
+    {
+      "segment": "P3-002-04:question",
+      "start": 156.47,
+      "end": 161.34,
+      "number": 12
+    },
+    {
+      "segment": "P3-002-05:question",
+      "start": 169.34,
+      "end": 176.59,
+      "number": 13
+    },
+    {
+      "segment": "P3-002-06:question",
+      "start": 188.59,
+      "end": 193.63,
+      "number": 14
+    }
+  ],
+  "conversations": [
+    {
+      "conv_id": "P3-002-C01",
+      "practice_file": "conversations/P3-002-C01.mp3",
+      "voices": {
+        "W": "en-US-EmmaNeural",
+        "M": "en-AU-WilliamMultilingualNeural"
+      },
+      "numbers": [
+        9,
+        10,
+        11
+      ],
+      "practice_timeline": [
+        {
+          "segment": "P3-002-C01:line0",
+          "start": 0.0,
+          "end": 9.05,
+          "speaker": "W"
+        },
+        {
+          "segment": "P3-002-C01:line1",
+          "start": 9.35,
+          "end": 19.5,
+          "speaker": "M"
+        },
+        {
+          "segment": "P3-002-C01:line2",
+          "start": 19.8,
+          "end": 24.91,
+          "speaker": "W"
+        },
+        {
+          "segment": "P3-002-C01:line3",
+          "start": 25.21,
+          "end": 33.54,
+          "speaker": "M"
+        },
+        {
+          "segment": "P3-002-C01:line4",
+          "start": 33.84,
+          "end": 37.54,
+          "speaker": "W"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-002-C02",
+      "practice_file": "conversations/P3-002-C02.mp3",
+      "voices": {
+        "M": "en-GB-RyanNeural",
+        "W": "en-CA-ClaraNeural"
+      },
+      "numbers": [
+        12,
+        13,
+        14
+      ],
+      "practice_timeline": [
+        {
+          "segment": "P3-002-C02:line0",
+          "start": 0.0,
+          "end": 5.33,
+          "speaker": "M"
+        },
+        {
+          "segment": "P3-002-C02:line1",
+          "start": 5.63,
+          "end": 13.81,
+          "speaker": "W"
+        },
+        {
+          "segment": "P3-002-C02:line2",
+          "start": 14.11,
+          "end": 23.18,
+          "speaker": "M"
+        },
+        {
+          "segment": "P3-002-C02:line3",
+          "start": 23.48,
+          "end": 33.61,
+          "speaker": "W"
+        },
+        {
+          "segment": "P3-002-C02:line4",
+          "start": 33.91,
+          "end": 39.94,
+          "speaker": "M"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z13-M",
+  "lesson": "Z13",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z13-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I can ______ the guitar.",
+      "options": {
+        "A": "to play",
+        "B": "playing",
+        "C": "play",
+        "D": "plays"
+      },
+      "key": "C",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "A": "can ไม่มี to",
+        "B": "หลัง can ใช้ V1",
+        "D": "หลัง can ใช้ V1"
+      },
+      "trick_th": "modal + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "You ______ see a doctor about that cough.",
+      "options": {
+        "A": "mustn't",
+        "B": "don't",
+        "C": "should",
+        "D": "can't"
+      },
+      "key": "C",
+      "rationale_th": "แนะนำ → should",
+      "distractor_notes_th": {
+        "A": "ห้ามไปหาหมอ ความหมายผิด",
+        "B": "ความหมายผิด",
+        "D": "ความหมายไม่เข้า"
+      },
+      "trick_th": "แนะนำ → should",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "It's free. You ______ pay.",
+      "options": {
+        "A": "don't have to",
+        "B": "have to",
+        "C": "mustn't",
+        "D": "must"
+      },
+      "key": "A",
+      "rationale_th": "ฟรี = ไม่จำเป็นต้องจ่าย",
+      "distractor_notes_th": {
+        "B": "ของฟรีไม่ต้องจ่าย",
+        "C": "= ห้ามจ่าย ความหมายแปลก",
+        "D": "ขัดกับ free"
+      },
+      "trick_th": "ไม่จำเป็น → don't have to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ I use your phone?",
+      "options": {
+        "A": "Do",
+        "B": "Have",
+        "C": "Must",
+        "D": "Can"
+      },
+      "key": "D",
+      "rationale_th": "ขออนุญาต → Can I ...?",
+      "distractor_notes_th": {
+        "A": "Do I use ความหมายผิด",
+        "B": "ผิดรูป",
+        "C": "must ไม่ใช้ขออนุญาต"
+      },
+      "trick_th": "ขออนุญาต → Can / May I",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I'm not sure. She ______ be at home.",
+      "options": {
+        "A": "can't",
+        "B": "might",
+        "C": "has to",
+        "D": "must"
+      },
+      "key": "B",
+      "rationale_th": "ไม่แน่ใจ → might",
+      "distractor_notes_th": {
+        "A": "ไม่แน่ใจ ไม่ใช่เป็นไปไม่ได้",
+        "C": "ความหมายไม่เข้า",
+        "D": "ไม่แน่ใจ ไม่ใช่มั่นใจ"
+      },
+      "trick_th": "not sure → might",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He ______ take the bus because his car broke down.",
+      "options": {
+        "A": "have",
+        "B": "has to",
+        "C": "must to",
+        "D": "had to"
+      },
+      "key": "D",
+      "rationale_th": "ต้องในอดีต → had to",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "B": "broke เป็นอดีต",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "อดีต → had to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "You ______ touch that. It's very hot!",
+      "options": {
+        "A": "should",
+        "B": "mustn't",
+        "C": "don't have to",
+        "D": "could"
+      },
+      "key": "B",
+      "rationale_th": "อันตราย → ห้าม → mustn't",
+      "distractor_notes_th": {
+        "A": "ความหมายตรงข้าม",
+        "C": "ไม่ใช่ไม่จำเป็น แต่เป็นการห้าม",
+        "D": "ความหมายตรงข้าม"
+      },
+      "trick_th": "ห้าม → mustn't",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z13-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "modals",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The lights are on. They ______ be at home.",
+      "options": {
+        "A": "must",
+        "B": "can't",
+        "C": "mustn't",
+        "D": "don't have to"
+      },
+      "key": "A",
+      "rationale_th": "หลักฐานชัด → must be",
+      "distractor_notes_th": {
+        "B": "ไฟเปิดอยู่ น่าจะอยู่บ้าน",
+        "C": "mustn't = ห้าม",
+        "D": "ความหมายไม่เข้า"
+      },
+      "trick_th": "หลักฐาน → must be",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

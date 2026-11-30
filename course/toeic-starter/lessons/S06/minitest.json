@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S06-M",
+  "lesson": "S06",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S06-M01",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V1",
+      "stem": "Use the ______ to put these papers together.",
+      "options": {
+        "A": "calendar",
+        "B": "stapler",
+        "C": "envelope",
+        "D": "receipt"
+      },
+      "key": "B",
+      "rationale_th": "เย็บกระดาษรวมกันใช้ stapler",
+      "distractor_notes_th": {
+        "A": "ปฏิทิน",
+        "C": "ซอง",
+        "D": "ใบเสร็จ"
+      },
+      "trick_th": "put papers together → stapler",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M02",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V2",
+      "stem": "Please wait for Mr. Kim in the ______ near the main door.",
+      "options": {
+        "A": "warehouse",
+        "B": "canteen",
+        "C": "parking lot",
+        "D": "lobby"
+      },
+      "key": "D",
+      "rationale_th": "รอแขกที่ล็อบบี้ใกล้ประตูหลัก",
+      "distractor_notes_th": {
+        "A": "โกดัง",
+        "B": "โรงอาหาร",
+        "C": "ที่จอดรถ"
+      },
+      "trick_th": "wait + main door → lobby",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M03",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V3",
+      "stem": "The ______ will fix the machine tomorrow.",
+      "options": {
+        "A": "engineer",
+        "B": "receptionist",
+        "C": "customer",
+        "D": "accountant"
+      },
+      "key": "A",
+      "rationale_th": "วิศวกรซ่อมเครื่อง",
+      "distractor_notes_th": {
+        "B": "พนักงานต้อนรับ",
+        "C": "ลูกค้า",
+        "D": "นักบัญชี"
+      },
+      "trick_th": "fix the machine → engineer",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M04",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "The company will ______ the new computers on Friday.",
+      "options": {
+        "A": "sign",
+        "B": "book",
+        "C": "deliver",
+        "D": "meet"
+      },
+      "key": "C",
+      "rationale_th": "ส่งคอมพิวเตอร์ deliver",
+      "distractor_notes_th": {
+        "A": "เซ็น",
+        "B": "จอง",
+        "D": "พบ"
+      },
+      "trick_th": "computers + on Friday → deliver",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M05",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V1",
+      "stem": "Check the ______ on the wall. The meeting is on the 15th.",
+      "options": {
+        "A": "calendar",
+        "B": "folder",
+        "C": "drawer",
+        "D": "stapler"
+      },
+      "key": "A",
+      "rationale_th": "ดูวันที่จากปฏิทิน",
+      "distractor_notes_th": {
+        "B": "แฟ้ม",
+        "C": "ลิ้นชัก",
+        "D": "ที่เย็บกระดาษ"
+      },
+      "trick_th": "date (the 15th) → calendar",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M06",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V3",
+      "stem": "He sells cars. He is a ______.",
+      "options": {
+        "A": "chef",
+        "B": "salesperson",
+        "C": "cleaner",
+        "D": "accountant"
+      },
+      "key": "B",
+      "rationale_th": "ขายรถ = พนักงานขาย",
+      "distractor_notes_th": {
+        "A": "พ่อครัว",
+        "C": "พนักงานทำความสะอาด",
+        "D": "นักบัญชี"
+      },
+      "trick_th": "sells → salesperson",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M07",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "Our team will ______ the clients at the airport.",
+      "options": {
+        "A": "print",
+        "B": "order",
+        "C": "deliver",
+        "D": "meet"
+      },
+      "key": "D",
+      "rationale_th": "ไปรับลูกค้าที่สนามบิน meet",
+      "distractor_notes_th": {
+        "A": "พิมพ์",
+        "B": "สั่ง",
+        "C": "ส่งของ ใช้กับคนไม่ได้"
+      },
+      "trick_th": "clients + airport → meet",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-M08",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V5",
+      "stem": "The ______ is very angry because his order is late.",
+      "options": {
+        "A": "engineer",
+        "B": "accountant",
+        "C": "customer",
+        "D": "cleaner"
+      },
+      "key": "C",
+      "rationale_th": "คำสั่งซื้อของเขามาช้า จึงเป็นลูกค้า",
+      "distractor_notes_th": {
+        "A": "วิศวกร",
+        "B": "นักบัญชี",
+        "D": "พนักงานทำความสะอาด"
+      },
+      "trick_th": "his order → customer",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

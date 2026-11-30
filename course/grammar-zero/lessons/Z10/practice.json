@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z10-P",
+  "lesson": "Z10",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z10-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "My parents ______ TV every evening.",
+      "options": {
+        "A": "are watching",
+        "B": "watch",
+        "C": "watched",
+        "D": "watches"
+      },
+      "key": "B",
+      "rationale_th": "every → Present Simple + พหูพจน์",
+      "distractor_notes_th": {
+        "A": "every evening = ประจำ",
+        "C": "every evening ไม่ใช่อดีต",
+        "D": "my parents พหูพจน์ ไม่เติม es"
+      },
+      "trick_th": "every → Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ a strange noise a few minutes ago.",
+      "options": {
+        "A": "hear",
+        "B": "have heard",
+        "C": "was hear",
+        "D": "heard"
+      },
+      "key": "D",
+      "rationale_th": "ago → V2",
+      "distractor_notes_th": {
+        "A": "ago เป็นอดีต",
+        "B": "ago ใช้ Past Simple",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "ago → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She has ______ finished her lunch.",
+      "options": {
+        "A": "already",
+        "B": "since",
+        "C": "ago",
+        "D": "yet"
+      },
+      "key": "A",
+      "rationale_th": "has + already + V3",
+      "distractor_notes_th": {
+        "B": "since ต้องตามด้วยจุดเวลา",
+        "C": "ago ใช้กับ V2",
+        "D": "yet อยู่ท้ายประโยค"
+      },
+      "trick_th": "already → have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "At the moment, Ken ______ a shower.",
+      "options": {
+        "A": "took",
+        "B": "is taking",
+        "C": "takes",
+        "D": "has taken"
+      },
+      "key": "B",
+      "rationale_th": "at the moment → is + V-ing",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "C": "at the moment = กำลัง",
+        "D": "ไม่ใช่เสร็จแล้ว"
+      },
+      "trick_th": "at the moment → กำลัง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This time tomorrow, we ______ to Phuket.",
+      "options": {
+        "A": "will be flying",
+        "B": "flew",
+        "C": "are flying at",
+        "D": "have flown"
+      },
+      "key": "A",
+      "rationale_th": "this time + อนาคต → will be + V-ing",
+      "distractor_notes_th": {
+        "B": "เป็นอดีต",
+        "C": "ผิดรูป",
+        "D": "tomorrow เป็นอนาคต"
+      },
+      "trick_th": "this time tomorrow → will be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "We ______ in this house since I was born.",
+      "options": {
+        "A": "lived at",
+        "B": "are living since",
+        "C": "live",
+        "D": "have lived"
+      },
+      "key": "D",
+      "rationale_th": "since → have + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ผิดรูป",
+        "C": "since ต้องเป็น Perfect"
+      },
+      "trick_th": "since → have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He opened the window because the room ______ hot.",
+      "options": {
+        "A": "was",
+        "B": "will be",
+        "C": "is",
+        "D": "has been"
+      },
+      "key": "A",
+      "rationale_th": "ไม่มีคำบอกเวลา แต่ opened เป็นอดีต → was",
+      "distractor_notes_th": {
+        "B": "เป็นอนาคต",
+        "C": "opened เป็นอดีต",
+        "D": "เทียบกับ opened ต้องเป็นอดีต"
+      },
+      "trick_th": "เทียบเวลากับกริยาอีกตัว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By the time I woke up, my mother ______ to work.",
+      "options": {
+        "A": "goes",
+        "B": "has gone",
+        "C": "had gone",
+        "D": "will go"
+      },
+      "key": "C",
+      "rationale_th": "By the time + V2 → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "woke เป็นอดีต",
+        "D": "เป็นอนาคต"
+      },
+      "trick_th": "By the time + อดีต → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Shh! The baby ______.",
+      "options": {
+        "A": "slept",
+        "B": "is sleeping",
+        "C": "sleeps",
+        "D": "has slept"
+      },
+      "key": "B",
+      "rationale_th": "Shh! → กำลัง",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "C": "Shh! = ตอนนี้",
+        "D": "ไม่ใช่เสร็จแล้ว"
+      },
+      "trick_th": "Shh! / Look! → be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How long ______ you been playing the guitar?",
+      "options": {
+        "A": "do",
+        "B": "have",
+        "C": "did",
+        "D": "are"
+      },
+      "key": "B",
+      "rationale_th": "How long + been → have",
+      "distractor_notes_th": {
+        "A": "do + been ผิด",
+        "C": "been ต้องใช้กับ have",
+        "D": "are + been ผิด"
+      },
+      "trick_th": "How long ... been → have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ my homework when my friend called me.",
+      "options": {
+        "A": "did at",
+        "B": "am doing",
+        "C": "was doing",
+        "D": "have done"
+      },
+      "key": "C",
+      "rationale_th": "กำลังทำอยู่ตอนที่เพื่อนโทรมา",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "called เป็นอดีต",
+        "D": "ไม่ใช่เสร็จแล้ว"
+      },
+      "trick_th": "เหตุการณ์ยาว + when + V2 → was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Next Friday, the company ______ its new product.",
+      "options": {
+        "A": "will launch",
+        "B": "launches at",
+        "C": "has launched",
+        "D": "launched"
+      },
+      "key": "A",
+      "rationale_th": "next → will + V1",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ยังไม่เกิด",
+        "D": "next Friday เป็นอนาคต"
+      },
+      "trick_th": "next → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "They ______ for three hours. They look tired.",
+      "options": {
+        "A": "had been driving",
+        "B": "drove",
+        "C": "are driving for",
+        "D": "have been driving"
+      },
+      "key": "D",
+      "rationale_th": "ขับต่อเนื่องมา 3 ชั่วโมง ผลตอนนี้คือเหนื่อย",
+      "distractor_notes_th": {
+        "A": "look เป็นปัจจุบัน",
+        "B": "for three hours + ผลตอนนี้ ไม่ใช่จบในอดีต",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "for + ผลตอนนี้ → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z10-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_choice",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She said she ______ the film before, so she didn't come.",
+      "options": {
+        "A": "sees",
+        "B": "will see",
+        "C": "had seen",
+        "D": "has seen"
+      },
+      "key": "C",
+      "rationale_th": "เคยดูมาก่อนเหตุการณ์ในอดีต → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "เป็นอนาคต",
+        "D": "said เป็นอดีต"
+      },
+      "trick_th": "said + before → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

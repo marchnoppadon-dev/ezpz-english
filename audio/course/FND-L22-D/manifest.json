@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L22-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L22-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "We've decided to put off the trip until May.",
+      "file": "FND-L22-D01.mp3",
+      "slow_file": "FND-L22-D01_slow.mp3",
+      "sec": 2.74,
+      "slow_sec": 3.39
+    },
+    {
+      "id": "FND-L22-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "The printer on our floor is out of order.",
+      "file": "FND-L22-D02.mp3",
+      "slow_file": "FND-L22-D02_slow.mp3",
+      "sec": 3.29,
+      "slow_sec": 4.08
+    },
+    {
+      "id": "FND-L22-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Could you go over the contract before Friday?",
+      "file": "FND-L22-D03.mp3",
+      "slow_file": "FND-L22-D03_slow.mp3",
+      "sec": 3.55,
+      "slow_sec": 4.41
+    },
+    {
+      "id": "FND-L22-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "We ran out of coffee cups this morning.",
+      "file": "FND-L22-D04.mp3",
+      "slow_file": "FND-L22-D04_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L22-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Parking is free for all visitors.",
+      "file": "FND-L22-D05.mp3",
+      "slow_file": "FND-L22-D05_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L22-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "I'll get back to you after lunch.",
+      "file": "FND-L22-D06.mp3",
+      "slow_file": "FND-L22-D06_slow.mp3",
+      "sec": 2.74,
+      "slow_sec": 3.39
+    },
+    {
+      "id": "FND-L22-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Our sales went up last quarter.",
+      "file": "FND-L22-D07.mp3",
+      "slow_file": "FND-L22-D07_slow.mp3",
+      "sec": 3.14,
+      "slow_sec": 3.9
+    },
+    {
+      "id": "FND-L22-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "The bakery isn't far from here.",
+      "file": "FND-L22-D08.mp3",
+      "slow_file": "FND-L22-D08_slow.mp3",
+      "sec": 2.74,
+      "slow_sec": 3.39
+    },
+    {
+      "id": "FND-L22-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "She'll take over the sales team in June.",
+      "file": "FND-L22-D09.mp3",
+      "slow_file": "FND-L22-D09_slow.mp3",
+      "sec": 2.59,
+      "slow_sec": 3.21
+    },
+    {
+      "id": "FND-L22-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Please bring your laptops and tablets.",
+      "file": "FND-L22-D10.mp3",
+      "slow_file": "FND-L22-D10_slow.mp3",
+      "sec": 3.1,
+      "slow_sec": 3.84
+    },
+    {
+      "id": "FND-L22-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "They called off the meeting.",
+      "file": "FND-L22-D11.mp3",
+      "slow_file": "FND-L22-D11_slow.mp3",
+      "sec": 2.5,
+      "slow_sec": 3.09
+    },
+    {
+      "id": "FND-L22-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Can you look into the problem?",
+      "file": "FND-L22-D12.mp3",
+      "slow_file": "FND-L22-D12_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L22-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "He turned down the offer.",
+      "file": "FND-L22-D13.mp3",
+      "slow_file": "FND-L22-D13_slow.mp3",
+      "sec": 2.04,
+      "slow_sec": 2.52
+    },
+    {
+      "id": "FND-L22-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Please fill out this form.",
+      "file": "FND-L22-D14.mp3",
+      "slow_file": "FND-L22-D14_slow.mp3",
+      "sec": 2.02,
+      "slow_sec": 2.49
+    },
+    {
+      "id": "FND-L22-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "We need to cut down on costs.",
+      "file": "FND-L22-D15.mp3",
+      "slow_file": "FND-L22-D15_slow.mp3",
+      "sec": 2.98,
+      "slow_sec": 3.69
+    },
+    {
+      "id": "FND-L22-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Let's push back the deadline.",
+      "file": "FND-L22-D16.mp3",
+      "slow_file": "FND-L22-D16_slow.mp3",
+      "sec": 1.92,
+      "slow_sec": 2.38
+    },
+    {
+      "id": "FND-L22-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "I'll set up the projector.",
+      "file": "FND-L22-D17.mp3",
+      "slow_file": "FND-L22-D17_slow.mp3",
+      "sec": 2.14,
+      "slow_sec": 2.64
+    },
+    {
+      "id": "FND-L22-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "We're running out of time.",
+      "file": "FND-L22-D18.mp3",
+      "slow_file": "FND-L22-D18_slow.mp3",
+      "sec": 1.97,
+      "slow_sec": 2.43
+    },
+    {
+      "id": "FND-L22-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "The company will phase out paper forms.",
+      "file": "FND-L22-D19.mp3",
+      "slow_file": "FND-L22-D19_slow.mp3",
+      "sec": 3.48,
+      "slow_sec": 4.32
+    },
+    {
+      "id": "FND-L22-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Let's go over the numbers again.",
+      "file": "FND-L22-D20.mp3",
+      "slow_file": "FND-L22-D20_slow.mp3",
+      "sec": 1.94,
+      "slow_sec": 2.4
+    }
+  ]
+}

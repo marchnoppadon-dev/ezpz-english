@@ -1,0 +1,239 @@
+{
+  "set_id": "UNI-U04-M",
+  "lesson": "U04",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 1 text, 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U04-MT1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "The Chiang Mai Flower Festival [1] every February since 1977. Thousands of tourists [2] the city to see the parade of flower-covered floats. Each float [3] by a local community or company, and it can take weeks to build. The decorations are made almost [4] from fresh flowers. This year, the festival committee decided [5] a new rule: no plastic decorations on the floats. The decision was [6] by most visitors, although some float makers said it made their work more [7]. The festival will [8] on the first weekend of February next year."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U04-MT1-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "is held",
+            "B": "held",
+            "C": "has been held",
+            "D": "holds"
+          },
+          "key": "C",
+          "rationale_th": "since 1977 + งานถูกจัด → present perfect passive has been held",
+          "distractor_notes_th": {
+            "A": "ปัจจุบันใช้กับ since ไม่ได้",
+            "B": "ขาด be และใช้กับ since ไม่ได้",
+            "D": "active งานจัดตัวเองไม่ได้"
+          },
+          "trick_th": "since → has been + V3 เมื่อประธานถูกกระทำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U04-MT1-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "visit",
+            "B": "visits",
+            "C": "visiting",
+            "D": "visitor"
+          },
+          "key": "A",
+          "rationale_th": "tourists พหูพจน์ ความจริงทั่วไป ใช้ visit",
+          "distractor_notes_th": {
+            "B": "เติม s ใช้กับเอกพจน์",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้",
+            "D": "คำนาม"
+          },
+          "trick_th": "ประธานพหูพจน์ → V1 ไม่เติม s",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U04-MT1-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "design",
+            "B": "designs",
+            "C": "designing",
+            "D": "is designed"
+          },
+          "key": "D",
+          "rationale_th": "รถบุปผชาติถูกออกแบบ (by a local community) ใช้ is designed",
+          "distractor_notes_th": {
+            "A": "active",
+            "B": "active รถออกแบบเองไม่ได้",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "มี by + ผู้ทำ → be + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U04-MT1-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "entire",
+            "B": "entirely",
+            "C": "entirety",
+            "D": "more entire"
+          },
+          "key": "B",
+          "rationale_th": "almost ___ from... ขยายกริยา made ใช้คำวิเศษณ์ entirely",
+          "distractor_notes_th": {
+            "A": "คำคุณศัพท์",
+            "C": "คำนาม",
+            "D": "ผิดรูป"
+          },
+          "trick_th": "ขยายกริยา (made) → -ly",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U04-MT1-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "to introduce",
+            "B": "introducing",
+            "C": "introduce",
+            "D": "introduced"
+          },
+          "key": "A",
+          "rationale_th": "decide ตามด้วย to V",
+          "distractor_notes_th": {
+            "B": "decide ไม่ตามด้วย V-ing",
+            "C": "ขาด to",
+            "D": "ไม่ใช่รูปหลัง decide"
+          },
+          "trick_th": "decide / plan / want / agree + to V",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U04-MT1-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "welcome",
+            "B": "welcoming",
+            "C": "welcomed",
+            "D": "welcomes"
+          },
+          "key": "C",
+          "rationale_th": "การตัดสินใจถูกต้อนรับ (by most visitors) was + V3",
+          "distractor_notes_th": {
+            "A": "หลัง was ต้องเป็น V3 ใน passive",
+            "B": "was welcoming ความหมายผิด",
+            "D": "หลัง was ใช้ไม่ได้"
+          },
+          "trick_th": "was + ___ + by → V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U04-MT1-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "expense",
+            "B": "expensively",
+            "C": "expenses",
+            "D": "expensive"
+          },
+          "key": "D",
+          "rationale_th": "made their work more + คำคุณศัพท์ expensive",
+          "distractor_notes_th": {
+            "A": "คำนาม",
+            "B": "คำวิเศษณ์",
+            "C": "คำนามพหูพจน์"
+          },
+          "trick_th": "make + กรรม + more ___ → คำคุณศัพท์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        },
+        {
+          "item_id": "UNI-U04-MT1-8",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "held",
+            "B": "be held",
+            "C": "holding",
+            "D": "holds"
+          },
+          "key": "B",
+          "rationale_th": "will + be + V3 เพราะงานถูกจัด",
+          "distractor_notes_th": {
+            "A": "หลัง will ต้องเป็น V1 หรือ be + V3",
+            "C": "หลัง will ใช้ V-ing ไม่ได้ในประโยคนี้",
+            "D": "หลัง will ไม่เติม s"
+          },
+          "trick_th": "will + ___ + ไม่มีกรรม → be + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 8
+        }
+      ]
+    }
+  ]
+}

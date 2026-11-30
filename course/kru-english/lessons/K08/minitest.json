@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K08-M",
+  "lesson": "K08",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K08-M01",
+      "section": "teaching",
+      "question_type": "assessment_type",
+      "rule": "AS1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "achievement",
+        "B": "diagnostic",
+        "C": "placement",
+        "D": "summative"
+      },
+      "key": "C",
+      "rationale_th": "placement = จัดระดับ/จัดชั้นเรียน",
+      "distractor_notes_th": {
+        "A": "achievement วัดสิ่งที่เรียนไปแล้ว",
+        "B": "diagnostic หาจุดอ่อนเพื่อสอนเสริม ไม่ได้ใช้จัดชั้น",
+        "D": "summative วัดตอนจบหน่วย"
+      },
+      "trick_th": "which level/class → placement",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A test that decides which class level a new student should join is a ______ test."
+    },
+    {
+      "item_id": "KRU-K08-M02",
+      "section": "teaching",
+      "question_type": "summative_example",
+      "rule": "AS1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "a quick thumbs-up check during a lesson",
+        "B": "a final exam at the end of the semester",
+        "C": "a short warm-up quiz with no score",
+        "D": "peer comments on a first draft"
+      },
+      "key": "B",
+      "rationale_th": "การสอบปลายภาคเป็นการประเมินสรุปผล",
+      "distractor_notes_th": {
+        "A": "เป็น formative",
+        "C": "เป็น formative",
+        "D": "เป็น formative"
+      },
+      "trick_th": "end of semester → summative",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is an example of summative assessment?"
+    },
+    {
+      "item_id": "KRU-K08-M03",
+      "section": "teaching",
+      "question_type": "validity",
+      "rule": "AS2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "reliability",
+        "B": "practicality",
+        "C": "washback",
+        "D": "validity"
+      },
+      "key": "D",
+      "rationale_th": "ไม่ได้วัดการพูดจริง = ความตรง (validity) ต่ำ",
+      "distractor_notes_th": {
+        "A": "ข้อสอบเติมคำมักคงที่ (reliability ไม่ต่ำ)",
+        "B": "ข้อสอบกระดาษทำได้ง่าย",
+        "C": "washback ไม่ใช่ประเด็นหลัก"
+      },
+      "trick_th": "วัดไม่ตรงสิ่งที่อ้าง → validity",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A \"speaking test\" that only asks students to fill in grammar gaps on paper has low ______."
+    },
+    {
+      "item_id": "KRU-K08-M04",
+      "section": "teaching",
+      "question_type": "portfolio",
+      "rule": "AS3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "rubric",
+        "B": "syllabus",
+        "C": "portfolio",
+        "D": "transcript"
+      },
+      "key": "C",
+      "rationale_th": "portfolio = แฟ้มสะสมผลงาน",
+      "distractor_notes_th": {
+        "A": "rubric คือเกณฑ์ให้คะแนน",
+        "B": "syllabus คือเค้าโครงรายวิชา",
+        "D": "transcript คือใบแสดงผลการเรียน"
+      },
+      "trick_th": "collection of work → portfolio",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A collection of a student's work over a term, used to show progress, is a ______."
+    },
+    {
+      "item_id": "KRU-K08-M05",
+      "section": "teaching",
+      "question_type": "analytic_rubric",
+      "rule": "AS3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "gives separate scores for areas such as content and grammar",
+        "B": "gives one overall score for the whole piece of writing",
+        "C": "compares each student with the rest of the class",
+        "D": "is used only for scoring multiple-choice tests"
+      },
+      "key": "A",
+      "rationale_th": "analytic rubric แยกคะแนนแต่ละด้าน",
+      "distractor_notes_th": {
+        "B": "เป็น holistic",
+        "C": "เป็น norm-referenced",
+        "D": "rubric ใช้กับงานเขียน/พูด ไม่ใช่ปรนัย"
+      },
+      "trick_th": "analytic → แยกด้าน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "An analytic rubric for writing ______."
+    },
+    {
+      "item_id": "KRU-K08-M06",
+      "section": "teaching",
+      "question_type": "clarification_request",
+      "rule": "AS4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "explicit correction",
+        "B": "clarification request",
+        "C": "recast",
+        "D": "metalinguistic comment"
+      },
+      "key": "B",
+      "rationale_th": "ขอให้พูดใหม่ = clarification request",
+      "distractor_notes_th": {
+        "A": "ไม่ได้บอกว่าผิดหรือให้รูปที่ถูก",
+        "C": "ไม่ได้พูดรูปที่ถูกให้",
+        "D": "ไม่ได้อธิบายกฎ"
+      },
+      "trick_th": "Sorry? / Pardon? → clarification request",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "After a student makes an error, the teacher says, \"Sorry? Can you say that again?\"\nThis is a(n) ______."
+    },
+    {
+      "item_id": "KRU-K08-M07",
+      "section": "teaching",
+      "question_type": "curriculum_strands",
+      "rule": "CU1",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Language and Mathematics",
+        "B": "Language and Sports",
+        "C": "Language and Computer Skills",
+        "D": "Language and Culture"
+      },
+      "key": "D",
+      "rationale_th": "4 สาระ: ภาษาเพื่อการสื่อสาร · ภาษาและวัฒนธรรม · ภาษากับความสัมพันธ์กับกลุ่มสาระอื่น · ภาษากับความสัมพันธ์กับชุมชนและโลก",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ชื่อสาระ",
+        "B": "ไม่ใช่ชื่อสาระ",
+        "C": "ไม่ใช่ชื่อสาระ"
+      },
+      "trick_th": "จำ 4 สาระ: สื่อสาร วัฒนธรรม กลุ่มสาระอื่น ชุมชนและโลก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which of the following is one of the four strands of the foreign-language area in the Thai core curriculum?"
+    },
+    {
+      "item_id": "KRU-K08-M08",
+      "section": "teaching",
+      "question_type": "backward_design",
+      "rule": "CU2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "deciding the learning outcomes and how to assess them",
+        "B": "choosing fun activities for the first lesson",
+        "C": "selecting a textbook for the whole school year",
+        "D": "planning the seating chart for the class"
+      },
+      "key": "A",
+      "rationale_th": "backward design (Wiggins & McTighe) เริ่มจากผลลัพธ์ที่ต้องการและหลักฐานการประเมิน แล้วค่อยวางกิจกรรม",
+      "distractor_notes_th": {
+        "B": "กิจกรรมเป็นขั้นสุดท้าย",
+        "C": "ไม่ใช่จุดเริ่มต้นของ backward design",
+        "D": "ไม่เกี่ยวข้อง"
+      },
+      "trick_th": "backward = เริ่มจากปลายทาง (outcomes)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In backward design, teachers begin by ______."
+    }
+  ]
+}

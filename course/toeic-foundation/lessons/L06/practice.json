@@ -1,0 +1,444 @@
+{
+ "set_id": "FND-L06-P",
+ "lesson": "L06",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+ "items": [
+  {
+   "item_id": "FND-L06-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W1",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "Please ______ a meeting room for Thursday afternoon.",
+   "options": {
+    "A": "book",
+    "B": "read",
+    "C": "write",
+    "D": "open"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "book a room = จองห้อง",
+   "distractor_notes_th": {
+    "B": "read = อ่าน",
+    "C": "write = เขียน",
+    "D": "open = เปิด ใช้กับห้องที่จองไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W2",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "stem": "The photocopier on the second floor is out of ______ today.",
+   "options": {
+    "A": "work",
+    "B": "order",
+    "C": "time",
+    "D": "date"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "out of order = เสีย ใช้งานไม่ได้",
+   "distractor_notes_th": {
+    "A": "out of work = ตกงาน",
+    "C": "out of time = หมดเวลา",
+    "D": "out of date = ล้าสมัย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Please ______ the attached form and return it by Friday.",
+   "options": {
+    "A": "look at",
+    "B": "turn on",
+    "C": "fill in",
+    "D": "give up"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "fill in a form = กรอกแบบฟอร์ม",
+   "distractor_notes_th": {
+    "A": "look at = ดู ไม่เข้ากับ return it",
+    "B": "turn on = เปิดเครื่อง",
+    "D": "give up = เลิก"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "The quarterly meeting has been ______ until next Wednesday.",
+   "options": {
+    "A": "postponed",
+    "B": "canceled",
+    "C": "attended",
+    "D": "scheduled"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "postpone until = เลื่อนไปจนถึง (until บอกว่าเลื่อน)",
+   "distractor_notes_th": {
+    "B": "canceled = ยกเลิก ใช้กับ until ไม่ได้",
+    "C": "attended = เข้าร่วม",
+    "D": "scheduled until ความหมายไม่เข้า"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "finance_budget",
+   "stem": "All travel expenses must be ______ by your department manager.",
+   "options": {
+    "A": "arrived",
+    "B": "applied",
+    "C": "appeared",
+    "D": "approved"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "C": "collocation"
+   },
+   "rationale_th": "approve expenses = อนุมัติค่าใช้จ่าย",
+   "distractor_notes_th": {
+    "A": "arrive = มาถึง",
+    "B": "apply ต้องมี for/to",
+    "C": "appear = ปรากฏ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_facilities",
+   "stem": "Visitors must ______ in at the front desk before entering the building.",
+   "options": {
+    "A": "write",
+    "B": "sign",
+    "C": "draw",
+    "D": "fill"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "sign in = ลงชื่อเข้า",
+   "distractor_notes_th": {
+    "A": "write in ไม่ใช่วลีนี้",
+    "C": "draw in = ดึงดูด",
+    "D": "fill in ต้องมีกรรม เช่น fill in a form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Please ______ your password every three months for security reasons.",
+   "options": {
+    "A": "uphold",
+    "B": "upgrade",
+    "C": "update",
+    "D": "upload"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "update a password = เปลี่ยนรหัสผ่านให้เป็นปัจจุบัน",
+   "distractor_notes_th": {
+    "A": "uphold = ยึดถือ",
+    "B": "upgrade = อัปเกรดระบบหรือเครื่อง",
+    "D": "upload = อัปโหลดไฟล์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W4",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Mr. Tan will ______ the meeting in place of the director.",
+   "options": {
+    "A": "desk",
+    "B": "seat",
+    "C": "table",
+    "D": "chair"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "C": "collocation"
+   },
+   "rationale_th": "chair a meeting = เป็นประธานการประชุม",
+   "distractor_notes_th": {
+    "A": "desk ไม่ใช้เป็นกริยา",
+    "B": "seat = จัดที่นั่ง",
+    "C": "table a proposal = เสนอวาระ ไม่ใช้กับ meeting ในความหมายนี้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Please submit the report ______ the end of the month.",
+   "options": {
+    "A": "until",
+    "B": "by",
+    "C": "since",
+    "D": "during"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "by + เวลา = ภายใน (เส้นตาย) ใช้กับ submit",
+   "distractor_notes_th": {
+    "A": "until ใช้กับสิ่งที่ทำต่อเนื่อง",
+    "C": "since ใช้กับ present perfect",
+    "D": "during ใช้กับช่วงเวลา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Could you ______ me a copy of the agenda before the meeting?",
+   "options": {
+    "A": "tell",
+    "B": "say",
+    "C": "send",
+    "D": "speak"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "send someone a copy = ส่งสำเนาให้",
+   "distractor_notes_th": {
+    "A": "tell me a copy ไม่ใช่",
+    "B": "say ไม่มีกรรมคนตามหลังโดยตรง",
+    "D": "speak = พูด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W6",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "The new employee ______ will take place in the main conference room.",
+   "options": {
+    "A": "orientation",
+    "B": "direction",
+    "C": "location",
+    "D": "position"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "employee orientation = การปฐมนิเทศพนักงาน",
+   "distractor_notes_th": {
+    "B": "direction = ทิศทาง",
+    "C": "location = สถานที่ (take place in ... ซ้ำความ)",
+    "D": "position = ตำแหน่งงาน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_facilities",
+   "stem": "Due to ______ work, the east elevator will be closed on Saturday.",
+   "options": {
+    "A": "attendance",
+    "B": "maintain",
+    "C": "remaining",
+    "D": "maintenance"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "C": "collocation"
+   },
+   "rationale_th": "maintenance work = งานซ่อมบำรุง",
+   "distractor_notes_th": {
+    "A": "attendance = การเข้าร่วม",
+    "B": "maintain เป็นกริยา",
+    "C": "remaining = ที่เหลือ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W4",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "finance_budget",
+   "stem": "The finance team needs the final ______ by Monday to prepare the budget.",
+   "options": {
+    "A": "facts",
+    "B": "faces",
+    "C": "figures",
+    "D": "forms"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "collocation",
+    "B": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "figures = ตัวเลข (final figures = ตัวเลขสุดท้าย)",
+   "distractor_notes_th": {
+    "A": "facts ไม่ใช้กับ final ... to prepare the budget ในความหมายตัวเลข",
+    "B": "faces = ใบหน้า",
+    "D": "forms = แบบฟอร์ม ไม่สื่อถึงตัวเลขงบ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L06-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "W2",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "technology_it",
+   "stem": "Employees should ______ all confidential documents in the locked cabinet.",
+   "options": {
+    "A": "stay",
+    "B": "store",
+    "C": "stand",
+    "D": "stop"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "collocation",
+    "C": "collocation",
+    "D": "collocation"
+   },
+   "rationale_th": "store documents = เก็บเอกสาร",
+   "distractor_notes_th": {
+    "A": "stay = อยู่",
+    "C": "stand = ยืน",
+    "D": "stop = หยุด"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z02-M",
+  "lesson": "Z02",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z02-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "It ______ very cold today.",
+      "options": {
+        "A": "is",
+        "B": "be",
+        "C": "am",
+        "D": "are"
+      },
+      "key": "A",
+      "rationale_th": "it → is",
+      "distractor_notes_th": {
+        "B": "ต้องผัน be",
+        "C": "am ใช้กับ I",
+        "D": "are ใช้กับพหูพจน์"
+      },
+      "trick_th": "it → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Nok ______ in a bank.",
+      "options": {
+        "A": "is work",
+        "B": "working",
+        "C": "work",
+        "D": "works"
+      },
+      "key": "D",
+      "rationale_th": "Nok = she → works",
+      "distractor_notes_th": {
+        "A": "is + V1 ผิด",
+        "B": "ขาด is",
+        "C": "ชื่อคนเดียวเติม s"
+      },
+      "trick_th": "ชื่อคนเดียว = he / she",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ they your parents?",
+      "options": {
+        "A": "Is",
+        "B": "Do",
+        "C": "Are",
+        "D": "Am"
+      },
+      "key": "C",
+      "rationale_th": "they + are · คำถามสลับไปหน้า",
+      "distractor_notes_th": {
+        "A": "they ใช้ are",
+        "B": "ไม่มีกริยาแท้ ใช้ be",
+        "D": "am ใช้กับ I"
+      },
+      "trick_th": "ไม่มีกริยาแท้ → ถามด้วย be",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "My grandmother ______ coffee every morning.",
+      "options": {
+        "A": "drinking",
+        "B": "drinks",
+        "C": "is drink",
+        "D": "drink"
+      },
+      "key": "B",
+      "rationale_th": "grandmother = she → drinks",
+      "distractor_notes_th": {
+        "A": "ขาด is",
+        "C": "is + V1 ผิด",
+        "D": "ต้องเติม s"
+      },
+      "trick_th": "เขา เธอ มัน เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "He ______ a teacher. He is a doctor.",
+      "options": {
+        "A": "not",
+        "B": "isn't",
+        "C": "aren't",
+        "D": "doesn't"
+      },
+      "key": "B",
+      "rationale_th": "เป็นหมอ ไม่ใช่ครู → isn't",
+      "distractor_notes_th": {
+        "A": "ต้องมี is",
+        "C": "he ใช้ isn't",
+        "D": "ไม่มีกริยาแท้ ใช้ be"
+      },
+      "trick_th": "ปฏิเสธ be: isn't / aren't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The students in this room ______ quiet.",
+      "options": {
+        "A": "are",
+        "B": "am",
+        "C": "is",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "ตัด in this room ทิ้ง เหลือ The students → are",
+      "distractor_notes_th": {
+        "B": "am ใช้กับ I",
+        "C": "หลักคือ students (พหูพจน์)",
+        "D": "ต้องผัน"
+      },
+      "trick_th": "ตัดส่วนขยายแล้วดูคำนามหลัก",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She ______ English at a school.",
+      "options": {
+        "A": "is teach",
+        "B": "teachs",
+        "C": "teaches",
+        "D": "teach"
+      },
+      "key": "C",
+      "rationale_th": "she + teaches",
+      "distractor_notes_th": {
+        "A": "is + V1 ผิด",
+        "B": "ลงท้าย ch ต้องเติม es",
+        "D": "she ต้องเติม es"
+      },
+      "trick_th": "ห้าม be + V1 · ch → es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Each child ______ a book.",
+      "options": {
+        "A": "are having a",
+        "B": "have",
+        "C": "haves",
+        "D": "has"
+      },
+      "key": "D",
+      "rationale_th": "each + เอกพจน์ → has",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "each นับเป็นเอกพจน์",
+        "C": "ไม่มีรูปนี้"
+      },
+      "trick_th": "each / every → เอกพจน์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

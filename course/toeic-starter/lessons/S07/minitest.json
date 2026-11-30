@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S07-M",
+  "lesson": "S07",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S07-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ a cat under the car.",
+      "options": {
+        "A": "are",
+        "B": "am",
+        "C": "is",
+        "D": "be"
+      },
+      "key": "C",
+      "rationale_th": "a cat เอกพจน์",
+      "distractor_notes_th": {
+        "A": "are ใช้กับพหูพจน์",
+        "B": "am ใช้กับ I",
+        "D": "be ต้องผันก่อน"
+      },
+      "trick_th": "a + คำนาม → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T3",
+      "stem": "Put the milk ______ the fridge.",
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "between"
+      },
+      "key": "A",
+      "rationale_th": "ใส่ไว้ในตู้เย็น",
+      "distractor_notes_th": {
+        "B": "on = วางบนตู้เย็น",
+        "C": "at ใช้กับจุด",
+        "D": "between ต้องมี 2 อย่าง"
+      },
+      "trick_th": "ข้างในกล่อง / ตู้ / ห้อง → in",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ three meetings today.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "isn't",
+        "D": "are"
+      },
+      "key": "D",
+      "rationale_th": "three meetings พหูพจน์",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "B": "am ใช้กับ I",
+        "C": "isn't เป็นเอกพจน์"
+      },
+      "trick_th": "ตัวเลข → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T2",
+      "stem": "______ there a bank near here?",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Does",
+        "D": "Has"
+      },
+      "key": "B",
+      "rationale_th": "a bank เอกพจน์ ใช้ Is there",
+      "distractor_notes_th": {
+        "A": "Are ใช้กับพหูพจน์",
+        "C": "Does ไม่ใช้กับ there",
+        "D": "Has ไม่ใช้กับ there"
+      },
+      "trick_th": "a → Is there",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T4",
+      "stem": "The café is ______ to the bookshop.",
+      "options": {
+        "A": "next",
+        "B": "between",
+        "C": "behind",
+        "D": "in front"
+      },
+      "key": "A",
+      "rationale_th": "next to = ข้างๆ",
+      "distractor_notes_th": {
+        "B": "between ไม่ใช้ to",
+        "C": "behind ไม่ใช้ to",
+        "D": "in front ต้องตามด้วย of"
+      },
+      "trick_th": "มีคำว่า to ตามหลัง → next to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T5",
+      "stem": "Someone is ______ the door. Can you open it?",
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "under"
+      },
+      "key": "C",
+      "rationale_th": "มีคนอยู่ที่ประตู at the door",
+      "distractor_notes_th": {
+        "A": "in the door ไม่ใช้",
+        "B": "on the door = ติดบนประตู",
+        "D": "under = ใต้"
+      },
+      "trick_th": "ที่ประตู / ที่เคาน์เตอร์ → at",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T2",
+      "stem": "There ______ any milk in the fridge. Let's buy some.",
+      "options": {
+        "A": "aren't",
+        "B": "is",
+        "C": "are",
+        "D": "isn't"
+      },
+      "key": "D",
+      "rationale_th": "ต้องไปซื้อแปลว่าไม่มี milk นับไม่ได้ใช้ isn't",
+      "distractor_notes_th": {
+        "A": "milk นับไม่ได้ ไม่ใช้ aren't",
+        "B": "ถ้ามีก็ไม่ต้องซื้อ",
+        "C": "milk ไม่ใช้ are"
+      },
+      "trick_th": "Let's buy some → ไม่มี + นามนับไม่ได้ → isn't any",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T4",
+      "stem": "The restroom is ______ the stairs. Go past the stairs and you will see it.",
+      "options": {
+        "A": "in front of",
+        "B": "behind",
+        "C": "on",
+        "D": "at"
+      },
+      "key": "B",
+      "rationale_th": "ต้องเดินผ่านบันไดก่อนจึงเห็น แปลว่าอยู่ข้างหลังบันได",
+      "distractor_notes_th": {
+        "A": "ข้างหน้าจะเห็นก่อนถึงบันได",
+        "C": "on the stairs = อยู่บนขั้นบันได",
+        "D": "at ใช้กับจุด ไม่บอกทิศ"
+      },
+      "trick_th": "go past ... and you will see it → behind",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

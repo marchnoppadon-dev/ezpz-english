@@ -1,0 +1,346 @@
+{
+  "set_id": "BST-B15-M",
+  "lesson": "B15",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 4: 8 s to read the questions, the talk plays once, 8 s per question (12 s for graphic); pass 6/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "BST-B15-MT01",
+      "talk_type": "announcement",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Attention, all staff. The fire alarm test scheduled for this afternoon has been moved to tomorrow at ten a.m.",
+        "The technicians are still waiting for a replacement part.",
+        "When the alarm sounds tomorrow, you do not need to leave the building. It will last about two minutes.",
+        "However, please make sure all hallway doors are kept clear today, as the inspectors may arrive early to check them."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B15-MT01-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "What has been changed?",
+          "options": {
+            "A": "The location of a meeting",
+            "B": "The office hours",
+            "C": "A safety rule",
+            "D": "The time of an alarm test"
+          },
+          "key": "D",
+          "rationale_th": "ทดสอบสัญญาณไฟไหม้เลื่อนเป็นพรุ่งนี้",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้เปลี่ยนกฎ"
+          },
+          "trick_th": "has been moved → สิ่งที่เปลี่ยน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT01-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "reason",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L3",
+          "question": "Why was the test moved?",
+          "options": {
+            "A": "The inspectors were sick",
+            "B": "A part has not arrived",
+            "C": "The building was closed",
+            "D": "Staff were busy"
+          },
+          "key": "B",
+          "rationale_th": "still waiting for a replacement part",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "still waiting for = has not arrived",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT01-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "request",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L2",
+          "question": "What are listeners asked to do today?",
+          "options": {
+            "A": "Leave the building",
+            "B": "Call the technicians",
+            "C": "Keep hallway doors clear",
+            "D": "Test the alarms"
+          },
+          "key": "C",
+          "rationale_th": "please make sure all hallway doors are kept clear today",
+          "distractor_notes_th": {
+            "A": "ไม่ต้องออกจากอาคาร",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ช่างทดสอบ"
+          },
+          "trick_th": "However, please... today",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-MT02",
+      "talk_type": "tour",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Good morning, and welcome aboard the Riverside Ferry tour. The trip will take about ninety minutes.",
+        "On your left, you'll see the old customs house, built in 1880. It's now a popular restaurant, so if you're hungry later, I'd recommend it.",
+        "We'll make one stop at Lotus Island, where you'll have thirty minutes to explore.",
+        "Please be back on the boat by eleven fifteen, because we can't wait for late passengers."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B15-MT02-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L5",
+          "question": "How long is the tour?",
+          "options": {
+            "A": "Thirty minutes",
+            "B": "About an hour",
+            "C": "About ninety minutes",
+            "D": "Two hours"
+          },
+          "key": "C",
+          "rationale_th": "about ninety minutes",
+          "distractor_notes_th": {
+            "A": "เวลาเดินเกาะ",
+            "B": "ไม่ถูก",
+            "D": "ไม่ถูก"
+          },
+          "trick_th": "ระวังตัวเลขอื่นในทอล์ก (30 นาที)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT02-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "implication",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L1",
+          "question": "Why does the speaker say, \"if you're hungry later, I'd recommend it\"?",
+          "options": {
+            "A": "To suggest a place to eat",
+            "B": "To announce lunch on the boat",
+            "C": "To explain the history of a building",
+            "D": "To sell tickets"
+          },
+          "key": "A",
+          "rationale_th": "อาคารเป็นร้านอาหาร แนะนำให้ไปกิน",
+          "distractor_notes_th": {
+            "B": "ไม่มีอาหารบนเรือ",
+            "C": "ประวัติพูดก่อนหน้า ไม่ใช่เหตุผลของประโยคนี้",
+            "D": "ไม่ได้ขายตั๋ว"
+          },
+          "trick_th": "I'd recommend = แนะนำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT02-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L3",
+          "question": "What does the speaker imply about late passengers?",
+          "options": {
+            "A": "They will pay a fee",
+            "B": "They will be left behind",
+            "C": "They can take a bus",
+            "D": "They will get a refund"
+          },
+          "key": "B",
+          "rationale_th": "we can't wait for late passengers = คนมาช้าจะถูกทิ้ง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "imply → แปลงข้อมูล (can't wait → left behind)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B15-MT03",
+      "talk_type": "instructions",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "Welcome to your first day at Norton and Lee. I'm Priya from Human Resources.",
+        "This morning you'll fill out some forms with me here, and then you'll need to collect your laptop.",
+        "The team that handles computers is one floor above us.",
+        "After lunch, your managers will meet you in the lobby to show you around."
+      ],
+      "graphic": {
+        "type": "directory",
+        "title": "Building Directory",
+        "columns": [
+          "Floor",
+          "Department"
+        ],
+        "rows": [
+          [
+            "2",
+            "Accounting"
+          ],
+          [
+            "3",
+            "Human Resources"
+          ],
+          [
+            "4",
+            "IT Support"
+          ],
+          [
+            "5",
+            "Legal"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B15-MT03-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "listeners",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L4",
+          "question": "Who most likely are the listeners?",
+          "options": {
+            "A": "Job applicants",
+            "B": "Clients",
+            "C": "Visitors from another company",
+            "D": "New employees"
+          },
+          "key": "D",
+          "rationale_th": "your first day = พนักงานใหม่",
+          "distractor_notes_th": {
+            "A": "ได้งานแล้ว",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "first day → new employees",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT03-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "L5",
+          "question": "Look at the graphic. Which floor will the listeners go to for their laptops?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "key": "C",
+          "rationale_th": "HR อยู่ชั้น 3 ทีมคอมพิวเตอร์อยู่ชั้นถัดขึ้นไป = ชั้น 4",
+          "distractor_notes_th": {
+            "A": "Accounting",
+            "B": "ชั้นของ HR ที่อยู่ตอนนี้",
+            "D": "สองชั้นขึ้นไป"
+          },
+          "trick_th": "one floor above us → หาชั้นของ 'us' (HR) ก่อน แล้ว +1",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B15-MT03-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "L2",
+          "question": "What will happen after lunch?",
+          "options": {
+            "A": "Managers will meet the listeners",
+            "B": "Forms will be collected",
+            "C": "A training session will start",
+            "D": "Laptops will be returned"
+          },
+          "key": "A",
+          "rationale_th": "After lunch, your managers will meet you",
+          "distractor_notes_th": {
+            "B": "ตอนเช้า",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "After lunch → ประโยคท้าย",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

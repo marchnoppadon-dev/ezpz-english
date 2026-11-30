@@ -1,0 +1,252 @@
+{
+  "set_id": "UNI-U11-M",
+  "lesson": "U11",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 texts, 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U11-AD2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "SUMMER ENGLISH CAMP – HUA HIN\n\nSpend 5 days by the sea improving your English! Our camp for students aged 12–17 includes daily lessons with native-speaker teachers, beach games and a talent show on the last night.\n\nPrice: 9,900 baht (includes accommodation, meals and transport from Bangkok)\nEarly bird: Book before 15 March and pay only 8,500 baht.\nBring a friend: Both of you get 500 baht off.\n\nNote: Travel insurance is not included. Places are limited to 40 students."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U11-AD2-1",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To attract students to an English camp",
+            "B": "To sell hotel rooms in Hua Hin",
+            "C": "To find English teachers",
+            "D": "To advertise travel insurance"
+          },
+          "key": "A",
+          "rationale_th": "หัวโฆษณาและประโยคแรกชวนนักเรียนมาค่ายภาษาอังกฤษ",
+          "distractor_notes_th": {
+            "B": "ที่พักเป็นส่วนหนึ่งของค่าย",
+            "C": "ไม่ได้รับสมัครครู",
+            "D": "ประกันไม่รวมในราคา"
+          },
+          "trick_th": "หัวโฆษณา + ประโยคชวน (Spend 5 days...) = สิ่งที่ขาย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the advertisement?"
+        },
+        {
+          "item_id": "UNI-U11-AD2-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Travel insurance for the trip",
+            "B": "Accommodation, meals and transport",
+            "C": "Spending money for each day",
+            "D": "Return flights to Hua Hin"
+          },
+          "key": "B",
+          "rationale_th": "includes accommodation, meals and transport from Bangkok",
+          "distractor_notes_th": {
+            "A": "Travel insurance is not included",
+            "C": "ไม่ได้พูดถึง",
+            "D": "เดินทางจากกรุงเทพฯ ไม่ได้บอกว่าบิน"
+          },
+          "trick_th": "scan หา includes แล้วระวัง not included ที่อยู่ท้ายโฆษณา",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is included in the price?"
+        },
+        {
+          "item_id": "UNI-U11-AD2-3",
+          "section": "reading",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "500 baht",
+            "B": "8,500 baht",
+            "C": "1,400 baht",
+            "D": "9,900 baht"
+          },
+          "key": "C",
+          "rationale_th": "9,900 − 8,500 = 1,400 บาท",
+          "distractor_notes_th": {
+            "A": "ส่วนลดชวนเพื่อน",
+            "B": "ราคาหลังลด ไม่ใช่เงินที่ประหยัด",
+            "D": "ราคาเต็ม"
+          },
+          "trick_th": "ข้อ save = ส่วนต่างระหว่างสองราคา ต้องลบ ไม่ใช่ตัวเลขที่เห็นในโฆษณาตรง ๆ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "How much does a student save by booking before 15 March?"
+        },
+        {
+          "item_id": "UNI-U11-AD2-4",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "A1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The age of the students",
+            "B": "The number of places",
+            "C": "The activity on the last night",
+            "D": "The name of the hotel"
+          },
+          "key": "D",
+          "rationale_th": "โฆษณาบอกอายุ (12–17) จำนวนที่นั่ง (40) และกิจกรรมคืนสุดท้าย (talent show) แต่ไม่ได้บอกชื่อโรงแรม",
+          "distractor_notes_th": {
+            "A": "มีในโฆษณา",
+            "B": "มีในโฆษณา",
+            "C": "มีในโฆษณา"
+          },
+          "trick_th": "ข้อ NOT: หาทีละตัว เจอแล้วตัด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is NOT mentioned about the camp?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U11-NW2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "news",
+          "title": "",
+          "body": "Rain Brings Relief to Drought-Hit Farmers\n\nKHON KAEN – Heavy rain over the weekend has brought relief to thousands of rice farmers in the northeast, who have been facing the worst drought in ten years.\n\nThe Meteorological Department said more than 120 millimetres of rain fell in some areas between Saturday and Sunday. Water levels in local reservoirs, which had dropped below 20 percent, rose to about 35 percent.\n\nHowever, officials warned that the rain is not enough to end the drought. \"Farmers should still be careful with water until the rainy season fully begins,\" said a provincial irrigation officer. Farmers have been asked to delay planting rice for at least two more weeks."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U11-NW2-1",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "a feeling that a problem has become less serious",
+            "B": "a type of heavy rain in the north",
+            "C": "a payment from the government",
+            "D": "a new tool used by farmers"
+          },
+          "key": "A",
+          "rationale_th": "ฝนตกหลังจากแล้งหนัก ทำให้ปัญหาเบาลง relief = ความโล่งใจ บรรเทา",
+          "distractor_notes_th": {
+            "B": "ฝนคือสิ่งที่นำ relief มา ไม่ใช่ตัว relief",
+            "C": "ไม่ได้พูดถึงเงิน",
+            "D": "ไม่ได้พูดถึงเครื่องมือ"
+          },
+          "trick_th": "ใส่ตัวเลือกแทนในพาดหัว: Rain brings ___ to drought-hit farmers → ความรู้สึกดีขึ้น",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In the headline, the word \"relief\" most likely means"
+        },
+        {
+          "item_id": "UNI-U11-NW2-2",
+          "section": "reading",
+          "question_type": "detail_number",
+          "rule": "A4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "They fell below 20% for the first time.",
+            "B": "They rose from below 20% to about 35%.",
+            "C": "They reached 120% of normal levels.",
+            "D": "They stayed the same as before the rain."
+          },
+          "key": "B",
+          "rationale_th": "which had dropped below 20 percent, rose to about 35 percent",
+          "distractor_notes_th": {
+            "A": "ระดับก่อนฝนตก",
+            "C": "120 คือปริมาณฝน (มิลลิเมตร)",
+            "D": "ขัดกับ rose"
+          },
+          "trick_th": "ข่าวมีตัวเลขหลายหน่วย (mm, %) จับหน่วยให้ตรงคำถาม",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What happened to reservoir levels after the rain?"
+        },
+        {
+          "item_id": "UNI-U11-NW2-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "A5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The rain damaged their fields.",
+            "B": "Rice prices are too low.",
+            "C": "There may still not be enough water.",
+            "D": "The government needs their land."
+          },
+          "key": "C",
+          "rationale_th": "the rain is not enough to end the drought + ควรระวังการใช้น้ำ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงความเสียหาย",
+            "B": "ไม่ได้พูดถึงราคา",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "อนุมาน: ประโยค However ... not enough อธิบายเหตุผลของคำแนะนำ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why have farmers been asked to delay planting rice?"
+        },
+        {
+          "item_id": "UNI-U11-NW2-4",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "A3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To celebrate the end of the drought",
+            "B": "To describe how rice is planted",
+            "C": "To explain where the rain came from",
+            "D": "To warn that the problem is not fully solved"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าสุดท้ายขึ้นต้นด้วย However และเตือนว่าฝนยังไม่พอ",
+          "distractor_notes_th": {
+            "A": "ขัดกับ not enough to end the drought",
+            "B": "ไม่ได้อธิบาย",
+            "C": "ไม่ได้อธิบาย"
+          },
+          "trick_th": "จุดประสงค์ย่อหน้า: ดูคำแรก (However = มุมกลับ / คำเตือน)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the last paragraph?"
+        }
+      ]
+    }
+  ]
+}

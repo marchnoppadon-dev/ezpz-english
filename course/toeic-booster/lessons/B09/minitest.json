@@ -1,0 +1,234 @@
+{
+  "set_id": "BST-B09-M",
+  "lesson": "B09",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 2 min 48 s total (21 s per item, real Part 5 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "BST-B09-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "J2",
+      "stem": "______ the delay, the shipment arrived in good condition.",
+      "options": {
+        "A": "Although",
+        "B": "Even if",
+        "C": "Despite",
+        "D": "Unless"
+      },
+      "key": "C",
+      "rationale_th": "คำนาม + ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "B": "ต้องตามด้วยประโยค",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "คำนาม → despite",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J1",
+      "stem": "The event will be held outdoors ______ it rains, in which case it will move inside.",
+      "options": {
+        "A": "unless",
+        "B": "provided",
+        "C": "despite",
+        "D": "so that"
+      },
+      "key": "A",
+      "rationale_th": "จัดกลางแจ้ง ถ้าฝนไม่ตก",
+      "distractor_notes_th": {
+        "B": "ความหมายกลับ",
+        "C": "ต้องตามด้วยคำนาม",
+        "D": "เพื่อที่"
+      },
+      "trick_th": "ถ้า ... ไม่ → unless",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J3",
+      "stem": "Please save your work often; ______, you may lose data if the system crashes.",
+      "options": {
+        "A": "therefore",
+        "B": "moreover",
+        "C": "however",
+        "D": "otherwise"
+      },
+      "key": "D",
+      "rationale_th": "ถ้าไม่บันทึก อาจเสียข้อมูล",
+      "distractor_notes_th": {
+        "A": "ผลลัพธ์",
+        "B": "นอกจากนี้",
+        "C": "ขัดแย้ง"
+      },
+      "trick_th": "คำแนะนำ ; ___, ผลเสีย → otherwise",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J4",
+      "stem": "Employees should contact HR ______ taking extended leave.",
+      "options": {
+        "A": "prior",
+        "B": "prior to",
+        "C": "before of",
+        "D": "previous"
+      },
+      "key": "B",
+      "rationale_th": "prior to + V-ing",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "C": "ผิด",
+        "D": "adjective"
+      },
+      "trick_th": "prior to + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J5",
+      "stem": "Applicants may submit their documents either online ______ in person.",
+      "options": {
+        "A": "or",
+        "B": "nor",
+        "C": "and",
+        "D": "but"
+      },
+      "key": "A",
+      "rationale_th": "either ... or",
+      "distractor_notes_th": {
+        "B": "คู่กับ neither",
+        "C": "คู่กับ both",
+        "D": "ไม่ใช่คู่"
+      },
+      "trick_th": "either → or",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J1",
+      "stem": "Keep a copy of the contract ______ any questions arise later.",
+      "options": {
+        "A": "unless",
+        "B": "provided that",
+        "C": "in case",
+        "D": "so that"
+      },
+      "key": "C",
+      "rationale_th": "เก็บสำเนาเผื่อมีคำถาม",
+      "distractor_notes_th": {
+        "A": "ความหมายผิด",
+        "B": "เงื่อนไข ไม่ใช่เผื่อ",
+        "D": "เพื่อให้มีคำถาม ความหมายผิด"
+      },
+      "trick_th": "เผื่อ → in case",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J3",
+      "stem": "The project was complex. ______, the team finished it ahead of schedule.",
+      "options": {
+        "A": "Consequently",
+        "B": "Otherwise",
+        "C": "Therefore",
+        "D": "Nevertheless"
+      },
+      "key": "D",
+      "rationale_th": "ยาก แต่เสร็จก่อนกำหนด → ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ผลลัพธ์",
+        "B": "มิฉะนั้น",
+        "C": "ผลลัพธ์"
+      },
+      "trick_th": "ไม่สอดคล้อง → nevertheless",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B09-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "J2",
+      "stem": "The company expanded overseas ______ the economic downturn.",
+      "options": {
+        "A": "although",
+        "B": "in spite of",
+        "C": "even though",
+        "D": "whereas"
+      },
+      "key": "B",
+      "rationale_th": "คำนาม + ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยค",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "คำนาม → in spite of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

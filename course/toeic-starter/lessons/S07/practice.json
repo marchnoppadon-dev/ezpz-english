@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S07-P",
+  "lesson": "S07",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S07-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ a printer in the meeting room.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "am"
+      },
+      "key": "A",
+      "rationale_th": "a printer เอกพจน์ ใช้ There is",
+      "distractor_notes_th": {
+        "B": "are ใช้กับพหูพจน์",
+        "C": "be ต้องผันก่อน",
+        "D": "am ใช้กับ I"
+      },
+      "trick_th": "a + คำนาม → There is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ two banks near my office.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "isn't"
+      },
+      "key": "B",
+      "rationale_th": "two banks พหูพจน์ ใช้ There are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "C": "am ใช้กับ I",
+        "D": "isn't เป็นเอกพจน์"
+      },
+      "trick_th": "ตัวเลข 2 ขึ้นไป → There are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T3",
+      "stem": "The keys are ______ the table.",
+      "options": {
+        "A": "at",
+        "B": "between",
+        "C": "on",
+        "D": "of"
+      },
+      "key": "C",
+      "rationale_th": "กุญแจวางบนโต๊ะ on the table",
+      "distractor_notes_th": {
+        "A": "at ใช้กับจุด ไม่ใช้บนผิวโต๊ะ",
+        "B": "between ต้องมีของ 2 อย่าง",
+        "D": "of ไม่ได้บอกตำแหน่ง"
+      },
+      "trick_th": "บนผิวของสิ่งของ → on",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T2",
+      "stem": "______ there any chairs in the room?",
+      "options": {
+        "A": "Is",
+        "B": "Do",
+        "C": "Does",
+        "D": "Are"
+      },
+      "key": "D",
+      "rationale_th": "chairs พหูพจน์ คำถามใช้ Are there",
+      "distractor_notes_th": {
+        "A": "Is there ใช้กับเอกพจน์",
+        "B": "Do ไม่ใช้กับ there",
+        "C": "Does ไม่ใช้กับ there"
+      },
+      "trick_th": "any + พหูพจน์ → Are there any...?",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T4",
+      "stem": "The bank is ______ the post office and the hotel.",
+      "options": {
+        "A": "between",
+        "B": "next",
+        "C": "in front",
+        "D": "near of"
+      },
+      "key": "A",
+      "rationale_th": "อยู่ระหว่าง 2 อาคาร (A and B) ใช้ between",
+      "distractor_notes_th": {
+        "B": "ต้องเป็น next to",
+        "C": "ต้องเป็น in front of",
+        "D": "near ไม่ต้องมี of"
+      },
+      "trick_th": "เห็น A and B → between",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ some water in the bottle.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "water นับไม่ได้ ใช้ There is",
+      "distractor_notes_th": {
+        "A": "water นับไม่ได้ ไม่ใช้ are",
+        "C": "am ใช้กับ I",
+        "D": "be ต้องผันก่อน"
+      },
+      "trick_th": "นามนับไม่ได้ (water, money) → There is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T3",
+      "stem": "The calendar is ______ the wall.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "under"
+      },
+      "key": "C",
+      "rationale_th": "ติดผนังใช้ on the wall",
+      "distractor_notes_th": {
+        "A": "in the wall = ฝังอยู่ในผนัง",
+        "B": "at ใช้กับจุด",
+        "D": "under = ใต้"
+      },
+      "trick_th": "ผนัง พื้น ชั้น → on",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T2",
+      "stem": "Sorry, there ______ any rooms left for tonight.",
+      "options": {
+        "A": "isn't",
+        "B": "is",
+        "C": "are",
+        "D": "aren't"
+      },
+      "key": "D",
+      "rationale_th": "Sorry + any → ปฏิเสธ rooms พหูพจน์ใช้ aren't",
+      "distractor_notes_th": {
+        "A": "isn't ใช้กับเอกพจน์",
+        "B": "Sorry บอกว่าไม่มี จึงต้องปฏิเสธ",
+        "C": "Sorry บอกว่าไม่มี จึงต้องปฏิเสธ"
+      },
+      "trick_th": "Sorry / any → ปฏิเสธ แล้วดูคำนาม rooms → aren't",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_places",
+      "rule": "T5",
+      "stem": "Please leave the package ______ the reception desk.",
+      "options": {
+        "A": "at",
+        "B": "of",
+        "C": "between",
+        "D": "into"
+      },
+      "key": "A",
+      "rationale_th": "วางไว้ที่จุดแผนกต้อนรับ at the reception desk",
+      "distractor_notes_th": {
+        "B": "of ไม่ได้บอกตำแหน่ง",
+        "C": "between ต้องมี 2 อย่าง",
+        "D": "into = เข้าไปข้างใน ใช้กับโต๊ะไม่ได้"
+      },
+      "trick_th": "จุดนัดหมาย / เคาน์เตอร์ → at",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T4",
+      "stem": "The parking lot is ______ the building, so you can't see it from the street.",
+      "options": {
+        "A": "in front of",
+        "B": "behind",
+        "C": "opposite",
+        "D": "on"
+      },
+      "key": "B",
+      "rationale_th": "มองจากถนนไม่เห็น เพราะอยู่ข้างหลังอาคาร",
+      "distractor_notes_th": {
+        "A": "ข้างหน้าจะมองเห็นจากถนน",
+        "C": "ตรงข้ามจะมองเห็นจากถนน",
+        "D": "on the building = บนตัวอาคาร"
+      },
+      "trick_th": "can't see it → ถูกบัง → behind",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T3",
+      "stem": "Our office is ______ the fifth floor.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "under"
+      },
+      "key": "C",
+      "rationale_th": "ชั้นของอาคารใช้ on",
+      "distractor_notes_th": {
+        "A": "ชั้นไม่ใช้ in",
+        "B": "ชั้นไม่ใช้ at",
+        "D": "under = ใต้"
+      },
+      "trick_th": "on the + ชั้น (on the 5th floor)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T1",
+      "stem": "There ______ a lot of people at the bus stop now.",
+      "options": {
+        "A": "is",
+        "B": "be",
+        "C": "am",
+        "D": "are"
+      },
+      "key": "D",
+      "rationale_th": "people เป็นพหูพจน์ ใช้ There are",
+      "distractor_notes_th": {
+        "A": "people พหูพจน์ ไม่ใช้ is (a lot of ไม่ได้ทำให้เป็นเอกพจน์)",
+        "B": "be ต้องผันก่อน",
+        "C": "am ใช้กับ I"
+      },
+      "trick_th": "a lot of + พหูพจน์ → are · people เป็นพหูพจน์เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T2",
+      "stem": "A: Is there a pharmacy near here?\nB: Yes, there ______. It's on Main Street.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "has",
+        "D": "does"
+      },
+      "key": "A",
+      "rationale_th": "ถาม Is there ตอบ Yes, there is",
+      "distractor_notes_th": {
+        "B": "are ใช้กับพหูพจน์",
+        "C": "has ไม่ใช้กับ there",
+        "D": "does ไม่ใช้กับ there"
+      },
+      "trick_th": "Is there → there is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S07-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "there_is_prepositions",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_places",
+      "rule": "T5",
+      "stem": "I'll meet you ______ the main entrance at 9.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "between"
+      },
+      "key": "B",
+      "rationale_th": "นัดเจอที่จุดทางเข้า at the main entrance",
+      "distractor_notes_th": {
+        "A": "in the entrance ไม่ใช้",
+        "C": "on ใช้กับผิวหรือชั้น",
+        "D": "between ต้องมี 2 อย่าง"
+      },
+      "trick_th": "นัดพบที่จุด → at",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

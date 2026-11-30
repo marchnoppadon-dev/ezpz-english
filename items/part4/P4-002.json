@@ -1,0 +1,257 @@
+{
+ "set_id": "P4-002",
+ "part": 4,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+ "audio": {
+  "start_number": 15,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "talks": [
+  {
+   "talk_id": "P4-002-T01",
+   "talk_type": "announcement",
+   "domain": "manufacturing",
+   "speaker": {
+    "gender": "M",
+    "accent": "US"
+   },
+   "script": [
+    "Good morning, everyone. Before the first shift starts, I have a quick announcement.",
+    "As you know, the new packaging machine on Line Three was installed last weekend. Starting today, it will run at full speed, which means we'll be able to pack about twice as many boxes per hour.",
+    "Because the machine is new, a technician from the manufacturer will be here all week. If you notice anything unusual, please stop the line and contact her right away. Don't try to fix it yourself.",
+    "Also, everyone working on Line Three needs to complete a short safety course by Friday. It's online. Trust me, it's not long.",
+    "The link is on the notice board in the break room. Thanks, and have a good shift."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "P4-002-01",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "speaker_or_audience",
+     "question": "Who most likely are the listeners?",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "manufacturing",
+     "options": {
+      "A": "Machine designers",
+      "B": "Factory workers",
+      "C": "Delivery drivers",
+      "D": "Store customers"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้พูดพูดถึงกะทำงาน (shift) สายการผลิต Line Three และเครื่องแพ็กของ ผู้ฟังจึงเป็นพนักงานโรงงาน",
+     "distractor_notes_th": {
+      "A": "มีเครื่องจักรใหม่ แต่ผู้ฟังเป็นคนใช้เครื่อง ไม่ใช่คนออกแบบ",
+      "C": "พูดถึงการแพ็กกล่อง แต่ไม่ได้พูดถึงการขนส่ง",
+      "D": "ไม่มีลูกค้าในเรื่องนี้"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P4-002-02",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "detail",
+     "question": "According to the speaker, what will the new machine allow the company to do?",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "options": {
+      "A": "Use smaller boxes",
+      "B": "Reduce energy costs",
+      "C": "Hire fewer staff",
+      "D": "Pack products more quickly"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "repeated_word",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้พูดบอกว่าเครื่องใหม่แพ็กกล่องได้ประมาณสองเท่าต่อชั่วโมง = แพ็กสินค้าได้เร็วขึ้น",
+     "distractor_notes_th": {
+      "A": "มีคำว่า boxes แต่ไม่ได้พูดถึงขนาดกล่อง",
+      "B": "ไม่มีการพูดถึงค่าไฟ",
+      "C": "ไม่มีการพูดถึงการลดพนักงาน"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P4-002-03",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "implied_meaning",
+     "question": "Why does the speaker say, \"Trust me, it's not long\"?",
+     "difficulty_level": 7,
+     "cefr": "B2",
+     "domain": "manufacturing",
+     "options": {
+      "A": "To explain why a meeting was canceled",
+      "B": "To apologize for a delay",
+      "C": "To encourage the listeners to complete a course",
+      "D": "To complain about a work schedule"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "ผู้พูดบอกว่าต้องทำคอร์สความปลอดภัยให้เสร็จภายในวันศุกร์ แล้วพูดว่ามันไม่ยาวหรอก เพื่อให้ผู้ฟังไม่รู้สึกว่าเป็นภาระและยอมทำ",
+     "distractor_notes_th": {
+      "A": "ไม่มีการยกเลิกประชุม",
+      "B": "ไม่มีอะไรล่าช้า",
+      "D": "เป็นเรื่องกะทำงาน แต่ผู้พูดไม่ได้บ่นเรื่องตารางงาน"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    }
+   ]
+  },
+  {
+   "talk_id": "P4-002-T02",
+   "talk_type": "telephone_message",
+   "domain": "housing_property",
+   "speaker": {
+    "gender": "F",
+    "accent": "UK"
+   },
+   "script": [
+    "Hi, Mr. Patel. This is Olivia from Greenfield Realty, returning your call about the apartments on Elm Street.",
+    "You mentioned that you'd really like a place with a balcony. Unfortunately, the two cheapest units don't have one, and the most expensive unit was rented yesterday.",
+    "So there's just one apartment left that matches what you're looking for. It's on a high floor, and the building has a small gym for residents.",
+    "I can show it to you on Saturday morning. Please call me back to confirm a time.",
+    "And when you come, bring a copy of your most recent pay statement, since the landlord asks every applicant for proof of income."
+   ],
+   "graphic": {
+    "type": "price_list",
+    "title": "Elm Street Apartments: Available Units",
+    "columns": [
+     "Unit",
+     "Monthly Rent"
+    ],
+    "rows": [
+     [
+      "Unit 2A",
+      "$950"
+     ],
+     [
+      "Unit 3C",
+      "$1,100"
+     ],
+     [
+      "Unit 4B",
+      "$1,250"
+     ],
+     [
+      "Unit 5D",
+      "$1,400"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "P4-002-04",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "purpose",
+     "question": "Why is the speaker calling?",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "options": {
+      "A": "To respond to a question about housing",
+      "B": "To collect a rent payment",
+      "C": "To announce a building renovation",
+      "D": "To cancel an appointment"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "not_in_stimulus",
+      "D": "contradiction"
+     },
+     "rationale_th": "ผู้พูดโทรกลับเรื่องที่ Mr. Patel สอบถามเรื่องอพาร์ตเมนต์ (returning your call about the apartments)",
+     "distractor_notes_th": {
+      "B": "พูดถึงค่าเช่าในตาราง แต่ไม่ได้โทรมาเก็บเงิน",
+      "C": "ไม่มีการพูดถึงการปรับปรุงอาคาร",
+      "D": "เธอเสนอนัดดูห้องวันเสาร์ ไม่ได้ยกเลิกนัด"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P4-002-05",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "graphic",
+     "question": "Look at the graphic. What is the monthly rent of the apartment the speaker will show?",
+     "difficulty_level": 7,
+     "cefr": "B2",
+     "domain": "housing_property",
+     "options": {
+      "A": "$950",
+      "B": "$1,100",
+      "C": "$1,250",
+      "D": "$1,400"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "contradiction",
+      "D": "contradiction"
+     },
+     "rationale_th": "สองห้องที่ถูกที่สุด (2A, 3C) ไม่มีระเบียง และห้องแพงที่สุด (5D) ถูกเช่าไปแล้ว ห้องที่เหลือคือ Unit 4B ค่าเช่า $1,250",
+     "distractor_notes_th": {
+      "A": "ห้องถูกที่สุด ไม่มีระเบียง",
+      "B": "ห้องถูกอันดับสอง ไม่มีระเบียง",
+      "D": "ห้องแพงที่สุด ถูกเช่าไปเมื่อวาน"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P4-002-06",
+     "part": 4,
+     "skill": "listening",
+     "question_type": "next_action_request",
+     "question": "What does the speaker ask the listener to bring?",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "options": {
+      "A": "Proof of his earnings",
+      "B": "A signed lease",
+      "C": "A security deposit",
+      "D": "A photo ID"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้พูดขอให้นำสลิปเงินเดือนล่าสุดมา (pay statement) เพราะเจ้าของต้องการหลักฐานรายได้ = proof of earnings",
+     "distractor_notes_th": {
+      "B": "เกี่ยวกับการเช่า แต่ยังไม่ถึงขั้นเซ็นสัญญา",
+      "C": "เกี่ยวกับการเช่า แต่ไม่ได้ขอเงินมัดจำ",
+      "D": "ไม่ได้พูดถึงบัตรประจำตัว"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    }
+   ]
+  }
+ ]
+}

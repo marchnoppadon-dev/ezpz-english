@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z03-P",
+  "lesson": "Z03",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z03-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Yesterday I ______ my room.",
+      "options": {
+        "A": "cleaning",
+        "B": "cleaned",
+        "C": "cleans",
+        "D": "clean"
+      },
+      "key": "B",
+      "rationale_th": "yesterday = อดีต → V2 cleaned",
+      "distractor_notes_th": {
+        "A": "ขาด was",
+        "C": "เป็นปัจจุบัน",
+        "D": "yesterday ต้องใช้ V2"
+      },
+      "trick_th": "yesterday → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "We ______ to the beach last weekend.",
+      "options": {
+        "A": "goed",
+        "B": "go",
+        "C": "gone",
+        "D": "went"
+      },
+      "key": "D",
+      "rationale_th": "go-went-gone ใช้ V2 went",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้ go เป็นกริยาไม่ปกติ",
+        "B": "last weekend ต้องใช้ V2",
+        "C": "gone เป็น V3 ต้องมี have"
+      },
+      "trick_th": "last ... → V2 · go → went",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She ______ a new dress last Saturday.",
+      "options": {
+        "A": "buy",
+        "B": "buyed",
+        "C": "bought",
+        "D": "brought"
+      },
+      "key": "C",
+      "rationale_th": "buy-bought-bought",
+      "distractor_notes_th": {
+        "A": "ต้องใช้ V2",
+        "B": "buy เป็นกริยาไม่ปกติ",
+        "D": "brought เป็น V2 ของ bring แปลว่านำมา"
+      },
+      "trick_th": "buy → bought (ซื้อ) · bring → brought (นำมา) ระวังสะกดคล้าย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The bus ______ in front of the school.",
+      "options": {
+        "A": "stopped",
+        "B": "stopping",
+        "C": "stops at",
+        "D": "stoped"
+      },
+      "key": "A",
+      "rationale_th": "stop → stopped (เบิ้ล p)",
+      "distractor_notes_th": {
+        "B": "ขาด was",
+        "C": "ซ้ำคำและผิดรูป",
+        "D": "สระสั้น + พยัญชนะต้องเบิ้ล p"
+      },
+      "trick_th": "คำพยางค์เดียว สระสั้น + พยัญชนะ 1 ตัว → เบิ้ลตัวท้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "He ______ his finger while he was cooking.",
+      "options": {
+        "A": "cutted",
+        "B": "cuts",
+        "C": "cutting",
+        "D": "cut"
+      },
+      "key": "D",
+      "rationale_th": "cut-cut-cut",
+      "distractor_notes_th": {
+        "A": "cut เป็นกลุ่ม AAA ไม่เติม ed",
+        "B": "เป็นปัจจุบัน",
+        "C": "ขาด was"
+      },
+      "trick_th": "กลุ่ม AAA: cut put hit cost ไม่เปลี่ยนรูป",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My sister ______ English in London.",
+      "options": {
+        "A": "studys",
+        "B": "studied",
+        "C": "study",
+        "D": "studyed"
+      },
+      "key": "B",
+      "rationale_th": "study → studied",
+      "distractor_notes_th": {
+        "A": "ผิดรูปและเป็นปัจจุบัน",
+        "C": "ประธานคนเดียวไม่เติม s และไม่ใช่อดีต",
+        "D": "พยัญชนะ + y ต้องเปลี่ยนเป็น ied"
+      },
+      "trick_th": "พยัญชนะ + y → ied",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ very tired after the trip.",
+      "options": {
+        "A": "felt",
+        "B": "fell",
+        "C": "feel at",
+        "D": "feeled"
+      },
+      "key": "A",
+      "rationale_th": "feel-felt-felt",
+      "distractor_notes_th": {
+        "B": "fell เป็น V2 ของ fall แปลว่าล้ม",
+        "C": "ผิดรูป",
+        "D": "feel เป็นกลุ่ม ABB"
+      },
+      "trick_th": "feel → felt (รู้สึก) · fall → fell (ล้ม)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I have ______ this movie three times.",
+      "options": {
+        "A": "seen",
+        "B": "see",
+        "C": "saw",
+        "D": "seed"
+      },
+      "key": "A",
+      "rationale_th": "have + V3 → seen",
+      "distractor_notes_th": {
+        "B": "หลัง have ใช้ V3",
+        "C": "หลัง have ใช้ V3",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "have / has / had + V3 เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She has ______ a famous singer.",
+      "options": {
+        "A": "became",
+        "B": "becoming at",
+        "C": "become",
+        "D": "becomed"
+      },
+      "key": "C",
+      "rationale_th": "become-became-become V3 = become",
+      "distractor_notes_th": {
+        "A": "หลัง has ใช้ V3",
+        "B": "ผิดรูป",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "กลุ่ม ABA: ช่อง 3 กลับมาเหมือนช่อง 1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Have you ever ______ in the sea?",
+      "options": {
+        "A": "swim",
+        "B": "swimmed",
+        "C": "swam",
+        "D": "swum"
+      },
+      "key": "D",
+      "rationale_th": "swim-swam-swum",
+      "distractor_notes_th": {
+        "A": "หลัง have ต้องเป็น V3",
+        "B": "ไม่มีรูปนี้",
+        "C": "swam เป็น V2"
+      },
+      "trick_th": "กลุ่มเสียง i-a-u: swim swam swum",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "He ______ me a funny story yesterday.",
+      "options": {
+        "A": "tell",
+        "B": "talked",
+        "C": "told",
+        "D": "telled"
+      },
+      "key": "C",
+      "rationale_th": "tell-told-told",
+      "distractor_notes_th": {
+        "A": "yesterday ต้องเป็น V2",
+        "B": "talk ต้องมี to และความหมายไม่เข้ากับ story",
+        "D": "tell เป็นกริยาไม่ปกติ"
+      },
+      "trick_th": "tell → told · sell → sold",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "They have already ______ lunch.",
+      "options": {
+        "A": "eated",
+        "B": "eaten",
+        "C": "eat",
+        "D": "ate"
+      },
+      "key": "B",
+      "rationale_th": "eat-ate-eaten",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้",
+        "C": "หลัง have ใช้ V3",
+        "D": "ate เป็น V2"
+      },
+      "trick_th": "V3 กลุ่ม ABC มัก ลงท้าย -en: eaten, taken, written, spoken",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Last night I ______ a book before bed.",
+      "options": {
+        "A": "reads",
+        "B": "read",
+        "C": "red",
+        "D": "readed"
+      },
+      "key": "B",
+      "rationale_th": "read-read-read (V2 ออกเสียง เร้ด)",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "red แปลว่าสีแดง แม้ออกเสียงเหมือน V2",
+        "D": "read เป็นกลุ่ม AAA"
+      },
+      "trick_th": "read เขียนเหมือนเดิม แต่ V2/V3 ออกเสียง เร้ด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z03-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The movie had already ______ when we arrived.",
+      "options": {
+        "A": "begun",
+        "B": "began",
+        "C": "begin",
+        "D": "beginned"
+      },
+      "key": "A",
+      "rationale_th": "begin-began-begun",
+      "distractor_notes_th": {
+        "B": "หลัง had ใช้ V3",
+        "C": "หลัง had ใช้ V3",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "i-a-u: begin began begun",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

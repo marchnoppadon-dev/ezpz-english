@@ -1,0 +1,69 @@
+{
+  "course_id": "GOV-ENG",
+  "title_th": "ภาษาอังกฤษสอบราชการ: ก.พ. ท้องถิ่น ครูผู้ช่วย ผ่านเกณฑ์ใน 4 สัปดาห์",
+  "title_en": "English for Thai Civil Service Exams",
+  "version": 1,
+  "status": "draft",
+  "research": "research.md",
+  "target": {
+    "exams": ["ocsc_pak_kor", "local_gov_pak_kor", "teacher_assistant_pak_kor"],
+    "entry_level": [2, 4],
+    "exit_goal": "ภาษาอังกฤษ ก.พ. ถูก 16/25 ขึ้นไป (เกณฑ์ผ่าน 13/25) ให้มีระยะเผื่อ 3 ข้อ",
+    "cefr": "A2 -> B1"
+  },
+  "length": { "weeks": 4, "lessons": 12, "per_week": 3, "minutes_per_lesson": 40 },
+  "exam_blueprint": {
+    "items": 25, "points_per_item": 2, "pass_items": 13,
+    "sections": [
+      { "id": "conversation", "items": 5, "cefr": "A2-B1" },
+      { "id": "grammar", "items": 5, "cefr": "B1" },
+      { "id": "vocabulary", "items": 5, "cefr": "B1-B2" },
+      { "id": "reading", "items": 10, "passages": 2, "cefr": "B1" }
+    ],
+    "note": "จำนวนข้อต่อหมวดเป็นค่าประมาณจากผู้สอบ ก.พ. ไม่ได้ประกาศ"
+  },
+  "lesson_template": {
+    "video": "วิดีโอสั้น 6-10 นาที: หลัก 1 เรื่อง + ทำข้อสอบ 2-3 ข้อแบบคิดออกเสียง",
+    "sheet": "สรุป 1 หน้า: กฎ ตาราง สำนวน จุดที่ข้อสอบชอบหลอก",
+    "practice": "แบบฝึก 12-16 ข้อ ไม่จับเวลา เฉลยทีละข้อ",
+    "mini_test": "8 ข้อ จับเวลา 1 นาทีต่อข้อ ผ่านที่ 6/8"
+  },
+  "lessons": [
+    { "id": "G01", "week": 1, "skill": "strategy", "title_th": "รู้จักภาษาอังกฤษ ก.พ. ใน 30 นาที: 4 หมวด ต้องถูกกี่ข้อ และแบบทดสอบก่อนเรียน 25 ข้อ",
+      "focus": ["โครงสร้าง 25 ข้อ 4 หมวด", "เกณฑ์ 13/25 และระยะเผื่อ", "แบบทดสอบ KP-001 + แผนเรียนตามผล"],
+      "free_preview": true, "reuse": [] },
+    { "id": "G02", "week": 1, "skill": "conversation", "title_th": "บทสนทนา 1: สำนวนตายตัว ขอบคุณ ขอโทษ ขอร้อง ขออนุญาต",
+      "focus": ["Would you mind...? / Do you mind...?", "ตอบรับคำขอบคุณ-ขอโทษ", "Help yourself / Never mind / Same to you"],
+      "free_preview": true, "reuse": [] },
+    { "id": "G03", "week": 1, "skill": "grammar", "title_th": "Tense ที่ออกบ่อย: present simple, past, present perfect + since/for",
+      "focus": ["คำบอกเวลาเป็นตัวชี้ tense", "present perfect กับ since/for", "past กับปีที่ระบุ"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L05 rules T1-T6"] },
+    { "id": "G04", "week": 2, "skill": "grammar", "title_th": "ประธาน-กริยา และ passive ในภาษาราชการ",
+      "focus": ["neither/nor, either/or, each/every", "วลีคั่นระหว่างประธานกับกริยา", "be + V3 ในประกาศและกฎระเบียบ"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L08 rules G1-G5"] },
+    { "id": "G05", "week": 2, "skill": "vocabulary", "title_th": "ศัพท์ราชการและสำนักงาน 60 คำ",
+      "focus": ["เอกสาร คำร้อง ระเบียบ", "งบประมาณ นโยบาย การประชุม", "จำเป็นคู่คำ (collocation)"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L06", "TOEIC-FND/L12"] },
+    { "id": "G06", "week": 2, "skill": "reading", "title_th": "อ่านประกาศและอีเมล: ใจความหลักและรายละเอียด",
+      "focus": ["อ่านคำถามก่อน", "skim หัวเรื่อง-ย่อหน้าแรก", "scan ตัวเลข วัน เวลา"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L19 rules S1-S3"] },
+    { "id": "G07", "week": 3, "skill": "conversation", "title_th": "บทสนทนา 2: โทรศัพท์ ติดต่อราชการ เดินทาง ร้านอาหาร",
+      "focus": ["ฝากข้อความ โอนสาย", "ยื่นเอกสารที่หน่วยงาน", "ชวน-ปฏิเสธอย่างสุภาพ"],
+      "free_preview": false, "reuse": [] },
+    { "id": "G08", "week": 3, "skill": "grammar", "title_th": "If-clause 3 แบบ, modal และ relative clause",
+      "focus": ["if + present -> will", "if + past -> would", "who / which / whose / whom"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L14 rules K1-K5"] },
+    { "id": "G09", "week": 3, "skill": "vocabulary", "title_th": "คำเหมือน คำตรงข้าม และเดาความหมายจากบริบท",
+      "focus": ["ตัวลวงที่ความหมายใกล้กัน (postpone vs cancel)", "prefix un-/in-/dis-/re-", "ใช้คำรอบข้างเดาความหมาย"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L22 rules PA1-PA4"] },
+    { "id": "G10", "week": 4, "skill": "reading", "title_th": "อ่านลึก: อนุมาน ข้อ NOT ความหมายคำ จุดประสงค์ผู้เขียน",
+      "focus": ["คำถาม NOT ตัดทีละตัวเลือก", "อนุมานจากข้อความ ไม่ใช่จากความรู้รอบตัว", "word in context"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L20 rules N1-N4"] },
+    { "id": "G11", "week": 4, "skill": "strategy", "title_th": "บริหารเวลาในห้องสอบ + ความต่างของ ก.พ. ท้องถิ่น ครูผู้ช่วย",
+      "focus": ["25 ข้อในประมาณ 30 นาที", "ทำ conversation/vocab ก่อน reading", "ห้ามเว้นว่าง ข้อผิดไม่หักคะแนน"],
+      "free_preview": false, "reuse": ["TOEIC-FND/L23"] },
+    { "id": "G12", "week": 4, "skill": "strategy", "title_th": "Mock 25 ข้อ 2 ชุด + อ่านผล + แผน 7 วันก่อนสอบ",
+      "focus": ["Mock KP-002 และ KP-003", "แยกผลรายหมวด", "ทวนหมวดที่ต่ำสุด"],
+      "free_preview": false, "reuse": [] }
+  ]
+}

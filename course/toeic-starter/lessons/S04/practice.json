@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S04-P",
+  "lesson": "S04",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S04-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "My manager ______ to work by train.",
+      "options": {
+        "A": "goes",
+        "B": "go",
+        "C": "going",
+        "D": "gone"
+      },
+      "key": "A",
+      "rationale_th": "My manager เป็นเอกพจน์ go → goes",
+      "distractor_notes_th": {
+        "B": "go ใช้กับ I / you / we / they",
+        "C": "going ต้องมี is อยู่หน้า",
+        "D": "gone เป็น V3"
+      },
+      "trick_th": "ประธานคนเดียว → กริยาเติม s / es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "We ______ lunch at 12 every day.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "having",
+        "D": "haves"
+      },
+      "key": "B",
+      "rationale_th": "We ใช้ V1 have",
+      "distractor_notes_th": {
+        "A": "has ใช้กับ he / she / it",
+        "C": "having ต้องมี are อยู่หน้า",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "we / they → V1 ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P2",
+      "stem": "She ______ coffee. She only drinks tea.",
+      "options": {
+        "A": "don't drink",
+        "B": "drinks",
+        "C": "doesn't drink",
+        "D": "not drink"
+      },
+      "key": "C",
+      "rationale_th": "ดื่มแต่ชา จึงไม่ดื่มกาแฟ She ใช้ doesn't + V1",
+      "distractor_notes_th": {
+        "A": "don't ใช้กับ I / you / we / they",
+        "B": "drinks = ดื่ม ขัดกับประโยคหลัง",
+        "D": "ต้องมี doesn't"
+      },
+      "trick_th": "ประโยคหลังบอกว่าปฏิเสธ + ประธาน she → doesn't + V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P3",
+      "stem": "______ you work on Saturdays?",
+      "options": {
+        "A": "Does",
+        "B": "Is",
+        "C": "Are",
+        "D": "Do"
+      },
+      "key": "D",
+      "rationale_th": "คำถามที่มีกริยาแท้ work และประธาน you ใช้ Do",
+      "distractor_notes_th": {
+        "A": "Does ใช้กับ he / she / it",
+        "B": "Is ใช้กับคำคุณศัพท์ ไม่ใช้กับกริยา work",
+        "C": "Are you work ผิด ต้องเป็น Do you work"
+      },
+      "trick_th": "มีกริยาแท้ (work) → Do / Does ไม่ใช่ Are / Is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "Ken ______ English at a language school.",
+      "options": {
+        "A": "teaches",
+        "B": "teach",
+        "C": "teachs",
+        "D": "is teach"
+      },
+      "key": "A",
+      "rationale_th": "teach ลงท้าย ch เติม es",
+      "distractor_notes_th": {
+        "B": "Ken คนเดียวต้องเติม es",
+        "C": "ลงท้าย ch ต้องเติม es",
+        "D": "is ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "ลงท้าย ch, sh, s, x, o → es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P2",
+      "stem": "My brother ______ in an office. He works at home.",
+      "options": {
+        "A": "work",
+        "B": "doesn't work",
+        "C": "don't work",
+        "D": "isn't work"
+      },
+      "key": "B",
+      "rationale_th": "ทำงานที่บ้าน จึงไม่ทำงานในออฟฟิศ My brother ใช้ doesn't",
+      "distractor_notes_th": {
+        "A": "ประธานคนเดียวต้องเติม s และความหมายขัดกัน",
+        "C": "don't ใช้กับพหูพจน์",
+        "D": "isn't ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "ปฏิเสธกริยาแท้ → doesn't / don't ไม่ใช่ isn't",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P4",
+      "stem": "I ______ check my email in the morning.",
+      "options": {
+        "A": "am always",
+        "B": "always am",
+        "C": "always",
+        "D": "always does"
+      },
+      "key": "C",
+      "rationale_th": "always อยู่หน้ากริยาแท้ check",
+      "distractor_notes_th": {
+        "A": "am ใช้คู่กับ V1 ไม่ได้",
+        "B": "am ใช้คู่กับ V1 ไม่ได้",
+        "D": "does ไม่ใช้กับ I และไม่วางแบบนี้"
+      },
+      "trick_th": "always + กริยาแท้ (always check) · ถ้ามี is / am / are → อยู่หลัง (is always)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P3",
+      "stem": "A: Does Lisa speak Japanese?\nB: Yes, she ______.",
+      "options": {
+        "A": "is",
+        "B": "speak",
+        "C": "do",
+        "D": "does"
+      },
+      "key": "D",
+      "rationale_th": "ถาม Does ตอบสั้น Yes, she does",
+      "distractor_notes_th": {
+        "A": "ถาม Does ตอบด้วย is ไม่ได้",
+        "B": "ตอบสั้นใช้กริยาช่วย",
+        "C": "do ใช้กับ I / you / we / they"
+      },
+      "trick_th": "ถามด้วยคำไหน ตอบด้วยคำนั้น: Does → does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "P5",
+      "stem": "The bus to the airport ______ every 30 minutes.",
+      "options": {
+        "A": "leaves",
+        "B": "leave",
+        "C": "leaving",
+        "D": "is leave"
+      },
+      "key": "A",
+      "rationale_th": "ตารางเวลา ใช้ present simple The bus เอกพจน์ → leaves",
+      "distractor_notes_th": {
+        "B": "The bus เอกพจน์ต้องเติม s",
+        "C": "ต้องมี is อยู่หน้า",
+        "D": "is ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "every + เวลา / ตารางรถ → present simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "My colleague ______ two cars.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "haves",
+        "D": "having"
+      },
+      "key": "B",
+      "rationale_th": "ประธานคนเดียว have → has",
+      "distractor_notes_th": {
+        "A": "have ใช้กับ I / you / we / they",
+        "C": "ไม่มีรูปนี้",
+        "D": "having ไม่ใช้บอกการเป็นเจ้าของ"
+      },
+      "trick_th": "he / she / it + has (ไม่ใช่ haves)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P3",
+      "stem": "What time ______ the meeting usually start?",
+      "options": {
+        "A": "do",
+        "B": "is",
+        "C": "does",
+        "D": "are"
+      },
+      "key": "C",
+      "rationale_th": "the meeting เอกพจน์ + กริยาแท้ start ใช้ does",
+      "distractor_notes_th": {
+        "A": "do ใช้กับพหูพจน์",
+        "B": "is ใช้คู่กับ V1 ไม่ได้",
+        "D": "are ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "คำถาม Wh- + does + ประธานเอกพจน์ + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P4",
+      "stem": "She is ______ late for work. She is a very good employee.",
+      "options": {
+        "A": "always",
+        "B": "often",
+        "C": "sometimes",
+        "D": "never"
+      },
+      "key": "D",
+      "rationale_th": "พนักงานดีมาก จึงไม่เคยมาสาย",
+      "distractor_notes_th": {
+        "A": "always = มาสายเสมอ ขัดกับ very good",
+        "B": "often = มาสายบ่อย ขัดกัน",
+        "C": "sometimes = มาสายบางครั้ง ไม่เข้ากับคำชม"
+      },
+      "trick_th": "ตัวเลือกเป็นคำความถี่ทั้งหมด → ดูความหมายจากประโยคถัดไป",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P2",
+      "stem": "Our customers ______ like the new price.",
+      "options": {
+        "A": "don't",
+        "B": "doesn't",
+        "C": "isn't",
+        "D": "not"
+      },
+      "key": "A",
+      "rationale_th": "customers พหูพจน์ ใช้ don't",
+      "distractor_notes_th": {
+        "B": "doesn't ใช้กับเอกพจน์",
+        "C": "isn't ใช้คู่กับ V1 ไม่ได้",
+        "D": "ต้องมี don't"
+      },
+      "trick_th": "คำนาม -s → don't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S04-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "P1",
+      "stem": "Mr. Park ______ English and Chinese at the university.",
+      "options": {
+        "A": "study",
+        "B": "studies",
+        "C": "studys",
+        "D": "studying"
+      },
+      "key": "B",
+      "rationale_th": "study พยัญชนะ + y เปลี่ยนเป็น ies",
+      "distractor_notes_th": {
+        "A": "ประธานคนเดียวต้องเปลี่ยนรูป",
+        "C": "พยัญชนะ + y ต้องเป็น ies",
+        "D": "ต้องมี is อยู่หน้า"
+      },
+      "trick_th": "พยัญชนะ + y → ies (study → studies)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

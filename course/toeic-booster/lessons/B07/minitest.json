@@ -1,0 +1,252 @@
+{
+  "set_id": "BST-B07-M",
+  "lesson": "B07",
+  "part": 6,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 4 min 0 s total (30 s per item, real Part 6 pace); pass 6/8",
+  "texts": [
+    {
+      "text_id": "BST-B07-MG1",
+      "text_type": "memo",
+      "heading": "To: Sales Team | From: Laura Kim | Re: Quarterly meeting",
+      "domain": "business_general",
+      "body": "Our quarterly sales meeting has been moved from Thursday to Friday, June 14, because the conference room [1] for a client presentation on Thursday. The meeting will start at 9 a.m. as planned. [2] Please bring your sales figures for April and May. [3], if you have any ideas for the summer promotion, prepare a short summary to share. I look forward to [4] everyone there.",
+      "items": [
+        {
+          "item_id": "BST-B07-MG1-1",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "verb_tense",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X2",
+          "blank": 1,
+          "options": {
+            "A": "has booked",
+            "B": "has been booked",
+            "C": "books",
+            "D": "is booking"
+          },
+          "key": "B",
+          "rationale_th": "ห้องถูกจอง → passive",
+          "distractor_notes_th": {
+            "A": "ห้องจองเองไม่ได้",
+            "C": "active",
+            "D": "active"
+          },
+          "trick_th": "สิ่งของ + จอง → has been booked",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG1-2",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X1",
+          "blank": 2,
+          "options": {
+            "A": "Lunch will be provided afterward.",
+            "B": "The client was very satisfied.",
+            "C": "Our sales fell in March.",
+            "D": "Please submit your vacation requests."
+          },
+          "key": "A",
+          "rationale_th": "ต่อจากเวลาเริ่มประชุม → รายละเอียดการประชุม",
+          "distractor_notes_th": {
+            "B": "พูดถึงลูกค้า ไม่เกี่ยวกับการประชุม",
+            "C": "ข้อมูลเดือนอื่น ไม่โยง",
+            "D": "ผิดเรื่อง"
+          },
+          "trick_th": "ประโยครอบข้างเป็นรายละเอียดการประชุม",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG1-3",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "connector",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X3",
+          "blank": 3,
+          "options": {
+            "A": "However",
+            "B": "Instead",
+            "C": "In addition",
+            "D": "As a result"
+          },
+          "key": "C",
+          "rationale_th": "เพิ่มสิ่งที่ต้องเตรียม",
+          "distractor_notes_th": {
+            "A": "ไม่ขัดแย้ง",
+            "B": "ไม่ได้แทนที่",
+            "D": "ไม่ใช่ผลลัพธ์"
+          },
+          "trick_th": "ของที่ต้องเตรียม + ของที่ต้องเตรียม → In addition",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG1-4",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "word_form",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X4",
+          "blank": 4,
+          "options": {
+            "A": "see",
+            "B": "saw",
+            "C": "to see",
+            "D": "seeing"
+          },
+          "key": "D",
+          "rationale_th": "look forward to + V-ing",
+          "distractor_notes_th": {
+            "A": "to เป็นบุพบท",
+            "B": "อดีต",
+            "C": "ซ้ำ to"
+          },
+          "trick_th": "look forward to + V-ing",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "text_id": "BST-B07-MG2",
+      "text_type": "notice",
+      "heading": "Notice to Customers",
+      "domain": "business_general",
+      "body": "Starting October 1, Greenway Bank [1] its branch opening hours on Saturdays. Branches will now open at 10 a.m. instead of 9 a.m. [2] Customers who need assistance before 10 a.m. can use our 24-hour online banking service or [3] our call center. We apologize for any inconvenience this change may [4].",
+      "items": [
+        {
+          "item_id": "BST-B07-MG2-1",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "verb_tense",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "X2",
+          "blank": 1,
+          "options": {
+            "A": "changed",
+            "B": "has changed",
+            "C": "will change",
+            "D": "changing"
+          },
+          "key": "C",
+          "rationale_th": "Starting October 1 = อนาคต",
+          "distractor_notes_th": {
+            "A": "อดีต",
+            "B": "เปลี่ยนแล้ว ขัดกับ Starting",
+            "D": "ต้องมีกริยาแท้"
+          },
+          "trick_th": "Starting + วันที่ → will",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG2-2",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X1",
+          "blank": 2,
+          "options": {
+            "A": "Our bank was founded in 1950.",
+            "B": "Thank you for opening an account.",
+            "C": "The ATM is out of order today.",
+            "D": "Closing times will remain the same."
+          },
+          "key": "D",
+          "rationale_th": "บอกเวลาเปิดใหม่ แล้วบอกว่าเวลาปิดเหมือนเดิม",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยว",
+            "B": "ไม่เกี่ยว",
+            "C": "ปัญหาอื่น"
+          },
+          "trick_th": "เปลี่ยนเวลาเปิด → ประโยคเรื่องเวลาปิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG2-3",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "parallel",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X5",
+          "blank": 3,
+          "options": {
+            "A": "contact",
+            "B": "contacting",
+            "C": "contacted",
+            "D": "to contacting"
+          },
+          "key": "A",
+          "rationale_th": "can use ... or contact (V1 ขนานกัน)",
+          "distractor_notes_th": {
+            "B": "ไม่ขนาน",
+            "C": "ไม่ขนาน",
+            "D": "ผิดรูป"
+          },
+          "trick_th": "can A or B → A และ B เป็น V1",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-MG2-4",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X4",
+          "blank": 4,
+          "options": {
+            "A": "make",
+            "B": "cause",
+            "C": "do",
+            "D": "take"
+          },
+          "key": "B",
+          "rationale_th": "cause inconvenience = ก่อให้เกิดความไม่สะดวก",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ collocation",
+            "C": "ไม่ใช่ collocation",
+            "D": "ไม่ใช่ collocation"
+          },
+          "trick_th": "inconvenience this change may cause จำเป็นวลี",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+ "set_id": "FND-L12-P",
+ "lesson": "L12",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+ "items": [
+  {
+   "item_id": "FND-L12-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V1",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Please ______ for the position by sending your résumé.",
+   "options": {
+    "A": "answer",
+    "B": "ask",
+    "C": "apply",
+    "D": "appear"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "apply for a position = สมัครงาน",
+   "distractor_notes_th": {
+    "A": "answer ไม่ใช้กับ for",
+    "B": "ask for = ขอ",
+    "D": "appear = ปรากฏ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V3",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "purchasing_orders",
+   "stem": "We would like to ______ an order for 50 office chairs.",
+   "options": {
+    "A": "place",
+    "B": "take",
+    "C": "keep",
+    "D": "find"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "place an order = สั่งซื้อ",
+   "distractor_notes_th": {
+    "B": "take an order = รับออเดอร์ (ฝั่งผู้ขาย)",
+    "C": "keep = เก็บ",
+    "D": "find = หา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "finance_budget",
+   "stem": "The company's annual ______ increased by 8 percent.",
+   "options": {
+    "A": "reveal",
+    "B": "review",
+    "C": "revenge",
+    "D": "revenue"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "revenue = รายได้",
+   "distractor_notes_th": {
+    "A": "reveal เป็นกริยา",
+    "B": "review = การทบทวน",
+    "C": "revenge = การแก้แค้น"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "All new ______ must attend a two-day training session.",
+   "options": {
+    "A": "employers",
+    "B": "employees",
+    "C": "employment",
+    "D": "employs"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "employees = พนักงาน (คนที่ต้องเข้าอบรม)",
+   "distractor_notes_th": {
+    "A": "employers = นายจ้าง",
+    "C": "employment = การจ้างงาน",
+    "D": "employs เป็นกริยา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "purchasing_orders",
+   "stem": "The supplier offered us a 10 percent ______ for bulk orders.",
+   "options": {
+    "A": "discount",
+    "B": "discover",
+    "C": "display",
+    "D": "distance"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "discount = ส่วนลด",
+   "distractor_notes_th": {
+    "B": "discover = ค้นพบ",
+    "C": "display = การจัดแสดง",
+    "D": "distance = ระยะทาง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "Travel ______ will be reimbursed within two weeks.",
+   "options": {
+    "A": "experts",
+    "B": "expanses",
+    "C": "expenses",
+    "D": "extensions"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "travel expenses = ค่าเดินทาง",
+   "distractor_notes_th": {
+    "A": "experts = ผู้เชี่ยวชาญ",
+    "B": "expanses = พื้นที่กว้างใหญ่",
+    "D": "extensions = ส่วนต่อขยาย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V1",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Ms. Patel was ______ to regional manager last month.",
+   "options": {
+    "A": "produced",
+    "B": "promoted",
+    "C": "protected",
+    "D": "provided"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "be promoted to = ได้เลื่อนตำแหน่งเป็น",
+   "distractor_notes_th": {
+    "A": "produced = ผลิต",
+    "C": "protected = ปกป้อง",
+    "D": "provided = จัดหาให้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V5",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "stem": "Our team worked late to ______ the project deadline.",
+   "options": {
+    "A": "fill",
+    "B": "join",
+    "C": "visit",
+    "D": "meet"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "meet a deadline = ทำทันกำหนด",
+   "distractor_notes_th": {
+    "A": "fill = เติม",
+    "B": "join = เข้าร่วม",
+    "C": "visit = เยี่ยม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Please review the ______ and pay the amount due by the 15th.",
+   "options": {
+    "A": "invitation",
+    "B": "invention",
+    "C": "invoice",
+    "D": "inventory"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "invoice = ใบแจ้งหนี้ (pay the amount due)",
+   "distractor_notes_th": {
+    "A": "invitation = คำเชิญ",
+    "B": "invention = สิ่งประดิษฐ์",
+    "D": "inventory = สินค้าคงคลัง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V4",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Each ______ will be contacted by email after the interview.",
+   "options": {
+    "A": "applicant",
+    "B": "application",
+    "C": "applying",
+    "D": "applied"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "applicant = ผู้สมัคร (คน ถูกติดต่อ)",
+   "distractor_notes_th": {
+    "B": "application = ใบสมัคร",
+    "C": "applying เป็น V-ing",
+    "D": "applied เป็นกริยาช่อง 2/3"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The board approved the ______ for next year's marketing activities.",
+   "options": {
+    "A": "badge",
+    "B": "budget",
+    "C": "bridge",
+    "D": "budge"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "budget = งบประมาณ",
+   "distractor_notes_th": {
+    "A": "badge = ป้ายชื่อ",
+    "C": "bridge = สะพาน",
+    "D": "budge = ขยับ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "hr_recruiting",
+   "stem": "Employees who wish to take leave must ______ a request two weeks in advance.",
+   "options": {
+    "A": "permit",
+    "B": "admit",
+    "C": "commit",
+    "D": "submit"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "submit a request = ยื่นคำขอ",
+   "distractor_notes_th": {
+    "A": "permit = อนุญาต",
+    "B": "admit = ยอมรับ",
+    "C": "commit = กระทำ/ผูกมัด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "shipping_logistics",
+   "stem": "We keep a large ______ of spare parts in the warehouse.",
+   "options": {
+    "A": "invention",
+    "B": "inventory",
+    "C": "investment",
+    "D": "invitation"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "inventory = สินค้าคงคลัง",
+   "distractor_notes_th": {
+    "A": "invention = สิ่งประดิษฐ์",
+    "C": "investment = การลงทุน",
+    "D": "invitation = คำเชิญ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L12-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "vocabulary_collocation",
+   "rule": "V2",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "finance_budget",
+   "stem": "The company will ______ the cost of your training course.",
+   "options": {
+    "A": "cover",
+    "B": "recover",
+    "C": "discover",
+    "D": "uncover"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "cover the cost = ออกค่าใช้จ่ายให้",
+   "distractor_notes_th": {
+    "B": "recover = ฟื้นตัว/ได้คืน",
+    "C": "discover = ค้นพบ",
+    "D": "uncover = เปิดเผย"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

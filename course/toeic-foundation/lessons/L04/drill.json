@@ -1,0 +1,174 @@
+{
+  "set_id": "FND-L04-D",
+  "lesson": "L04",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback; no photos needed",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "หูแยก being กับ been",
+      "instructions_th": "ฟังประโยคแล้วเลือกว่าได้ยิน is/are being (มีคนกำลังทำ) หรือ has/have been (ทำเสร็จแล้ว) ใน Part 1 สองคำนี้ตัดสินถูกผิดได้ทั้งข้อ",
+      "items": [
+        {
+          "id": "FND-L04-D01",
+          "accent": "US",
+          "text": "The table is being cleared.",
+          "answer": "is being",
+          "other": "has been"
+        },
+        {
+          "id": "FND-L04-D02",
+          "accent": "UK",
+          "text": "The boxes have been stacked by the door.",
+          "answer": "have been",
+          "other": "are being"
+        },
+        {
+          "id": "FND-L04-D03",
+          "accent": "AU",
+          "text": "A window is being washed.",
+          "answer": "is being",
+          "other": "has been"
+        },
+        {
+          "id": "FND-L04-D04",
+          "accent": "CA",
+          "text": "The chairs have been arranged in a circle.",
+          "answer": "have been",
+          "other": "are being"
+        },
+        {
+          "id": "FND-L04-D05",
+          "accent": "US",
+          "text": "Some flowers have been placed in a vase.",
+          "answer": "have been",
+          "other": "are being"
+        },
+        {
+          "id": "FND-L04-D06",
+          "accent": "UK",
+          "text": "A car is being repaired in a garage.",
+          "answer": "is being",
+          "other": "has been"
+        },
+        {
+          "id": "FND-L04-D07",
+          "accent": "AU",
+          "text": "The lights have been turned off.",
+          "answer": "have been",
+          "other": "are being"
+        },
+        {
+          "id": "FND-L04-D08",
+          "accent": "CA",
+          "text": "A sign is being put up outside a shop.",
+          "answer": "is being",
+          "other": "has been"
+        },
+        {
+          "id": "FND-L04-D09",
+          "accent": "US",
+          "text": "The documents have been left on a desk.",
+          "answer": "have been",
+          "other": "are being"
+        },
+        {
+          "id": "FND-L04-D10",
+          "accent": "UK",
+          "text": "Some plates are being stacked in a cupboard.",
+          "answer": "are being",
+          "other": "have been"
+        }
+      ],
+      "prompt_th": "ได้ยินแบบไหน"
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: คำบอกตำแหน่ง",
+      "instructions_th": "ฟังประโยคแล้วพิมพ์คำที่หายไป (1-3 คำ) เป็นคำบอกตำแหน่งที่เจอบ่อยในภาพสิ่งของ",
+      "items": [
+        {
+          "id": "FND-L04-D11",
+          "accent": "CA",
+          "text": "A lamp is next to the sofa.",
+          "gap": "A lamp is ______ the sofa.",
+          "answer": "next to",
+          "note_th": "next to = ข้างๆ"
+        },
+        {
+          "id": "FND-L04-D12",
+          "accent": "US",
+          "text": "Some boxes are stacked on top of each other.",
+          "gap": "Some boxes are stacked ______ each other.",
+          "answer": "on top of",
+          "note_th": "on top of each other = ซ้อนกันขึ้นไป"
+        },
+        {
+          "id": "FND-L04-D13",
+          "accent": "UK",
+          "text": "Bicycles are lined up along the wall.",
+          "gap": "Bicycles are ______ along the wall.",
+          "answer": "lined up",
+          "note_th": "lined up = เรียงเป็นแถว"
+        },
+        {
+          "id": "FND-L04-D14",
+          "accent": "AU",
+          "text": "A ladder is leaning against a building.",
+          "gap": "A ladder is ______ a building.",
+          "answer": "leaning against",
+          "note_th": "lean against = พิง"
+        },
+        {
+          "id": "FND-L04-D15",
+          "accent": "CA",
+          "text": "A light is hanging from the ceiling.",
+          "gap": "A light is ______ the ceiling.",
+          "answer": "hanging from",
+          "note_th": "hang from = ห้อยลงมาจาก"
+        },
+        {
+          "id": "FND-L04-D16",
+          "accent": "US",
+          "text": "Chairs have been placed around a table.",
+          "gap": "Chairs have been placed ______ a table.",
+          "answer": "around",
+          "note_th": "around = รอบๆ"
+        },
+        {
+          "id": "FND-L04-D17",
+          "accent": "UK",
+          "text": "A rug is spread across the floor.",
+          "gap": "A rug is spread ______ the floor.",
+          "answer": "across",
+          "note_th": "across = คลุมทั่ว / พาดผ่าน"
+        },
+        {
+          "id": "FND-L04-D18",
+          "accent": "AU",
+          "text": "Two benches are facing each other.",
+          "gap": "Two benches are ______ each other.",
+          "answer": "facing",
+          "note_th": "face each other = หันหน้าเข้าหากัน"
+        },
+        {
+          "id": "FND-L04-D19",
+          "accent": "CA",
+          "text": "A cart has been left beneath a shelf.",
+          "gap": "A cart has been left ______ a shelf.",
+          "answer": "beneath",
+          "note_th": "beneath = ข้างใต้ (เหมือน under)"
+        },
+        {
+          "id": "FND-L04-D20",
+          "accent": "US",
+          "text": "Some trees are planted in a row.",
+          "gap": "Some trees are planted ______.",
+          "answer": "in a row",
+          "note_th": "in a row = เรียงเป็นแถว"
+        }
+      ]
+    }
+  ]
+}

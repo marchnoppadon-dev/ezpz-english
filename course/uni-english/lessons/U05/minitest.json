@@ -1,0 +1,239 @@
+{
+  "set_id": "UNI-U05-M",
+  "lesson": "U05",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 1 text , 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U05-MC1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Many young Thais dream of working abroad. [1] high salaries are attractive, living in another country can be difficult. [2], workers have to adapt to a new culture and language. Some feel lonely [3] they are far from their families. [4], it is a good idea to prepare carefully before leaving. [5], people can take language courses, learn about the local culture, and talk to others who have worked there. [6] preparing well, some people still decide to come home after a few months. [7], most people who go abroad say the experience helped them grow. They became more [8] and learned to solve problems on their own."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U05-MC1-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Because",
+            "B": "So",
+            "C": "While",
+            "D": "Unless"
+          },
+          "key": "C",
+          "rationale_th": "เงินเดือนสูงน่าสนใจ แต่ใช้ชีวิตต่างประเทศยาก จึงใช้ While (= แม้ว่า)",
+          "distractor_notes_th": {
+            "A": "เหตุผลไม่สมเหตุผล",
+            "B": "ใช้แบบนี้ไม่ได้",
+            "D": "= ถ้าไม่"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: attractive ↔ difficult (ขัดกัน) → While / Although",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U05-MC1-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "First",
+            "B": "However",
+            "C": "Instead",
+            "D": "Otherwise"
+          },
+          "key": "A",
+          "rationale_th": "First = ประการแรก เริ่มบอกความยากข้อแรก",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ขัดกับประโยคก่อน",
+            "C": "ไม่ใช่การเลือกแทน",
+            "D": "= ไม่อย่างนั้น"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: เริ่มลงรายละเอียดความยากข้อแรก → First",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U05-MC1-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "although",
+            "B": "so",
+            "C": "despite",
+            "D": "because"
+          },
+          "key": "D",
+          "rationale_th": "เหงาเพราะอยู่ไกลครอบครัว",
+          "distractor_notes_th": {
+            "A": "ขัดแย้ง ความหมายผิด",
+            "B": "กลับเหตุกับผล",
+            "C": "ต้องตามด้วยคำนาม"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: เหงา ← อยู่ไกลครอบครัว (ผล ← เหตุ) → because",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U05-MC1-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "However",
+            "B": "Therefore",
+            "C": "Although",
+            "D": "Instead"
+          },
+          "key": "B",
+          "rationale_th": "เพราะมีความยาก ผลคือควรเตรียมตัว จึงใช้ Therefore",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ขัดกัน",
+            "C": "ใช้กับประโยคที่มีจุลภาคแบบนี้ไม่ได้",
+            "D": "ไม่ใช่การเลือกแทน"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ปัญหา → ควรทำอะไร (ผล) → Therefore",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U05-MC1-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "For example",
+            "B": "As a result",
+            "C": "However",
+            "D": "Despite"
+          },
+          "key": "A",
+          "rationale_th": "ยกตัวอย่างวิธีเตรียมตัว",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่ผลลัพธ์",
+            "C": "ไม่ได้ขัดกัน",
+            "D": "ต้องตามด้วยคำนาม"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: ประโยคหลังเป็นรายการวิธี → For example",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U05-MC1-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Although",
+            "B": "Because",
+            "C": "Despite",
+            "D": "Unless"
+          },
+          "key": "C",
+          "rationale_th": "หลังช่องเป็น V-ing (preparing well) และความหมายขัดแย้ง จึงใช้ Despite",
+          "distractor_notes_th": {
+            "A": "Although ต้องตามด้วยประโยค",
+            "B": "ต้องตามด้วยประโยค และความหมายผิด",
+            "D": "ต้องตามด้วยประโยค"
+          },
+          "trick_th": "หลังช่องเป็นคำนาม/V-ing → Despite ถ้าเป็นประโยค → Although",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U05-MC1-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "K1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Therefore",
+            "B": "Because",
+            "C": "For example",
+            "D": "However"
+          },
+          "key": "D",
+          "rationale_th": "บางคนกลับบ้าน แต่ส่วนใหญ่บอกว่าประสบการณ์ดี ขัดกัน จึงใช้ However",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ผลลัพธ์",
+            "B": "ใช้ขึ้นต้นประโยคแบบนี้ไม่ได้",
+            "C": "ไม่ใช่ตัวอย่าง"
+          },
+          "trick_th": "ดูความสัมพันธ์ระหว่างประโยคก่อนและหลังช่อง: บางคนกลับ ↔ ส่วนใหญ่ได้ประโยชน์ → However",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        },
+        {
+          "item_id": "UNI-U05-MC1-8",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "V1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "depend",
+            "B": "independent",
+            "C": "dependence",
+            "D": "independence"
+          },
+          "key": "B",
+          "rationale_th": "became more + คำคุณศัพท์ และ solve problems on their own = พึ่งตัวเองได้",
+          "distractor_notes_th": {
+            "A": "กริยา",
+            "C": "คำนาม และความหมายตรงข้าม",
+            "D": "คำนาม"
+          },
+          "trick_th": "became more ___ → คำคุณศัพท์ + on their own → independent",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 8
+        }
+      ]
+    }
+  ]
+}

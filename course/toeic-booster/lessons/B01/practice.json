@@ -1,0 +1,402 @@
+{
+  "set_id": "BST-B01-P",
+  "lesson": "B01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 6, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "BST-B01-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "The new software has ______ reduced the time needed to process orders.",
+      "options": {
+        "A": "significantly",
+        "B": "significant",
+        "C": "significance",
+        "D": "signify"
+      },
+      "key": "A",
+      "rationale_th": "ระหว่าง has กับ V3 ต้องเป็น adverb",
+      "distractor_notes_th": {
+        "B": "adjective ขยายคำนาม ไม่ขยายกริยา",
+        "C": "คำนาม",
+        "D": "กริยา V1"
+      },
+      "trick_th": "has ___ V3 → adverb (-ly)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "H2",
+      "stem": "By the end of next month, the company ______ its new branch in Da Nang.",
+      "options": {
+        "A": "opens",
+        "B": "will have opened",
+        "C": "has opened",
+        "D": "opened"
+      },
+      "key": "B",
+      "rationale_th": "By + เวลาในอนาคต = จะเสร็จภายใน → future perfect",
+      "distractor_notes_th": {
+        "A": "present simple ไม่บอกว่าเสร็จก่อนเวลาในอนาคต",
+        "C": "present perfect ไม่ใช้กับเวลาในอนาคต",
+        "D": "อดีต ขัดกับ next month"
+      },
+      "trick_th": "By + อนาคต → will have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "H4",
+      "stem": "______ the heavy rain, the outdoor event was held as scheduled.",
+      "options": {
+        "A": "Although",
+        "B": "Because",
+        "C": "Despite",
+        "D": "Even if"
+      },
+      "key": "C",
+      "rationale_th": "หลังช่องเป็นคำนาม (the heavy rain) และความหมายขัดแย้ง → Despite",
+      "distractor_notes_th": {
+        "A": "Although ต้องตามด้วยประโยค",
+        "B": "ความหมายเป็นเหตุผล และต้องตามด้วยประโยค",
+        "D": "Even if ต้องตามด้วยประโยค"
+      },
+      "trick_th": "ดูหลังช่อง: คำนาม → บุพบท (despite) · ประโยค → คำเชื่อม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H3",
+      "stem": "Employees are encouraged to bring ______ own laptops to the training session.",
+      "options": {
+        "A": "they",
+        "B": "them",
+        "C": "theirs",
+        "D": "their"
+      },
+      "key": "D",
+      "rationale_th": "หน้า own + คำนาม ใช้ possessive adjective their",
+      "distractor_notes_th": {
+        "A": "ประธาน",
+        "B": "กรรม",
+        "C": "theirs ใช้แทนคำนาม ไม่วางหน้าคำนาม"
+      },
+      "trick_th": "___ own + คำนาม → my / your / their",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H5",
+      "stem": "The factory hired additional workers to ______ the growing demand for its products.",
+      "options": {
+        "A": "meet",
+        "B": "reach",
+        "C": "make",
+        "D": "achieve"
+      },
+      "key": "A",
+      "rationale_th": "meet the demand = ตอบสนองความต้องการ",
+      "distractor_notes_th": {
+        "B": "reach a goal ไม่ใช้กับ demand",
+        "C": "make demand ไม่มีความหมายนี้",
+        "D": "achieve ใช้กับ goal / target"
+      },
+      "trick_th": "demand คู่กับ meet (meet the demand / meet a deadline)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "Ms. Chen remained ______ throughout the difficult negotiations.",
+      "options": {
+        "A": "calmly",
+        "B": "calm",
+        "C": "calmness",
+        "D": "calming"
+      },
+      "key": "B",
+      "rationale_th": "remain เป็น linking verb ตามด้วย adjective",
+      "distractor_notes_th": {
+        "A": "adverb ไม่ใช้หลัง linking verb",
+        "C": "คำนาม",
+        "D": "calming = ทำให้สงบ ความหมายผิด"
+      },
+      "trick_th": "remain / become / seem / stay + adjective (ไม่ใช่ -ly)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H2",
+      "stem": "Mr. Ortiz ______ for the company since it was founded in 2012.",
+      "options": {
+        "A": "works",
+        "B": "worked",
+        "C": "has worked",
+        "D": "is working"
+      },
+      "key": "C",
+      "rationale_th": "since + จุดเวลาในอดีต → present perfect",
+      "distractor_notes_th": {
+        "A": "ไม่บอกช่วงเวลาตั้งแต่อดีตถึงปัจจุบัน",
+        "B": "อดีตเฉย ๆ ใช้กับ since ไม่ได้",
+        "D": "continuous ไม่ใช้กับ since แบบนี้"
+      },
+      "trick_th": "since → has / have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H4",
+      "stem": "The shipment was delayed ______ a problem at the port.",
+      "options": {
+        "A": "although",
+        "B": "because",
+        "C": "so that",
+        "D": "because of"
+      },
+      "key": "D",
+      "rationale_th": "หลังช่องเป็นคำนาม (a problem) และเป็นเหตุผล → because of",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง และต้องตามด้วยประโยค",
+        "B": "because ต้องตามด้วยประโยค",
+        "C": "so that = เพื่อที่จะ + ประโยค"
+      },
+      "trick_th": "เหตุผล + คำนาม → because of / due to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H3",
+      "stem": "The marketing team presented ______ proposal to the board on Monday.",
+      "options": {
+        "A": "its",
+        "B": "it's",
+        "C": "it",
+        "D": "itself"
+      },
+      "key": "A",
+      "rationale_th": "หน้าคำนาม proposal ใช้ its (ของทีม)",
+      "distractor_notes_th": {
+        "B": "it's = it is",
+        "C": "it วางหน้าคำนามไม่ได้",
+        "D": "itself เป็นสรรพนามสะท้อน"
+      },
+      "trick_th": "its = ของมัน · it's = it is (กับดักที่พบบ่อยที่สุด)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H5",
+      "stem": "The manager promised to ______ the customers' concerns at the next meeting.",
+      "options": {
+        "A": "solve",
+        "B": "address",
+        "C": "speak",
+        "D": "discuss about"
+      },
+      "key": "B",
+      "rationale_th": "address concerns = จัดการ / ตอบข้อกังวล",
+      "distractor_notes_th": {
+        "A": "solve ใช้กับ problem ไม่ใช่ concerns",
+        "C": "speak ต้องมี about และไม่เป็นธรรมชาติ",
+        "D": "discuss ไม่ต้องมี about"
+      },
+      "trick_th": "address + concerns / issues / complaints",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "All applications must be submitted ______ by Friday.",
+      "options": {
+        "A": "electronic",
+        "B": "electronics",
+        "C": "electronically",
+        "D": "electrician"
+      },
+      "key": "C",
+      "rationale_th": "ขยายกริยา be submitted → adverb",
+      "distractor_notes_th": {
+        "A": "adjective",
+        "B": "คำนาม (อุปกรณ์อิเล็กทรอนิกส์)",
+        "D": "คำนาม (ช่างไฟ)"
+      },
+      "trick_th": "ประโยคสมบูรณ์แล้ว ช่องว่างหลังกริยา → adverb",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H2",
+      "stem": "If the client ______ the contract earlier, we would have started the project last week.",
+      "options": {
+        "A": "signs",
+        "B": "signed",
+        "C": "will sign",
+        "D": "had signed"
+      },
+      "key": "D",
+      "rationale_th": "would have V3 = เงื่อนไขในอดีตที่ไม่จริง → If + had V3",
+      "distractor_notes_th": {
+        "A": "if แบบ 1",
+        "B": "if แบบ 2 ใช้กับ would + V1",
+        "C": "if ไม่ใช้ will"
+      },
+      "trick_th": "would have V3 ↔ If + had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H4",
+      "stem": "______ she has only worked here for six months, Ms. Ray has already been promoted twice.",
+      "options": {
+        "A": "Although",
+        "B": "Despite",
+        "C": "Because of",
+        "D": "Due to"
+      },
+      "key": "A",
+      "rationale_th": "หลังช่องเป็นประโยค + ความหมายขัดแย้ง → Although",
+      "distractor_notes_th": {
+        "B": "Despite ต้องตามด้วยคำนาม",
+        "C": "ต้องตามด้วยคำนาม และความหมายเป็นเหตุผล",
+        "D": "ต้องตามด้วยคำนาม และความหมายเป็นเหตุผล"
+      },
+      "trick_th": "ประโยค + ขัดแย้ง → Although / Even though",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "The hotel is ______ located near the convention center and the airport.",
+      "options": {
+        "A": "convenience",
+        "B": "conveniently",
+        "C": "convenient",
+        "D": "convene"
+      },
+      "key": "B",
+      "rationale_th": "ขยาย located (V3) → adverb",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "C": "adjective ขยาย V3 ไม่ได้",
+        "D": "กริยา"
+      },
+      "trick_th": "is ___ V3 → adverb · conveniently located จำเป็นคู่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

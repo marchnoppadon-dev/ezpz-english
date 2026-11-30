@@ -1,0 +1,191 @@
+{
+  "set_id": "BST-B08-M",
+  "lesson": "B08",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 5 items, 5 min 0 s total (1 min per item, real Part 7 pace); pass 4/5",
+  "sets": [
+    {
+      "group_id": "BST-B08-MG1",
+      "passage_kind": "triple",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Job Opening – Coral Bay Resort",
+          "body": "Coral Bay Resort is hiring a Guest Relations Supervisor.\nRequirements: at least 3 years of hotel experience; fluent English; a second language (Chinese or Japanese preferred).\nResponsibilities: training front desk staff, handling VIP guests, and resolving complaints.\nApply by June 30 to hr@coralbayresort.com. Interviews will be held in the first week of July."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: hr@coralbayresort.com | From: Pim Rattana | Date: June 18 | Subject: Guest Relations Supervisor",
+          "body": "Dear Hiring Manager,\nI would like to apply for the Guest Relations Supervisor position. I have worked at the front desk of the Harbor View Hotel for four years, and I speak English, Thai, and Japanese. I am available for an interview any day except July 3, when I will be attending a training course.\nSincerely,\nPim Rattana"
+        },
+        {
+          "passage_type": "schedule",
+          "title": "Interview Schedule – Guest Relations Supervisor",
+          "body": "July 1: Ken Wu (10:00), Sara Lee (14:00)\nJuly 2: Pim Rattana (11:00)\nJuly 3: Lisa Mori (09:30)\nJuly 4: Ahmad Noor (13:00)\nInterviewer: David Cole, Front Office Manager"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B08-MG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "Y5",
+          "question": "What is NOT listed as a responsibility of the position?",
+          "options": {
+            "A": "Training staff",
+            "B": "Handling VIP guests",
+            "C": "Resolving complaints",
+            "D": "Managing the budget"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "หน้าที่มี 3 อย่าง ไม่มีงบประมาณ",
+          "distractor_notes_th": {
+            "A": "training front desk staff",
+            "B": "handling VIP guests",
+            "C": "resolving complaints"
+          },
+          "trick_th": "NOT → ตัดตัวที่เจอทีละตัว",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-MG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "What qualification does Ms. Rattana have that the resort prefers?",
+          "options": {
+            "A": "A university degree",
+            "B": "Knowledge of Japanese",
+            "C": "Experience in sales",
+            "D": "A driver's license"
+          },
+          "needs_passages": [
+            1,
+            2
+          ],
+          "key": "B",
+          "rationale_th": "ประกาศชอบภาษาจีน / ญี่ปุ่น และเธอพูดญี่ปุ่นได้",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "preferred ในประกาศ → หาในอีเมล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-MG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "Why most likely was Ms. Rattana not scheduled on July 3?",
+          "options": {
+            "A": "She will be at a training course",
+            "B": "The interviewer is away",
+            "C": "She applied late",
+            "D": "She asked for a morning slot"
+          },
+          "needs_passages": [
+            2,
+            3
+          ],
+          "key": "A",
+          "rationale_th": "except July 3, when I will be attending a training course",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "สมัคร 18 มิ.ย. ก่อนกำหนด",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "วันที่ในตาราง → เงื่อนไขในอีเมล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-MG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "Y3",
+          "question": "When is Ms. Rattana's interview?",
+          "options": {
+            "A": "July 1 at 10:00",
+            "B": "July 4 at 13:00",
+            "C": "July 2 at 11:00",
+            "D": "July 3 at 9:30"
+          },
+          "needs_passages": [
+            3
+          ],
+          "key": "C",
+          "rationale_th": "July 2: Pim Rattana (11:00)",
+          "distractor_notes_th": {
+            "A": "Ken Wu",
+            "B": "Ahmad Noor",
+            "D": "Lisa Mori"
+          },
+          "trick_th": "ชื่อ → scan ตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-MG1-5",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "Y3",
+          "question": "Who will interview Ms. Rattana?",
+          "options": {
+            "A": "Ken Wu",
+            "B": "Ahmad Noor",
+            "C": "Lisa Mori",
+            "D": "David Cole"
+          },
+          "needs_passages": [
+            3
+          ],
+          "key": "D",
+          "rationale_th": "Interviewer: David Cole",
+          "distractor_notes_th": {
+            "A": "ผู้สมัคร",
+            "B": "ผู้สมัคร",
+            "C": "ผู้สมัคร"
+          },
+          "trick_th": "interviewer → ท้ายตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

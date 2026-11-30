@@ -1,0 +1,427 @@
+{
+  "set_id": "GOV-G06-P",
+  "lesson": "G06",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback; read the passage, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "GOV-G06-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Provincial Land Office: New service hours",
+          "body": "NOTICE TO RESIDENTS\n\nFrom 1 July, the Provincial Land Office will open at 7:30 a.m. on weekdays, one hour earlier than now. Closing time will stay the same at 4:30 p.m. On the last Saturday of each month, the office will also open from 9:00 a.m. to 12:00 p.m., but only for land tax payments.\n\nThe change is being made because many residents work during the day and find it difficult to visit the office. Queue numbers will be given out until 3:30 p.m. Residents who arrive after this time will be asked to come back the next working day.\n\nResidents can also check the status of their applications on the office website. Please note that documents cannot be submitted online at this time.\n\nFor questions, please contact the information counter on the ground floor or call 054-221-300."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G06-P01",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is the main purpose of the notice?",
+          "options": {
+            "A": "To ask residents to pay land tax online",
+            "B": "To announce changes to the office's service hours",
+            "C": "To explain how to apply for land documents",
+            "D": "To introduce a new information counter"
+          },
+          "key": "B",
+          "rationale_th": "ทั้งประกาศพูดถึงเวลาเปิดทำการแบบใหม่ หัวเรื่องคือ New service hours",
+          "distractor_notes_th": {
+            "A": "ภาษีที่ดินพูดถึงแค่วันเสาร์ และไม่ได้ให้จ่ายออนไลน์",
+            "C": "ไม่ได้อธิบายวิธียื่นคำขอ",
+            "D": "information counter เป็นแค่ช่องทางติดต่อท้ายประกาศ"
+          },
+          "trick_th": "ข้อจุดประสงค์/ใจความหลัก: อ่านหัวเรื่องและย่อหน้าแรกพอ ตัดตัวเลือกที่เป็นแค่รายละเอียดในย่อหน้าหลัง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P02",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What time will the office open on weekdays from 1 July?",
+          "options": {
+            "A": "7:30 a.m.",
+            "B": "8:30 a.m.",
+            "C": "9:00 a.m.",
+            "D": "4:30 p.m."
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้าแรก: will open at 7:30 a.m. on weekdays",
+          "distractor_notes_th": {
+            "B": "8:30 คือเวลาเปิดเดิม (เร็วขึ้นหนึ่งชั่วโมงจาก 8:30 เป็น 7:30) ไม่ได้เขียนในบทความตรง ๆ",
+            "C": "9:00 คือเวลาเปิดวันเสาร์",
+            "D": "4:30 p.m. คือเวลาปิด"
+          },
+          "trick_th": "scan หา weekdays ในบทความ อ่านแค่ประโยคนั้น ระวังตัวเลขอื่นในบทความ (9:00 = วันเสาร์, 4:30 = เวลาปิด)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P03",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What can residents do at the office on the last Saturday of the month?",
+          "options": {
+            "A": "Submit any type of document",
+            "B": "Get help with the website",
+            "C": "Pay land tax",
+            "D": "Collect a new ID card"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้าแรก: วันเสาร์สุดท้ายของเดือนเปิดเฉพาะรับชำระภาษีที่ดิน (only for land tax payments)",
+          "distractor_notes_th": {
+            "A": "วันเสาร์รับเฉพาะชำระภาษี ไม่ได้รับเอกสารทุกประเภท",
+            "B": "ไม่มีบริการช่วยเรื่องเว็บไซต์วันเสาร์",
+            "D": "บทความไม่ได้พูดถึงบัตรประชาชน"
+          },
+          "trick_th": "scan หา Saturday แล้วอ่านประโยคนั้น คำว่า only บอกว่ามีบริการเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P04",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What will happen to a resident who arrives at 4:00 p.m.?",
+          "options": {
+            "A": "They will be served before closing time.",
+            "B": "They can submit documents online instead.",
+            "C": "They will receive a queue number for Saturday.",
+            "D": "They will be asked to return on another day."
+          },
+          "key": "D",
+          "rationale_th": "บัตรคิวแจกถึง 15.30 น. คนที่มาหลังจากนั้นจะถูกขอให้มาวันทำการถัดไป 16.00 น. จึงต้องมาวันอื่น",
+          "distractor_notes_th": {
+            "A": "16.00 น. เลยเวลาแจกบัตรคิว (15.30 น.) แล้ว แม้ยังไม่ถึงเวลาปิด",
+            "B": "ประกาศบอกว่ายังยื่นเอกสารออนไลน์ไม่ได้",
+            "C": "ไม่ได้บอกว่าจะได้คิวของวันเสาร์"
+          },
+          "trick_th": "ตัวเลข 4:00 ไม่มีในบทความ ต้องเทียบกับ 3:30 (เวลาแจกคิว) คำตอบใช้คำต่างจากบทความ: come back the next working day = return on another day",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P05",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is stated about the office website?",
+          "options": {
+            "A": "Residents can submit documents there.",
+            "B": "It shows the status of applications.",
+            "C": "It gives out queue numbers.",
+            "D": "It is updated every Saturday."
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้าที่ 3: Residents can also check the status of their applications on the office website",
+          "distractor_notes_th": {
+            "A": "ตัวลวง ประกาศบอกว่า documents cannot be submitted online",
+            "C": "บัตรคิวแจกที่สำนักงาน ไม่ได้แจกบนเว็บ",
+            "D": "ไม่ได้พูดถึงการอัปเดตเว็บ"
+          },
+          "trick_th": "scan หา website อ่าน 2 ประโยครอบ ๆ ระวังตัวเลือกที่ใช้คำเดียวกับบทความแต่ความหมายกลับ (cannot be submitted)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G06-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: All staff | From: Human Resources Division | Subject: First-aid training",
+          "body": "Dear colleagues,\n\nThe Human Resources Division will hold a free first-aid training session for staff on 12 August from 1:00 p.m. to 4:00 p.m. in Meeting Room 2 on the third floor. The session will be led by two nurses from the provincial hospital. Participants will learn how to help people who faint, have a burn or have difficulty breathing.\n\nOnly 30 places are available, so please register by 5 August through the internal system. If you have problems with the system, you can call Khun Wipa at extension 214.\n\nStaff who completed first-aid training in the last two years do not need to attend. Everyone who completes the session will receive a certificate.\n\nBest regards,\nHuman Resources Division"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G06-P06",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why was the email sent?",
+          "options": {
+            "A": "To invite staff to sign up for a training session",
+            "B": "To ask nurses to give a talk",
+            "C": "To report an accident at the office",
+            "D": "To announce changes to the internal system"
+          },
+          "key": "A",
+          "rationale_th": "อีเมลแจ้งว่าจะจัดอบรมปฐมพยาบาลฟรีและให้ลงทะเบียน จึงเป็นการชวนให้พนักงานสมัคร",
+          "distractor_notes_th": {
+            "B": "พยาบาลเป็นวิทยากรที่ตกลงไว้แล้ว อีเมลไม่ได้เขียนถึงพยาบาล",
+            "C": "ไม่มีการพูดถึงอุบัติเหตุ",
+            "D": "internal system เป็นแค่ช่องทางลงทะเบียน"
+          },
+          "trick_th": "ข้อจุดประสงค์/ใจความหลัก: อ่านหัวเรื่องและย่อหน้าแรกพอ ตัดตัวเลือกที่เป็นแค่รายละเอียดในย่อหน้าหลัง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P07",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Who will teach the session?",
+          "options": {
+            "A": "Khun Wipa",
+            "B": "Staff from the Human Resources Division",
+            "C": "Medical staff from a local hospital",
+            "D": "Trainers from the internal system"
+          },
+          "key": "C",
+          "rationale_th": "The session will be led by two nurses from the provincial hospital คำตอบเปลี่ยนคำเป็น medical staff from a local hospital",
+          "distractor_notes_th": {
+            "A": "คุณวิภาเป็นคนที่ให้โทรหาถ้าลงทะเบียนไม่ได้",
+            "B": "ฝ่ายบุคคลเป็นผู้จัด ไม่ใช่ผู้สอน",
+            "D": "internal system คือระบบลงทะเบียน ไม่ใช่คน"
+          },
+          "trick_th": "scan หา led by แล้วเทียบคำ: nurses = medical staff, provincial hospital = local hospital คำตอบที่ถูกมักไม่ใช้คำเดิม",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P08",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is the last day to register?",
+          "options": {
+            "A": "12 August",
+            "B": "5 August",
+            "C": "2 August",
+            "D": "30 August"
+          },
+          "key": "B",
+          "rationale_th": "please register by 5 August",
+          "distractor_notes_th": {
+            "A": "12 สิงหาคมคือวันอบรม",
+            "C": "ไม่มีวันที่นี้ในบทความ",
+            "D": "30 คือจำนวนที่นั่ง ไม่ใช่วันที่"
+          },
+          "trick_th": "คำถามมี register → scan หา register by ระวังตัวเลขอื่น (12 = วันอบรม, 30 = จำนวนที่นั่ง)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P09",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "S4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 2, the word \"places\" is closest in meaning to",
+          "options": {
+            "A": "locations",
+            "B": "cities",
+            "C": "jobs",
+            "D": "seats"
+          },
+          "key": "D",
+          "rationale_th": "Only 30 places are available หมายถึงรับได้ 30 ที่ คือที่นั่งหรือจำนวนผู้เข้าอบรม",
+          "distractor_notes_th": {
+            "A": "locations = สถานที่ ความหมายที่คุ้นที่สุด แต่อบรมจัดห้องเดียว",
+            "B": "cities = เมือง ไม่เข้าบริบท",
+            "C": "jobs = ตำแหน่งงาน ไม่เข้าบริบท"
+          },
+          "trick_th": "ข้อคำในบริบท: ใส่ตัวเลือกแทนคำในประโยค 'Only 30 seats are available' ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุด (locations)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P10",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "S3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "Who does NOT need to attend the session?",
+          "options": {
+            "A": "Staff who work on the third floor",
+            "B": "Staff who recently completed similar training",
+            "C": "Staff who cannot use the internal system",
+            "D": "Staff who want a certificate"
+          },
+          "key": "B",
+          "rationale_th": "Staff who completed first-aid training in the last two years do not need to attend ตรงกับ recently completed similar training",
+          "distractor_notes_th": {
+            "A": "ชั้น 3 เป็นแค่สถานที่จัด",
+            "C": "คนที่ใช้ระบบไม่ได้ให้โทรหาคุณวิภา ไม่ได้ยกเว้นการอบรม",
+            "D": "คนที่อยากได้ใบประกาศต้องเข้าอบรม"
+          },
+          "trick_th": "scan หา do not need แล้วเทียบคำ: in the last two years = recently ตัดตัวเลือกที่หยิบคำจากบทความแต่ไม่เกี่ยว (third floor, internal system)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G06-PG03",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Ban Rai Subdistrict: Free health check",
+          "body": "FREE HEALTH CHECK FOR SENIOR RESIDENTS\n\nThe Ban Rai Subdistrict Administrative Organization will hold a free health check for residents aged 60 and over on Saturday, 14 September, from 8:00 a.m. to 12:00 p.m. at the community hall. Doctors and nurses from the district hospital will check blood pressure, blood sugar and eyesight.\n\nPlease bring your national ID card and your house registration book. Because a blood sugar test will be done, participants should not eat or drink anything except water after 10:00 p.m. the night before.\n\nA free van will leave from the temples in Moo 2, Moo 5 and Moo 7 at 7:30 a.m. and return after the health check. Family members may come with elderly residents who need help walking."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G06-P11",
+          "section": "reading",
+          "question_type": "audience",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Who is the health check for?",
+          "options": {
+            "A": "Residents who are 60 or older",
+            "B": "Doctors at the district hospital",
+            "C": "Families with young children",
+            "D": "Staff of the subdistrict office"
+          },
+          "key": "A",
+          "rationale_th": "หัวเรื่องและประโยคแรก: for residents aged 60 and over = อายุ 60 ปีขึ้นไป",
+          "distractor_notes_th": {
+            "B": "หมอเป็นผู้ตรวจ ไม่ใช่ผู้รับการตรวจ",
+            "C": "ครอบครัวมาด้วยได้เพื่อช่วยผู้สูงอายุ แต่ไม่ได้เป็นผู้รับการตรวจ และไม่ได้พูดถึงเด็ก",
+            "D": "ไม่ได้จัดให้พนักงาน"
+          },
+          "trick_th": "ข้อ 'สำหรับใคร' ดูหัวเรื่องและประโยคแรก (senior residents, aged 60 and over) aged 60 and over = 60 or older",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P12",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What should participants bring?",
+          "options": {
+            "A": "A blood test result",
+            "B": "A photo and a medical certificate",
+            "C": "Their ID card and house registration book",
+            "D": "Water and breakfast"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้าที่ 2: Please bring your national ID card and your house registration book",
+          "distractor_notes_th": {
+            "A": "ผลตรวจเลือดจะตรวจในวันงาน ไม่ต้องนำมา",
+            "B": "ไม่ได้ขอรูปถ่ายหรือใบรับรองแพทย์",
+            "D": "ให้งดอาหาร จึงไม่ต้องนำอาหารเช้ามา"
+          },
+          "trick_th": "คำถามมี bring → scan หา bring อ่านแค่ประโยคนั้น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P13",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "Why should participants not eat after 10:00 p.m.?",
+          "options": {
+            "A": "Because the van leaves early",
+            "B": "Because breakfast will be provided",
+            "C": "Because the hall closes at night",
+            "D": "Because their blood sugar will be tested"
+          },
+          "key": "D",
+          "rationale_th": "Because a blood sugar test will be done, participants should not eat... = ต้องตรวจน้ำตาลในเลือด",
+          "distractor_notes_th": {
+            "A": "รถออก 7:30 แต่ไม่ได้เป็นเหตุผลของการงดอาหาร",
+            "B": "ไม่ได้พูดถึงอาหารเช้า",
+            "C": "ไม่ได้พูดถึงเวลาปิดห้อง"
+          },
+          "trick_th": "คำถาม Why → scan หา Because / so ในบทความ เหตุผลอยู่ในประโยคเดียวกับ 10:00 p.m.",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-P14",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "S5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT mentioned in the notice?",
+          "options": {
+            "A": "The cost of medicine",
+            "B": "Where the van leaves from",
+            "C": "Who will do the health check",
+            "D": "When the health check ends"
+          },
+          "key": "A",
+          "rationale_th": "บทความบอกจุดรถออก (วัด หมู่ 2, 5, 7) ผู้ตรวจ (หมอและพยาบาลจากโรงพยาบาลอำเภอ) และเวลาจบ (12.00 น.) แต่ไม่ได้พูดถึงค่ายา",
+          "distractor_notes_th": {
+            "B": "มีในบทความ: รถออกจากวัดในหมู่ 2, 5 และ 7",
+            "C": "มีในบทความ: หมอและพยาบาลจากโรงพยาบาลอำเภอ",
+            "D": "มีในบทความ: 8.00–12.00 น."
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด (van, doctors, 12:00) ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "R1": "Active = ประธานเป็นผู้ทำ (The cat ate the fish.) · Passive = ประธานเป็นผู้ถูกกระทำ (The fish was eaten by the cat.)",
+  "R2": "สูตร Passive = be + V3 · กริยาที่ไม่มีกรรม (happen, arrive, die, go, sleep) ทำเป็น Passive ไม่ได้",
+  "R3": "แปลง Active → Passive 3 ขั้น: (1) ย้ายกรรมมาเป็นประธาน (2) ใส่ be ให้ตรง tense เดิมและตรงกับประธานใหม่ (3) กริยาเปลี่ยนเป็น V3 แล้วต่อ by + ผู้ทำ (ใส่เมื่อสำคัญ)",
+  "R4": "ทริค by zombies: เติม 'by zombies' หลังกริยา ถ้าประโยคยังเข้าใจได้ = Passive (The house was built ... by zombies ✓)",
+  "R5": "ใช้ Passive เมื่อ ไม่รู้ / ไม่สำคัญว่าใครทำ หรือสนใจสิ่งที่ถูกกระทำ: My bike was stolen. · English is spoken in many countries."
+}

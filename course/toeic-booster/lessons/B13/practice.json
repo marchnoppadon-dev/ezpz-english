@@ -1,0 +1,420 @@
+{
+  "set_id": "BST-B13-P",
+  "lesson": "B13",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "BST-B13-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "embedded",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "Q1",
+      "prompt_text": "Do you know where the staff meeting is?",
+      "responses": {
+        "A": "In the main conference room.",
+        "B": "Yes, I met the staff.",
+        "C": "It starts at noon."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ถามซ้อน where → ตอบสถานที่",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ staff / meet",
+        "C": "ตอบเวลา"
+      },
+      "trick_th": "Do you know where → ฟังคำ where แล้วหาสถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "tag",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q2",
+      "prompt_text": "The report is due tomorrow, isn't it?",
+      "responses": {
+        "A": "Yes, I reported it.",
+        "B": "No, the deadline was extended to Friday.",
+        "C": "Tomorrow is fine for lunch."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "แก้ข้อมูล: เลื่อนไปวันศุกร์",
+      "distractor_notes_th": {
+        "A": "ซ้ำรากคำ report",
+        "C": "ซ้ำคำ tomorrow ผิดเรื่อง"
+      },
+      "trick_th": "tag question → Yes / No + ข้อมูลที่ตรง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q3",
+      "prompt_text": "Would you rather sit near the stage or at the back of the hall?",
+      "responses": {
+        "A": "Yes, I would rather.",
+        "B": "The hall is very large.",
+        "C": "Either is fine with me."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "เลือกอะไรก็ได้",
+      "distractor_notes_th": {
+        "A": "คำถาม or ห้ามตอบ Yes",
+        "B": "ซ้ำคำ hall"
+      },
+      "trick_th": "A or B → either / neither / เลือกหนึ่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q4",
+      "prompt_text": "Didn't you order more paper last week?",
+      "responses": {
+        "A": "I did, but it hasn't arrived yet.",
+        "B": "The paper is white and thick.",
+        "C": "No, I'm reading it right now."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "สั่งแล้วแต่ยังไม่มา",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ paper",
+        "C": "No แต่เหตุผลไม่เกี่ยว"
+      },
+      "trick_th": "Didn't you → ตอบเหมือน Did you (ทำแล้ว = I did)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "embedded",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q1",
+      "prompt_text": "Do you happen to know who's replacing Ms. Diaz?",
+      "responses": {
+        "A": "She's in the office.",
+        "B": "They haven't announced it yet.",
+        "C": "Yes, the place is nice."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ยังไม่ประกาศ = ตอบอ้อม",
+      "distractor_notes_th": {
+        "A": "พูดถึง Ms. Diaz ไม่ได้ตอบว่าใครแทน",
+        "C": "เสียงคล้าย replace / place"
+      },
+      "trick_th": "ถามซ้อน + ตอบอ้อมว่ายังไม่รู้ ถูกได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "tag",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q2",
+      "prompt_text": "You've been to the new branch, haven't you?",
+      "responses": {
+        "A": "The branch opened in May.",
+        "B": "I'm going there by car.",
+        "C": "Not yet, but I'm going next week."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ยังไม่เคยไป แต่จะไปสัปดาห์หน้า",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ branch",
+        "B": "ตอบวิธีไป ไม่ได้ตอบว่าเคยไปไหม"
+      },
+      "trick_th": "tag → ตอบว่าเคย / ไม่เคย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q3",
+      "prompt_text": "Should we take a taxi, or is the hotel within walking distance?",
+      "responses": {
+        "A": "It's only five minutes on foot.",
+        "B": "We walked yesterday.",
+        "C": "The taxi is yellow."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "เดินแค่ 5 นาที = เลือกเดิน",
+      "distractor_notes_th": {
+        "B": "ซ้ำรากคำ walk",
+        "C": "ซ้ำคำ taxi"
+      },
+      "trick_th": "คำถามเลือกที่ยาว → คำตอบเลือกโดยอ้อม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q4",
+      "prompt_text": "Haven't the samples been sent to the client?",
+      "responses": {
+        "A": "The client is happy.",
+        "B": "They went out this morning.",
+        "C": "A simple sample."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ส่งออกไปเมื่อเช้า = ส่งแล้ว",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ client",
+        "C": "เสียงคล้าย samples / simple"
+      },
+      "trick_th": "went out = were sent (paraphrase)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q5",
+      "prompt_text": "Shall I book a table for the team dinner?",
+      "responses": {
+        "A": "It's a big table.",
+        "B": "We booked last month.",
+        "C": "That would be lovely, thanks."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ตอบรับข้อเสนอแบบ UK",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ table",
+        "B": "ซ้ำรากคำ book"
+      },
+      "trick_th": "Shall I...? = เสนอ → That would be lovely / Yes, please",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "embedded",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q1",
+      "prompt_text": "Can you tell me how to get to the parking garage?",
+      "responses": {
+        "A": "Take the elevator to level B2.",
+        "B": "It's free after six.",
+        "C": "I parked my car."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "บอกทาง",
+      "distractor_notes_th": {
+        "B": "ตอบค่าจอด",
+        "C": "ซ้ำรากคำ park"
+      },
+      "trick_th": "how to get to → บอกทาง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "tag",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q2",
+      "prompt_text": "The client meeting went well, didn't it?",
+      "responses": {
+        "A": "We'll meet at three.",
+        "B": "Better than I expected.",
+        "C": "The client is from Seoul."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ประชุมดีกว่าที่คาด = ตอบรับว่าดี",
+      "distractor_notes_th": {
+        "A": "ซ้ำรากคำ meet",
+        "C": "ซ้ำคำ client"
+      },
+      "trick_th": "went well, didn't it? → ความเห็นว่าดีไหม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q3",
+      "prompt_text": "Is the workshop on Tuesday or Thursday?",
+      "responses": {
+        "A": "Yes, it's on Tuesday.",
+        "B": "It's a two-hour workshop.",
+        "C": "It's been moved to Friday."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ตัวเลือกที่สาม: เลื่อนเป็นวันศุกร์",
+      "distractor_notes_th": {
+        "A": "คำถาม or ห้ามตอบ Yes",
+        "B": "ซ้ำคำ workshop"
+      },
+      "trick_th": "A or B → คำตอบที่สามก็ถูกได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q4",
+      "prompt_text": "Don't you need a visa for that trip?",
+      "responses": {
+        "A": "Not for stays under thirty days.",
+        "B": "The trip was great.",
+        "C": "Yes, I visited them."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ไม่ต้องถ้าอยู่ไม่ถึง 30 วัน",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ trip",
+        "C": "เสียงคล้าย visa / visited"
+      },
+      "trick_th": "Don't you need → ตอบเหมือน Do you need",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B13-P14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "Q5",
+      "prompt_text": "Reckon we'll finish the project by Friday?",
+      "responses": {
+        "A": "It's on Friday afternoon.",
+        "B": "If nothing else goes wrong.",
+        "C": "The project manager."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Reckon = คิดว่า... ไหม ตอบมีเงื่อนไข",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ Friday",
+        "C": "ซ้ำคำ project"
+      },
+      "trick_th": "Reckon...? (AU / UK) = Do you think...?",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

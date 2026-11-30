@@ -1,0 +1,1812 @@
+{
+  "set_id": "P3-001",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-23",
+  "audio": {
+    "start_number": 32,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "P3-001-C01",
+      "domain": "office_facilities",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, I'm calling from Room 312. The air conditioner in our office stopped working this morning, and it's getting really warm in here."
+        },
+        {
+          "speaker": "M",
+          "text": "Sorry to hear that. Our technicians are busy with another repair right now, but someone can come up around two o'clock."
+        },
+        {
+          "speaker": "W",
+          "text": "Two o'clock is fine. Could you also bring us a portable fan in the meantime? We have a client visit at eleven."
+        },
+        {
+          "speaker": "M",
+          "text": "Sure. I'll bring one up myself in about ten minutes."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-01",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "office_facilities",
+          "question": "Who most likely is the man?",
+          "options": {
+            "A": "A building maintenance employee",
+            "B": "A client",
+            "C": "A receptionist",
+            "D": "A sales representative"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "association",
+            "D": "association"
+          },
+          "rationale_th": "ผู้ชายพูดถึง Our technicians และรับเรื่องซ่อมแอร์ จึงน่าจะเป็นพนักงานฝ่ายซ่อมบำรุงอาคาร",
+          "distractor_notes_th": {
+            "B": "มีคำว่า client ในบทสนทนา แต่เป็นแขกที่จะมาหาผู้หญิง",
+            "C": "เป็นอาชีพที่รับโทรศัพท์เหมือนกัน แต่ไม่ได้พูดถึงงานซ่อม",
+            "D": "ไม่มีข้อมูลเรื่องการขาย"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-02",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "suggestion_request",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "office_facilities",
+          "question": "What does the woman ask for?",
+          "options": {
+            "A": "An earlier repair appointment",
+            "B": "A meeting room for a client",
+            "C": "Some temporary equipment",
+            "D": "A copy of an invoice"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้หญิงขอพัดลมแบบพกพามาใช้ระหว่างรอช่างซ่อม (in the meantime) ตัวเลือก C จึงใช้คำว่าอุปกรณ์ชั่วคราวแทน (Paraphrase)",
+          "distractor_notes_th": {
+            "A": "ผู้หญิงตกลงรับเวลาบ่ายสองโมงแล้ว ไม่ได้ขอให้มาเร็วขึ้น",
+            "B": "พูดถึงลูกค้า แต่ไม่ได้ขอห้องประชุม",
+            "D": "ไม่มีการพูดถึงใบแจ้งหนี้"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-03",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "question": "What will the man do in about ten minutes?",
+          "options": {
+            "A": "Call a technician",
+            "B": "Deliver an item",
+            "C": "Meet a client",
+            "D": "Finish another repair"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "wrong_speaker",
+            "D": "repeated_word"
+          },
+          "rationale_th": "ผู้ชายบอกว่า I'll bring one up myself in about ten minutes คือจะเอาพัดลมขึ้นไปส่งเอง จึงตรงกับการนำของไปส่ง (Deliver an item)",
+          "distractor_notes_th": {
+            "A": "ช่างจะมาตอนบ่ายสอง ไม่ได้บอกว่าจะโทรหาช่าง",
+            "C": "ผู้หญิงเป็นคนที่มีลูกค้ามาหา ไม่ใช่ผู้ชาย",
+            "D": "ใช้คำว่า another repair ซ้ำ แต่เป็นงานของช่างคนอื่น"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C02",
+      "domain": "dining_catering",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, I'd like to book a table for eight people this Friday at seven. It's for a colleague's retirement dinner."
+        },
+        {
+          "speaker": "W",
+          "text": "Let me check. I'm afraid our main dining room is fully booked at seven, but we do have a private room available at seven thirty."
+        },
+        {
+          "speaker": "M",
+          "text": "A private room would actually be better. It'll be quieter for the speeches."
+        },
+        {
+          "speaker": "W",
+          "text": "Great. The private room requires a fifty-dollar deposit. Can I take a credit card number to hold it?"
+        },
+        {
+          "speaker": "M",
+          "text": "Yes, just a moment. Let me get my card."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-04",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "dining_catering",
+          "question": "Why is the man calling?",
+          "options": {
+            "A": "To order food for a party",
+            "B": "To change an existing booking",
+            "C": "To ask about a job opening",
+            "D": "To reserve space for an event"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "meaning",
+            "C": "association"
+          },
+          "rationale_th": "ผู้ชายโทรมาจองโต๊ะสำหรับงานเลี้ยงเกษียณ จึงเป็นการจองสถานที่สำหรับงาน (Paraphrase จาก book a table)",
+          "distractor_notes_th": {
+            "A": "เป็นเรื่องงานเลี้ยงเหมือนกัน แต่ไม่ได้สั่งอาหารไปส่ง",
+            "B": "เป็นการจองใหม่ ไม่ใช่เปลี่ยนการจองที่มีอยู่",
+            "C": "คำว่า retirement อาจทำให้นึกถึงตำแหน่งงานที่ว่าง แต่ไม่เกี่ยว"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-05",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "question": "What does the man say about the private room?",
+          "options": {
+            "A": "It is too expensive.",
+            "B": "It is suitable for the speeches.",
+            "C": "It is too small for the group.",
+            "D": "It is available at seven o'clock."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "ผู้ชายบอกว่าห้องส่วนตัวดีกว่า เพราะเงียบกว่าสำหรับการกล่าวสุนทรพจน์ จึงตรงกับ suitable for the speeches",
+          "distractor_notes_th": {
+            "A": "พูดถึงเงินมัดจำ แต่ผู้ชายไม่ได้บ่นว่าแพง",
+            "C": "ไม่มีการพูดถึงขนาดห้อง",
+            "D": "ห้องส่วนตัวว่างตอนหนึ่งทุ่มครึ่ง ส่วนหนึ่งทุ่มคือเวลาที่ห้องหลักเต็ม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-06",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "question": "What will the man most likely do next?",
+          "options": {
+            "A": "Provide payment information",
+            "B": "Invite some colleagues",
+            "C": "Prepare a speech",
+            "D": "Visit the restaurant"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้หญิงขอเลขบัตรเครดิต ผู้ชายบอกว่าขอไปหยิบบัตรก่อน ขั้นต่อไปจึงเป็นการให้ข้อมูลการชำระเงิน",
+          "distractor_notes_th": {
+            "B": "งานนี้เกี่ยวกับเพื่อนร่วมงานจริง แต่ไม่ใช่สิ่งที่จะทำต่อทันที",
+            "C": "speeches ถูกพูดถึง แต่ไม่ใช่สิ่งที่ผู้ชายจะทำต่อ",
+            "D": "ไม่มีการพูดถึงการไปที่ร้าน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C03",
+      "domain": "hr_recruiting",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Martin, have you finished reviewing the applications for the graphic designer position? We received over a hundred this time."
+        },
+        {
+          "speaker": "M",
+          "text": "Almost. I've narrowed it down to four candidates. Two of them have experience with packaging design, which is exactly what we need for the new product line."
+        },
+        {
+          "speaker": "W",
+          "text": "Good. Let's schedule interviews for next week, then. I'm free on Tuesday and Wednesday. Can you send me their portfolios before then?"
+        },
+        {
+          "speaker": "M",
+          "text": "Sure. I'll upload them to the shared folder this afternoon and let you know when they're there."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-07",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "question": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Designing product packaging",
+            "B": "Planning a training session",
+            "C": "Filling a job opening",
+            "D": "Revising a budget"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ทั้งสองคนคุยเรื่องใบสมัคร ผู้สมัคร และการสัมภาษณ์ จึงเป็นการหาคนมาทำตำแหน่งที่ว่าง (Paraphrase จาก position)",
+          "distractor_notes_th": {
+            "A": "packaging design ถูกพูดถึง แต่เป็นประสบการณ์ของผู้สมัคร ไม่ใช่หัวข้อหลัก",
+            "B": "ไม่มีการพูดถึงการอบรม",
+            "D": "ไม่มีการพูดถึงงบประมาณ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-08",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "question": "According to the man, what do two of the candidates have?",
+          "options": {
+            "A": "Management skills",
+            "B": "Advanced degrees",
+            "C": "Previous jobs at the company",
+            "D": "Relevant work experience"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้ชายบอกว่าผู้สมัครสองคนมีประสบการณ์ด้านออกแบบบรรจุภัณฑ์ ซึ่งตรงกับที่ต้องการ จึงเป็น relevant work experience",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึงทักษะการบริหาร",
+            "B": "ไม่มีการพูดถึงวุฒิการศึกษา",
+            "C": "ไม่มีการพูดว่าเคยทำงานที่บริษัทนี้"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-09",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "question": "What will the man do this afternoon?",
+          "options": {
+            "A": "Interview some candidates",
+            "B": "Share some work samples",
+            "C": "Post a job advertisement",
+            "D": "Call the applicants"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "wrong_time",
+            "C": "association",
+            "D": "association"
+          },
+          "rationale_th": "ผู้ชายจะอัปโหลด portfolio (ตัวอย่างผลงาน) ไว้ในโฟลเดอร์ส่วนกลางบ่ายนี้ จึงตรงกับ Share some work samples",
+          "distractor_notes_th": {
+            "A": "การสัมภาษณ์จะมีสัปดาห์หน้า ไม่ใช่บ่ายนี้",
+            "C": "เกี่ยวกับการรับสมัครงานเหมือนกัน แต่ไม่ได้พูดถึง",
+            "D": "ไม่มีการพูดว่าจะโทรหาผู้สมัคร"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C04",
+      "domain": "shipping_logistics",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hello, I'm calling about an order I placed online last week. The tracking page says it was delivered yesterday, but I never received it."
+        },
+        {
+          "speaker": "W",
+          "text": "I'm sorry about that. Let me look it up. It looks like the driver left the package at your building's front desk."
+        },
+        {
+          "speaker": "M",
+          "text": "Oh, our building has a security office on the ground floor. Maybe it's there."
+        },
+        {
+          "speaker": "W",
+          "text": "That's likely. If it isn't, call us back, and we'll send you a replacement at no charge."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-10",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason_problem",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "shipping_logistics",
+          "question": "What problem does the man report?",
+          "options": {
+            "A": "He has not received an order.",
+            "B": "An item arrived damaged.",
+            "C": "He was charged twice.",
+            "D": "A Web site is not working."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "not_in_stimulus",
+            "D": "association"
+          },
+          "rationale_th": "ผู้ชายบอกว่าระบบติดตามพัสดุแสดงว่าส่งถึงแล้ว แต่เขาไม่ได้รับของ",
+          "distractor_notes_th": {
+            "B": "เป็นปัญหาการส่งของที่พบบ่อย แต่ไม่ได้พูดถึง",
+            "C": "ไม่มีการพูดเรื่องการเรียกเก็บเงิน",
+            "D": "หน้าติดตามพัสดุทำงานได้ปกติ ไม่ได้เสีย"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-11",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "shipping_logistics",
+          "question": "According to the woman, where was the package left?",
+          "options": {
+            "A": "At a post office",
+            "B": "With a neighbor",
+            "C": "At a reception area",
+            "D": "In a parking garage"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้หญิงบอกว่าคนขับวางพัสดุไว้ที่ front desk ของอาคาร ซึ่งคือ reception area (Paraphrase)",
+          "distractor_notes_th": {
+            "A": "เป็นที่ที่มักใช้ฝากพัสดุ แต่ไม่ได้พูดถึง",
+            "B": "เป็นที่ที่มักใช้ฝากพัสดุ แต่ไม่ได้พูดถึง",
+            "D": "ไม่มีการพูดถึงที่จอดรถ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-12",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "suggestion_request",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "shipping_logistics",
+          "question": "What does the woman offer to do?",
+          "options": {
+            "A": "Contact a driver",
+            "B": "Issue a refund",
+            "C": "Visit the man's building",
+            "D": "Ship another item free of charge"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "association",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้หญิงบอกว่าถ้าหาไม่เจอ จะส่งของชิ้นใหม่ให้โดยไม่คิดเงิน (send a replacement at no charge)",
+          "distractor_notes_th": {
+            "A": "มีคำว่า driver แต่ผู้หญิงไม่ได้เสนอว่าจะติดต่อคนขับ",
+            "B": "เสนอส่งของใหม่ ไม่ใช่คืนเงิน",
+            "C": "ไม่มีการเสนอว่าจะไปที่อาคาร"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C05",
+      "domain": "marketing_sales",
+      "speakers": [
+        {
+          "label": "W1",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        },
+        {
+          "label": "W2",
+          "gender": "F",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Thanks for joining, everyone. As you know, sales of our Breeze water bottles dropped last quarter. Ken, what did the customer survey show?"
+        },
+        {
+          "speaker": "M",
+          "text": "People like the design, but many said the price is higher than similar products online."
+        },
+        {
+          "speaker": "W2",
+          "text": "That matches what our store managers are reporting. Shoppers pick it up, check the price tag, and put it back on the shelf."
+        },
+        {
+          "speaker": "W1",
+          "text": "Then let's test a lower price in a few stores next month before we change it everywhere."
+        },
+        {
+          "speaker": "M",
+          "text": "I'll choose the stores and send you a list by Friday."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-13",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What is the main topic of the conversation?",
+          "options": {
+            "A": "A new product design",
+            "B": "Falling sales of a product",
+            "C": "Plans to open new stores",
+            "D": "Hiring additional store managers"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "repeated_word",
+            "C": "association",
+            "D": "repeated_word"
+          },
+          "rationale_th": "หัวข้อหลักคือยอดขายขวดน้ำ Breeze ที่ลดลง (dropped = falling) และหาสาเหตุ",
+          "distractor_notes_th": {
+            "A": "มีคำว่า design แต่ลูกค้าชอบดีไซน์อยู่แล้ว ไม่ใช่ดีไซน์ใหม่",
+            "C": "พูดถึงร้านค้าที่มีอยู่แล้ว ไม่ใช่การเปิดร้านใหม่",
+            "D": "มีคำว่า store managers แต่ไม่ได้คุยเรื่องจ้างคน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-14",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "According to the survey, what do customers say about the product?",
+          "options": {
+            "A": "It breaks more easily than older models.",
+            "B": "It is hard to find in local stores.",
+            "C": "It looks less attractive than before.",
+            "D": "It costs more than competing products."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "contradiction"
+          },
+          "rationale_th": "ลูกค้าบอกว่าราคาสูงกว่าสินค้าคล้ายกันที่ขายออนไลน์ จึงเท่ากับแพงกว่าสินค้าของคู่แข่ง",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดเรื่องคุณภาพ",
+            "B": "สินค้าวางอยู่บนชั้นในร้าน ไม่ได้หายาก",
+            "C": "ขัดกับบทสนทนา เพราะลูกค้าชอบดีไซน์"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-15",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What does the man agree to do?",
+          "options": {
+            "A": "Select some locations",
+            "B": "Conduct another survey",
+            "C": "Lower the price at all stores",
+            "D": "Meet with store managers"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "repeated_word",
+            "C": "contradiction",
+            "D": "repeated_word"
+          },
+          "rationale_th": "ผู้ชายบอกว่าจะเลือกร้านที่จะทดลองลดราคา และส่งรายชื่อภายในวันศุกร์ (choose the stores = select some locations)",
+          "distractor_notes_th": {
+            "B": "survey ถูกพูดถึงในฐานะที่ทำไปแล้ว",
+            "C": "ขัดกับบทสนทนา เพราะจะทดลองแค่บางร้านก่อน ยังไม่ลดทุกร้าน",
+            "D": "มีคำว่า store managers แต่ไม่มีการนัดประชุม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C06",
+      "domain": "travel_hotels",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Excuse me. I need to get to the airport tomorrow morning. Does the hotel have a shuttle?"
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, it's free for guests. What time is your flight?"
+        },
+        {
+          "speaker": "M",
+          "text": "It leaves at eleven thirty, and I'd like to be there at least two hours early."
+        },
+        {
+          "speaker": "W",
+          "text": "Then you should take the second shuttle of the day. It gets to the airport at about eight thirty."
+        },
+        {
+          "speaker": "M",
+          "text": "That's a bit earlier than I need, but I guess the next one would be too late. Can I reserve a seat now?"
+        },
+        {
+          "speaker": "W",
+          "text": "Of course. I'll just need your room number."
+        }
+      ],
+      "graphic": {
+        "type": "schedule",
+        "title": "Airport Shuttle: Departures from Hotel",
+        "columns": [
+          "Shuttle",
+          "Departs"
+        ],
+        "rows": [
+          [
+            "1",
+            "6:15 A.M."
+          ],
+          [
+            "2",
+            "7:45 A.M."
+          ],
+          [
+            "3",
+            "9:15 A.M."
+          ],
+          [
+            "4",
+            "10:45 A.M."
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "P3-001-16",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "question": "Where most likely are the speakers?",
+          "options": {
+            "A": "At an airport",
+            "B": "At a train station",
+            "C": "At a hotel front desk",
+            "D": "On a shuttle bus"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "association",
+            "D": "repeated_word"
+          },
+          "rationale_th": "ผู้ชายถามว่าโรงแรมมีรถรับส่งไหม และผู้หญิงขอเลขห้อง จึงน่าจะคุยกันที่เคาน์เตอร์ต้อนรับของโรงแรม",
+          "distractor_notes_th": {
+            "A": "สนามบินคือที่ที่เขาจะไปพรุ่งนี้ ไม่ใช่ที่ที่อยู่ตอนนี้",
+            "B": "เกี่ยวกับการเดินทาง แต่ไม่ได้พูดถึง",
+            "D": "มีคำว่า shuttle แต่ยังไม่ได้ขึ้นรถ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-17",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "Look at the graphic. When will the man's shuttle leave the hotel?",
+          "options": {
+            "A": "6:15 A.M.",
+            "B": "7:45 A.M.",
+            "C": "9:15 A.M.",
+            "D": "10:45 A.M."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "ผู้หญิงแนะนำ the second shuttle of the day เมื่อดูตาราง รอบที่ 2 ออกเวลา 7:45 และถึงสนามบินประมาณ 8:30 สอดคล้องกัน",
+          "distractor_notes_th": {
+            "A": "เป็นรอบแรก ซึ่งเช้าเกินไป และไม่ใช่รอบที่ผู้หญิงแนะนำ",
+            "C": "เป็นรอบถัดไปที่ผู้ชายบอกว่าจะช้าเกินไป",
+            "D": "ช้าเกินไปสำหรับเที่ยวบิน 11:30"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-18",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "What does the woman ask the man for?",
+          "options": {
+            "A": "His flight number",
+            "B": "A payment",
+            "C": "A form of identification",
+            "D": "His room number"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "contradiction",
+            "C": "association"
+          },
+          "rationale_th": "ผู้หญิงบอกว่า I'll just need your room number",
+          "distractor_notes_th": {
+            "A": "ผู้ชายบอกเวลาเที่ยวบิน แต่ผู้หญิงไม่ได้ขอเลขเที่ยวบิน",
+            "B": "รถรับส่งฟรีสำหรับแขก จึงไม่ต้องจ่ายเงิน",
+            "C": "เป็นสิ่งที่โรงแรมมักขอ แต่ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C07",
+      "domain": "technology_it",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "CA"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Tom. The new project management software goes live on Monday. Have you had a chance to try it yet?"
+        },
+        {
+          "speaker": "M",
+          "text": "I logged in yesterday. It has a lot of useful features, but the layout is quite different from what we use now."
+        },
+        {
+          "speaker": "W",
+          "text": "I know. That's why IT is running training sessions this week. Did you sign up for one?"
+        },
+        {
+          "speaker": "M",
+          "text": "Well, the sessions are all on Thursday afternoon."
+        },
+        {
+          "speaker": "W",
+          "text": "Ah, right. That's when you're visiting the factory. I'll ask IT if they can record one of the sessions for you."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-19",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "question": "What will happen on Monday?",
+          "options": {
+            "A": "A factory will open.",
+            "B": "A training session will be held.",
+            "C": "A software system will be launched.",
+            "D": "A project deadline will pass."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "wrong_time",
+            "D": "repeated_word"
+          },
+          "rationale_th": "The new software goes live on Monday = ระบบซอฟต์แวร์ใหม่จะเริ่มใช้งานวันจันทร์ (goes live = launched)",
+          "distractor_notes_th": {
+            "A": "มีคำว่า factory แต่เป็นที่ที่ผู้ชายจะไปวันพฤหัสบดี",
+            "B": "การอบรมมีสัปดาห์นี้ ไม่ใช่วันจันทร์",
+            "D": "มีคำว่า project แต่หมายถึงซอฟต์แวร์จัดการโครงการ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-20",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implied_meaning",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "technology_it",
+          "question": "What does the man imply when he says, \"the sessions are all on Thursday afternoon\"?",
+          "options": {
+            "A": "He cannot attend at that time.",
+            "B": "He has already registered.",
+            "C": "He thinks the training is unnecessary.",
+            "D": "He would like a longer session."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "meaning",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้ชายตอบคำถามว่าลงชื่อแล้วหรือยังด้วยการบอกว่าทุกรอบเป็นบ่ายวันพฤหัสบดี และผู้หญิงนึกออกว่าเขาต้องไปโรงงานตอนนั้น จึงหมายความว่าเขาไปไม่ได้",
+          "distractor_notes_th": {
+            "B": "ถ้าลงชื่อแล้วคงไม่ตอบแบบนี้ และผู้หญิงก็เสนอให้อัดวิดีโอแทน",
+            "C": "เขาบอกว่าหน้าตาโปรแกรมต่างจากเดิมมาก จึงน่าจะอยากอบรม",
+            "D": "ไม่มีการพูดถึงความยาวของการอบรม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-21",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "technology_it",
+          "question": "What does the woman say she will do?",
+          "options": {
+            "A": "Reschedule a factory visit",
+            "B": "Request a recording of a session",
+            "C": "Lead a training session",
+            "D": "Install some software"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "repeated_word",
+            "C": "wrong_speaker",
+            "D": "association"
+          },
+          "rationale_th": "ผู้หญิงจะขอให้ IT อัดวิดีโอการอบรมไว้ให้ผู้ชาย",
+          "distractor_notes_th": {
+            "A": "พูดถึงการไปโรงงาน แต่ไม่ได้เสนอให้เลื่อน",
+            "C": "IT เป็นคนจัดอบรม ไม่ใช่ผู้หญิง",
+            "D": "ซอฟต์แวร์จะเริ่มใช้วันจันทร์อยู่แล้ว ไม่มีใครพูดว่าจะติดตั้ง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C08",
+      "domain": "finance_budget",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Laura, I've been going over the expense reports from the sales trip to Singapore. The hotel costs are almost double what we budgeted."
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, there was a big technology conference in the city that week, so room prices went up everywhere."
+        },
+        {
+          "speaker": "M",
+          "text": "I see. Well, the finance department will need an explanation before they approve the reimbursements."
+        },
+        {
+          "speaker": "W",
+          "text": "I'll write a short summary and attach the conference schedule to show the dates."
+        },
+        {
+          "speaker": "M",
+          "text": "Thanks. Try to get it to them before Wednesday. That's when they close the monthly accounts."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-22",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason_problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "question": "What problem does the man mention?",
+          "options": {
+            "A": "A report is missing.",
+            "B": "A hotel was fully booked.",
+            "C": "A trip was canceled.",
+            "D": "Some costs exceeded a budget."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "association",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ค่าโรงแรมเกือบสองเท่าของงบที่ตั้งไว้ จึงเท่ากับค่าใช้จ่ายเกินงบ (exceeded a budget)",
+          "distractor_notes_th": {
+            "A": "มีคำว่า report แต่ผู้ชายกำลังตรวจรายงานอยู่ ไม่ได้หาย",
+            "B": "เกี่ยวกับโรงแรม แต่ไม่ได้พูดว่าเต็ม",
+            "C": "การเดินทางเกิดขึ้นแล้ว ไม่ได้ถูกยกเลิก"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-23",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "finance_budget",
+          "question": "According to the woman, why did prices increase?",
+          "options": {
+            "A": "A large event was taking place.",
+            "B": "The exchange rate changed.",
+            "C": "The rooms were booked late.",
+            "D": "The hotel had been renovated."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้หญิงบอกว่าสัปดาห์นั้นมีงานประชุมเทคโนโลยีใหญ่ในเมือง (big conference = large event)",
+          "distractor_notes_th": {
+            "B": "เป็นเหตุผลที่เป็นไปได้สำหรับการเดินทางต่างประเทศ แต่ไม่ได้พูดถึง",
+            "C": "เป็นเหตุผลที่เป็นไปได้ แต่ไม่ได้พูดถึง",
+            "D": "ไม่มีการพูดถึงการปรับปรุงโรงแรม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-24",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "suggestion_request",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "question": "What does the man ask the woman to do?",
+          "options": {
+            "A": "Book a less expensive hotel",
+            "B": "Attend a conference",
+            "C": "Send some information before a deadline",
+            "D": "Close some accounts"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "repeated_word",
+            "D": "wrong_speaker"
+          },
+          "rationale_th": "ผู้ชายขอให้ส่งคำอธิบายให้ฝ่ายการเงินก่อนวันพุธ ซึ่งเป็นวันที่ปิดบัญชี",
+          "distractor_notes_th": {
+            "A": "การเดินทางจบไปแล้ว ไม่ต้องจองโรงแรมใหม่",
+            "B": "conference ถูกพูดถึง แต่เป็นงานในอดีต และใช้เป็นหลักฐาน",
+            "D": "ฝ่ายการเงินเป็นคนปิดบัญชี ไม่ใช่ผู้หญิง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C09",
+      "domain": "office_meetings",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Daniel, I need to book a room for the quarterly review on the fifteenth. About fifteen people will be there in person."
+        },
+        {
+          "speaker": "M",
+          "text": "OK. Will anyone be joining from the Seoul office?"
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, three managers will join by video, so we'll need video conferencing equipment."
+        },
+        {
+          "speaker": "M",
+          "text": "Hmm. The only room with that equipment is too small for fifteen people. But the IT department can set up a portable video system in any room."
+        },
+        {
+          "speaker": "W",
+          "text": "Then let's book the smallest room that fits everyone, and I'll ask IT to set up the system."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Conference Rooms",
+        "columns": [
+          "Room",
+          "Seats",
+          "Equipment"
+        ],
+        "rows": [
+          [
+            "Maple",
+            "6",
+            "Projector"
+          ],
+          [
+            "Cedar",
+            "12",
+            "Video conferencing"
+          ],
+          [
+            "Birch",
+            "20",
+            "Projector"
+          ],
+          [
+            "Oak",
+            "40",
+            "Stage, microphones"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "P3-001-25",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_meetings",
+          "question": "What event are the speakers preparing for?",
+          "options": {
+            "A": "A periodic business review",
+            "B": "A training workshop",
+            "C": "A product launch",
+            "D": "A job interview"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "association",
+            "D": "association"
+          },
+          "rationale_th": "the quarterly review = การประชุมทบทวนผลงานรายไตรมาส ซึ่งเป็นการประชุมตามรอบ (periodic)",
+          "distractor_notes_th": {
+            "B": "เป็นงานที่ต้องจองห้องเหมือนกัน แต่ไม่ได้พูดถึง",
+            "C": "เป็นงานที่ต้องจองห้องเหมือนกัน แต่ไม่ได้พูดถึง",
+            "D": "เป็นงานที่ต้องจองห้องเหมือนกัน แต่ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-26",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_meetings",
+          "question": "Look at the graphic. Which room will the woman most likely book?",
+          "options": {
+            "A": "Maple",
+            "B": "Cedar",
+            "C": "Birch",
+            "D": "Oak"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "ต้องการห้องที่เล็กที่สุดที่จุคนได้ 15 คน เมื่อดูตาราง Birch มี 20 ที่นั่ง (ส่วน IT จะนำระบบวิดีโอแบบพกพามาติดตั้งให้)",
+          "distractor_notes_th": {
+            "A": "6 ที่นั่ง เล็กเกินไป",
+            "B": "เป็นห้องเดียวที่มีระบบวิดีโอ (กับดักหลัก) แต่ 12 ที่นั่งไม่พอสำหรับ 15 คน",
+            "D": "จุคนได้ แต่ไม่ใช่ห้องที่เล็กที่สุดที่พอ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-27",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_meetings",
+          "question": "What will the woman ask the IT department to do?",
+          "options": {
+            "A": "Book another room",
+            "B": "Repair a projector",
+            "C": "Contact the Seoul office",
+            "D": "Set up some equipment"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "association",
+            "C": "repeated_word"
+          },
+          "rationale_th": "ผู้หญิงจะขอให้ IT ติดตั้งระบบวิดีโอแบบพกพาในห้องที่จอง",
+          "distractor_notes_th": {
+            "A": "ผู้หญิงจะจองห้องเอง",
+            "B": "มี projector ในตาราง แต่ไม่มีใครพูดว่าเสีย",
+            "C": "มีคำว่า Seoul office แต่ไม่ได้ให้ IT ติดต่อ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C10",
+      "domain": "housing_property",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, I'm calling about the two-bedroom apartment on Pine Street that's listed on your Web site. Is it still available?"
+        },
+        {
+          "speaker": "W",
+          "text": "It is. It was just renovated, and it's a five-minute walk from the subway station."
+        },
+        {
+          "speaker": "M",
+          "text": "That sounds great. I work from home, so I'm looking for somewhere quiet. Is it on a busy street?"
+        },
+        {
+          "speaker": "W",
+          "text": "Well, there's a popular night market right across the street."
+        },
+        {
+          "speaker": "M",
+          "text": "Oh, I see. Do you have anything else in that neighborhood?"
+        },
+        {
+          "speaker": "W",
+          "text": "Let me check our listings. I'll e-mail you some other options this afternoon."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-28",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "question": "What is the man inquiring about?",
+          "options": {
+            "A": "A subway schedule",
+            "B": "A rental apartment",
+            "C": "A renovation service",
+            "D": "A job opening"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "repeated_word",
+            "C": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้ชายโทรมาถามเรื่องอพาร์ตเมนต์ที่ลงประกาศไว้ในเว็บไซต์ว่ายังว่างไหม",
+          "distractor_notes_th": {
+            "A": "มีคำว่า subway แต่พูดถึงในฐานะทำเลที่ใกล้สถานี",
+            "C": "มีคำว่า renovated แต่หมายถึงห้องเพิ่งปรับปรุงเสร็จ",
+            "D": "ไม่เกี่ยว แม้ผู้ชายจะพูดว่าทำงานที่บ้าน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-29",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implied_meaning",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "housing_property",
+          "question": "What does the woman imply when she says, \"there's a popular night market right across the street\"?",
+          "options": {
+            "A": "The building is easy to find.",
+            "B": "There are many places to eat nearby.",
+            "C": "The rent is reasonable.",
+            "D": "The location may not be quiet."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้ชายถามว่าอยู่ติดถนนที่วุ่นวายไหม เพราะอยากได้ที่เงียบ การตอบว่ามีตลาดกลางคืนอยู่ตรงข้ามจึงหมายความว่าอาจไม่เงียบ ผู้ชายจึงขอดูที่อื่น",
+          "distractor_notes_th": {
+            "A": "ตลาดเป็นจุดสังเกตได้ แต่ไม่ได้ตอบคำถามของผู้ชาย",
+            "B": "ความหมายตรงตัวของตลาดกลางคืน แต่ไม่ใช่เจตนาในบริบทนี้",
+            "C": "ไม่มีการพูดถึงค่าเช่า"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-30",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "housing_property",
+          "question": "What will the woman do this afternoon?",
+          "options": {
+            "A": "Show the man the apartment",
+            "B": "Lower the price",
+            "C": "Send some alternative listings",
+            "D": "Call the building owner"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "not_in_stimulus",
+            "D": "association"
+          },
+          "rationale_th": "ผู้หญิงจะอีเมลตัวเลือกห้องอื่นให้บ่ายนี้ (other options = alternative listings)",
+          "distractor_notes_th": {
+            "A": "เป็นสิ่งที่นายหน้ามักทำ แต่ผู้ชายไม่สนใจห้องนี้แล้ว",
+            "B": "ไม่มีการพูดถึงราคา",
+            "D": "เป็นสิ่งที่นายหน้ามักทำ แต่ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C11",
+      "domain": "manufacturing",
+      "speakers": [
+        {
+          "label": "M1",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "M2",
+          "gender": "M",
+          "accent": "US",
+          "name": "Raj"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "Thanks for coming, Ms. Lee. Before the tour begins, I'd like to introduce Raj, our production supervisor."
+        },
+        {
+          "speaker": "M2",
+          "text": "Welcome. As you'll see, we've just installed a new packaging line. It's increased our daily output by about thirty percent."
+        },
+        {
+          "speaker": "W",
+          "text": "That's impressive. My company is thinking about increasing our order with you next year, so production capacity is exactly what I wanted to see."
+        },
+        {
+          "speaker": "M2",
+          "text": "Then you'll be glad to hear we're adding a second shift in March."
+        },
+        {
+          "speaker": "M1",
+          "text": "Shall we start on the main floor? Please put on these safety glasses first."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-31",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "question": "Who most likely is the woman?",
+          "options": {
+            "A": "A new production supervisor",
+            "B": "A safety inspector",
+            "C": "A current client of the company",
+            "D": "A job applicant"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "wrong_speaker",
+            "B": "association",
+            "D": "association"
+          },
+          "rationale_th": "ผู้หญิงบอกว่าบริษัทของเธอกำลังคิดจะเพิ่มคำสั่งซื้อกับโรงงานนี้ (increasing our order with you) จึงแปลว่าเป็นลูกค้าอยู่แล้ว ต้องอนุมานจากคำพูดนี้",
+          "distractor_notes_th": {
+            "A": "Raj เป็นหัวหน้าฝ่ายผลิต ไม่ใช่ผู้หญิง",
+            "B": "มีการพูดถึงแว่นนิรภัย แต่ผู้หญิงไม่ได้มาตรวจความปลอดภัย",
+            "D": "การมาดูโรงงานอาจทำให้คิดว่ามาสมัครงาน แต่ไม่ใช่"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-32",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "question": "According to Raj, what has the factory done recently?",
+          "options": {
+            "A": "Added a second work shift",
+            "B": "Put new machinery into operation",
+            "C": "Received a large order",
+            "D": "Changed its safety rules"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "wrong_time",
+            "C": "wrong_time",
+            "D": "association"
+          },
+          "rationale_th": "Raj บอกว่าเพิ่งติดตั้งสายการบรรจุใหม่ (just installed a new packaging line) จึงตรงกับการเริ่มใช้เครื่องจักรใหม่",
+          "distractor_notes_th": {
+            "A": "กะที่สองจะเริ่มเดือนมีนาคม ยังไม่เกิดขึ้น",
+            "C": "การเพิ่มออร์เดอร์เป็นแผนของลูกค้าในปีหน้า",
+            "D": "มีการให้ใส่แว่นนิรภัย แต่ไม่ได้พูดว่าเปลี่ยนกฎ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-33",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "suggestion_request",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "question": "What is the woman asked to do?",
+          "options": {
+            "A": "Sign a visitor form",
+            "B": "Wait in the lobby",
+            "C": "Review an order",
+            "D": "Put on protective eyewear"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "not_in_stimulus",
+            "C": "repeated_word"
+          },
+          "rationale_th": "ผู้ชายคนแรกขอให้ใส่แว่นนิรภัยก่อนเริ่มทัวร์ (safety glasses = protective eyewear)",
+          "distractor_notes_th": {
+            "A": "เป็นขั้นตอนที่มักมีตอนเข้าโรงงาน แต่ไม่ได้พูดถึง",
+            "B": "พวกเขากำลังจะเริ่มทัวร์ ไม่ได้ให้รอ",
+            "C": "มีคำว่า order แต่ไม่มีใครขอให้ตรวจ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C12",
+      "domain": "purchasing_orders",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "AU"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "We need to order twenty new chairs for the customer service team before the new hires start next month."
+        },
+        {
+          "speaker": "M",
+          "text": "Right. Several people on the team have mentioned back pain, so I'd like chairs with adjustable lumbar support if possible."
+        },
+        {
+          "speaker": "W",
+          "text": "Those are the most expensive ones, though. Our budget is only about three thousand dollars."
+        },
+        {
+          "speaker": "M",
+          "text": "Hmm, twenty of those would be way over. Well, let's at least get armrests. People sit at their desks for eight hours a day."
+        },
+        {
+          "speaker": "W",
+          "text": "OK. Then I'll go with the cheapest model that has them."
+        }
+      ],
+      "graphic": {
+        "type": "price_list",
+        "title": "Office Chair Models",
+        "columns": [
+          "Model",
+          "Features",
+          "Price"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "No armrests",
+            "$89"
+          ],
+          [
+            "Comfort",
+            "Armrests",
+            "$129"
+          ],
+          [
+            "Executive",
+            "Armrests, leather seat",
+            "$189"
+          ],
+          [
+            "Ergo Pro",
+            "Armrests, adjustable lumbar support",
+            "$239"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "P3-001-34",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "purchasing_orders",
+          "question": "Who will use the chairs?",
+          "options": {
+            "A": "Clients in a waiting area",
+            "B": "Company executives",
+            "C": "Members of a customer support team",
+            "D": "Factory workers"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "เก้าอี้สำหรับทีม customer service (= customer support team)",
+          "distractor_notes_th": {
+            "A": "คำว่า customer ทำให้นึกถึงลูกค้า แต่เก้าอี้เป็นของพนักงาน",
+            "B": "มีรุ่น Executive ในตาราง แต่ไม่ใช่ผู้ใช้",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-35",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason_problem",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "purchasing_orders",
+          "question": "What concern does the man mention?",
+          "options": {
+            "A": "Some employees have had back problems.",
+            "B": "A delivery might arrive late.",
+            "C": "The budget has been reduced.",
+            "D": "The new hires start too soon."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "wrong_speaker",
+            "D": "repeated_word"
+          },
+          "rationale_th": "ผู้ชายบอกว่าคนในทีมหลายคนบ่นว่าปวดหลัง (back pain = back problems)",
+          "distractor_notes_th": {
+            "B": "เป็นเรื่องที่มักเกิดเวลาสั่งของ แต่ไม่ได้พูดถึง",
+            "C": "ผู้หญิงเป็นคนพูดเรื่องงบ และไม่ได้บอกว่างบถูกตัด",
+            "D": "มีคำว่า new hires แต่ไม่ได้เป็นข้อกังวล"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-36",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "purchasing_orders",
+          "question": "Look at the graphic. How much will the woman most likely pay for each chair?",
+          "options": {
+            "A": "$89",
+            "B": "$129",
+            "C": "$189",
+            "D": "$239"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "meaning",
+            "D": "contradiction"
+          },
+          "rationale_th": "ผู้หญิงจะเลือกรุ่นที่ถูกที่สุดที่มีที่วางแขน เมื่อดูตารางคือ Comfort ราคา $129 (20 ตัวเท่ากับ $2,580 อยู่ในงบ)",
+          "distractor_notes_th": {
+            "A": "ถูกที่สุดในตาราง แต่ไม่มีที่วางแขน",
+            "C": "มีที่วางแขน แต่ไม่ใช่รุ่นที่ถูกที่สุด",
+            "D": "เป็นรุ่นที่ผู้ชายอยากได้ในตอนแรก (กับดักหลัก) แต่ราคาเกินงบ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "conv_id": "P3-001-C13",
+      "domain": "entertainment_community",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Hi, Peter. I'm putting together the volunteer schedule for the community park cleanup on Saturday. Can I count on you?"
+        },
+        {
+          "speaker": "M",
+          "text": "I'd like to help. What time does it start?"
+        },
+        {
+          "speaker": "W",
+          "text": "Eight A.M. We'll meet at the north entrance and finish around noon."
+        },
+        {
+          "speaker": "M",
+          "text": "Hmm. I promised my daughter I'd take her to her swimming lesson at nine."
+        },
+        {
+          "speaker": "W",
+          "text": "No problem. We'll have a second group working in the afternoon, from one to four."
+        },
+        {
+          "speaker": "M",
+          "text": "Perfect. Put me down for that one. And I can bring some extra work gloves from my garage."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "P3-001-37",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "entertainment_community",
+          "question": "What is the woman organizing?",
+          "options": {
+            "A": "A swimming competition",
+            "B": "A park opening ceremony",
+            "C": "A community cleanup",
+            "D": "A children's sports class"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "repeated_word",
+            "D": "association"
+          },
+          "rationale_th": "ผู้หญิงกำลังจัดตารางอาสาสมัครสำหรับงานทำความสะอาดสวนสาธารณะของชุมชน",
+          "distractor_notes_th": {
+            "A": "swimming เป็นเรื่องของลูกสาวผู้ชาย",
+            "B": "มีคำว่า park และ entrance แต่ไม่ใช่พิธีเปิด",
+            "D": "เกี่ยวกับลูกสาวที่ไปเรียนว่ายน้ำ แต่ผู้หญิงไม่ได้จัด"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-38",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "implied_meaning",
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "entertainment_community",
+          "question": "What does the man imply when he says, \"I promised my daughter I'd take her to her swimming lesson at nine\"?",
+          "options": {
+            "A": "He is not available in the morning.",
+            "B": "His daughter would like to volunteer.",
+            "C": "He needs a ride to the park.",
+            "D": "The event should be rescheduled."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "not_in_stimulus",
+            "D": "meaning"
+          },
+          "rationale_th": "งานรอบเช้าคือ 8 โมงถึงเที่ยง แต่เขาต้องพาลูกไปเรียนว่ายน้ำตอน 9 โมง จึงหมายความว่ารอบเช้าเขาไม่ว่าง ผู้หญิงจึงเสนอรอบบ่าย",
+          "distractor_notes_th": {
+            "B": "พูดถึงลูกสาว แต่ไม่ได้บอกว่าลูกอยากมาช่วย",
+            "C": "ไม่มีการพูดถึงการเดินทาง",
+            "D": "เขาไม่ได้ขอให้เลื่อนงาน ส่วนรอบบ่ายมีอยู่แล้ว"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P3-001-39",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "suggestion_request",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "entertainment_community",
+          "question": "What does the man offer to do?",
+          "options": {
+            "A": "Lead the afternoon group",
+            "B": "Provide some supplies",
+            "C": "Prepare a schedule",
+            "D": "Drive other volunteers to the park"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "repeated_word",
+            "C": "wrong_speaker",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ผู้ชายเสนอว่าจะนำถุงมือทำงานจากโรงรถมาเพิ่ม (work gloves = supplies)",
+          "distractor_notes_th": {
+            "A": "เขาจะไปช่วยกลุ่มบ่าย แต่ไม่ได้บอกว่าจะเป็นหัวหน้ากลุ่ม",
+            "C": "ผู้หญิงเป็นคนจัดตาราง",
+            "D": "ไม่มีการพูดถึงการขับรถ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "set_id": "BST-B11-P",
+  "lesson": "B11",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the questions first, then the documents",
+  "sets": [
+    {
+      "group_id": "BST-B11-PG1",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Daniel Tan | From: Olivia Grant | Subject: Conference hall rental",
+          "body": "Dear Mr. Tan,\nThank you for your interest in renting our conference hall for your company's annual meeting. The rental fee of $1,500 covers the use of the hall, chairs and tables, and a basic sound system. Catering is not included, but we can recommend several local companies that regularly work at events here. Please note that the hall can hold up to 250 guests. If you have any further questions, I will be happy to address them during your site visit on Monday.\nBest regards,\nOlivia Grant, Event Coordinator"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B11-PG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "W4",
+          "question": "Why did Ms. Grant write to Mr. Tan?",
+          "options": {
+            "A": "To provide information about a rental",
+            "B": "To cancel a reservation",
+            "C": "To invite him to an annual meeting",
+            "D": "To recommend a catering company"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "ตอบความสนใจเช่าห้องประชุม + ให้รายละเอียด",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ยกเลิก",
+            "C": "งานประชุมเป็นของบริษัท Mr. Tan",
+            "D": "แนะนำได้ แต่ไม่ใช่จุดประสงค์หลัก"
+          },
+          "trick_th": "purpose → ประโยค Thank you for your interest in...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"covers\" in paragraph 1, line 2, is closest in meaning to",
+          "options": {
+            "A": "protects",
+            "B": "includes",
+            "C": "hides",
+            "D": "reports on"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "ค่าเช่ารวมการใช้ห้อง เก้าอี้ เครื่องเสียง",
+          "distractor_notes_th": {
+            "A": "ความหมายแรก (ปกป้อง)",
+            "C": "คลุม / ซ่อน",
+            "D": "ทำข่าว"
+          },
+          "trick_th": "fee covers + รายการ = includes",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"hold\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "grab",
+            "B": "delay",
+            "C": "accommodate",
+            "D": "own"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "ห้องจุได้ 250 คน",
+          "distractor_notes_th": {
+            "A": "จับ",
+            "B": "ชะลอ (hold up)",
+            "D": "เป็นเจ้าของ"
+          },
+          "trick_th": "hall can hold + จำนวนคน = accommodate",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W3",
+          "question": "The word \"address\" in paragraph 1, line 5, is closest in meaning to",
+          "options": {
+            "A": "write a location on",
+            "B": "give a speech to",
+            "C": "send to",
+            "D": "deal with"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ตอบคำถาม = จัดการกับคำถาม",
+          "distractor_notes_th": {
+            "A": "ความหมายที่อยู่",
+            "B": "กล่าวปราศรัย",
+            "C": "ส่งไปที่"
+          },
+          "trick_th": "address + questions / concerns = deal with",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B11-PG2",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Hartwell Foods to Expand",
+          "body": "Hartwell Foods, which runs twelve supermarkets in the northern region, announced yesterday that it will open three new stores next year. The company's sales figures for the past year rose by 18 percent, largely because of the success of its own brand of ready-made meals. The new stores will carry a wider range of organic products, according to CEO Nadia Bell. \"Customers are asking for healthier options,\" Bell said. \"We intend to meet that demand.\""
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B11-PG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"runs\" in paragraph 1, line 1, is closest in meaning to",
+          "options": {
+            "A": "manages",
+            "B": "races",
+            "C": "flows",
+            "D": "costs"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "บริหารซูเปอร์มาร์เก็ต 12 แห่ง",
+          "distractor_notes_th": {
+            "B": "ความหมายแรก (วิ่ง / แข่ง)",
+            "C": "ไหล",
+            "D": "มีราคา"
+          },
+          "trick_th": "company runs stores = manages / operates",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"figures\" in paragraph 1, line 2, is closest in meaning to",
+          "options": {
+            "A": "shapes",
+            "B": "numbers",
+            "C": "people",
+            "D": "drawings"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "sales figures = ตัวเลขยอดขาย",
+          "distractor_notes_th": {
+            "A": "รูปร่าง",
+            "C": "บุคคลสำคัญ",
+            "D": "ภาพวาด"
+          },
+          "trick_th": "sales figures = sales numbers",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W3",
+          "question": "The word \"carry\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "lift",
+            "B": "transport",
+            "C": "stock",
+            "D": "support"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "ร้านจะมีสินค้าออร์แกนิกขาย",
+          "distractor_notes_th": {
+            "A": "ยก",
+            "B": "ขนส่ง",
+            "D": "รองรับน้ำหนัก"
+          },
+          "trick_th": "store carries products = stocks / sells",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG2-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W4",
+          "question": "What is mentioned as a reason for Hartwell's growth?",
+          "options": {
+            "A": "Lower prices on fresh products",
+            "B": "New stores in the southern region",
+            "C": "A popular online ordering service",
+            "D": "Its own brand of ready-made meals"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "largely because of the success of its own brand of ready-made meals",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ร้านใหม่เป็นแผนอนาคต",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "reason → because of",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B11-PG3",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Notice to Tenants",
+          "body": "The building management will conduct its annual fire safety inspection on April 9. Inspectors will need access to every unit between 9 a.m. and 4 p.m. If you will not be home, please leave a key with the front desk. The inspection should take no more than fifteen minutes per unit. We appreciate your cooperation and will post the results in the lobby once they are available."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B11-PG3-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"conduct\" in paragraph 1, line 1, is closest in meaning to",
+          "options": {
+            "A": "carry out",
+            "B": "lead an orchestra",
+            "C": "behave",
+            "D": "transmit electricity"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "conduct an inspection = ดำเนินการตรวจ",
+          "distractor_notes_th": {
+            "B": "ควบคุมวงดนตรี",
+            "C": "ประพฤติ",
+            "D": "นำไฟฟ้า"
+          },
+          "trick_th": "conduct + inspection / survey = carry out",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG3-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "W4",
+          "question": "What are tenants asked to do if they will be away?",
+          "options": {
+            "A": "Call the inspectors",
+            "B": "Leave a key",
+            "C": "Reschedule the inspection",
+            "D": "Post a notice"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "please leave a key with the front desk",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ฝ่ายอาคารจะติดผล"
+          },
+          "trick_th": "asked to do → please...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG3-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W2",
+          "question": "The word \"appreciate\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "increase in value",
+            "B": "fully understand",
+            "C": "are thankful for",
+            "D": "evaluate"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "appreciate your cooperation = ขอบคุณที่ให้ความร่วมมือ",
+          "distractor_notes_th": {
+            "A": "มูลค่าเพิ่ม",
+            "B": "เข้าใจอย่างลึกซึ้ง",
+            "D": "ประเมิน"
+          },
+          "trick_th": "We appreciate your... = We are thankful for your...",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-PG3-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"post\" in paragraph 1, line 5, is closest in meaning to",
+          "options": {
+            "A": "mail",
+            "B": "assign",
+            "C": "delay",
+            "D": "display"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ติดผลไว้ที่ล็อบบี้",
+          "distractor_notes_th": {
+            "A": "ส่งไปรษณีย์",
+            "B": "มอบหมายตำแหน่ง",
+            "C": "เลื่อน (postpone)"
+          },
+          "trick_th": "post + in the lobby = display",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

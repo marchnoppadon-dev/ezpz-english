@@ -1,0 +1,402 @@
+{
+  "set_id": "BST-B05-P",
+  "lesson": "B05",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 6, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "BST-B05-P01",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "V3",
+      "stem": "Customers can ______ an order online or by phone.",
+      "options": {
+        "A": "place",
+        "B": "put",
+        "C": "do",
+        "D": "set"
+      },
+      "key": "A",
+      "rationale_th": "place an order = สั่งซื้อ",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้กับ order",
+        "C": "ไม่ใช้กับ order",
+        "D": "ไม่ใช้กับ order"
+      },
+      "trick_th": "place an order จำเป็นคู่",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P02",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "V2",
+      "stem": "All visitors must comply ______ the safety rules of the factory.",
+      "options": {
+        "A": "to",
+        "B": "for",
+        "C": "with",
+        "D": "by"
+      },
+      "key": "B",
+      "rationale_th": "comply with = ปฏิบัติตาม",
+      "distractor_notes_th": {
+        "A": "บุพบทผิด",
+        "C": "บุพบทผิด",
+        "D": "บุพบทผิด"
+      },
+      "trick_th": "comply with / in compliance with",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P03",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "V1",
+      "stem": "The price of fuel has ______ by 10 percent this year.",
+      "options": {
+        "A": "raised",
+        "B": "arisen",
+        "C": "risen",
+        "D": "lifted"
+      },
+      "key": "C",
+      "rationale_th": "ราคาขึ้นเอง (ไม่มีกรรม) → risen",
+      "distractor_notes_th": {
+        "A": "raise ต้องมีกรรม",
+        "B": "arise = เกิดขึ้น (ปัญหา)",
+        "D": "lift ต้องมีกรรม"
+      },
+      "trick_th": "ไม่มีกรรมหลังช่อง → rise · มีกรรม → raise",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P04",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V4",
+      "stem": "Attendance at the safety briefing is ______ for all new staff.",
+      "options": {
+        "A": "familiar",
+        "B": "eligible",
+        "C": "affordable",
+        "D": "mandatory"
+      },
+      "key": "D",
+      "rationale_th": "การเข้าร่วมเป็นภาคบังคับ",
+      "distractor_notes_th": {
+        "A": "familiar with = คุ้นเคย",
+        "B": "eligible for = มีสิทธิ์ ใช้กับคน",
+        "C": "ใช้กับราคา"
+      },
+      "trick_th": "attendance ... for all → mandatory / required",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P05",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V3",
+      "stem": "The research team will ______ a survey of 500 customers next month.",
+      "options": {
+        "A": "conduct",
+        "B": "make up",
+        "C": "hold up",
+        "D": "carry"
+      },
+      "key": "A",
+      "rationale_th": "conduct a survey = ทำการสำรวจ",
+      "distractor_notes_th": {
+        "B": "make up = แต่งขึ้น / ชดเชย",
+        "C": "hold up = ทำให้ล่าช้า",
+        "D": "ต้องเป็น carry out"
+      },
+      "trick_th": "conduct + survey / research / interview",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P06",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V2",
+      "stem": "Ms. Diaz is responsible ______ training new sales representatives.",
+      "options": {
+        "A": "of",
+        "B": "for",
+        "C": "to",
+        "D": "with"
+      },
+      "key": "B",
+      "rationale_th": "responsible for",
+      "distractor_notes_th": {
+        "A": "บุพบทผิด",
+        "C": "บุพบทผิด",
+        "D": "บุพบทผิด"
+      },
+      "trick_th": "responsible / eligible / suitable + for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P07",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V4",
+      "stem": "Hotel guests receive a ______ breakfast as part of their stay.",
+      "options": {
+        "A": "complementary",
+        "B": "compulsory",
+        "C": "complimentary",
+        "D": "competitive"
+      },
+      "key": "C",
+      "rationale_th": "complimentary = ฟรี",
+      "distractor_notes_th": {
+        "A": "complementary = เสริมกัน (สะกดคล้าย)",
+        "B": "compulsory = บังคับ ไม่ใช้กับอาหารเช้า",
+        "D": "competitive = แข่งขันได้ (ใช้กับราคา)"
+      },
+      "trick_th": "complimentary (มี i) = ฟรี · complementary (มี e) = เสริมกัน",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P08",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V1",
+      "stem": "The new regulations will ______ all companies that import food.",
+      "options": {
+        "A": "effect",
+        "B": "afford",
+        "C": "infect",
+        "D": "affect"
+      },
+      "key": "D",
+      "rationale_th": "affect = มีผลต่อ (กริยา)",
+      "distractor_notes_th": {
+        "A": "effect เป็นคำนาม",
+        "B": "afford = มีเงินพอ",
+        "C": "infect = ติดเชื้อ"
+      },
+      "trick_th": "หลัง will → กริยา → affect",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P09",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V5",
+      "stem": "The schedule for the conference is still ______ and may change.",
+      "options": {
+        "A": "tentative",
+        "B": "outstanding",
+        "C": "eligible",
+        "D": "durable"
+      },
+      "key": "A",
+      "rationale_th": "may change = ยังไม่แน่นอน → tentative",
+      "distractor_notes_th": {
+        "B": "ดีเด่น / ค้างจ่าย",
+        "C": "มีสิทธิ์",
+        "D": "ทนทาน"
+      },
+      "trick_th": "may change → tentative / preliminary",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P10",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V2",
+      "stem": "Only full-time employees are ______ for the annual bonus.",
+      "options": {
+        "A": "familiar",
+        "B": "eligible",
+        "C": "capable",
+        "D": "responsible"
+      },
+      "key": "B",
+      "rationale_th": "eligible for = มีสิทธิ์ได้รับ",
+      "distractor_notes_th": {
+        "A": "familiar with",
+        "C": "capable of",
+        "D": "responsible for = รับผิดชอบ ความหมายไม่เข้ากับ bonus"
+      },
+      "trick_th": "be eligible for + สิทธิประโยชน์",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P11",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V3",
+      "stem": "The new pricing policy will take ______ on July 1.",
+      "options": {
+        "A": "part",
+        "B": "place",
+        "C": "effect",
+        "D": "action"
+      },
+      "key": "C",
+      "rationale_th": "take effect = มีผลบังคับใช้",
+      "distractor_notes_th": {
+        "A": "take part = เข้าร่วม",
+        "B": "take place = จัดขึ้น (งาน)",
+        "D": "take action = ลงมือทำ ประธานต้องเป็นคน"
+      },
+      "trick_th": "policy / law / rule + take effect",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P12",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V4",
+      "stem": "Please pay the ______ balance on your account within 14 days.",
+      "options": {
+        "A": "complimentary",
+        "B": "tentative",
+        "C": "durable",
+        "D": "outstanding"
+      },
+      "key": "D",
+      "rationale_th": "outstanding balance = ยอดค้างชำระ",
+      "distractor_notes_th": {
+        "A": "ฟรี",
+        "B": "ไม่แน่นอน",
+        "C": "ทนทาน"
+      },
+      "trick_th": "outstanding + balance / payment / invoice = ค้างจ่าย",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P13",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V1",
+      "stem": "Taking the train was the most ______ option for the team's tight budget.",
+      "options": {
+        "A": "economical",
+        "B": "economic",
+        "C": "economics",
+        "D": "economy"
+      },
+      "key": "A",
+      "rationale_th": "ประหยัด → economical",
+      "distractor_notes_th": {
+        "B": "economic = เกี่ยวกับเศรษฐกิจ",
+        "C": "วิชาเศรษฐศาสตร์",
+        "D": "คำนาม"
+      },
+      "trick_th": "tight budget → economical (ประหยัด)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B05-P14",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "V5",
+      "stem": "The company plans to ______ its new smartphone in three Asian markets next spring.",
+      "options": {
+        "A": "found",
+        "B": "launch",
+        "C": "establish",
+        "D": "invent"
+      },
+      "key": "B",
+      "rationale_th": "launch a product = เปิดตัวสินค้า",
+      "distractor_notes_th": {
+        "A": "found = ก่อตั้ง (บริษัท)",
+        "C": "establish = ก่อตั้ง (องค์กร)",
+        "D": "invent = ประดิษฐ์ ไม่ใช้กับตลาด"
+      },
+      "trick_th": "สินค้า + in markets → launch",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

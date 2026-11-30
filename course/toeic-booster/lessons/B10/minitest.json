@@ -1,0 +1,409 @@
+{
+  "set_id": "BST-B10-M",
+  "lesson": "B10",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 3: 8 s to read the questions, the conversation plays once, 8 s per question (12 s for graphic); pass 6/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "BST-B10-MC01",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "US"
+        },
+        {
+          "label": "W1",
+          "gender": "F",
+          "accent": "UK"
+        },
+        {
+          "label": "W2",
+          "gender": "F",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "I'm booking rooms for the Hanoi trip. Our travel policy allows up to a hundred and thirty dollars a night."
+        },
+        {
+          "speaker": "W1",
+          "text": "The standard rooms don't have a desk, though, and we'll need to work in the evenings."
+        },
+        {
+          "speaker": "W2",
+          "text": "Then let's take the most expensive option that's still within the policy."
+        },
+        {
+          "speaker": "M",
+          "text": "OK. I'll book three of those now."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Room Rates – Hotel Aster",
+        "columns": [
+          "Room type",
+          "Price per night"
+        ],
+        "rows": [
+          [
+            "Standard",
+            "$95"
+          ],
+          [
+            "Superior",
+            "$120"
+          ],
+          [
+            "Deluxe",
+            "$150"
+          ],
+          [
+            "Suite",
+            "$240"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B10-MC01-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "Where are the speakers going?",
+          "options": {
+            "A": "To Hanoi",
+            "B": "To Bangkok",
+            "C": "To a hotel conference",
+            "D": "To a client's office"
+          },
+          "key": "A",
+          "rationale_th": "the Hanoi trip",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังชื่อสถานที่ในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC01-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "problem",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What is the problem with the standard rooms?",
+          "options": {
+            "A": "They are too expensive",
+            "B": "They are fully booked",
+            "C": "They have no desk",
+            "D": "They are far from the office"
+          },
+          "key": "C",
+          "rationale_th": "don't have a desk",
+          "distractor_notes_th": {
+            "A": "ถูกที่สุด",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "problem → though / but",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC01-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z4",
+          "question": "Look at the graphic. How much will each room cost per night?",
+          "options": {
+            "A": "$95",
+            "B": "$120",
+            "C": "$150",
+            "D": "$240"
+          },
+          "key": "B",
+          "rationale_th": "แพงสุดที่ไม่เกิน $130 = Superior $120",
+          "distractor_notes_th": {
+            "A": "Standard ไม่มีโต๊ะ",
+            "C": "เกินนโยบาย",
+            "D": "เกินนโยบาย"
+          },
+          "trick_th": "เงื่อนไข: ≤ $130 + แพงที่สุด → $120",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-MC02",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "CA"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W",
+          "text": "Excuse me, I bought this blender here last week, and it stopped working yesterday."
+        },
+        {
+          "speaker": "M",
+          "text": "I'm sorry to hear that. Do you have your receipt?"
+        },
+        {
+          "speaker": "W",
+          "text": "Yes, here it is. I'd like a replacement, not a refund."
+        },
+        {
+          "speaker": "M",
+          "text": "No problem. We have the same model in stock. I'll bring one from the back."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B10-MC02-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "speaker_job",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z2",
+          "question": "Who most likely is the man?",
+          "options": {
+            "A": "A delivery driver",
+            "B": "A store clerk",
+            "C": "A repair technician",
+            "D": "A factory manager"
+          },
+          "key": "B",
+          "rationale_th": "ขอใบเสร็จ มีสินค้าในสต็อก = พนักงานร้าน",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยว",
+            "C": "ไม่ได้ซ่อม",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "ถามใบเสร็จ + in stock → store clerk",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC02-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "What does the woman want?",
+          "options": {
+            "A": "A refund",
+            "B": "A discount",
+            "C": "A replacement",
+            "D": "A repair"
+          },
+          "key": "C",
+          "rationale_th": "I'd like a replacement, not a refund",
+          "distractor_notes_th": {
+            "A": "ปฏิเสธ refund",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ระวัง not a refund",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC02-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "What will the man do next?",
+          "options": {
+            "A": "Call the manufacturer",
+            "B": "Fill out a form",
+            "C": "Repair the blender",
+            "D": "Get a product from the back"
+          },
+          "key": "D",
+          "rationale_th": "I'll bring one from the back",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "เปลี่ยนเครื่องใหม่"
+          },
+          "trick_th": "I'll... ท้ายบทสนทนา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "BST-B10-MC03",
+      "domain": "office_daily",
+      "speakers": [
+        {
+          "label": "M1",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        },
+        {
+          "label": "M2",
+          "gender": "M",
+          "accent": "CA"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M1",
+          "text": "The ads for the new juice are ready, but the bottles won't arrive from the factory until May twelfth."
+        },
+        {
+          "speaker": "W",
+          "text": "So launching on May tenth is impossible. Let's push it back a week."
+        },
+        {
+          "speaker": "M2",
+          "text": "That's fine with me. I'll tell the TV station to move our commercial slots."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B10-MC03-1",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_daily",
+          "rule": "Z1",
+          "question": "What product are the speakers launching?",
+          "options": {
+            "A": "A new juice",
+            "B": "A TV show",
+            "C": "A water bottle",
+            "D": "A cooking app"
+          },
+          "key": "A",
+          "rationale_th": "the ads for the new juice",
+          "distractor_notes_th": {
+            "B": "สถานีทีวีเป็นช่องทางโฆษณา",
+            "C": "ขวดเป็นบรรจุภัณฑ์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "สินค้าอยู่ในประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC03-2",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z3",
+          "question": "When will the product most likely be launched?",
+          "options": {
+            "A": "May 10",
+            "B": "May 12",
+            "C": "May 17",
+            "D": "May 24"
+          },
+          "key": "C",
+          "rationale_th": "เลื่อนจาก 10 พ.ค. ไปหนึ่งสัปดาห์ = 17 พ.ค.",
+          "distractor_notes_th": {
+            "A": "วันเดิม",
+            "B": "วันที่ขวดมาถึง",
+            "D": "เลื่อน 2 สัปดาห์"
+          },
+          "trick_th": "push back a week จากวันเดิม → +7 วัน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B10-MC03-3",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_daily",
+          "rule": "Z5",
+          "question": "What will one of the men do?",
+          "options": {
+            "A": "Visit the factory",
+            "B": "Design new bottles",
+            "C": "Cancel the ads",
+            "D": "Contact a TV station"
+          },
+          "key": "D",
+          "rationale_th": "I'll tell the TV station",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "แค่เลื่อน"
+          },
+          "trick_th": "I'll tell = contact",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

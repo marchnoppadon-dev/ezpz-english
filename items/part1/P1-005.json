@@ -1,0 +1,205 @@
+{
+  "set_id": "P1-005",
+  "part": 1,
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Booster Full Mock (B16) set: Booster level (550 -> 750+), new items not used anywhere else.",
+  "audio": {
+    "start_number": 1,
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "P1-005-01",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "person_action",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "office_facilities",
+      "key": "A",
+      "distractor_types": {
+        "B": "association",
+        "C": "association",
+        "D": "association"
+      },
+      "rationale_th": "ผู้ชายกำลังเสียบสายเข้าด้านหลังคอมพิวเตอร์",
+      "distractor_notes_th": {
+        "B": "มีคอมพิวเตอร์แต่เขาไม่ได้พิมพ์",
+        "C": "มีกล่องเครื่องมือแต่ไม่มีชั้นวาง",
+        "D": "เก้าอี้ถูกดันออก เขาคุกเข่า"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "UK",
+      "photo_brief": "A man in a light blue shirt is kneeling on the carpet of an office, plugging cables into the back of a desktop computer under a desk. An open red toolbox sits on the floor beside him, and an office chair has been pushed away from the desk.",
+      "photo": "photos/P1-005-01.jpg",
+      "statements": {
+        "A": "He's plugging in some cables.",
+        "B": "He's typing at a computer.",
+        "C": "He's putting tools on a shelf.",
+        "D": "He's sitting in an office chair."
+      }
+    },
+    {
+      "item_id": "P1-005-02",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "people_action",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "dining_catering",
+      "key": "B",
+      "distractor_types": {
+        "A": "association",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "พนักงานสองคนวางแก้วบนโต๊ะจัดเลี้ยง",
+      "distractor_notes_th": {
+        "A": "ยังไม่มีอาหารและแขก",
+        "C": "เก้าอี้วางรอบโต๊ะ ไม่ได้ซ้อน",
+        "D": "เก้าอี้ว่าง ไม่มีแขก"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "US",
+      "photo_brief": "Two waiters wearing white aprons are setting a long banquet table in a hotel ballroom, placing wine glasses beside white plates. Empty chairs line both sides of the table, and a large chandelier hangs from the ceiling above them.",
+      "photo": "photos/P1-005-02.jpg",
+      "statements": {
+        "A": "They're serving food to some guests.",
+        "B": "They're arranging glasses on a table.",
+        "C": "They're stacking chairs against a wall.",
+        "D": "Some guests are sitting at the table."
+      }
+    },
+    {
+      "item_id": "P1-005-03",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "object_position",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "shipping_logistics",
+      "key": "C",
+      "distractor_types": {
+        "A": "association",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "has been stacked = ถูกวางซ้อนไว้แล้ว (สภาพ) ตรงกับภาพที่ไม่มีคน",
+      "distractor_notes_th": {
+        "A": "รถยกจอดอยู่ ไม่มีคนขับ",
+        "B": "being = กำลังทำ แต่ไม่มีคน",
+        "D": "being = กำลังทำ แต่ไม่มีคน"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "AU",
+      "photo_brief": "Inside a large warehouse, cardboard boxes of different sizes are stacked high on wooden pallets in a row. A yellow forklift is parked next to the pallets with no driver, and there are no people anywhere in the photo.",
+      "photo": "photos/P1-005-03.jpg",
+      "statements": {
+        "A": "A worker is driving a forklift.",
+        "B": "Boxes are being loaded onto a truck.",
+        "C": "Boxes have been stacked on some pallets.",
+        "D": "The pallets are being repaired."
+      }
+    },
+    {
+      "item_id": "P1-005-04",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "person_action",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "health_clinic",
+      "key": "A",
+      "distractor_types": {
+        "B": "association",
+        "C": "association",
+        "D": "meaning"
+      },
+      "rationale_th": "ผู้หญิงกำลังส่องกล้องจุลทรรศน์",
+      "distractor_notes_th": {
+        "B": "สมุดวางอยู่ แต่เธอไม่ได้เขียน",
+        "C": "หลอดทดลองตั้งอยู่ในชั้น",
+        "D": "ไม่มีเพื่อนร่วมงานในภาพ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "CA",
+      "photo_brief": "A woman in a white lab coat and safety glasses is looking through a microscope at a laboratory counter. A rack of test tubes stands beside her, and an open notebook and a pen lie on the counter to her left.",
+      "photo": "photos/P1-005-04.jpg",
+      "statements": {
+        "A": "She's looking into a microscope.",
+        "B": "She's writing in a notebook.",
+        "C": "She's washing some test tubes.",
+        "D": "She's handing a sample to a colleague."
+      }
+    },
+    {
+      "item_id": "P1-005-05",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "people_action",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_meetings",
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "association"
+      },
+      "rationale_th": "ผู้หญิงชี้ไปที่กราฟบนกระดาน",
+      "distractor_notes_th": {
+        "A": "ผู้ชายยืนดู",
+        "C": "ทุกคนยืน",
+        "D": "แล็ปท็อปเปิดอยู่บนโต๊ะ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "US",
+      "photo_brief": "Three colleagues are standing around a whiteboard in a bright meeting room. A woman is pointing at a bar chart drawn on the board while two men watch her. Two open laptops sit on the table behind them.",
+      "photo": "photos/P1-005-05.jpg",
+      "statements": {
+        "A": "The men are erasing the whiteboard.",
+        "B": "A woman is pointing at a chart.",
+        "C": "They're seated around a table.",
+        "D": "Some laptops are being put into bags."
+      }
+    },
+    {
+      "item_id": "P1-005-06",
+      "part": 1,
+      "skill": "listening",
+      "question_type": "object_state",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "travel_hotels",
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "association"
+      },
+      "rationale_th": "ล็อบบี้ว่าง ไม่มีคน (unoccupied)",
+      "distractor_notes_th": {
+        "A": "ไม่มีคน",
+        "B": "being = กำลังทำ แต่ไม่มีคน",
+        "C": "มีต้นไม้ แต่ไม่มีคนรดน้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "accent": "UK",
+      "photo_brief": "An empty hotel lobby with a wooden reception desk and a small silver bell on the counter. Several armchairs are arranged around a low glass table, and a tall plant stands in a corner next to a large window. No people are present.",
+      "photo": "photos/P1-005-06.jpg",
+      "statements": {
+        "A": "A receptionist is greeting a guest.",
+        "B": "Some chairs are being moved.",
+        "C": "A plant is being watered.",
+        "D": "The reception area is unoccupied."
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "set_id": "UNI-U09-M",
+  "lesson": "U09",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 1 text, 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U09-PW3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Plastic bottles [1] every day in Thailand could fill hundreds of swimming pools. A group of students from Songkhla, [2] were worried about this problem, decided to act. They designed a machine [3] can turn used bottles into thread for clothing. The idea [4] at a national innovation fair last year, where it won first prize. The students say the hardest part was finding a way to clean the bottles [5]. After many failed tests, they found that hot water was [6] than chemicals. Several clothing companies have since contacted [7] to discuss the idea. The students hope their machine [8] in factories within three years."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U09-PW3-1",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "thrown away",
+            "B": "throwing away",
+            "C": "throw away",
+            "D": "throws away"
+          },
+          "key": "A",
+          "rationale_th": "ขวดถูกทิ้ง ใช้ V3 ขยายคำนาม (bottles thrown away = ขวดที่ถูกทิ้ง)",
+          "distractor_notes_th": {
+            "B": "ขวดทิ้งเองไม่ได้",
+            "C": "จะมีกริยาแท้ 2 ตัว",
+            "D": "จะมีกริยาแท้ 2 ตัวและเอกพจน์"
+          },
+          "trick_th": "คำนาม + ___ + กริยาแท้ (could fill) → V3 ถ้าถูกทำ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U09-PW3-2",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "which",
+            "B": "who",
+            "C": "whose",
+            "D": "where"
+          },
+          "key": "B",
+          "rationale_th": "students เป็นคน ตามด้วยกริยา were",
+          "distractor_notes_th": {
+            "A": "ใช้กับสิ่งของ",
+            "C": "ต้องตามด้วยคำนาม",
+            "D": "ใช้กับสถานที่"
+          },
+          "trick_th": "คน + , ___ + กริยา → who",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U09-PW3-3",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "who",
+            "B": "where",
+            "C": "that",
+            "D": "what"
+          },
+          "key": "C",
+          "rationale_th": "a machine เป็นสิ่งของ ไม่มีจุลภาค ใช้ that หรือ which",
+          "distractor_notes_th": {
+            "A": "ใช้กับคน",
+            "B": "ต้องตามด้วยประโยคครบ",
+            "D": "ไม่ใช้ขยายคำนามข้างหน้า"
+          },
+          "trick_th": "สิ่งของ + ___ + กริยา (ไม่มีจุลภาค) → that / which",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U09-PW3-4",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "presented",
+            "B": "presents",
+            "C": "has presented",
+            "D": "was presented"
+          },
+          "key": "D",
+          "rationale_th": "ไอเดียถูกนำเสนอ และ last year เป็นอดีต",
+          "distractor_notes_th": {
+            "A": "active ไอเดียนำเสนอเองไม่ได้",
+            "B": "active ปัจจุบัน",
+            "C": "active และใช้กับ last year ไม่ได้"
+          },
+          "trick_th": "ประธานถูกกระทำ + last year → was + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U09-PW3-5",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R6",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "properly",
+            "B": "proper",
+            "C": "property",
+            "D": "more proper"
+          },
+          "key": "A",
+          "rationale_th": "ขยายกริยา clean ใช้คำวิเศษณ์ properly",
+          "distractor_notes_th": {
+            "B": "คำคุณศัพท์",
+            "C": "คำนาม (ทรัพย์สิน)",
+            "D": "คำคุณศัพท์ขั้นกว่า"
+          },
+          "trick_th": "กริยา + กรรม + ___ → -ly",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U09-PW3-6",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "most effective",
+            "B": "more effective",
+            "C": "effective",
+            "D": "effectively"
+          },
+          "key": "B",
+          "rationale_th": "มี than จึงใช้ขั้นกว่า",
+          "distractor_notes_th": {
+            "A": "ขั้นสุด",
+            "C": "ไม่ใช่ขั้นกว่า",
+            "D": "คำวิเศษณ์"
+          },
+          "trick_th": "was ___ than → more + คำคุณศัพท์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U09-PW3-7",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "they",
+            "B": "their",
+            "C": "them",
+            "D": "themselves"
+          },
+          "key": "C",
+          "rationale_th": "บริษัทติดต่อนักเรียน (กรรม) จึงใช้ them",
+          "distractor_notes_th": {
+            "A": "ใช้เป็นประธาน",
+            "B": "ต้องตามด้วยคำนาม",
+            "D": "ใช้เมื่อประธานกับกรรมเป็นคนเดียวกัน"
+          },
+          "trick_th": "หลังกริยา (contacted) → กรรม them",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        },
+        {
+          "item_id": "UNI-U09-PW3-8",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "will use",
+            "B": "is using",
+            "C": "uses",
+            "D": "will be used"
+          },
+          "key": "D",
+          "rationale_th": "เครื่องจะถูกใช้ในโรงงาน และ within three years เป็นอนาคต",
+          "distractor_notes_th": {
+            "A": "active เครื่องใช้เองไม่ได้",
+            "B": "active และปัจจุบัน",
+            "C": "active และปัจจุบัน"
+          },
+          "trick_th": "อนาคต + ถูกใช้ → will be + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 8
+        }
+      ]
+    }
+  ]
+}

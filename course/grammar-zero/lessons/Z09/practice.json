@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z09-P",
+  "lesson": "Z09",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z09-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "A: I'm thirsty.\nB: I ______ get you some water.",
+      "options": {
+        "A": "am going to",
+        "B": "was",
+        "C": "will",
+        "D": "am"
+      },
+      "key": "C",
+      "rationale_th": "เพิ่งตัดสินใจตอนได้ยิน → will",
+      "distractor_notes_th": {
+        "A": "ตัดสินใจทันทีตอนพูด ไม่ได้วางแผนไว้",
+        "B": "เป็นอดีต",
+        "D": "am + V1 ผิด"
+      },
+      "trick_th": "ตัดสินใจตอนพูด / เสนอช่วย → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Look at those dark clouds! It ______ rain.",
+      "options": {
+        "A": "is going to",
+        "B": "is rain to",
+        "C": "goes to",
+        "D": "will be"
+      },
+      "key": "A",
+      "rationale_th": "เห็นหลักฐาน (เมฆดำ) → be going to",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ต้องเป็น is going to",
+        "D": "will be + V1 ผิด"
+      },
+      "trick_th": "เห็นหลักฐานตรงหน้า → going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "We ______ visit Japan next summer. We've already booked the hotel.",
+      "options": {
+        "A": "are go to",
+        "B": "will to",
+        "C": "going to",
+        "D": "are going to"
+      },
+      "key": "D",
+      "rationale_th": "วางแผนแล้ว (จองโรงแรมแล้ว) → are going to",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "will ไม่ตามด้วย to",
+        "C": "ขาด are"
+      },
+      "trick_th": "วางแผนไว้แล้ว → be going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Don't worry. I ______ tell anyone your secret.",
+      "options": {
+        "A": "am not",
+        "B": "don't",
+        "C": "won't",
+        "D": "wasn't"
+      },
+      "key": "C",
+      "rationale_th": "สัญญา → will / won't",
+      "distractor_notes_th": {
+        "A": "am not + V1 ผิด",
+        "B": "สัญญาเรื่องอนาคต ใช้ won't",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "สัญญา → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ my dentist at 4 p.m. tomorrow. It's in my calendar.",
+      "options": {
+        "A": "see at",
+        "B": "am see",
+        "C": "saw",
+        "D": "am seeing"
+      },
+      "key": "D",
+      "rationale_th": "นัดหมายที่จัดไว้แล้ว → Present Continuous",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "am + V1 ผิด",
+        "C": "tomorrow เป็นอนาคต"
+      },
+      "trick_th": "นัดแล้ว (ในปฏิทิน) → be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Hurry up! The film ______ at 7.30.",
+      "options": {
+        "A": "start",
+        "B": "started",
+        "C": "starts",
+        "D": "is start"
+      },
+      "key": "C",
+      "rationale_th": "ตารางฉายหนัง → Present Simple",
+      "distractor_notes_th": {
+        "A": "the film ต้องเติม s",
+        "B": "ยังไม่เริ่ม",
+        "D": "is + V1 ผิด"
+      },
+      "trick_th": "ตารางเวลา → Simple",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "When I ______ home, I'll call you.",
+      "options": {
+        "A": "will get",
+        "B": "get",
+        "C": "am get",
+        "D": "got"
+      },
+      "key": "B",
+      "rationale_th": "when + อนาคต → Present Simple",
+      "distractor_notes_th": {
+        "A": "หลัง when ที่พูดถึงอนาคต ใช้ Present Simple",
+        "C": "am + V1 ผิด",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "When / If / Before + อนาคต → V1 (ไม่ใส่ will)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "This time next week, I ______ on a beach.",
+      "options": {
+        "A": "will lie at",
+        "B": "will be lying",
+        "C": "lay",
+        "D": "am lying"
+      },
+      "key": "B",
+      "rationale_th": "ณ จุดหนึ่งในอนาคต กำลังทำ → will be + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "เป็นอดีต",
+        "D": "next week ต้องมี will"
+      },
+      "trick_th": "this time + อนาคต → will be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "By 6 p.m., I ______ all my work.",
+      "options": {
+        "A": "will have finished",
+        "B": "finished",
+        "C": "have finished",
+        "D": "will finish at"
+      },
+      "key": "A",
+      "rationale_th": "เสร็จก่อนจุดในอนาคต → will have + V3",
+      "distractor_notes_th": {
+        "B": "เป็นอดีต",
+        "C": "6 p.m. ในอนาคต ต้องมี will",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "By + เวลาอนาคต → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I think the price of oil ______ go up next year.",
+      "options": {
+        "A": "is",
+        "B": "will",
+        "C": "does",
+        "D": "was"
+      },
+      "key": "B",
+      "rationale_th": "คาดเดาด้วยความคิด (I think) → will",
+      "distractor_notes_th": {
+        "A": "is + V1 ผิด",
+        "C": "ไม่ใช่ปัจจุบัน",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "I think / probably → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "If it ______ tomorrow, we will stay at home.",
+      "options": {
+        "A": "rains",
+        "B": "will rain",
+        "C": "is rain",
+        "D": "rained"
+      },
+      "key": "A",
+      "rationale_th": "If + อนาคต → Present Simple",
+      "distractor_notes_th": {
+        "B": "หลัง if ที่พูดถึงอนาคต ใช้ Present Simple",
+        "C": "ผิดรูป",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "If + V1/V-s, will + V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Don't call me at 8. I ______ dinner then.",
+      "options": {
+        "A": "will have at",
+        "B": "had",
+        "C": "have",
+        "D": "will be having"
+      },
+      "key": "D",
+      "rationale_th": "เวลา 8 โมงในอนาคตจะกำลังกินข้าว",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "เป็นอดีต",
+        "C": "เป็นปัจจุบัน"
+      },
+      "trick_th": "at + เวลาอนาคต + กำลัง → will be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She ______ have a baby in May.",
+      "options": {
+        "A": "is going to",
+        "B": "is going",
+        "C": "goes to",
+        "D": "will be"
+      },
+      "key": "A",
+      "rationale_th": "มีหลักฐาน/แผนแน่นอนแล้ว (ตั้งครรภ์) → is going to",
+      "distractor_notes_th": {
+        "B": "ขาด to",
+        "C": "ผิดรูป",
+        "D": "will be + V1 ผิด"
+      },
+      "trick_th": "มีหลักฐานชัด → going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "By the time you arrive, we ______ dinner.",
+      "options": {
+        "A": "have eaten",
+        "B": "will have eaten",
+        "C": "ate",
+        "D": "will eat at"
+      },
+      "key": "B",
+      "rationale_th": "กินเสร็จก่อนคุณมาถึง (อนาคต) → will have + V3",
+      "distractor_notes_th": {
+        "A": "arrive ในอนาคต ต้องมี will",
+        "C": "เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "By the time + V1 → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

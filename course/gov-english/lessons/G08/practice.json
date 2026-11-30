@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G08-P",
+  "lesson": "G08",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G08-P01",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "If you submit the form today, you ______ your card next week.",
+      "options": {
+        "A": "will receive",
+        "B": "received",
+        "C": "would have received",
+        "D": "receive"
+      },
+      "key": "A",
+      "rationale_th": "If + present (submit) เป็นเรื่องที่เป็นไปได้จริง ประโยคหลักใช้ will + V1",
+      "distractor_notes_th": {
+        "B": "อดีต ขัดกับ next week",
+        "C": "ใช้กับ if แบบที่ 3 (If + had + V3)",
+        "D": "next week เป็นอนาคต ประโยคหลักต้องมี will"
+      },
+      "trick_th": "If + กริยาปัจจุบัน (submit) → อีกประโยคใช้ will + V1 จับคู่ได้โดยไม่ต้องแปล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P02",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The woman ______ works at Counter 3 speaks English well.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "whom"
+      },
+      "key": "B",
+      "rationale_th": "The woman เป็นคน และช่องว่างตามด้วยกริยา works (ทำหน้าที่ประธาน) จึงใช้ who",
+      "distractor_notes_th": {
+        "A": "which ใช้กับสิ่งของ",
+        "C": "whose ต้องตามด้วยคำนาม",
+        "D": "whom ใช้เป็นกรรม แต่ช่องตามด้วยกริยา"
+      },
+      "trick_th": "คำนามหน้าช่องเป็นคน + หลังช่องเป็นกริยา → who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P03",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "If I ______ more time, I would join the training course.",
+      "options": {
+        "A": "have",
+        "B": "will have",
+        "C": "had",
+        "D": "had had"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลักใช้ would + V1 จึงเป็น if แบบที่ 2 ประโยค if ใช้ past: had",
+      "distractor_notes_th": {
+        "A": "present ใช้กับ will ไม่ใช่ would",
+        "B": "ห้ามใช้ will ในประโยค if",
+        "D": "had had ใช้คู่กับ would have + V3"
+      },
+      "trick_th": "อีกประโยคมี would + V1 → ประโยค if ใช้ V2 (had) จับคู่ตามตาราง if 3 แบบ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P04",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "All drivers ______ show their licence when the police ask.",
+      "options": {
+        "A": "must to",
+        "B": "musts",
+        "C": "are must",
+        "D": "must"
+      },
+      "key": "D",
+      "rationale_th": "modal ตามด้วยกริยาช่อง 1 ได้ทันที ไม่มี to ไม่เติม s: must show",
+      "distractor_notes_th": {
+        "A": "must ไม่ตามด้วย to",
+        "B": "modal ไม่เติม s",
+        "C": "ไม่ใช้ be หน้า must"
+      },
+      "trick_th": "modal (must / should / can / may) ไม่มี to ไม่เติม s ไม่มี be นำหน้า ตัด 3 ตัวที่ผิดรูปได้ทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P05",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "This is the office ______ I applied for my passport.",
+      "options": {
+        "A": "where",
+        "B": "which",
+        "C": "who",
+        "D": "whose"
+      },
+      "key": "A",
+      "rationale_th": "the office เป็นสถานที่ และหลังช่องเป็นประโยคครบ (I applied for my passport) จึงใช้ where",
+      "distractor_notes_th": {
+        "B": "which ต้องทำหน้าที่ประธานหรือกรรมของประโยคหลัง แต่ประโยคหลังครบแล้ว",
+        "C": "who ใช้กับคน",
+        "D": "whose ต้องตามด้วยคำนาม"
+      },
+      "trick_th": "คำนามสถานที่ + หลังช่องเป็นประโยคครบ (มีประธาน กริยา กรรม) → where ถ้าหลังช่องขาดประธานหรือกรรม → which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P06",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Unless you register by Friday, you ______ able to join the course.",
+      "options": {
+        "A": "were not",
+        "B": "won't be",
+        "C": "wouldn't have been",
+        "D": "aren't"
+      },
+      "key": "B",
+      "rationale_th": "Unless = If... not ใช้แบบที่ 1 Unless + present (register) ประโยคหลักใช้ will: won't be",
+      "distractor_notes_th": {
+        "A": "อดีต ไม่เข้ากับ register ที่เป็นปัจจุบัน",
+        "C": "ใช้กับ if แบบที่ 3",
+        "D": "เรื่องอนาคต ประโยคหลักต้องมี will"
+      },
+      "trick_th": "Unless = if not ใช้โครงสร้างเดียวกับ if แบบที่ 1: Unless + present → will / won't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P07",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "You ______ bring your own laptop; computers will be provided.",
+      "options": {
+        "A": "must",
+        "B": "must not",
+        "C": "don't have to",
+        "D": "have to"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่ามีคอมพิวเตอร์ให้ จึงไม่จำเป็นต้องนำมา don't have to",
+      "distractor_notes_th": {
+        "A": "must = ต้องนำมา ขัดกับที่มีคอมพิวเตอร์ให้",
+        "B": "must not = ห้ามนำมา แรงเกินไป ไม่มีเหตุผลให้ห้าม",
+        "D": "have to = ต้องนำมา ขัดกับประโยคหลัง"
+      },
+      "trick_th": "ประโยคหลัง ; บอกว่ามีให้แล้ว → ไม่จำเป็น = don't have to ระวัง must not = ห้าม (คนละความหมาย)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P08",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Applicants ______ documents are incomplete will be contacted by email.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose"
+      },
+      "key": "D",
+      "rationale_th": "ช่องว่างตามด้วยคำนาม documents (เอกสารของผู้สมัคร) จึงใช้ whose",
+      "distractor_notes_th": {
+        "A": "who ตามด้วยกริยา ไม่ใช่คำนาม",
+        "B": "which ใช้กับสิ่งของ แต่ Applicants เป็นคน",
+        "C": "whom ใช้เป็นกรรม ตามด้วยประธาน+กริยา"
+      },
+      "trick_th": "หลังช่องเป็นคำนามทันที (documents) → whose = ของ... ไม่ต้องแปล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P09",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If she had studied harder, she ______ the exam.",
+      "options": {
+        "A": "would have passed",
+        "B": "will pass",
+        "C": "would pass",
+        "D": "passed"
+      },
+      "key": "A",
+      "rationale_th": "If + had + V3 เป็น if แบบที่ 3 ประโยคหลักใช้ would have + V3",
+      "distractor_notes_th": {
+        "B": "ใช้กับ if แบบที่ 1",
+        "C": "ใช้กับ if แบบที่ 2",
+        "D": "ประโยคหลักของ if ต้องมี will/would"
+      },
+      "trick_th": "If + had + V3 → would have + V3 จับคู่ตามตาราง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P10",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If I ______ you, I would ask the director for advice.",
+      "options": {
+        "A": "am",
+        "B": "were",
+        "C": "will be",
+        "D": "had"
+      },
+      "key": "B",
+      "rationale_th": "If I were you = ถ้าฉันเป็นคุณ เป็นการสมมติ ใช้ were กับทุกประธาน",
+      "distractor_notes_th": {
+        "A": "present ใช้กับ will ไม่ใช่ would และฉันเป็นคุณจริงไม่ได้",
+        "C": "ห้ามใช้ will ในประโยค if",
+        "D": "had ไม่ได้แปลว่าเป็น"
+      },
+      "trick_th": "If I ___ you, I would... = สำนวนให้คำแนะนำ ใช้ were เสมอ (ไม่ใช้ was ในข้อสอบ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P11",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The report, ______ was written by the planning division, will be sent to the ministry.",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "which",
+        "D": "what"
+      },
+      "key": "C",
+      "rationale_th": "The report เป็นสิ่งของ และอยู่ในเครื่องหมายจุลภาค ใช้ which (หลังจุลภาคใช้ that ไม่ได้)",
+      "distractor_notes_th": {
+        "A": "that ใช้หลังเครื่องหมายจุลภาคไม่ได้",
+        "B": "who ใช้กับคน",
+        "D": "what ไม่ใช้ขยายคำนามข้างหน้า"
+      },
+      "trick_th": "คำนามสิ่งของ + , ___ → which เท่านั้น (that ใช้หลัง , ไม่ได้)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P12",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Staff ______ use their phones during the exam. It is strictly prohibited.",
+      "options": {
+        "A": "don't have to",
+        "B": "needn't",
+        "C": "may",
+        "D": "must not"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังบอกว่าห้ามเด็ดขาด (strictly prohibited) จึงใช้ must not = ห้าม",
+      "distractor_notes_th": {
+        "A": "don't have to = ไม่จำเป็น ไม่ได้แปลว่าห้าม",
+        "B": "needn't = ไม่จำเป็น",
+        "C": "may = อนุญาต ตรงข้ามกับ prohibited"
+      },
+      "trick_th": "ประโยคหลังบอกว่าห้าม (prohibited / not allowed) → must not ตัด don't have to / needn't ที่แปลว่าไม่จำเป็น",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P13",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If the documents ______ complete, your application will be rejected.",
+      "options": {
+        "A": "are not",
+        "B": "were not",
+        "C": "will not be",
+        "D": "had not been"
+      },
+      "key": "A",
+      "rationale_th": "ประโยคหลักใช้ will be rejected จึงเป็น if แบบที่ 1 ประโยค if ใช้ present: are not",
+      "distractor_notes_th": {
+        "B": "past ใช้คู่กับ would",
+        "C": "ห้ามใช้ will ในประโยค if",
+        "D": "had + V3 ใช้คู่กับ would have"
+      },
+      "trick_th": "อีกประโยคมี will → ประโยค if ใช้ present ตัด will ในประโยค if ทิ้งทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G08-P14",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The man ______ you met at the seminar is our new deputy director.",
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "which",
+        "D": "where"
+      },
+      "key": "B",
+      "rationale_th": "The man เป็นคน และหลังช่องมีประธาน you + กริยา met (ช่องทำหน้าที่กรรม) จึงใช้ whom",
+      "distractor_notes_th": {
+        "A": "whose ต้องตามด้วยคำนาม",
+        "C": "which ใช้กับสิ่งของ",
+        "D": "where ใช้กับสถานที่ และหลัง where ต้องเป็นประโยคครบ แต่ met ขาดกรรม"
+      },
+      "trick_th": "คำนามเป็นคน + หลังช่องเป็นประธาน+กริยา (you met) → whom (หรือ who) ถ้าหลังช่องเป็นกริยาทันที → who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

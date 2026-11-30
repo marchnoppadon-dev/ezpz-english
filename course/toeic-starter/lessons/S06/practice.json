@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S06-P",
+  "lesson": "S06",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S06-P01",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V1",
+      "stem": "Please put the letter in an ______ and send it today.",
+      "options": {
+        "A": "envelope",
+        "B": "stapler",
+        "C": "calendar",
+        "D": "elevator"
+      },
+      "key": "A",
+      "rationale_th": "จดหมายใส่ซอง envelope",
+      "distractor_notes_th": {
+        "B": "stapler = ที่เย็บกระดาษ",
+        "C": "calendar = ปฏิทิน",
+        "D": "elevator = ลิฟต์"
+      },
+      "trick_th": "letter + send → envelope (ซอง)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P02",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V2",
+      "stem": "We eat lunch in the ______ on the second floor.",
+      "options": {
+        "A": "warehouse",
+        "B": "canteen",
+        "C": "parking lot",
+        "D": "elevator"
+      },
+      "key": "B",
+      "rationale_th": "กินข้าวที่โรงอาหาร canteen",
+      "distractor_notes_th": {
+        "A": "warehouse = โกดังเก็บของ",
+        "C": "parking lot = ที่จอดรถ",
+        "D": "elevator = ลิฟต์"
+      },
+      "trick_th": "eat lunch → canteen",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P03",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V3",
+      "stem": "An ______ checks the company's money and taxes.",
+      "options": {
+        "A": "engineer",
+        "B": "receptionist",
+        "C": "accountant",
+        "D": "driver"
+      },
+      "key": "C",
+      "rationale_th": "ดูแลเงินและภาษี = นักบัญชี accountant",
+      "distractor_notes_th": {
+        "A": "engineer = วิศวกร",
+        "B": "receptionist = พนักงานต้อนรับ",
+        "D": "driver ใช้กับ a และหน้าที่ไม่ตรง"
+      },
+      "trick_th": "money and taxes → accountant",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P04",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "Could you ______ this document? I need a copy for the meeting.",
+      "options": {
+        "A": "sign",
+        "B": "deliver",
+        "C": "repair",
+        "D": "print"
+      },
+      "key": "D",
+      "rationale_th": "ต้องการสำเนา จึงขอให้พิมพ์ print",
+      "distractor_notes_th": {
+        "A": "sign = เซ็น ไม่ได้ทำให้มีสำเนา",
+        "B": "deliver = ส่งของ",
+        "C": "repair = ซ่อม"
+      },
+      "trick_th": "a copy → print",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P05",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V2",
+      "stem": "The boxes are kept in the ______ behind the factory.",
+      "options": {
+        "A": "warehouse",
+        "B": "reception",
+        "C": "restroom",
+        "D": "canteen"
+      },
+      "key": "A",
+      "rationale_th": "เก็บกล่องในโกดัง warehouse",
+      "distractor_notes_th": {
+        "B": "reception = แผนกต้อนรับ",
+        "C": "restroom = ห้องน้ำ",
+        "D": "canteen = โรงอาหาร"
+      },
+      "trick_th": "boxes are kept → warehouse",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P06",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V1",
+      "stem": "I can't find a pen in my ______. Can I borrow yours?",
+      "options": {
+        "A": "lobby",
+        "B": "drawer",
+        "C": "envelope",
+        "D": "receipt"
+      },
+      "key": "B",
+      "rationale_th": "หาปากกาในลิ้นชัก drawer",
+      "distractor_notes_th": {
+        "A": "lobby = ล็อบบี้ ไม่ใช่ที่ของส่วนตัว",
+        "C": "envelope = ซอง",
+        "D": "receipt = ใบเสร็จ"
+      },
+      "trick_th": "in my ___ + ของเล็กๆ → drawer",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P07",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V3",
+      "stem": "Please ask the ______ at the front desk for a visitor card.",
+      "options": {
+        "A": "chef",
+        "B": "cleaner",
+        "C": "receptionist",
+        "D": "accountant"
+      },
+      "key": "C",
+      "rationale_th": "คนที่ front desk คือพนักงานต้อนรับ",
+      "distractor_notes_th": {
+        "A": "chef = พ่อครัว",
+        "B": "cleaner = พนักงานทำความสะอาด",
+        "D": "accountant = นักบัญชี"
+      },
+      "trick_th": "front desk → receptionist",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P08",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "I'd like to ______ a table for four at 7 p.m.",
+      "options": {
+        "A": "print",
+        "B": "sign",
+        "C": "repair",
+        "D": "book"
+      },
+      "key": "D",
+      "rationale_th": "จองโต๊ะ book a table",
+      "distractor_notes_th": {
+        "A": "print = พิมพ์",
+        "B": "sign = เซ็น",
+        "C": "repair = ซ่อม"
+      },
+      "trick_th": "book a table / a room / a ticket = จอง",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P09",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "rule": "V5",
+      "stem": "The ______ is broken, so please take the stairs.",
+      "options": {
+        "A": "elevator",
+        "B": "stapler",
+        "C": "envelope",
+        "D": "calendar"
+      },
+      "key": "A",
+      "rationale_th": "ใช้บันไดแทนเพราะลิฟต์เสีย",
+      "distractor_notes_th": {
+        "B": "ที่เย็บกระดาษเสียไม่ต้องใช้บันได",
+        "C": "ซองเสียไม่เกี่ยวกับบันได",
+        "D": "ปฏิทินเสียไม่เกี่ยวกับบันได"
+      },
+      "trick_th": "take the stairs → ลิฟต์ (elevator) ใช้ไม่ได้",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P10",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V3",
+      "stem": "She works in the ______ department. She hires new staff.",
+      "options": {
+        "A": "IT",
+        "B": "HR",
+        "C": "finance",
+        "D": "marketing"
+      },
+      "key": "B",
+      "rationale_th": "จ้างพนักงานใหม่คือฝ่ายบุคคล HR",
+      "distractor_notes_th": {
+        "A": "IT ดูแลคอมพิวเตอร์",
+        "C": "finance ดูแลเงิน",
+        "D": "marketing ดูแลการตลาด"
+      },
+      "trick_th": "hire staff → HR (Human Resources)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P11",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "Can you ______ the contract here, at the bottom of the page?",
+      "options": {
+        "A": "deliver",
+        "B": "book",
+        "C": "sign",
+        "D": "order"
+      },
+      "key": "C",
+      "rationale_th": "เซ็นสัญญาที่ท้ายหน้า",
+      "distractor_notes_th": {
+        "A": "deliver = ส่ง",
+        "B": "book = จอง",
+        "D": "order = สั่ง"
+      },
+      "trick_th": "contract + bottom of the page → sign",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P12",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V1",
+      "stem": "Keep the ______. You need it if you want to return the shoes.",
+      "options": {
+        "A": "envelope",
+        "B": "folder",
+        "C": "calendar",
+        "D": "receipt"
+      },
+      "key": "D",
+      "rationale_th": "คืนสินค้าต้องใช้ใบเสร็จ",
+      "distractor_notes_th": {
+        "A": "envelope = ซอง",
+        "B": "folder = แฟ้ม",
+        "C": "calendar = ปฏิทิน"
+      },
+      "trick_th": "return + shop → receipt",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P13",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V4",
+      "stem": "We need to ______ more paper. We only have one box left.",
+      "options": {
+        "A": "order",
+        "B": "sign",
+        "C": "meet",
+        "D": "repair"
+      },
+      "key": "A",
+      "rationale_th": "กระดาษใกล้หมดจึงต้องสั่งเพิ่ม",
+      "distractor_notes_th": {
+        "B": "sign = เซ็น",
+        "C": "meet = พบ",
+        "D": "repair = ซ่อม"
+      },
+      "trick_th": "only ... left → order more",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S06-P14",
+      "part": 5,
+      "skill": "vocab",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "rule": "V2",
+      "stem": "You can leave your car in the ______ under the building.",
+      "options": {
+        "A": "canteen",
+        "B": "parking lot",
+        "C": "lobby",
+        "D": "reception"
+      },
+      "key": "B",
+      "rationale_th": "จอดรถที่ที่จอดรถ",
+      "distractor_notes_th": {
+        "A": "canteen = โรงอาหาร",
+        "C": "lobby = ล็อบบี้",
+        "D": "reception = แผนกต้อนรับ"
+      },
+      "trick_th": "car → parking lot",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

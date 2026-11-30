@@ -1,0 +1,7 @@
+{
+  "R1": "to be: I → am · he / she / it / คนเดียว → is · you / we / they / หลายคน → are",
+  "R2": "ปฏิเสธ: am not / isn't / aren't · คำถาม: สลับ be ไปหน้าประธาน (Is she ...? Are they ...?)",
+  "R3": "ทริค 'เขา เธอ มัน เติม s': he / she / it / ชื่อคนเดียว + V-s (works, goes, has)",
+  "R4": "ประธานยาวให้หาคำนามหลัก: The box of pens IS ... (box คือหลัก) · Everyone / Each / Every + เอกพจน์",
+  "R5": "ห้ามใช้ be + V1 ในประโยคเดียวกัน: She is work ✗ → She works ✓ หรือ She is working ✓"
+}

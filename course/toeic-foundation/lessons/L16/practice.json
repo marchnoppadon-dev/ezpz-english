@@ -1,0 +1,447 @@
+{
+  "set_id": "FND-L16-P",
+  "lesson": "L16",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "practice: untimed; read the 3 questions, play the talk (up to 2 times), answer, then see the transcript",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "FND-L16-PT01",
+      "talk_type": "announcement",
+      "domain": "travel_hotels",
+      "speaker": {
+        "gender": "M",
+        "accent": "US"
+      },
+      "script": [
+        "Attention, passengers on Skyline Airways Flight 208 to Vancouver.",
+        "We're sorry to announce that the departure of this flight has been delayed by about forty-five minutes. Our maintenance team is completing a routine check of one of the aircraft's engines, and we expect to begin boarding at around eleven fifteen.",
+        "Please note that the flight will now depart from Gate 14 instead of Gate 9. Gate 14 is located at the end of this hallway, past the bookstore.",
+        "Passengers traveling with small children or who need extra help will be invited to board first. While you wait, please have your boarding pass ready. Thank you for your patience."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L16-P01",
+          "question_type": "speaker_or_audience",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "travel_hotels",
+          "question": "Who most likely are the listeners?",
+          "options": {
+            "A": "Maintenance workers",
+            "B": "Airline passengers",
+            "C": "Bookstore employees",
+            "D": "Flight attendants"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "mentioned_not_answer",
+            "D": "association"
+          },
+          "rationale_th": "ประโยคแรก Attention, passengers on ... Flight 208 คนฟังคือผู้โดยสาร",
+          "distractor_notes_th": {
+            "A": "ทีมซ่อมถูกพูดถึง แต่ไม่ใช่คนฟัง",
+            "C": "ร้านหนังสือเป็นแค่จุดบอกทาง",
+            "D": "เกี่ยวกับเครื่องบินแต่ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P02",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "question": "Why has the flight been delayed?",
+          "options": {
+            "A": "A gate is being repaired.",
+            "B": "The weather is bad.",
+            "C": "A crew member is late.",
+            "D": "An engine is being checked."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "ทีมซ่อมกำลังตรวจเครื่องยนต์ (routine check of one of the engines)",
+          "distractor_notes_th": {
+            "A": "ประตูถูกเปลี่ยน แต่ไม่ได้ซ่อม",
+            "B": "ไม่มีการพูดถึง",
+            "C": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P03",
+          "question_type": "next_action_request",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "question": "What are the listeners asked to do?",
+          "options": {
+            "A": "Have their boarding passes ready",
+            "B": "Go straight to Gate 9 to board",
+            "C": "Visit the bookstore near the gate",
+            "D": "Call the airline's customer line"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "please have your boarding pass ready",
+          "distractor_notes_th": {
+            "B": "เปลี่ยนจาก Gate 9 เป็น Gate 14",
+            "C": "ร้านหนังสือเป็นแค่จุดบอกทาง",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        }
+      ]
+    },
+    {
+      "talk_id": "FND-L16-PT02",
+      "talk_type": "telephone_message",
+      "domain": "purchasing_orders",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "Hello, this message is for Mr. Wong. This is Lisa calling from Greenleaf Furniture.",
+        "I'm calling about the dining table you ordered from our website last week. Unfortunately, the oak version you chose is currently out of stock, and our supplier won't have more until the end of next month.",
+        "However, we do have the same table in walnut, which is a slightly darker wood. If you'd like to switch, we can deliver it this Saturday at no extra cost, even though walnut is normally fifty dollars more.",
+        "Please call me back by Thursday to let me know what you'd like to do. Thank you."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L16-P04",
+          "question_type": "purpose",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "question": "Why is the speaker calling?",
+          "options": {
+            "A": "To advertise a sale",
+            "B": "To confirm a delivery time",
+            "C": "To discuss a problem with an order",
+            "D": "To request a payment"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "โต๊ะที่สั่งไว้ของหมด จึงโทรมาแจ้งปัญหาของคำสั่งซื้อ",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "วันเสาร์เป็นข้อเสนอ ยังไม่ได้ยืนยัน",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P05",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "question": "What does the speaker offer?",
+          "options": {
+            "A": "Free assembly",
+            "B": "A full refund",
+            "C": "A different product at no extra charge",
+            "D": "A discount on oak furniture"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "เสนอโต๊ะไม้ walnut ไม่คิดเงินเพิ่ม (at no extra cost)",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "ไม่มีการพูดถึง",
+            "D": "ไม้โอ๊กหมดแล้ว"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P06",
+          "question_type": "next_action_request",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "purchasing_orders",
+          "question": "What does the speaker ask the listener to do?",
+          "options": {
+            "A": "Return her call",
+            "B": "Visit the store",
+            "C": "Pay fifty dollars",
+            "D": "Order online again"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer",
+            "D": "association"
+          },
+          "rationale_th": "please call me back by Thursday",
+          "distractor_notes_th": {
+            "B": "ไม่มีการพูดถึง",
+            "C": "50 ดอลลาร์คือราคาปกติที่ไม่ต้องจ่าย",
+            "D": "สั่งออนไลน์คือสิ่งที่ทำไปแล้ว"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        }
+      ]
+    },
+    {
+      "talk_id": "FND-L16-PT03",
+      "talk_type": "advertisement",
+      "domain": "technology_it",
+      "speaker": {
+        "gender": "M",
+        "accent": "CA"
+      },
+      "script": [
+        "Is your computer running slowly? Are you worried about losing important files? Bring it to FastFix Computer Repair on Main Street.",
+        "Our certified technicians can repair most laptops and desktops in just one day, and we'll back up all your files for free before we start. This month only, we're also offering twenty percent off screen replacements.",
+        "And for busy business owners, we now offer an on-site service. Just book a visit on our website, and a technician will come to your office.",
+        "FastFix is open seven days a week, from nine A.M. to eight P.M."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L16-P07",
+          "question_type": "purpose",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "technology_it",
+          "question": "What is being advertised?",
+          "options": {
+            "A": "An online storage service",
+            "B": "An electronics store",
+            "C": "A software program",
+            "D": "A computer repair service"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "association",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "FastFix Computer Repair ซ่อมคอมพิวเตอร์",
+          "distractor_notes_th": {
+            "A": "สำรองไฟล์เป็นบริการเสริม ไม่ใช่สิ่งที่โฆษณา",
+            "B": "ไม่ได้ขายของ",
+            "C": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P08",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "question": "What does the business provide for free?",
+          "options": {
+            "A": "Screen replacement",
+            "B": "File backup",
+            "C": "Home delivery",
+            "D": "A new laptop"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "we'll back up all your files for free",
+          "distractor_notes_th": {
+            "A": "จอได้ส่วนลด 20% ไม่ฟรี",
+            "C": "ไม่มีการพูดถึง",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P09",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "technology_it",
+          "question": "How can business owners arrange an office visit?",
+          "options": {
+            "A": "By sending an email",
+            "B": "By calling the shop",
+            "C": "By visiting Main Street",
+            "D": "By booking online"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "book a visit on our website = จองออนไลน์",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "ไม่มีการพูดถึง",
+            "C": "Main Street คือที่ตั้งร้าน"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        }
+      ]
+    },
+    {
+      "talk_id": "FND-L16-PT04",
+      "talk_type": "tour_guide",
+      "domain": "manufacturing",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Good morning, everyone, and welcome to the Sunny Hill Chocolate Factory. My name is Emma, and I'll be your guide today. Our tour will last about an hour.",
+        "We'll start in the history room, where you'll see how our founder started making chocolate in his kitchen sixty years ago. Then we'll walk through the production area, where our machines produce over ten thousand bars a day.",
+        "For safety reasons, please put on the hair nets I'm handing out now, and stay behind the yellow lines at all times.",
+        "At the end of the tour, you'll get to taste three of our newest flavors in the gift shop."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L16-P10",
+          "question_type": "speaker_or_audience",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "manufacturing",
+          "question": "Who is the speaker?",
+          "options": {
+            "A": "A tour guide",
+            "B": "The company founder",
+            "C": "A shop clerk",
+            "D": "A machine operator"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "mentioned_not_answer",
+            "C": "association",
+            "D": "association"
+          },
+          "rationale_th": "I'll be your guide today",
+          "distractor_notes_th": {
+            "B": "ผู้ก่อตั้งถูกพูดถึงในประวัติ",
+            "C": "ร้านของฝากคือจุดสุดท้าย",
+            "D": "เครื่องจักรถูกพูดถึง แต่เธอไม่ได้คุม"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P11",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "question": "What happened sixty years ago?",
+          "options": {
+            "A": "A machine was invented.",
+            "B": "The business was started.",
+            "C": "The factory moved.",
+            "D": "A new flavor was created."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "not_in_stimulus",
+            "D": "association"
+          },
+          "rationale_th": "ผู้ก่อตั้งเริ่มทำช็อกโกแลตในครัวเมื่อ 60 ปีก่อน = เริ่มกิจการ",
+          "distractor_notes_th": {
+            "A": "เครื่องจักรพูดถึงแต่ไม่ใช่เรื่อง 60 ปีก่อน",
+            "C": "ไม่มีการพูดถึง",
+            "D": "รสใหม่คือที่จะชิมวันนี้"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        },
+        {
+          "item_id": "FND-L16-P12",
+          "question_type": "next_action_request",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "question": "What are the listeners asked to do?",
+          "options": {
+            "A": "Buy some gifts",
+            "B": "Taste some chocolate",
+            "C": "Wear hair nets",
+            "D": "Take photos"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "wrong_time",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "please put on the hair nets",
+          "distractor_notes_th": {
+            "A": "ร้านของฝากถูกพูดถึงแต่ไม่ได้ขอให้ซื้อ",
+            "B": "ชิมช็อกโกแลตตอนจบทัวร์ ไม่ใช่สิ่งที่ขอให้ทำ",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening"
+        }
+      ]
+    }
+  ]
+}

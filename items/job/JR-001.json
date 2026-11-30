@@ -1,0 +1,891 @@
+{
+  "set_id": "JR-001",
+  "exam": "job_ready_exit",
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Job Ready English exit test (J08). New items, not used in any lesson.",
+  "minutes": 35,
+  "pass_items": 21,
+  "sections": [
+    [
+      "in",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "em",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "wp",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "แบบทดสอบท้ายคอร์ส Job Ready",
+    "src": "jr-exit",
+    "goal": "สมัครงาน",
+    "bar": "Job Ready English · แบบทดสอบท้ายคอร์ส 30 ข้อ 35 นาที · ผ่าน 21 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท ชื่อคนและบริษัทเป็นชื่อสมมติ",
+    "pass_head": "พร้อมสมัครงานแล้ว",
+    "pass_advice": "ใช้เช็กลิสต์ในเอกสารสรุป J08 เตรียม CV และคำตอบสัมภาษณ์ของคุณเองได้เลย",
+    "near_head": "เกือบพร้อมแล้ว",
+    "near_advice": "ทวนบทของหมวดที่ได้ % ต่ำสุดในตาราง แล้วทำแบบทดสอบใหม่",
+    "low_head": "ควรทวนอีกรอบ",
+    "low_advice": "ทำแบบฝึกของบทในหมวดที่อ่อนอีกรอบ (ตารางลิงก์ไปที่บท) แล้วค่อยทำใหม่",
+    "near_from": 16,
+    "error_note": "ข้อสอบ 30 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ",
+    "lessons": {
+      "in": "J01, J02, J03",
+      "em": "J04, J05",
+      "cv": "J06",
+      "wp": "J07"
+    }
+  },
+  "items": [
+    {
+      "item_id": "JR-001-01",
+      "section": "in",
+      "question_type": "self_intro",
+      "rule": "IN1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I'm 26 years old, I'm single, and I live with my parents in Lampang.",
+        "B": "I'm an accountant with three years' experience in tax, and I'd like to grow in a bigger firm.",
+        "C": "To be honest, I don't really know where to start, so I'll just talk.",
+        "D": "I love K-dramas, cats and cooking, and I travel abroad every holiday."
+      },
+      "key": "B",
+      "rationale_th": "ปัจจุบัน → อดีต → อนาคต เกี่ยวกับงาน",
+      "distractor_notes_th": {
+        "A": "ข้อมูลส่วนตัว",
+        "C": "ไม่มั่นใจ",
+        "D": "งานอดิเรก"
+      },
+      "trick_th": "Present → Past → Future",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "An interviewer says, \"So, tell us a bit about your background.\" Which reply is best?",
+      "n": 1
+    },
+    {
+      "item_id": "JR-001-02",
+      "section": "in",
+      "question_type": "star",
+      "rule": "IN3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Situation",
+        "B": "Task",
+        "C": "Action",
+        "D": "Result"
+      },
+      "key": "C",
+      "rationale_th": "Action = สิ่งที่ฉันทำ",
+      "distractor_notes_th": {
+        "A": "พื้นหลัง",
+        "B": "หน้าที่ที่ได้รับ",
+        "D": "ผล"
+      },
+      "trick_th": "A = Action",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "In STAR, which part explains what you did yourself?",
+      "n": 2
+    },
+    {
+      "item_id": "JR-001-03",
+      "section": "in",
+      "question_type": "present_perfect",
+      "rule": "IN5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "worked",
+        "B": "have worked",
+        "C": "work",
+        "D": "am working"
+      },
+      "key": "B",
+      "rationale_th": "since → present perfect",
+      "distractor_notes_th": {
+        "A": "V2 ใช้กับ since ไม่ได้",
+        "C": "ไม่ใช้กับ since",
+        "D": "ไม่ใช้กับ since"
+      },
+      "trick_th": "since → have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I ______ as a tour guide since 2020.",
+      "n": 3
+    },
+    {
+      "item_id": "JR-001-04",
+      "section": "in",
+      "question_type": "weakness",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I never make any mistakes at work, so I don't really have one.",
+        "B": "I'm simply too nice to everyone, and people take advantage of it.",
+        "C": "I don't really like working hard, but I always finish eventually.",
+        "D": "I find delegating hard, so I now give small tasks to junior staff each week."
+      },
+      "key": "D",
+      "rationale_th": "จุดอ่อนจริง + กำลังแก้",
+      "distractor_notes_th": {
+        "A": "ไม่น่าเชื่อ",
+        "B": "ไม่จริงใจ",
+        "C": "ร้ายแรง"
+      },
+      "trick_th": "จุดอ่อน + so now I...",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"Tell us about an area you are working to improve.\" Which reply is best?",
+      "n": 4
+    },
+    {
+      "item_id": "JR-001-05",
+      "section": "in",
+      "question_type": "indirect_question",
+      "rule": "IN7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "how many people are there in the team?",
+        "B": "how many people the team is in",
+        "C": "how many people are in the team",
+        "D": "how many are people in the team"
+      },
+      "key": "C",
+      "rationale_th": "คำถามอ้อม: ประธาน + กริยา",
+      "distractor_notes_th": {
+        "A": "ลำดับคำถามตรง",
+        "B": "ผิดความหมาย",
+        "D": "ลำดับผิด"
+      },
+      "trick_th": "S + V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Could you tell me ______?",
+      "n": 5
+    },
+    {
+      "item_id": "JR-001-06",
+      "section": "in",
+      "question_type": "willing",
+      "rule": "IN8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "wanting",
+        "B": "wishing",
+        "C": "will",
+        "D": "willing"
+      },
+      "key": "D",
+      "rationale_th": "be willing to = ยินดีที่จะ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ am wanting to",
+        "B": "ไม่ใช้ในความหมายนี้",
+        "C": "will ไม่ตามหลัง am"
+      },
+      "trick_th": "be willing to",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I'm ______ to relocate to Bangkok if necessary.",
+      "n": 6
+    },
+    {
+      "item_id": "JR-001-07",
+      "section": "in",
+      "question_type": "company_motivation",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "It's very near my house.",
+        "B": "My friend works here and says it's easy.",
+        "C": "I applied to every company I could find.",
+        "D": "Your focus on staff training and your growth in Southeast Asia."
+      },
+      "key": "D",
+      "rationale_th": "เหตุผลเฉพาะของบริษัท",
+      "distractor_notes_th": {
+        "A": "เหตุผลส่วนตัว",
+        "B": "ไม่จริงจัง",
+        "C": "แสดงว่าไม่ได้เลือก"
+      },
+      "trick_th": "เหตุผลเฉพาะบริษัท",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"What attracted you to this company?\" Which answer is best?",
+      "n": 7
+    },
+    {
+      "item_id": "JR-001-08",
+      "section": "in",
+      "question_type": "enjoy_ing",
+      "rule": "IN9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "learning",
+        "B": "to learn",
+        "C": "learn",
+        "D": "learned"
+      },
+      "key": "A",
+      "rationale_th": "enjoy + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ตามด้วย to V",
+        "C": "ต้องเป็น V-ing",
+        "D": "V2"
+      },
+      "trick_th": "enjoy → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I really enjoyed ______ more about the role today.",
+      "n": 8
+    },
+    {
+      "item_id": "JR-001-09",
+      "section": "in",
+      "question_type": "background",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "background",
+        "B": "backyard",
+        "C": "backward",
+        "D": "backbone"
+      },
+      "key": "A",
+      "rationale_th": "background in = พื้นฐาน/ประสบการณ์ด้าน",
+      "distractor_notes_th": {
+        "B": "สนามหลังบ้าน",
+        "C": "ถอยหลัง",
+        "D": "กระดูกสันหลัง"
+      },
+      "trick_th": "background in",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I have a strong ______ in customer service.",
+      "n": 9
+    },
+    {
+      "item_id": "JR-001-10",
+      "section": "in",
+      "question_type": "salary",
+      "rule": "IN8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Something in line with the market for this level, around 30,000 baht.",
+        "B": "100,000 baht, because I won't work for less than that.",
+        "C": "Money isn't important to me at all; I just want to keep busy.",
+        "D": "Just pay me whatever you like; any amount you choose is fine."
+      },
+      "key": "A",
+      "rationale_th": "ตัวเลข + เหตุผล",
+      "distractor_notes_th": {
+        "B": "ข่มขู่",
+        "C": "ไม่น่าเชื่อ",
+        "D": "ไม่ให้ข้อมูล"
+      },
+      "trick_th": "ตัวเลข + อ้างตลาด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"What salary are you expecting?\" Which answer is best?",
+      "n": 10
+    },
+    {
+      "item_id": "JR-001-11",
+      "section": "em",
+      "question_type": "closing_sincerely",
+      "rule": "EM1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Yours sincerely,",
+        "B": "Yours faithfully,",
+        "C": "Cheers mate,",
+        "D": "Love,"
+      },
+      "key": "A",
+      "rationale_th": "รู้ชื่อ → sincerely",
+      "distractor_notes_th": {
+        "B": "ไม่รู้ชื่อ",
+        "C": "สแลง",
+        "D": "ไม่เหมาะ"
+      },
+      "trick_th": "ชื่อ → sincerely",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "An email to \"Dear Mr. Tanaka\" should end with ______.",
+      "n": 11
+    },
+    {
+      "item_id": "JR-001-12",
+      "section": "em",
+      "question_type": "regarding",
+      "rule": "EM3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "regarding",
+        "B": "regard",
+        "C": "regards",
+        "D": "regarded"
+      },
+      "key": "A",
+      "rationale_th": "regarding = เกี่ยวกับ",
+      "distractor_notes_th": {
+        "B": "กริยา",
+        "C": "คำลงท้าย/คำนาม",
+        "D": "V3"
+      },
+      "trick_th": "I am writing regarding",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I am writing ______ the Customer Service Officer position advertised on your website.",
+      "n": 12
+    },
+    {
+      "item_id": "JR-001-13",
+      "section": "em",
+      "question_type": "article",
+      "rule": "EM4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "an",
+        "B": "much",
+        "C": "a",
+        "D": "some"
+      },
+      "key": "C",
+      "rationale_th": "a copy (นามนับได้ เสียงพยัญชนะ)",
+      "distractor_notes_th": {
+        "A": "copy ขึ้นต้นเสียงพยัญชนะ",
+        "B": "much ใช้กับนามนับไม่ได้",
+        "D": "some ไม่ใช้กับเอกพจน์นับได้"
+      },
+      "trick_th": "a + พยัญชนะ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Please find attached ______ copy of my certificate.",
+      "n": 13
+    },
+    {
+      "item_id": "JR-001-14",
+      "section": "em",
+      "question_type": "register",
+      "rule": "EM2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Please reply to me as soon as you possibly can!!!",
+        "B": "I would appreciate a response at your earliest convenience.",
+        "C": "Answer me quickly, because I am waiting for this.",
+        "D": "Write back to me now pls, it's really urgent ok."
+      },
+      "key": "B",
+      "rationale_th": "at your earliest convenience = ทางการ",
+      "distractor_notes_th": {
+        "A": "ตัวย่อและอัศเจรีย์",
+        "C": "คำสั่ง",
+        "D": "คำย่อ"
+      },
+      "trick_th": "formal = appreciate / convenience",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Which sentence is the most formal?",
+      "n": 14
+    },
+    {
+      "item_id": "JR-001-15",
+      "section": "em",
+      "question_type": "letting",
+      "rule": "EM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "let",
+        "B": "letting",
+        "C": "to let",
+        "D": "allowing"
+      },
+      "key": "B",
+      "rationale_th": "Thank you for + V-ing; let me know",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น V-ing",
+        "C": "ไม่ใช้ to",
+        "D": "allow me know ผิด (ต้อง allow me to know)"
+      },
+      "trick_th": "for + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Thank you for ______ me know about the change.",
+      "n": 15
+    },
+    {
+      "item_id": "JR-001-16",
+      "section": "em",
+      "question_type": "apologise_for",
+      "rule": "EM7",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "of",
+        "B": "with",
+        "C": "for",
+        "D": "to"
+      },
+      "key": "C",
+      "rationale_th": "apologise for + V-ing",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "apologise to + คน"
+      },
+      "trick_th": "apologise for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "I apologise ______ not replying sooner.",
+      "n": 16
+    },
+    {
+      "item_id": "JR-001-17",
+      "section": "em",
+      "question_type": "whether",
+      "rule": "EM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "whether",
+        "B": "what",
+        "C": "which",
+        "D": "who"
+      },
+      "key": "A",
+      "rationale_th": "confirm whether = ยืนยันว่า ... หรือไม่",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้กับ yes/no",
+        "C": "ไม่ใช้กับ yes/no",
+        "D": "ไม่ใช้กับ yes/no"
+      },
+      "trick_th": "yes/no → whether / if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Could you please confirm ______ the meeting is still on for Monday?",
+      "n": 17
+    },
+    {
+      "item_id": "JR-001-18",
+      "section": "em",
+      "question_type": "subject_line",
+      "rule": "EM3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Request for annual leave – 12–14 June",
+        "B": "Hi, just a quick question for you",
+        "C": "About my leave and other things",
+        "D": "I need some days off next month!!!"
+      },
+      "key": "A",
+      "rationale_th": "บอกเรื่องและวันที่ชัด",
+      "distractor_notes_th": {
+        "B": "ไม่บอกเรื่อง",
+        "C": "คลุมเครือ",
+        "D": "ไม่เป็นทางการ"
+      },
+      "trick_th": "subject = เรื่อง + วันที่",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Which is the best subject line for a leave request?",
+      "n": 18
+    },
+    {
+      "item_id": "JR-001-19",
+      "section": "cv",
+      "question_type": "strong_bullet",
+      "rule": "CV4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Did some cost cutting in the office.",
+        "B": "Costs were cut while I was there.",
+        "C": "I think costs went down a bit.",
+        "D": "Cut printing costs by 15% by moving reports online."
+      },
+      "key": "D",
+      "rationale_th": "กริยาเชิงรุก + ตัวเลข + วิธี",
+      "distractor_notes_th": {
+        "A": "คลุมเครือ",
+        "B": "passive",
+        "C": "ไม่มั่นใจ"
+      },
+      "trick_th": "action verb + ตัวเลข",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Which is the strongest CV bullet point?",
+      "n": 19
+    },
+    {
+      "item_id": "JR-001-20",
+      "section": "cv",
+      "question_type": "parallel",
+      "rule": "CV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "to plan projects",
+        "B": "plan projects",
+        "C": "planned projects",
+        "D": "project planning"
+      },
+      "key": "D",
+      "rationale_th": "รายการเป็นคำนาม → project planning",
+      "distractor_notes_th": {
+        "A": "ไม่ขนาน",
+        "B": "ไม่ขนาน",
+        "C": "ไม่ขนาน"
+      },
+      "trick_th": "ดูรูปของรายการอื่น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Skills: data analysis, report writing and ______.",
+      "n": 20
+    },
+    {
+      "item_id": "JR-001-21",
+      "section": "cv",
+      "question_type": "past_role",
+      "rule": "CV3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Update",
+        "B": "Updating",
+        "C": "Updated",
+        "D": "Have updated"
+      },
+      "key": "C",
+      "rationale_th": "งานเก่า → V2",
+      "distractor_notes_th": {
+        "A": "งานปัจจุบัน",
+        "B": "ไม่ใช่รูปที่ใช้",
+        "D": "ไม่ใช้ใน CV"
+      },
+      "trick_th": "งานเก่า → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "2018–2021, Lanna Travel: ______ the company website and social media.",
+      "n": 21
+    },
+    {
+      "item_id": "JR-001-22",
+      "section": "cv",
+      "question_type": "fluent_in",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "with"
+      },
+      "key": "B",
+      "rationale_th": "fluent in + ภาษา",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "fluent in",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Fluent ______ English and Japanese.",
+      "n": 22
+    },
+    {
+      "item_id": "JR-001-23",
+      "section": "cv",
+      "question_type": "what_to_omit",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "your skills",
+        "B": "your religion",
+        "C": "your education",
+        "D": "your email address"
+      },
+      "key": "B",
+      "rationale_th": "ข้อมูลส่วนตัวที่ไม่เกี่ยวกับงาน",
+      "distractor_notes_th": {
+        "A": "ควรมี",
+        "C": "ควรมี",
+        "D": "ควรมี"
+      },
+      "trick_th": "NOT → ข้อมูลส่วนตัว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Which is NOT normally included on an international CV?",
+      "n": 23
+    },
+    {
+      "item_id": "JR-001-24",
+      "section": "cv",
+      "question_type": "section_heading",
+      "rule": "CV5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Experience",
+        "B": "Education",
+        "C": "Hobbies",
+        "D": "Objective"
+      },
+      "key": "B",
+      "rationale_th": "ปริญญา → Education",
+      "distractor_notes_th": {
+        "A": "งาน",
+        "C": "งานอดิเรก",
+        "D": "เป้าหมาย"
+      },
+      "trick_th": "degree → Education",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"Bachelor of Business Administration, Khon Kaen University, 2022\" belongs under ______.",
+      "n": 24
+    },
+    {
+      "item_id": "JR-001-25",
+      "section": "wp",
+      "question_type": "put_through",
+      "rule": "WP1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "take",
+        "B": "get",
+        "C": "give",
+        "D": "put"
+      },
+      "key": "D",
+      "rationale_th": "put you through = โอนสาย",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "put through",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"Could I speak to the sales manager, please?\" \"One moment, please. I'll ______ you through.\"",
+      "n": 25
+    },
+    {
+      "item_id": "JR-001-26",
+      "section": "wp",
+      "question_type": "catch",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "take",
+        "B": "hold",
+        "C": "keep",
+        "D": "catch"
+      },
+      "key": "D",
+      "rationale_th": "didn't catch = ฟังไม่ทัน",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "didn't catch that",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Sorry, I didn't ______ that. Could you repeat it?",
+      "n": 26
+    },
+    {
+      "item_id": "JR-001-27",
+      "section": "wp",
+      "question_type": "add",
+      "rule": "WP2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "add",
+        "B": "plus",
+        "C": "join",
+        "D": "put"
+      },
+      "key": "A",
+      "rationale_th": "anything to add = มีอะไรเพิ่มเติม",
+      "distractor_notes_th": {
+        "B": "plus ไม่ใช่กริยา",
+        "C": "ไม่ได้ความหมาย",
+        "D": "ไม่ได้ความหมาย"
+      },
+      "trick_th": "anything to add",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Before we finish, does anyone have anything to ______?",
+      "n": 27
+    },
+    {
+      "item_id": "JR-001-28",
+      "section": "wp",
+      "question_type": "wrap_up",
+      "rule": "WP2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "roll",
+        "B": "fold",
+        "C": "wrap",
+        "D": "pack"
+      },
+      "key": "C",
+      "rationale_th": "wrap up = ปิด/จบ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "pack up = เก็บของ"
+      },
+      "trick_th": "wrap up",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Let's ______ up the meeting there. Thanks, everyone.",
+      "n": 28
+    },
+    {
+      "item_id": "JR-001-29",
+      "section": "wp",
+      "question_type": "small_talk",
+      "rule": "WP3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "Yes, I have been.",
+        "B": "Long.",
+        "C": "About two years now. How about you?",
+        "D": "Why do you want to know?"
+      },
+      "key": "C",
+      "rationale_th": "ตอบ + ถามกลับ",
+      "distractor_notes_th": {
+        "A": "ไม่ครบ",
+        "B": "ห้วน",
+        "D": "ไม่เป็นมิตร"
+      },
+      "trick_th": "ตอบ + How about you?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "\"Have you been working here long?\" Which reply is best?",
+      "n": 29
+    },
+    {
+      "item_id": "JR-001-30",
+      "section": "wp",
+      "question_type": "ask_help",
+      "rule": "WP4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Read my report now and tell me what is wrong with it.",
+        "B": "Do you have a minute? I'd like your advice on this report.",
+        "C": "You have to help me with this report before lunch.",
+        "D": "Why didn't you help me with the report last week?"
+      },
+      "key": "B",
+      "rationale_th": "ถามเวลาก่อน + ขออย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "คำสั่ง",
+        "C": "บังคับ",
+        "D": "กล่าวหา"
+      },
+      "trick_th": "Do you have a minute?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "job_exit",
+      "stem": "Which is the best way to ask a colleague for advice?",
+      "n": 30
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+{
+  "set_id": "BT-001",
+  "exam": "booster_exit",
+  "version": 1,
+  "created": "2026-11-27",
+  "minutes": 25,
+  "pass_items": 30,
+  "note": "TOEIC Booster exit test (B16). Reading only. New items, not used in any lesson.",
+  "sections": [
+    [
+      "part5",
+      "Part 5"
+    ],
+    [
+      "part6",
+      "Part 6"
+    ],
+    [
+      "part7",
+      "Part 7"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "แบบทดสอบท้ายคอร์ส Booster",
+    "src": "bt-exit",
+    "goal": "สอบ TOEIC",
+    "bar": "TOEIC Booster · Reading 40 ข้อ 25 นาที · ผ่าน 30 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ตามรูปแบบ TOEIC Part 5–7 ไม่ใช่ข้อสอบจริงของ ETS และไม่ซ้ำกับแบบฝึกในบท",
+    "pass_head": "พร้อมสำหรับเป้า 750+",
+    "pass_advice": "Reading ของคุณอยู่ในระดับที่ต้องการแล้ว ทำ Full Mock 200 ข้อ (L24 ในคอร์ส Foundation) จับเวลาจริง แล้วเริ่มแผน 14 วันในเอกสารสรุป",
+    "near_head": "ใกล้เป้าแล้ว",
+    "near_advice": "ทวนบทของ Part ที่ได้ % ต่ำสุดในตารางด้านล่าง แล้วทำแบบทดสอบนี้ใหม่ใน 1 สัปดาห์",
+    "low_head": "ยังมีจุดรั่วที่ต้องอุด",
+    "low_advice": "กลับไปทำ Mini Test ของบท Part 5 (B01, B03, B09, B12) ให้ผ่านก่อน แล้วค่อยฝึก Part 6–7",
+    "near_from": 26,
+    "error_note": "ข้อสอบ 40 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ และวัดเฉพาะ Reading",
+    "lessons": {
+      "part5": "B01, B03, B05, B09, B12",
+      "part6": "B07",
+      "part7": "B08, B11, B14"
+    }
+  },
+  "items": [
+    {
+      "item_id": "BT-001-01",
+      "n": 1,
+      "section": "part5",
+      "question_type": "word_form",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "review",
+        "B": "reviews",
+        "C": "reviewing",
+        "D": "reviewed"
+      },
+      "key": "A",
+      "rationale_th": "will + V1",
+      "distractor_notes_th": {
+        "B": "หลัง will ไม่เติม s",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "will + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The marketing director will ______ the proposal before it is sent to the client."
+    },
+    {
+      "item_id": "BT-001-02",
+      "n": 2,
+      "section": "part5",
+      "question_type": "word_form",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "consider",
+        "B": "considerate",
+        "C": "considerably",
+        "D": "consideration"
+      },
+      "key": "C",
+      "rationale_th": "ขยายขั้นกว่า easier → adverb",
+      "distractor_notes_th": {
+        "A": "กริยา",
+        "B": "adjective (เกรงใจ)",
+        "D": "คำนาม"
+      },
+      "trick_th": "___ + ขั้นกว่า → much / considerably",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The new software is ______ easier to use than the old version."
+    },
+    {
+      "item_id": "BT-001-03",
+      "n": 3,
+      "section": "part5",
+      "question_type": "subjunctive",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "are approved",
+        "B": "approved",
+        "C": "approving",
+        "D": "be approved"
+      },
+      "key": "D",
+      "rationale_th": "ask that + be V3",
+      "distractor_notes_th": {
+        "A": "ต้องใช้ be",
+        "B": "ขาด be",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "ask / request that → be V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Ms. Ito asked that all invoices ______ by the end of the week."
+    },
+    {
+      "item_id": "BT-001-04",
+      "n": 4,
+      "section": "part5",
+      "question_type": "preposition_conjunction",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "Because of",
+        "B": "Although",
+        "C": "Since",
+        "D": "While"
+      },
+      "key": "A",
+      "rationale_th": "คำนาม + เหตุผล",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยคเมื่อแปลว่าเพราะ",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "คำนาม + เหตุผล → because of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "______ the storm, all flights from the airport were canceled."
+    },
+    {
+      "item_id": "BT-001-05",
+      "n": 5,
+      "section": "part5",
+      "question_type": "paired_conjunction",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "or",
+        "B": "nor",
+        "C": "and",
+        "D": "but"
+      },
+      "key": "B",
+      "rationale_th": "neither ... nor",
+      "distractor_notes_th": {
+        "A": "คู่กับ either",
+        "C": "คู่กับ both",
+        "D": "ไม่ใช่คู่"
+      },
+      "trick_th": "neither → nor",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Neither the CEO ______ the board members attended the press conference."
+    },
+    {
+      "item_id": "BT-001-06",
+      "n": 6,
+      "section": "part5",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "complimented",
+        "B": "compliment",
+        "C": "complimentary",
+        "D": "complimenting"
+      },
+      "key": "C",
+      "rationale_th": "complimentary = ฟรี",
+      "distractor_notes_th": {
+        "A": "ได้รับคำชม",
+        "B": "คำนาม / กริยา",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "complimentary + service / breakfast = ฟรี",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The hotel offers a ______ shuttle service to and from the airport."
+    },
+    {
+      "item_id": "BT-001-07",
+      "n": 7,
+      "section": "part5",
+      "question_type": "relative_clause",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "passing",
+        "B": "passed",
+        "C": "to pass",
+        "D": "pass"
+      },
+      "key": "D",
+      "rationale_th": "who + กริยาแท้ พหูพจน์ปัจจุบัน",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่กริยาแท้",
+        "B": "อดีต ไม่เข้ากับ will be invited",
+        "C": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "who ___ → กริยาแท้ตามประธาน applicants",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Applicants who ______ the online test will be invited to an interview."
+    },
+    {
+      "item_id": "BT-001-08",
+      "n": 8,
+      "section": "part5",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "accommodate",
+        "B": "contain in",
+        "C": "include with",
+        "D": "fit to"
+      },
+      "key": "A",
+      "rationale_th": "accommodate = จุ",
+      "distractor_notes_th": {
+        "B": "ไม่มี in",
+        "C": "ไม่มี with",
+        "D": "ไม่มี to"
+      },
+      "trick_th": "room + up to + คน → accommodate / hold",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The conference room on the fifth floor can ______ up to 80 people."
+    },
+    {
+      "item_id": "BT-001-09",
+      "n": 9,
+      "section": "part5",
+      "question_type": "preposition",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "since",
+        "B": "for",
+        "C": "during",
+        "D": "while"
+      },
+      "key": "B",
+      "rationale_th": "for + ช่วงเวลา",
+      "distractor_notes_th": {
+        "A": "since + จุดเวลา",
+        "C": "during + ช่วงเหตุการณ์",
+        "D": "ตามด้วยประโยค"
+      },
+      "trick_th": "for + จำนวนเวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Mr. Ruiz has worked for the company ______ more than ten years."
+    },
+    {
+      "item_id": "BT-001-10",
+      "n": 10,
+      "section": "part5",
+      "question_type": "preposition",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "prior",
+        "B": "before of",
+        "C": "before",
+        "D": "previously"
+      },
+      "key": "C",
+      "rationale_th": "before + V-ing",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น prior to",
+        "B": "ไม่มี of",
+        "D": "adverb"
+      },
+      "trick_th": "before / prior to + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Please make sure the documents are signed ______ submitting them."
+    },
+    {
+      "item_id": "BT-001-11",
+      "n": 11,
+      "section": "part5",
+      "question_type": "word_form",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "locate",
+        "B": "locating",
+        "C": "located",
+        "D": "location"
+      },
+      "key": "D",
+      "rationale_th": "The ___ of → คำนาม",
+      "distractor_notes_th": {
+        "A": "กริยา",
+        "B": "V-ing ไม่ใช้กับ The ... of ในที่นี้",
+        "C": "V3"
+      },
+      "trick_th": "The ___ of → คำนาม (-tion)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The ______ of the new branch will be announced next week."
+    },
+    {
+      "item_id": "BT-001-12",
+      "n": 12,
+      "section": "part5",
+      "question_type": "preposition",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "regardless of",
+        "B": "despite of",
+        "C": "in spite",
+        "D": "although"
+      },
+      "key": "A",
+      "rationale_th": "ไม่ว่าตำแหน่งอะไร → regardless of + คำนาม",
+      "distractor_notes_th": {
+        "B": "despite ไม่มี of",
+        "C": "ขาด of",
+        "D": "ต้องตามด้วยประโยค"
+      },
+      "trick_th": "regardless of + คำนาม = ไม่ว่า...",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "All employees are required to attend the training, ______ their position."
+    },
+    {
+      "item_id": "BT-001-13",
+      "n": 13,
+      "section": "part5",
+      "question_type": "comparative",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "early",
+        "B": "earlier",
+        "C": "earliest",
+        "D": "more early"
+      },
+      "key": "B",
+      "rationale_th": "than → ขั้นกว่า",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ขั้นกว่า",
+        "C": "ขั้นสุด",
+        "D": "early ใช้ -er"
+      },
+      "trick_th": "than → -er",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The shipment was delivered ______ than expected."
+    },
+    {
+      "item_id": "BT-001-14",
+      "n": 14,
+      "section": "part5",
+      "question_type": "preposition",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "options": {
+        "A": "of",
+        "B": "to",
+        "C": "for",
+        "D": "with"
+      },
+      "key": "C",
+      "rationale_th": "responsible for",
+      "distractor_notes_th": {
+        "A": "ผิด",
+        "B": "ผิด",
+        "D": "ผิด"
+      },
+      "trick_th": "responsible for",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Mr. Chen is responsible ______ managing the company's social media accounts."
+    },
+    {
+      "item_id": "BT-001-15",
+      "n": 15,
+      "section": "part5",
+      "question_type": "gerund",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "build",
+        "B": "to build",
+        "C": "built",
+        "D": "building"
+      },
+      "key": "D",
+      "rationale_th": "consider + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "consider ไม่ตามด้วย to V",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "consider + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The board is considering ______ a new factory in Vietnam."
+    },
+    {
+      "item_id": "BT-001-16",
+      "n": 16,
+      "section": "part5",
+      "question_type": "relative_clause",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "whose",
+        "B": "who",
+        "C": "whom",
+        "D": "which"
+      },
+      "key": "A",
+      "rationale_th": "คะแนนสะสมของสมาชิก → whose + คำนาม",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยกริยา",
+        "C": "กรรม",
+        "D": "สิ่งของ"
+      },
+      "trick_th": "___ + คำนาม → whose",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "Members ______ points total more than 1,000 will receive a free gift."
+    },
+    {
+      "item_id": "BT-001-17",
+      "n": 17,
+      "section": "part5",
+      "question_type": "determiner",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "other",
+        "B": "another",
+        "C": "others",
+        "D": "the others"
+      },
+      "key": "B",
+      "rationale_th": "อีก 1 รอบ (เอกพจน์) → another",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยพหูพจน์",
+        "C": "ไม่มีคำนามตาม",
+        "D": "พหูพจน์"
+      },
+      "trick_th": "another + เอกพจน์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The seminar was so popular that ______ session had to be added."
+    },
+    {
+      "item_id": "BT-001-18",
+      "n": 18,
+      "section": "part5",
+      "question_type": "verb_tense",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "prepares",
+        "B": "prepared",
+        "C": "will have prepared",
+        "D": "has prepared"
+      },
+      "key": "C",
+      "rationale_th": "By the time + present → future perfect",
+      "distractor_notes_th": {
+        "A": "ไม่บอกว่าเสร็จก่อน",
+        "B": "อดีต",
+        "D": "ไม่ใช้กับเหตุการณ์อนาคต"
+      },
+      "trick_th": "By the time + V1 (อนาคต) → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "By the time the auditors arrive, the finance team ______ all the reports."
+    },
+    {
+      "item_id": "BT-001-19",
+      "n": 19,
+      "section": "part5",
+      "question_type": "gerund",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "complete",
+        "B": "completed",
+        "C": "completion",
+        "D": "completing"
+      },
+      "key": "D",
+      "rationale_th": "for + V-ing (มีกรรม the project)",
+      "distractor_notes_th": {
+        "A": "หลังบุพบทไม่ใช้ V1",
+        "B": "ผิดรูป",
+        "C": "คำนามตามด้วยกรรมตรงไม่ได้"
+      },
+      "trick_th": "บุพบท + V-ing + กรรม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The manager praised the team for ______ the project ahead of schedule."
+    },
+    {
+      "item_id": "BT-001-20",
+      "n": 20,
+      "section": "part5",
+      "question_type": "vocabulary",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "options": {
+        "A": "effect",
+        "B": "place",
+        "C": "part",
+        "D": "care"
+      },
+      "key": "A",
+      "rationale_th": "take effect = มีผล",
+      "distractor_notes_th": {
+        "B": "จัดขึ้น (งาน)",
+        "C": "เข้าร่วม",
+        "D": "ดูแล"
+      },
+      "trick_th": "price / policy + take effect",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "booster_exit",
+      "stem": "The price increase will take ______ on the first of next month."
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "BT-001-T1",
+      "section": "part6",
+      "passages": [
+        {
+          "passage_type": "email",
+          "body": "To: All employees\nFrom: Human Resources\nDate: September 2\nSubject: Annual health check\n\nThe company's annual health check [21] on September 18 and 19 in the training center on the ground floor. Appointments are available between 8:30 a.m. and 4:00 p.m. [22] Please book your time slot through the HR portal by September 10. [23], employees who cannot attend on those dates may visit an approved clinic and submit the receipt for [24]."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BT-001-21",
+          "n": 21,
+          "section": "part6",
+          "question_type": "verb_tense",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "was held",
+            "B": "has been held",
+            "C": "will be held",
+            "D": "holds"
+          },
+          "key": "C",
+          "rationale_th": "อีเมลวันที่ 2 ก.ย. งาน 18–19 ก.ย. = อนาคต + passive",
+          "distractor_notes_th": {
+            "A": "อดีต",
+            "B": "เกิดแล้ว",
+            "D": "active"
+          },
+          "trick_th": "เทียบวันที่หัวอีเมล",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 21
+        },
+        {
+          "item_id": "BT-001-22",
+          "n": 22,
+          "section": "part6",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Each check takes about thirty minutes.",
+            "B": "The training center was renovated last year.",
+            "C": "Our cafeteria serves healthy meals.",
+            "D": "The company was founded in 1990."
+          },
+          "key": "A",
+          "rationale_th": "ต่อจากเวลานัดและก่อนการจอง → บอกระยะเวลาตรวจ",
+          "distractor_notes_th": {
+            "B": "ผิดเรื่อง",
+            "C": "ผิดเรื่อง",
+            "D": "ผิดเรื่อง"
+          },
+          "trick_th": "ประโยคแทรกต่อเรื่องนัดหมาย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 22
+        },
+        {
+          "item_id": "BT-001-23",
+          "n": 23,
+          "section": "part6",
+          "question_type": "connector",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Therefore",
+            "B": "Alternatively",
+            "C": "Similarly",
+            "D": "For example"
+          },
+          "key": "B",
+          "rationale_th": "ทางเลือกสำหรับคนมาไม่ได้",
+          "distractor_notes_th": {
+            "A": "ผลลัพธ์",
+            "C": "คล้ายกัน",
+            "D": "ยกตัวอย่าง"
+          },
+          "trick_th": "ทางเลือกอื่น → Alternatively",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 23
+        },
+        {
+          "item_id": "BT-001-24",
+          "n": 24,
+          "section": "part6",
+          "question_type": "vocabulary",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "repayment plan",
+            "B": "refund policy",
+            "C": "payment due",
+            "D": "reimbursement"
+          },
+          "key": "D",
+          "rationale_th": "ส่งใบเสร็จเพื่อเบิกเงินคืน = reimbursement",
+          "distractor_notes_th": {
+            "A": "แผนผ่อนชำระ",
+            "B": "นโยบายคืนเงิน (ร้านค้า)",
+            "C": "ยอดที่ต้องจ่าย"
+          },
+          "trick_th": "submit the receipt for reimbursement",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 24
+        }
+      ]
+    },
+    {
+      "group_id": "BT-001-T2",
+      "section": "part6",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "body": "Notice to Customers\nWe are pleased to announce that Brightway Supermarket on Lake Road [25] by 500 square meters. The renovation will begin on November 1 and is expected to last six weeks. During this period, the store will remain open, [26] some aisles may be temporarily closed. [27] We apologize for any inconvenience and thank you for your [28]."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BT-001-25",
+          "n": 25,
+          "section": "part6",
+          "question_type": "verb_tense",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "is expanded",
+            "B": "will be expanded",
+            "C": "expanded",
+            "D": "has expanded"
+          },
+          "key": "B",
+          "rationale_th": "การปรับปรุงจะเริ่ม 1 พ.ย. = อนาคต",
+          "distractor_notes_th": {
+            "A": "ปัจจุบัน",
+            "C": "อดีต",
+            "D": "เสร็จแล้ว"
+          },
+          "trick_th": "will begin → ขยายในอนาคต",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 25
+        },
+        {
+          "item_id": "BT-001-26",
+          "n": 26,
+          "section": "part6",
+          "question_type": "connector",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "so",
+            "B": "because",
+            "C": "but",
+            "D": "unless"
+          },
+          "key": "C",
+          "rationale_th": "เปิดตามปกติ แต่บางช่องปิด",
+          "distractor_notes_th": {
+            "A": "ดังนั้น",
+            "B": "เพราะ",
+            "D": "ถ้าไม่"
+          },
+          "trick_th": "ขัดแย้ง → but",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 26
+        },
+        {
+          "item_id": "BT-001-27",
+          "n": 27,
+          "section": "part6",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "The supermarket was first built in 1975.",
+            "B": "Prices of fresh fruit have risen this year.",
+            "C": "Parking will not be available on weekends.",
+            "D": "Our staff will be happy to help you find any items you need."
+          },
+          "key": "D",
+          "rationale_th": "ต่อจากช่องทางเดินปิด → พนักงานช่วยหาของ",
+          "distractor_notes_th": {
+            "A": "ผิดเรื่อง",
+            "B": "ผิดเรื่อง",
+            "C": "ผิดเรื่อง"
+          },
+          "trick_th": "ประโยคแทรกแก้ปัญหาที่เพิ่งพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 27
+        },
+        {
+          "item_id": "BT-001-28",
+          "n": 28,
+          "section": "part6",
+          "question_type": "word_form",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "patient",
+            "B": "patience",
+            "C": "patiently",
+            "D": "patients"
+          },
+          "key": "B",
+          "rationale_th": "your + คำนาม → patience",
+          "distractor_notes_th": {
+            "A": "adjective",
+            "C": "adverb",
+            "D": "ผู้ป่วย"
+          },
+          "trick_th": "thank you for your patience",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "blank": 28
+        }
+      ]
+    },
+    {
+      "group_id": "BT-001-R1",
+      "section": "part7",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "body": "Summit Language Center\nBusiness English Courses – Winter Term\nStarting January 8, Summit Language Center will offer evening courses for working professionals. Classes meet twice a week, from 6:30 to 8:30 p.m., at our downtown campus. Course topics include presentations, negotiations, and e-mail writing. Students who register before December 15 receive a 15 percent discount. Class sizes are limited to 12 students. A free placement test is available online."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BT-001-29",
+          "n": 29,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "University students",
+            "B": "Working adults",
+            "C": "Children",
+            "D": "Language teachers"
+          },
+          "key": "B",
+          "rationale_th": "working professionals",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "working professionals = working adults",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "Who is the course designed for?"
+        },
+        {
+          "item_id": "BT-001-30",
+          "n": 30,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "Twice a week",
+            "B": "Once a week",
+            "C": "Every day",
+            "D": "On weekends"
+          },
+          "key": "A",
+          "rationale_th": "twice a week",
+          "distractor_notes_th": {
+            "B": "ผิด",
+            "C": "ผิด",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "How often → twice a week",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "How often do classes meet?"
+        },
+        {
+          "item_id": "BT-001-31",
+          "n": 31,
+          "section": "part7",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Presentations",
+            "B": "Negotiations",
+            "C": "E-mail writing",
+            "D": "Telephone skills"
+          },
+          "key": "D",
+          "rationale_th": "มี 3 หัวข้อ ไม่มีโทรศัพท์",
+          "distractor_notes_th": {
+            "A": "มี",
+            "B": "มี",
+            "C": "มี"
+          },
+          "trick_th": "NOT → ตัดทีละตัว",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "What is NOT mentioned as a course topic?"
+        },
+        {
+          "item_id": "BT-001-32",
+          "n": 32,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Take the placement test",
+            "B": "Join a small class",
+            "C": "Register before December 15",
+            "D": "Bring a friend"
+          },
+          "key": "C",
+          "rationale_th": "register before December 15",
+          "distractor_notes_th": {
+            "A": "ฟรีแต่ไม่ได้ลด",
+            "B": "ขนาดชั้นเรียน",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "discount → ประโยคที่มี percent",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "How can students get a discount?"
+        }
+      ]
+    },
+    {
+      "group_id": "BT-001-R2",
+      "section": "part7",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "body": "Mina Cho (9:15): Hi Jake, the printing company just called. They can deliver the new brochures on Thursday instead of Friday.\nJake Ross (9:17): That's great news. The trade show starts Friday morning.\nMina Cho (9:18): Exactly. Should I have them sent straight to the exhibition hall?\nJake Ross (9:20): No, send them to the office. I want to check the colors before we take them.\nMina Cho (9:21): Got it. I'll let them know."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BT-001-33",
+          "n": 33,
+          "section": "part7",
+          "question_type": "main_topic",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "A delivery of brochures",
+            "B": "A printer repair",
+            "C": "A new office",
+            "D": "A sales report"
+          },
+          "key": "A",
+          "rationale_th": "deliver the new brochures",
+          "distractor_notes_th": {
+            "B": "บริษัทพิมพ์ ไม่ใช่ซ่อมเครื่อง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "หัวข้อในข้อความแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "What are the writers mainly discussing?"
+        },
+        {
+          "item_id": "BT-001-34",
+          "n": 34,
+          "section": "part7",
+          "question_type": "intent",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "To complain about the schedule",
+            "B": "To explain why the change is helpful",
+            "C": "To ask for a new date",
+            "D": "To cancel the order"
+          },
+          "key": "B",
+          "rationale_th": "ส่งวันพฤหัสทันงานเช้าวันศุกร์ = ดีขึ้น",
+          "distractor_notes_th": {
+            "A": "เขาบอกว่า great news",
+            "C": "ไม่ได้ขอวันใหม่",
+            "D": "ไม่ได้ยกเลิก"
+          },
+          "trick_th": "อ่านข้อความก่อนหน้า + great news",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "At 9:17, why does Mr. Ross write, \"The trade show starts Friday morning\"?"
+        },
+        {
+          "item_id": "BT-001-35",
+          "n": 35,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "The hall is closed",
+            "B": "The office is closer",
+            "C": "Ms. Cho will be away",
+            "D": "He wants to check them first"
+          },
+          "key": "D",
+          "rationale_th": "I want to check the colors before we take them",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "reason → I want to...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "Why does Mr. Ross want the brochures sent to the office?"
+        },
+        {
+          "item_id": "BT-001-36",
+          "n": 36,
+          "section": "part7",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Go to the exhibition hall",
+            "B": "Check the colors",
+            "C": "Contact the printing company",
+            "D": "Print more copies"
+          },
+          "key": "C",
+          "rationale_th": "I'll let them know (บริษัทพิมพ์)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "Mr. Ross จะตรวจ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "them = printing company",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "What will Ms. Cho most likely do next?"
+        }
+      ]
+    },
+    {
+      "group_id": "BT-001-R3",
+      "section": "part7",
+      "passages": [
+        {
+          "passage_type": "email",
+          "body": "To: Kenji Sato\nFrom: Alice Wong\nSubject: Factory visit\n\nDear Mr. Sato,\nThank you for agreeing to show our team around your factory next week. There will be four of us, and we would prefer to visit on a day when the packaging line is running. Also, one of our team members uses a wheelchair, so please let us know if any areas are difficult to access.\nBest regards,\nAlice Wong"
+        },
+        {
+          "passage_type": "schedule",
+          "body": "Factory Operations – Week of May 5\nMonday: Packaging line closed for maintenance\nTuesday: Packaging line running; elevator under repair\nWednesday: Packaging line running; all areas accessible\nThursday: Packaging line running; elevator under repair\nFriday: Factory closed (holiday)"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BT-001-37",
+          "n": 37,
+          "section": "part7",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "To order packaging",
+            "B": "To arrange a factory visit",
+            "C": "To report a problem",
+            "D": "To cancel a meeting"
+          },
+          "key": "B",
+          "rationale_th": "show our team around your factory",
+          "distractor_notes_th": {
+            "A": "ไม่ได้สั่งของ",
+            "C": "ไม่ได้รายงานปัญหา",
+            "D": "ไม่ได้ยกเลิก"
+          },
+          "trick_th": "purpose → ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "Why did Ms. Wong write the e-mail?"
+        },
+        {
+          "item_id": "BT-001-38",
+          "n": 38,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "Two",
+            "B": "Three",
+            "C": "Four",
+            "D": "Five"
+          },
+          "key": "C",
+          "rationale_th": "There will be four of us",
+          "distractor_notes_th": {
+            "A": "ผิด",
+            "B": "ผิด",
+            "D": "ผิด"
+          },
+          "trick_th": "scan ตัวเลข",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "How many people will visit?"
+        },
+        {
+          "item_id": "BT-001-39",
+          "n": 39,
+          "section": "part7",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "options": {
+            "A": "Monday",
+            "B": "Tuesday",
+            "C": "Wednesday",
+            "D": "Thursday"
+          },
+          "key": "C",
+          "rationale_th": "ต้องการวันที่สายบรรจุทำงาน + ลิฟต์ใช้ได้ (มีผู้ใช้วีลแชร์) = วันพุธ",
+          "distractor_notes_th": {
+            "A": "สายบรรจุปิด",
+            "B": "ลิฟต์ซ่อม",
+            "D": "ลิฟต์ซ่อม"
+          },
+          "trick_th": "เงื่อนไข 2 ข้อจากอีเมล → กรองตาราง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "On which day will the team most likely visit?"
+        },
+        {
+          "item_id": "BT-001-40",
+          "n": 40,
+          "section": "part7",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "options": {
+            "A": "It is closed",
+            "B": "Only the elevator works",
+            "C": "The packaging line runs",
+            "D": "Tours are free"
+          },
+          "key": "A",
+          "rationale_th": "Factory closed (holiday)",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ปิด",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan วัน Friday",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "booster_exit",
+          "question": "What is indicated about the factory on Friday?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+<meta charset="utf-8">
+<title>EZPZ Item Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500&display=swap">
+<style>
+/* Layout: answer-sheet review desk. Item list on the left, one item on the right with the
+   options drawn as answer-sheet bubbles; verdict bar pinned under the item. */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --surface-2: #e9edf1; --line: #d3dae1;
+  --fg: #17212b; --muted: #5b6875; --accent: #1f5fa8; --accent-soft: #dce8f6;
+  --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #a55d00; --warn-soft: #fbead2;
+  --bad: #b3261e; --bad-soft: #f8dcd9; --key: #17212b;
+  --f-body: "IBM Plex Sans", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-thai: "IBM Plex Sans Thai", "IBM Plex Sans", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151b; --surface: #17202a; --surface-2: #1f2a35; --line: #2d3a47;
+  --fg: #e5ebf1; --muted: #93a2b1; --accent: #7fb0ea; --accent-soft: #1d3350;
+  --ok: #6fcf97; --ok-soft: #173a27; --warn: #f0b35c; --warn-soft: #3d2b12;
+  --bad: #f08a80; --bad-soft: #432020; --key: #e5ebf1; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #17202a; --surface-2: #1f2a35; --line: #2d3a47;
+  --fg: #e5ebf1; --muted: #93a2b1; --accent: #7fb0ea; --accent-soft: #1d3350;
+  --ok: #6fcf97; --ok-soft: #173a27; --warn: #f0b35c; --warn-soft: #3d2b12;
+  --bad: #f08a80; --bad-soft: #432020; --key: #e5ebf1; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--f-body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 1.35rem; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.thai { font-family: var(--f-thai); }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Header + progress */
+.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; margin-bottom: 16px; }
+.sub { color: var(--muted); margin: 2px 0 0; font-size: .9rem; }
+.who { font-size: .85rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.who img { width: 24px; height: 24px; border-radius: 50%; }
+.banner { border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 8px 12px; font-size: .9rem; margin-bottom: 12px; }
+.banner[data-tone="warn"] { background: var(--warn-soft); border-color: transparent; }
+.progress { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.prog { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.prog .lbl { display: flex; justify-content: space-between; font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.prog .lbl b { color: var(--fg); font-weight: 500; text-transform: none; letter-spacing: 0; }
+.bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--surface-2); margin-top: 8px; }
+.bar i { display: block; height: 100%; }
+.bar .ok { background: var(--ok); } .bar .warn { background: var(--warn); } .bar .bad { background: var(--bad); }
+
+/* Two panes */
+.desk { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 860px) { .desk { grid-template-columns: minmax(0, 1fr); } }
+.list { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); display: flex; flex-direction: column; min-width: 0; }
+@media (max-width: 860px) { .list { position: static; max-height: 340px; } }
+.filters { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); }
+.filters select { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.filters .count { grid-column: 1 / -1; font-size: .8rem; color: var(--muted); }
+.rows { overflow-y: auto; padding: 4px; }
+.row { display: grid; grid-template-columns: 14px 44px minmax(0, 1fr) auto; gap: 8px; align-items: center; width: 100%; text-align: left; border: 0; background: none; padding: 7px 8px; border-radius: 6px; font-size: .88rem; }
+.row:hover { background: var(--surface-2); }
+.row[aria-current="true"] { background: var(--accent-soft); }
+.row .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+.dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--line); }
+.dot[data-s="approve"] { background: var(--ok); border-color: var(--ok); }
+.dot[data-s="fix"] { background: var(--warn); border-color: var(--warn); }
+.dot[data-s="reject"] { background: var(--bad); border-color: var(--bad); }
+.flag { font-size: .72rem; padding: 1px 6px; border-radius: 10px; background: var(--warn-soft); color: var(--warn); }
+
+/* Item card */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.card-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.qno { font-size: 1.1rem; font-weight: 600; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: .76rem; padding: 2px 8px; border-radius: 10px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.chip.lvl { background: var(--accent-soft); color: var(--accent); }
+.nav { display: flex; gap: 6px; }
+.nav button { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 4px 10px; }
+.body { padding: 16px 18px; display: grid; gap: 18px; }
+.sec-lbl { font-size: .74rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 0 6px; }
+.audio { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.audio audio { flex: 1 1 260px; min-width: 0; height: 36px; }
+.rate { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.rate button { border: 0; background: var(--surface); padding: 4px 9px; font-size: .82rem; }
+.rate button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.link-btn { border: 0; background: none; color: var(--accent); padding: 0; font-size: .88rem; }
+.script { margin: 8px 0 0; padding: 10px 12px; background: var(--surface-2); border-radius: 8px; display: grid; gap: 6px; }
+.script p { margin: 0; }
+.script .sp { font-family: var(--f-mono); font-size: .78rem; color: var(--muted); margin-right: 6px; }
+.question { font-size: 1.05rem; font-weight: 500; margin: 0; text-wrap: pretty; }
+.graphic { overflow-x: auto; }
+.graphic table { border-collapse: collapse; font-size: .9rem; min-width: 320px; }
+.graphic caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+.graphic th, .graphic td { border: 1px solid var(--line); padding: 5px 10px; text-align: left; }
+.graphic th { background: var(--surface-2); font-weight: 500; }
+.opts { display: grid; gap: 8px; }
+.opt { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 10px; padding: 8px 10px; border-radius: 8px; border: 1px solid transparent; }
+.opt.is-key { border-color: var(--ok); background: var(--ok-soft); }
+.bubble { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--muted); display: grid; place-items: center; font-family: var(--f-mono); font-size: .82rem; color: var(--muted); }
+.opt.is-key .bubble { background: var(--key); border-color: var(--key); color: var(--surface); }
+.opt-text { margin: 0; }
+.opt-note { margin: 2px 0 0; font-size: .86rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.code { font-family: var(--f-mono); font-size: .74rem; padding: 0 6px; border-radius: 4px; background: var(--surface-2); color: var(--fg); }
+.photo-brief { margin: 0; padding: 12px 14px; border: 1.5px dashed var(--line); border-radius: 8px; color: var(--muted); }
+.photo img { border-radius: 8px; margin-bottom: 8px; }
+.passages { display: grid; gap: 10px; }
+.passage { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--surface); min-width: 0; }
+.passage[data-needed="false"] { opacity: .72; }
+.passage h4 { margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .9rem; font-weight: 600; }
+.passage .ptitle { overflow-wrap: anywhere; }
+.ptext { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; max-height: 420px; overflow-y: auto; }
+.ptext mark { background: var(--surface-2); color: var(--muted); border-radius: 4px; font-family: var(--f-mono); font-size: .8rem; padding: 0 2px; }
+.ptext mark.cur { background: var(--accent); color: var(--surface); }
+.rationale { margin: 0; padding: 10px 12px; border-left: 3px solid var(--ok); background: var(--surface-2); border-radius: 0 8px 8px 0; }
+.rationale.trick { border-left-color: var(--accent); }
+
+/* Verdict */
+.verdict { border-top: 1px solid var(--line); padding: 14px 18px 18px; display: grid; gap: 12px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { border: 1.5px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 14px; font-weight: 500; display: inline-flex; gap: 8px; align-items: center; }
+.choice kbd { font-family: var(--f-mono); font-size: .72rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+.choice[data-v="approve"][aria-pressed="true"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.choice[data-v="fix"][aria-pressed="true"] { border-color: var(--warn); background: var(--warn-soft); color: var(--warn); }
+.choice[data-v="reject"][aria-pressed="true"] { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 3px 10px; font-size: .82rem; }
+.tag[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+textarea { width: 100%; min-height: 72px; resize: vertical; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: var(--surface); }
+.save-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.primary { background: var(--accent); color: var(--surface); border: 0; border-radius: 8px; padding: 8px 16px; font-weight: 600; }
+.primary:disabled { opacity: .45; cursor: default; }
+.ghost { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; }
+.save-state { font-size: .85rem; color: var(--muted); }
+.others { display: grid; gap: 8px; }
+.other { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; font-size: .88rem; }
+.other img { width: 22px; height: 22px; border-radius: 50%; }
+.other p { margin: 0; }
+.badge { font-size: .74rem; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin-left: 6px; }
+.badge[data-s="approve"] { background: var(--ok-soft); color: var(--ok); }
+.badge[data-s="fix"] { background: var(--warn-soft); color: var(--warn); }
+.badge[data-s="reject"] { background: var(--bad-soft); color: var(--bad); }
+.hint { font-size: .8rem; color: var(--muted); }
+.empty { padding: 40px 18px; text-align: center; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>EZPZ Item Review</h1>
+      <p class="sub">TOEIC, ก.พ. and university-entrance tests and lessons · check each item, then mark it Approve, Needs fix or Reject.</p>
+    </div>
+    <div class="who" id="who">Connecting…</div>
+  </header>
+  <div class="banner" id="banner" hidden></div>
+  <section class="progress" id="progress" aria-label="Review progress by Part"></section>
+
+  <div class="desk">
+    <aside class="list" aria-label="Items">
+      <div class="filters">
+        <select id="f-part" aria-label="Filter by course and set">
+          <option value="all">All items</option>
+          <optgroup label="TOEIC">
+            <option value="toeic">All TOEIC</option>
+            <option value="toeic-free">Free short test (40)</option><option value="toeic-mock">Full Mock new sets (61)</option><option value="toeic-bmock">Booster Full Mock (200)</option>
+            <option value="toeic-trial">Trial test (204)</option><option value="toeic-lessons">Lessons L02–L23</option>
+            <option value="toeic-p1">TOEIC Part 1</option><option value="toeic-p2">TOEIC Part 2</option><option value="toeic-p3">TOEIC Part 3</option>
+            <option value="toeic-p4">TOEIC Part 4</option><option value="toeic-p5">TOEIC Part 5</option><option value="toeic-p6">TOEIC Part 6</option>
+            <option value="toeic-p7">TOEIC Part 7</option>
+          </optgroup>
+          <optgroup label="EZPZ Starter">
+            <option value="starter">All Starter</option>
+            <option value="starter-exit">Exit test ST-001</option><option value="starter-lessons">Lessons S01–S11</option>
+          </optgroup>
+          <optgroup label="TOEIC Booster">
+            <option value="booster">All Booster</option>
+            <option value="booster-exit">Exit test BT-001</option><option value="booster-lessons">Lessons B01–B15</option>
+          </optgroup>
+          <optgroup label="ไปเรียนต่อ (Study Abroad)">
+            <option value="abroad">All Study Abroad</option>
+            <option value="abroad-free">Free test AB-001</option><option value="abroad-mock">Mock AB-002</option><option value="abroad-lessons">Lessons A02–A11</option>
+          </optgroup>
+          <optgroup label="Job Ready English">
+            <option value="job">All Job Ready</option>
+            <option value="job-exit">Exit test JR-001</option><option value="job-lessons">Lessons J01–J07</option>
+          </optgroup>
+          <optgroup label="ครูผู้ช่วย course">
+            <option value="kru">All ครูผู้ช่วย</option>
+            <option value="kru-free">Free test KR-001</option><option value="kru-mock">Mock KR-002</option><option value="kru-lessons">Lessons K02–K09</option>
+          </optgroup>
+          <optgroup label="ก.พ. course">
+            <option value="gov">All ก.พ.</option>
+            <option value="gov-free">Free test KP-001</option><option value="gov-mock">Mocks KP-002, KP-003</option>
+            <option value="gov-lessons">Lessons G02–G11</option>
+          </optgroup>
+          <optgroup label="University course">
+            <option value="uni">All university</option>
+            <option value="uni-free">Free tests UT-001, UA-002</option><option value="uni-mock">Mocks UT-002, UA-001</option>
+            <option value="uni-lessons">Lessons U02–U15</option>
+          </optgroup>
+        </select>
+        <select id="f-status" aria-label="Filter by review status">
+          <option value="all">All items</option>
+          <option value="mine-open">Not reviewed by me</option>
+          <option value="flagged">Flagged by anyone</option>
+          <option value="approve">Approved</option>
+          <option value="none">No reviews yet</option>
+        </select>
+        <div class="count" id="count"></div>
+      </div>
+      <div class="rows" id="rows"></div>
+    </aside>
+
+    <main class="card" id="card"><div class="empty">Loading items…</div></main>
+  </div>
+</div>
+
+<script>
+(() => {
+  const TAGS = [
+    ["key", "Answer key wrong"], ["two-answers", "Two defensible answers"], ["unnatural", "Unnatural English"],
+    ["weak-distractor", "Distractor too weak"], ["too-easy", "Too easy for level"], ["too-hard", "Too hard for level"],
+    ["rationale", "Thai rationale wrong"], ["trick", "Trick wrong or misleading"], ["passage", "Passage problem"],
+    ["audio", "Audio problem"], ["graphic", "Graphic problem"], ["sensitive", "Sensitive content"], ["copyright", "Looks copied"],
+  ];
+  const COURSE_NAMES = { toeic: "TOEIC", starter: "Starter", booster: "Booster", gov: "ก.พ.", uni: "University", kru: "ครูผู้ช่วย", job: "Job Ready", abroad: "ไปเรียนต่อ" };
+  const TOEIC_FMT = (it) => it.course === "toeic" || it.group === "starter-lessons" || it.group === "booster-lessons"; // TOEIC-format records (Part numbers)
+  const inFilter = (it, f) => f === "all" || it.group === f || it.course === f || (it.course === "toeic" && f === `toeic-p${it.part}`);
+  const short = (it) => !TOEIC_FMT(it) ? it.set_label.split(" ")[0]
+    : /lessons$/.test(it.group) ? `${it.set_label.split(" ")[0]} P${it.part}` : `P${it.part}`;
+  const VERDICTS = { approve: "Approve", fix: "Needs fix", reject: "Reject" };
+  const PART_NAMES = { 1: "Photographs", 2: "Question-Response", 3: "Conversations", 4: "Talks",
+                       5: "Incomplete Sentences", 6: "Text Completion", 7: "Reading Comprehension" };
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+                  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+  let items = [], view = [], cur = 0;
+  let db = null, user = null, myId = null, canWrite = false, myDocExists = false;
+  let reviews = {};          // uid -> { itemId: {status, tags, note, at} }
+  let profiles = {};
+  let draft = null;          // unsaved edits for the current item
+  let writeChain = Promise.resolve();
+  let rate = store.get("ezpz-rate", 1);
+  let showScript = store.get("ezpz-script", false);
+
+  $("f-part").value = store.get("ezpz-f-group", "all");
+  if (!$("f-part").value) $("f-part").value = "all";
+  $("f-status").value = store.get("ezpz-f-status", "all");
+
+  function banner(text, tone) { const b = $("banner"); b.hidden = !text; b.textContent = text || ""; if (tone) b.dataset.tone = tone; else delete b.dataset.tone; }
+
+  // ---- derived review state ----
+  function reviewsFor(id) {
+    const out = [];
+    for (const [uid, map] of Object.entries(reviews)) { const r = map && map[id]; if (r && r.status) out.push({ uid, ...r }); }
+    return out;
+  }
+  function mine(id) { return myId && reviews[myId] ? reviews[myId][id] || null : null; }
+  function summaryStatus(id) {
+    const rs = reviewsFor(id);
+    if (!rs.length) return null;
+    if (rs.some(r => r.status === "reject")) return "reject";
+    if (rs.some(r => r.status === "fix")) return "fix";
+    return "approve";
+  }
+
+  // ---- filters + list ----
+  function applyFilters() {
+    const part = $("f-part").value, st = $("f-status").value;
+    const keepId = view[cur] && view[cur].item_id;
+    view = items.filter(it => {
+      if (!inFilter(it, part)) return false;
+      const s = summaryStatus(it.item_id);
+      if (st === "mine-open") return !(mine(it.item_id) && mine(it.item_id).status);
+      if (st === "flagged") return s === "fix" || s === "reject";
+      if (st === "approve") return s === "approve";
+      if (st === "none") return !s;
+      return true;
+    });
+    const idx = view.findIndex(it => it.item_id === keepId);
+    cur = idx >= 0 ? idx : Math.min(cur, Math.max(0, view.length - 1));
+    renderList(); renderProgress();
+  }
+
+  function renderList() {
+    const rows = $("rows"); rows.replaceChildren();
+    $("count").textContent = `${view.length} of ${items.length} items`;
+    view.forEach((it, i) => {
+      const b = el("button", "row"); b.type = "button";
+      b.setAttribute("aria-current", i === cur ? "true" : "false");
+      const d = el("span", "dot"); const m = mine(it.item_id); if (m && m.status) d.dataset.s = m.status;
+      d.title = m && m.status ? `Your verdict: ${VERDICTS[m.status]}` : "You have not reviewed this";
+      b.append(d, el("span", "mono", `#${it.number}`), el("span", "t", `${short(it)} · ${it.question_type.replace(/_/g, " ")}`));
+      const others = reviewsFor(it.item_id).filter(r => r.uid !== myId && r.status !== "approve");
+      if (others.length) b.append(el("span", "flag", `${others.length} flag`)); else b.append(el("span"));
+      b.addEventListener("click", () => go(i));
+      rows.append(b);
+    });
+    const act = rows.querySelector('[aria-current="true"]'); if (act) act.scrollIntoView({ block: "nearest" });
+    renderCard();
+  }
+
+  function renderProgress() {
+    const box = $("progress"); box.replaceChildren();
+    const f = $("f-part").value;
+    const groups = [["all", "All items"], ...Object.entries(COURSE_NAMES)];
+    if (f !== "all" && !COURSE_NAMES[f]) groups.push([f, $("f-part").selectedOptions[0].textContent]);
+    for (const [key, label] of groups) {
+      const its = items.filter(it => inFilter(it, key));
+      if (!its.length) continue;
+      const c = { approve: 0, fix: 0, reject: 0 };
+      its.forEach(it => { const s = summaryStatus(it.item_id); if (s) c[s]++; });
+      const done = c.approve + c.fix + c.reject;
+      const p = el("div", "prog");
+      const l = el("div", "lbl"); l.append(el("span", null, label), el("b", "mono", `${done}/${its.length} reviewed`));
+      const bar = el("div", "bar"); bar.setAttribute("role", "img");
+      bar.setAttribute("aria-label", `${c.approve} approved, ${c.fix} need fixes, ${c.reject} rejected`);
+      [["ok", c.approve], ["warn", c.fix], ["bad", c.reject]].forEach(([cls, n]) => { const i = el("i", cls); i.style.width = `${(n / its.length) * 100}%`; bar.append(i); });
+      p.append(l, bar); box.append(p);
+    }
+  }
+
+  // ---- item card ----
+  function go(i) {
+    if (i < 0 || i >= view.length) return;
+    cur = i; draft = null; store.set("ezpz-cur", view[cur].item_id); renderList();
+  }
+
+  function renderCard() {
+    const card = $("card"); card.replaceChildren();
+    const it = view[cur];
+    if (!it) { card.append(el("div", "empty", "No items match these filters.")); return; }
+
+    const head = el("div", "card-head");
+    const left = el("div"); left.style.display = "grid"; left.style.gap = "6px";
+    left.append(el("div", "qno", TOEIC_FMT(it) ? `${it.course !== "toeic" ? COURSE_NAMES[it.course] + " · " : ""}Question ${it.number} · Part ${it.part} ${PART_NAMES[it.part] || ""}${it.set_label ? " · " + it.set_label : ""}`
+      : `Question ${it.number} · ${COURSE_NAMES[it.course]} · ${it.set_label}`));
+    const meta = el("div", "meta");
+    meta.append(el("span", "chip lvl", `Level ${it.difficulty_level} · ${it.cefr}`));
+    if (it.section_label) meta.append(el("span", "chip thai", it.section_label));
+    meta.append(el("span", "chip", it.question_type.replace(/_/g, " ")));
+    if (it.domain) meta.append(el("span", "chip", it.domain.replace(/_/g, " ")));
+    meta.append(el("span", "chip mono", it.item_id));
+    if (it.talk_type) meta.append(el("span", "chip", it.talk_type.replace(/_/g, " ")));
+    if (it.indirect_key) meta.append(el("span", "chip", "indirect answer"));
+    left.append(meta);
+    const nav = el("div", "nav");
+    const prev = el("button", null, "← Prev"); prev.type = "button"; prev.disabled = cur === 0; prev.onclick = () => go(cur - 1);
+    const next = el("button", null, "Next →"); next.type = "button"; next.disabled = cur >= view.length - 1; next.onclick = () => go(cur + 1);
+    nav.append(prev, next); head.append(left, nav);
+
+    const body = el("div", "body");
+    if (it.audio) {
+      const sec = el("section");
+      sec.append(el("p", "sec-lbl", it.part === 1 ? "Audio · four statements" : it.part === 2 ? "Audio · question and responses" : "Audio · full " + (it.part === 3 ? "conversation" : "talk")));
+      const row = el("div", "audio");
+      const a = document.createElement("audio"); a.controls = true; a.preload = "none"; a.src = it.audio; a.playbackRate = rate;
+      a.addEventListener("play", () => { a.playbackRate = rate; });
+      const rb = el("div", "rate"); rb.setAttribute("role", "group"); rb.setAttribute("aria-label", "Playback speed");
+      [0.75, 1, 1.25].forEach(r => { const b = el("button", "mono", `${r}×`); b.type = "button"; b.setAttribute("aria-pressed", String(r === rate));
+        b.onclick = () => { rate = r; store.set("ezpz-rate", r); a.playbackRate = r; rb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); }; rb.append(b); });
+      row.append(a, rb); sec.append(row);
+      const accents = (it.speakers || []).map(s => `${s.label}: ${s.accent}${s.gender ? " " + s.gender : ""}`).join(" · ");
+      if (accents) sec.append(el("p", "hint", accents));
+      if (it.script) {
+        const t = el("button", "link-btn", showScript ? "Hide script" : "Show script"); t.type = "button";
+        const sc = el("div", "script"); sc.hidden = !showScript;
+        it.script.forEach(l => { const p = el("p"); p.append(el("span", "sp", l.speaker), document.createTextNode(l.text)); sc.append(p); });
+        t.onclick = () => { showScript = !showScript; store.set("ezpz-script", showScript); sc.hidden = !showScript; t.textContent = showScript ? "Hide script" : "Show script"; };
+        sec.append(t, sc);
+      }
+      body.append(sec);
+    }
+    if (it.graphic) {
+      const g = el("section", "graphic"); const tb = el("table"); tb.append(el("caption", null, it.graphic.title));
+      const thead = el("thead"); const hr = el("tr"); (it.graphic.columns || []).forEach(c => hr.append(el("th", null, c))); thead.append(hr);
+      const tbody = el("tbody"); (it.graphic.rows || []).forEach(r => { const tr = el("tr"); r.forEach(c => tr.append(el("td", null, c))); tbody.append(tr); });
+      tb.append(thead, tbody); g.append(el("p", "sec-lbl", `Graphic · ${it.graphic.type.replace(/_/g, " ")}`), tb); body.append(g);
+    }
+    if (it.photo_brief) {
+      const ph = el("section", "photo");
+      ph.append(el("p", "sec-lbl", it.photo ? "Photo" : "Photo brief · no photo yet"));
+      if (it.photo) { const img = el("img"); img.src = it.photo; img.alt = it.photo_brief; ph.append(img); }
+      ph.append(el("p", "photo-brief", it.photo_brief));
+      body.append(ph);
+    }
+    if (it.passages) {
+      const ps = el("section", "passages");
+      ps.append(el("p", "sec-lbl", it.part === 6 ? `Text · ${it.text_type.replace(/_/g, " ")}` : `Passages · ${String(it.passage_kind || "text").replace(/_/g, " ")}`));
+      it.passages.forEach((p, i) => {
+        const box = el("article", "passage");
+        const needed = it.needs_passages && it.needs_passages.includes(i + 1);
+        if (it.part === 7 && it.passages.length > 1) box.dataset.needed = String(!!needed);
+        const h = el("h4"); h.append(el("span", "chip", `${i + 1} · ${p.passage_type.replace(/_/g, " ")}`));
+        if (it.part === 7 && it.passages.length > 1 && needed) h.append(el("span", "chip lvl", "needed for this question"));
+        if (p.title) h.append(el("span", "ptitle", p.title));
+        const text = el("div", "ptext");
+        if (it.part === 6 || it.blank != null) {
+          p.body.split(/(\[\d{1,2}\])/).forEach(part => {
+            const m = part.match(/^\[(\d{1,2})\]$/);
+            if (m) { const mk = el("mark", m[1] === String(it.blank) ? "cur" : null, ` ${m[1]} `); text.append(mk); }
+            else text.append(document.createTextNode(part));
+          });
+        } else text.textContent = p.body;
+        box.append(h, text); ps.append(box);
+      });
+      body.append(ps);
+    }
+    const qLabel = !TOEIC_FMT(it) ? (it.blank != null ? "Blank" : it.passages ? "Question" : "Sentence")
+      : { 1: "Task", 2: "Spoken prompt", 5: "Sentence", 6: "Blank" }[it.part] || "Question";
+    const q = el("section"); q.append(el("p", "sec-lbl", qLabel), el("p", "question", it.question));
+    body.append(q);
+
+    const os = el("section"); os.append(el("p", "sec-lbl", "Options · key and distractor types"));
+    const opts = el("div", "opts");
+    for (const [letter, text] of Object.entries(it.options)) {
+      const isKey = letter === it.key;
+      const o = el("div", "opt" + (isKey ? " is-key" : ""));
+      const bub = el("span", "bubble", letter); bub.setAttribute("aria-label", isKey ? `${letter}, answer key` : letter);
+      const txt = el("div"); txt.append(el("p", "opt-text", text));
+      const note = el("p", "opt-note");
+      if (isKey) note.append(el("span", "code", "key"));
+      else {
+        if (it.distractor_types && it.distractor_types[letter]) note.append(el("span", "code", it.distractor_types[letter]));
+        if (it.distractor_notes_th && it.distractor_notes_th[letter]) note.append(el("span", "thai", it.distractor_notes_th[letter]));
+      }
+      txt.append(note); o.append(bub, txt); opts.append(o);
+    }
+    os.append(opts); body.append(os);
+    const ra = el("section"); ra.append(el("p", "sec-lbl", "Why the key is right"), el("p", "rationale thai", it.rationale_th)); body.append(ra);
+    if (it.trick) {
+      const tr = el("section");
+      tr.append(el("p", "sec-lbl", `Exam trick${it.trick.level ? " · " + it.trick.level : ""}${it.rule ? " · rule " + it.rule : ""}`),
+                el("p", "rationale thai trick", it.trick.text));
+      body.append(tr);
+    }
+
+    card.append(head, body, renderVerdict(it));
+  }
+
+  function renderVerdict(it) {
+    const v = el("section", "verdict"); v.setAttribute("aria-label", "Your review");
+    const saved = mine(it.item_id);
+    if (!draft || draft.id !== it.item_id) draft = { id: it.item_id, status: saved?.status || null, tags: [...(saved?.tags || [])], note: saved?.note || "" };
+    const dirty = () => !saved ? !!(draft.status || draft.tags.length || draft.note.trim())
+      : draft.status !== (saved.status || null) || draft.note !== (saved.note || "") || draft.tags.join() !== (saved.tags || []).join();
+
+    v.append(el("p", "sec-lbl", "Your verdict"));
+    const ch = el("div", "choices");
+    Object.entries(VERDICTS).forEach(([k, label], i) => {
+      const b = el("button", "choice"); b.type = "button"; b.dataset.v = k; b.setAttribute("aria-pressed", String(draft.status === k));
+      b.append(document.createTextNode(label), el("kbd", null, String(i + 1)));
+      b.onclick = () => { draft.status = draft.status === k ? null : k; refresh(); };
+      ch.append(b);
+    });
+    const tags = el("div", "tags"); tags.setAttribute("aria-label", "Issues found");
+    TAGS.forEach(([k, label]) => { const b = el("button", "tag", label); b.type = "button"; b.setAttribute("aria-pressed", String(draft.tags.includes(k)));
+      b.onclick = () => { draft.tags = draft.tags.includes(k) ? draft.tags.filter(t => t !== k) : [...draft.tags, k]; refresh(); }; tags.append(b); });
+    const ta = document.createElement("textarea"); ta.id = "note"; ta.placeholder = "What should change? e.g. \"Option C also works: 'by' fits before a date.\"";
+    ta.value = draft.note; ta.oninput = () => { draft.note = ta.value; refreshSave(); };
+
+    const sr = el("div", "save-row");
+    const save = el("button", "primary", "Save review"); save.type = "button";
+    const saveNext = el("button", "ghost", "Save and next"); saveNext.type = "button";
+    const state = el("span", "save-state");
+    sr.append(save, saveNext, state);
+    function refreshSave() {
+      const d = dirty();
+      save.disabled = saveNext.disabled = !canWrite || !d || !draft.status;
+      state.textContent = !canWrite ? (db ? "Your access is view-only, so reviews can't be saved." : "Sign in to claude.ai to save reviews.")
+        : !draft.status && d ? "Pick a verdict to save." : d ? "Unsaved changes" : saved ? `Saved ${new Date(saved.at).toLocaleString()}` : "";
+    }
+    function refresh() {
+      ch.querySelectorAll(".choice").forEach(b => b.setAttribute("aria-pressed", String(draft.status === b.dataset.v)));
+      tags.querySelectorAll(".tag").forEach((b, i) => b.setAttribute("aria-pressed", String(draft.tags.includes(TAGS[i][0]))));
+      refreshSave();
+    }
+    save.onclick = () => persist(it.item_id, false, state);
+    saveNext.onclick = () => persist(it.item_id, true, state);
+    refreshSave();
+    v.append(ch, el("p", "sec-lbl", "Issues (optional)"), tags, ta, sr);
+
+    const others = reviewsFor(it.item_id).filter(r => r.uid !== myId);
+    if (others.length) {
+      const box = el("div", "others"); box.append(el("p", "sec-lbl", "Other reviewers"));
+      others.forEach(r => {
+        const p = profiles[r.uid] || {};
+        const row = el("div", "other"); const img = el("img"); img.alt = ""; img.src = p.avatarUrl || ""; img.hidden = !p.avatarUrl;
+        const txt = el("div"); const line = el("p"); line.append(el("b", null, p.name || "Another reviewer"), el("span", "badge", VERDICTS[r.status]));
+        line.lastChild.dataset.s = r.status; txt.append(line);
+        if (r.tags && r.tags.length) txt.append(el("p", "hint", r.tags.map(t => (TAGS.find(x => x[0] === t) || [t, t])[1]).join(" · ")));
+        if (r.note) txt.append(el("p", null, r.note));
+        row.append(img, txt); box.append(row);
+      });
+      v.append(box);
+    }
+    v.append(el("p", "hint", "Keys: ← → move between items · 1 Approve · 2 Needs fix · 3 Reject (when not typing)"));
+    return v;
+  }
+
+  function persist(id, advance, stateEl) {
+    if (!canWrite || !draft || !draft.status) return;
+    const entry = { status: draft.status, tags: [...draft.tags], note: draft.note.trim(), at: new Date().toISOString() };
+    stateEl.textContent = "Saving…";
+    writeChain = writeChain.then(async () => {
+      const ref = db.doc("reviews/" + myId);
+      if (myDocExists) await ref.update({ items: { [id]: entry }, updatedAt: entry.at });
+      else { const cur0 = reviews[myId] || {}; await ref.set({ items: { ...cur0, [id]: entry }, updatedAt: entry.at }); myDocExists = true; }
+    }).then(() => {
+      reviews[myId] = { ...(reviews[myId] || {}), [id]: entry };
+      draft = null;
+      if (advance && cur < view.length - 1) go(cur + 1); else applyFilters();
+    }).catch(e => {
+      stateEl.textContent = e && e.code === "quota_exceeded" ? "The review store is full. Ask the owner to clear old reviews."
+        : e && e.code === "invalid_argument" ? "Your access doesn't allow saving reviews." : "Couldn't save. Check your connection and try again.";
+      if (e && e.code === "invalid_argument") { canWrite = false; }
+    });
+  }
+
+  // ---- keyboard ----
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("textarea, input, select") || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "ArrowRight" || e.key === "j") { go(cur + 1); e.preventDefault(); }
+    else if (e.key === "ArrowLeft" || e.key === "k") { go(cur - 1); e.preventDefault(); }
+    else if (["1", "2", "3"].includes(e.key)) { const b = document.querySelectorAll(".choice")[Number(e.key) - 1]; if (b) b.click(); }
+  });
+  $("f-part").onchange = () => { store.set("ezpz-f-group", $("f-part").value); applyFilters(); };
+  $("f-status").onchange = () => { store.set("ezpz-f-status", $("f-status").value); applyFilters(); };
+
+  // ---- boot ----
+  async function loadItems() {
+    try {
+      const r = await fetch("review-items.json"); if (!r.ok) throw new Error(r.status);
+      items = await r.json();
+      const saved = store.get("ezpz-cur", null);
+      applyFilters();
+      const i = view.findIndex(it => it.item_id === saved); if (i >= 0) go(i);
+    } catch { $("card").replaceChildren(el("div", "empty", "Couldn't load the item list. Reload the page to try again.")); }
+  }
+
+  async function connect() {
+    user = await window.claude?.use?.("user") ?? null;
+    db = await window.claude?.use?.("db") ?? null;
+    const me = user ? await user.me() : null;
+    myId = me && me.id;
+    const who = $("who"); who.replaceChildren();
+    if (me && myId) { const img = el("img"); img.alt = ""; img.src = me.avatarUrl; who.append(img, el("span", null, `Reviewing as ${me.name || "you"}`)); }
+    else who.textContent = "Read-only";
+    if (!db || !myId) { banner("You can read every item, but saving reviews needs a signed-in claude.ai account with access to this page."); renderList(); return; }
+    const w = user ? await user.can("data.write") : null;
+    canWrite = w !== false;
+    let loaded = false;
+    const timer = setTimeout(() => { if (!loaded) banner("Reviews can't be reached yet. Items still load; saved reviews will appear when the connection returns.", "warn"); }, 10000);
+    db.collection("reviews").onSnapshot(async (snap) => {
+      const next = {};
+      snap.docs.forEach(d => { const data = d.data() || {}; next[d.id] = data.items || {}; if (d.id === myId) myDocExists = true; });
+      // keep my own just-saved entries if the snapshot is older
+      if (reviews[myId] && !next[myId]) next[myId] = reviews[myId];
+      reviews = next;
+      if (!snap.metadata.fromCache) { loaded = true; clearTimeout(timer); banner(""); }
+      const ids = Object.keys(reviews).filter(id => id !== myId);
+      if (ids.length) { try { profiles = await user.profiles(ids); } catch {} }
+      const keepDraft = draft; applyFilters(); draft = keepDraft;
+    }, () => { loaded = true; clearTimeout(timer); banner("The review store stopped responding. Reload the page to reconnect.", "warn"); });
+    renderList();
+  }
+
+  loadItems().then(connect);
+})();
+</script>

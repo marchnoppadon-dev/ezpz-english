@@ -1,0 +1,444 @@
+{
+  "set_id": "FND-L05-P",
+  "lesson": "L05",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "FND-L05-P01",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "office_meetings",
+      "stem": "The marketing team ______ the new product last Tuesday.",
+      "options": {
+        "A": "launch",
+        "B": "launched",
+        "C": "will launch",
+        "D": "launches"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "last Tuesday บอกอดีต ใช้ past simple: launched",
+      "distractor_notes_th": {
+        "A": "ช่อง 1 ใช้กับปัจจุบัน",
+        "C": "will ใช้กับอนาคต",
+        "D": "เติม s ใช้กับปัจจุบัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P02",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "travel_hotels",
+      "stem": "The hotel shuttle bus ______ guests to the airport every hour.",
+      "options": {
+        "A": "take",
+        "B": "taking",
+        "C": "takes",
+        "D": "taken"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "every hour บอกสิ่งที่ทำเป็นประจำ ใช้ present simple ประธานเอกพจน์ (bus) จึงเติม s: takes",
+      "distractor_notes_th": {
+        "A": "ประธานเอกพจน์ต้องเติม s",
+        "B": "V-ing ใช้เป็นกริยาหลักไม่ได้ถ้าไม่มี is",
+        "D": "V3 ใช้เป็นกริยาหลักไม่ได้ถ้าไม่มี has/is"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P03",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "purchasing_orders",
+      "stem": "We ______ the order to your office tomorrow morning.",
+      "options": {
+        "A": "will deliver",
+        "B": "delivered",
+        "C": "have delivered",
+        "D": "delivering"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "tomorrow บอกอนาคต ใช้ will + V1",
+      "distractor_notes_th": {
+        "B": "อดีต",
+        "C": "present perfect ใช้กับ tomorrow ไม่ได้",
+        "D": "ขาดกริยาช่วย"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P04",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "technology_it",
+      "stem": "The IT team ______ the new software at the moment.",
+      "options": {
+        "A": "install",
+        "B": "installed",
+        "C": "has installed",
+        "D": "is installing"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "C": "grammar"
+      },
+      "rationale_th": "at the moment = ตอนนี้ ใช้ present continuous: is installing",
+      "distractor_notes_th": {
+        "A": "ประธาน team เป็นเอกพจน์ และไม่บอกว่ากำลังทำ",
+        "B": "อดีต",
+        "C": "ทำเสร็จแล้ว ไม่เข้ากับ at the moment"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P05",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "hr_recruiting",
+      "stem": "Ms. Kim ______ at the company since 2019.",
+      "options": {
+        "A": "works",
+        "B": "worked",
+        "C": "has worked",
+        "D": "will work"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "since 2019 = ตั้งแต่ปี 2019 จนถึงตอนนี้ ใช้ present perfect: has worked",
+      "distractor_notes_th": {
+        "A": "ไม่บอกช่วงเวลาต่อเนื่อง",
+        "B": "past simple ใช้กับ since ไม่ได้",
+        "D": "อนาคต"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P06",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "shipping_logistics",
+      "stem": "All packages ______ before they leave the warehouse.",
+      "options": {
+        "A": "inspect",
+        "B": "inspecting",
+        "C": "are inspecting",
+        "D": "are inspected"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "C": "grammar"
+      },
+      "rationale_th": "กล่องพัสดุเป็นสิ่งที่ถูกตรวจ จึงใช้ passive: are inspected",
+      "distractor_notes_th": {
+        "A": "active: กล่องตรวจเองไม่ได้",
+        "B": "ขาดกริยาช่วย",
+        "C": "active: กล่องกำลังตรวจ ความหมายผิด"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P07",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "dining_catering",
+      "stem": "Please call the restaurant when you ______ at the station.",
+      "options": {
+        "A": "arrive",
+        "B": "will arrive",
+        "C": "arrived",
+        "D": "arriving"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "หลัง when ที่พูดถึงอนาคต ใช้ present simple ไม่ใช้ will: when you arrive",
+      "distractor_notes_th": {
+        "B": "หลัง when/after/before ห้ามใช้ will",
+        "C": "อดีต",
+        "D": "ขาดกริยาช่วย"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P08",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "finance_budget",
+      "stem": "Sales ______ by 12 percent in the third quarter of last year.",
+      "options": {
+        "A": "rise",
+        "B": "rose",
+        "C": "have risen",
+        "D": "will rise"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "last year บอกอดีตที่จบแล้ว ใช้ past simple: rose (rise - rose - risen)",
+      "distractor_notes_th": {
+        "A": "ปัจจุบัน",
+        "C": "present perfect ใช้กับเวลาในอดีตที่ระบุชัดไม่ได้",
+        "D": "อนาคต"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P09",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_facilities",
+      "stem": "So far this year, the company ______ three new branches.",
+      "options": {
+        "A": "opens",
+        "B": "opened",
+        "C": "will open",
+        "D": "has opened"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "C": "grammar"
+      },
+      "rationale_th": "so far this year = ถึงตอนนี้ในปีนี้ (ยังไม่จบ) ใช้ present perfect: has opened",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่สิ่งที่ทำเป็นประจำ",
+        "B": "past simple ไม่เข้ากับ so far",
+        "C": "อนาคต"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P10",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "manufacturing",
+      "stem": "The new safety rules ______ to all factory workers next week.",
+      "options": {
+        "A": "will be explained",
+        "B": "will explain",
+        "C": "explained",
+        "D": "are explaining"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "กฎถูกอธิบาย (passive) ในอนาคต (next week): will be explained",
+      "distractor_notes_th": {
+        "B": "active: กฎอธิบายเองไม่ได้",
+        "C": "อดีต",
+        "D": "active และเป็นปัจจุบัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P11",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "customer_service",
+      "stem": "While the manager ______ with a customer, the phone rang.",
+      "options": {
+        "A": "talked",
+        "B": "is talking",
+        "C": "was talking",
+        "D": "talks"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "grammar",
+        "B": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "เหตุการณ์ที่กำลังเกิดในอดีตแล้วมีอีกเหตุการณ์แทรก (the phone rang) ใช้ past continuous: was talking",
+      "distractor_notes_th": {
+        "A": "ไม่บอกว่ากำลังทำอยู่ตอนนั้น",
+        "B": "ปัจจุบัน ไม่เข้ากับ rang",
+        "D": "ปัจจุบัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P12",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "marketing_sales",
+      "stem": "The results of the customer survey ______ at yesterday's meeting.",
+      "options": {
+        "A": "presented",
+        "B": "were presented",
+        "C": "have presented",
+        "D": "are presenting"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "ผลสำรวจถูกนำเสนอ (passive) เมื่อวาน (อดีต): were presented",
+      "distractor_notes_th": {
+        "A": "active: ผลสำรวจนำเสนอเองไม่ได้",
+        "C": "active และไม่ใช่อดีต",
+        "D": "active และเป็นปัจจุบัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P13",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "housing_property",
+      "stem": "The building ______ by the city inspector twice since it opened.",
+      "options": {
+        "A": "has been inspected",
+        "B": "inspected",
+        "C": "was inspecting",
+        "D": "inspects"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "since + ถูกตรวจ (มี by the city inspector) ใช้ present perfect passive: has been inspected",
+      "distractor_notes_th": {
+        "B": "active และ past simple ใช้กับ since ไม่ได้",
+        "C": "active: ตึกตรวจเองไม่ได้",
+        "D": "active ปัจจุบัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L05-P14",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "tense_voice_agreement",
+      "rule": "T1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "health_clinic",
+      "stem": "The clinic usually ______ at 8 a.m., but on holidays the doors stay closed until ten.",
+      "options": {
+        "A": "open",
+        "B": "opens",
+        "C": "opened",
+        "D": "is opening"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "grammar",
+        "C": "grammar",
+        "D": "grammar"
+      },
+      "rationale_th": "usually บอกสิ่งที่เป็นประจำ ใช้ present simple ประธานเอกพจน์: opens",
+      "distractor_notes_th": {
+        "A": "ต้องเติม s",
+        "C": "อดีต ไม่เข้ากับ usually และประโยคหลังที่เป็นปัจจุบัน",
+        "D": "กำลังเกิดขึ้น ไม่ใช่ประจำ"
+      },
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

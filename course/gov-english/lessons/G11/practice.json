@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G11-P",
+  "lesson": "G11",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G11-P01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Sorry to keep you waiting.\nB: ______",
+      "options": {
+        "A": "That's all right.",
+        "B": "You're welcome.",
+        "C": "Same to you.",
+        "D": "Help yourself."
+      },
+      "key": "A",
+      "rationale_th": "A ขอโทษที่ให้รอ ตอบรับคำขอโทษ That's all right",
+      "distractor_notes_th": {
+        "B": "ตอบคำขอบคุณ",
+        "C": "ตอบคำอวยพร",
+        "D": "เชิญหยิบอาหาร"
+      },
+      "trick_th": "Sorry → That's all right / Never mind (G02 กฎ C2)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P02",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The governor ______ the new hospital two weeks ago.",
+      "options": {
+        "A": "opens",
+        "B": "opened",
+        "C": "has opened",
+        "D": "will open"
+      },
+      "key": "B",
+      "rationale_th": "two weeks ago บอกอดีต ใช้ past simple: opened",
+      "distractor_notes_th": {
+        "A": "ปัจจุบัน ขัดกับ ago",
+        "C": "has + V3 ใช้กับ ago ไม่ได้",
+        "D": "อนาคต ขัดกับ ago"
+      },
+      "trick_th": "ago → V2 (G03 กฎ T2)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Please ______ your application before 30 April.",
+      "options": {
+        "A": "apply",
+        "B": "approve",
+        "C": "submit",
+        "D": "receive"
+      },
+      "key": "C",
+      "rationale_th": "ผู้สมัครยื่น (submit) ใบสมัคร",
+      "distractor_notes_th": {
+        "A": "apply ใช้กับ for (apply for a job) ไม่ใช้กับ application",
+        "B": "อนุมัติเป็นงานของหน่วยงาน",
+        "D": "รับเป็นงานของหน่วยงาน"
+      },
+      "trick_th": "submit + application / documents = ยื่น (G05 กฎ V1)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Can I speak to Khun Lek?\nB: ______ Who's calling, please?",
+      "options": {
+        "A": "She's not here. Goodbye.",
+        "B": "You have the wrong number.",
+        "C": "I'm Khun Lek's phone.",
+        "D": "Hold on a moment."
+      },
+      "key": "D",
+      "rationale_th": "B ถามต่อว่าใครโทรมา แปลว่ากำลังจะโอนสาย จึงบอกให้รอ",
+      "distractor_notes_th": {
+        "A": "บอกลาแล้วจะถามชื่อต่อไม่ได้",
+        "B": "โทรผิดก็ไม่ต้องถามชื่อ",
+        "C": "ไม่ใช่ประโยคที่ใช้จริง"
+      },
+      "trick_th": "ประโยคหลังช่อง Who's calling? = กำลังรับเรื่อง → Hold on (G07 กฎ C7)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P05",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The list of successful candidates ______ been posted on the website.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
+      },
+      "key": "A",
+      "rationale_th": "ประธานจริงคือ The list (เอกพจน์) จึงใช้ has",
+      "distractor_notes_th": {
+        "B": "ผันตาม candidates ในวลีคั่น",
+        "C": "are ใช้กับ been ไม่ได้",
+        "D": "were ใช้กับ been ไม่ได้"
+      },
+      "trick_th": "ตัด of successful candidates ออก → The list → has (G04 กฎ SV1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The ceremony was called off because of the flood.\nThe word \"called off\" is closest in meaning to ______.",
+      "options": {
+        "A": "postponed",
+        "B": "cancelled",
+        "C": "held",
+        "D": "moved"
+      },
+      "key": "B",
+      "rationale_th": "call off = ยกเลิก",
+      "distractor_notes_th": {
+        "A": "postponed = เลื่อน คือ put off",
+        "C": "held = จัดขึ้น ตรงข้าม",
+        "D": "moved = ย้าย"
+      },
+      "trick_th": "call off = cancel · put off = postpone (G09 กฎ PH)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P07",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Would you mind closing the window?\nB: ______",
+      "options": {
+        "A": "Yes, I'd mind.",
+        "B": "Yes, please.",
+        "C": "Not at all.",
+        "D": "No, I won't."
+      },
+      "key": "C",
+      "rationale_th": "ยอมปิดหน้าต่างต้องตอบ Not at all (ไม่รังเกียจ)",
+      "distractor_notes_th": {
+        "A": "Yes = รังเกียจ และไม่ใช่สำนวน",
+        "B": "ใช้ตอบรับคำเสนอ",
+        "D": "won't = จะไม่ทำ ปฏิเสธไม่สุภาพ"
+      },
+      "trick_th": "Would you mind → ยอม = No / Not at all ตัด Yes ทั้งหมด (G02 กฎ C5)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P08",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If the documents ______ correct, we will issue your license today.",
+      "options": {
+        "A": "will be",
+        "B": "were",
+        "C": "had been",
+        "D": "are"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลักใช้ will จึงเป็น if แบบที่ 1 ประโยค if ใช้ present: are",
+      "distractor_notes_th": {
+        "A": "ห้ามใช้ will ในประโยค if",
+        "B": "ใช้คู่กับ would",
+        "C": "ใช้คู่กับ would have"
+      },
+      "trick_th": "อีกประโยคมี will → if + present (G08 กฎ IF1)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P09",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The ______ of yesterday's meeting will be sent to all participants.",
+      "options": {
+        "A": "minutes",
+        "B": "agenda",
+        "C": "quorum",
+        "D": "chair"
+      },
+      "key": "A",
+      "rationale_th": "สิ่งที่ส่งหลังประชุมเมื่อวานคือรายงานการประชุม minutes",
+      "distractor_notes_th": {
+        "B": "วาระส่งก่อนประชุม ไม่ใช่หลัง",
+        "C": "องค์ประชุมส่งให้คนไม่ได้",
+        "D": "ประธานส่งให้คนไม่ได้"
+      },
+      "trick_th": "yesterday's meeting (ประชุมไปแล้ว) → minutes ส่วน agenda ใช้ก่อนประชุม (G05 กฎ V3)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P10",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The officer ______ signature is on the form must be contacted.",
+      "options": {
+        "A": "who",
+        "B": "whose",
+        "C": "which",
+        "D": "whom"
+      },
+      "key": "B",
+      "rationale_th": "หลังช่องเป็นคำนาม signature จึงใช้ whose",
+      "distractor_notes_th": {
+        "A": "who ตามด้วยกริยา",
+        "C": "which ใช้กับสิ่งของ",
+        "D": "whom ตามด้วยประธาน+กริยา"
+      },
+      "trick_th": "หลังช่องเป็นคำนาม → whose (G08 กฎ RC)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P11",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C11",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: How about going to the seminar together?\nB: ______ I have another appointment.",
+      "options": {
+        "A": "Good idea.",
+        "B": "Because I'm busy.",
+        "C": "I'm afraid I can't.",
+        "D": "I've been there."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่ามีนัดอื่น จึงปฏิเสธสุภาพ",
+      "distractor_notes_th": {
+        "A": "ตอบรับ ขัดกับประโยคหลัง",
+        "B": "How about ไม่ได้ถามเหตุผล",
+        "D": "ไม่ได้ตอบคำชวน"
+      },
+      "trick_th": "ประโยคหลังช่องมีธุระ → ปฏิเสธสุภาพ (G07 กฎ C11)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P12",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "All complaints ______ within seven working days.",
+      "options": {
+        "A": "answer",
+        "B": "are answering",
+        "C": "will answer",
+        "D": "will be answered"
+      },
+      "key": "D",
+      "rationale_th": "คำร้องเรียนถูกตอบ (ไม่ได้ตอบเอง) และหลังช่องไม่มีกรรม จึงใช้ will be answered",
+      "distractor_notes_th": {
+        "A": "active",
+        "B": "active",
+        "C": "active"
+      },
+      "trick_th": "หลังช่องไม่มีกรรม + ประธานเป็นสิ่งของ → be + V3 (G04 กฎ PV1–PV2)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P13",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The instructions were so ambiguous that each officer understood them differently.\nThe word \"ambiguous\" is closest in meaning to ______.",
+      "options": {
+        "A": "unclear",
+        "B": "short",
+        "C": "strict",
+        "D": "official"
+      },
+      "key": "A",
+      "rationale_th": "each officer understood them differently บอกว่าคำสั่งตีความได้หลายแบบ ambiguous = กำกวม ไม่ชัดเจน",
+      "distractor_notes_th": {
+        "B": "สั้นไม่ได้ทำให้เข้าใจต่างกันเสมอไป",
+        "C": "เข้มงวดไม่ได้ทำให้เข้าใจต่างกัน",
+        "D": "เป็นทางการไม่ได้ทำให้เข้าใจต่างกัน"
+      },
+      "trick_th": "so ... that + ผลลัพธ์ (เข้าใจต่างกัน) อธิบายคำนั้น (G09 กฎ CX)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-P14",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Visitors ______ wear a uniform, but they must wear polite clothes.",
+      "options": {
+        "A": "must",
+        "B": "don't have to",
+        "C": "should",
+        "D": "have to"
+      },
+      "key": "B",
+      "rationale_th": "but บอกว่าสองส่วนขัดกัน: ส่วนหลังต้องแต่งสุภาพ ส่วนแรกจึงเป็นไม่จำเป็นต้องใส่เครื่องแบบ",
+      "distractor_notes_th": {
+        "A": "ต้องใส่ ไม่ขัดกับส่วนหลัง จึงใช้ but ไม่ได้",
+        "C": "ควรใส่ ไม่ขัดกับส่วนหลัง",
+        "D": "ต้องใส่ ไม่ขัดกับส่วนหลัง"
+      },
+      "trick_th": "but → ส่วนแรกต้องตรงข้ามกับ must ในส่วนหลัง = don't have to (G08 กฎ MD)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

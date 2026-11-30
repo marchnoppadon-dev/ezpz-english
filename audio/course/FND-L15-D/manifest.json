@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L15-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L15-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "We need fifteen boxes of paper.",
+      "file": "FND-L15-D01.mp3",
+      "slow_file": "FND-L15-D01_slow.mp3",
+      "sec": 2.52,
+      "slow_sec": 3.12
+    },
+    {
+      "id": "FND-L15-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "The bus leaves at four thirty.",
+      "file": "FND-L15-D02.mp3",
+      "slow_file": "FND-L15-D02_slow.mp3",
+      "sec": 2.66,
+      "slow_sec": 3.3
+    },
+    {
+      "id": "FND-L15-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "About fifty people signed up.",
+      "file": "FND-L15-D03.mp3",
+      "slow_file": "FND-L15-D03_slow.mp3",
+      "sec": 2.83,
+      "slow_sec": 3.51
+    },
+    {
+      "id": "FND-L15-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "Her office is in room thirteen.",
+      "file": "FND-L15-D04.mp3",
+      "slow_file": "FND-L15-D04_slow.mp3",
+      "sec": 2.83,
+      "slow_sec": 3.51
+    },
+    {
+      "id": "FND-L15-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Tickets are forty dollars each.",
+      "file": "FND-L15-D05.mp3",
+      "slow_file": "FND-L15-D05_slow.mp3",
+      "sec": 2.4,
+      "slow_sec": 2.97
+    },
+    {
+      "id": "FND-L15-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "The sale ends on the eighteenth.",
+      "file": "FND-L15-D06.mp3",
+      "slow_file": "FND-L15-D06_slow.mp3",
+      "sec": 2.74,
+      "slow_sec": 3.39
+    },
+    {
+      "id": "FND-L15-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "The trip takes ninety minutes.",
+      "file": "FND-L15-D07.mp3",
+      "slow_file": "FND-L15-D07_slow.mp3",
+      "sec": 2.95,
+      "slow_sec": 3.66
+    },
+    {
+      "id": "FND-L15-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "We ordered sixteen chairs.",
+      "file": "FND-L15-D08.mp3",
+      "slow_file": "FND-L15-D08_slow.mp3",
+      "sec": 2.64,
+      "slow_sec": 3.27
+    },
+    {
+      "id": "FND-L15-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "The rent is twelve hundred dollars a month.",
+      "file": "FND-L15-D09.mp3",
+      "slow_file": "FND-L15-D09_slow.mp3",
+      "sec": 2.69,
+      "slow_sec": 3.33
+    },
+    {
+      "id": "FND-L15-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Groups of ten or more get a twenty percent discount.",
+      "file": "FND-L15-D10.mp3",
+      "slow_file": "FND-L15-D10_slow.mp3",
+      "sec": 3.91,
+      "slow_sec": 4.86
+    },
+    {
+      "id": "FND-L15-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Last month we ordered ten, but let's get fifteen this time.",
+      "file": "FND-L15-D11.mp3",
+      "slow_file": "FND-L15-D11_slow.mp3",
+      "sec": 4.68,
+      "slow_sec": 5.82
+    },
+    {
+      "id": "FND-L15-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Actually, the meeting was moved to room five.",
+      "file": "FND-L15-D12.mp3",
+      "slow_file": "FND-L15-D12_slow.mp3",
+      "sec": 2.98,
+      "slow_sec": 3.69
+    },
+    {
+      "id": "FND-L15-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "The ten o'clock ferry is fully booked.",
+      "file": "FND-L15-D13.mp3",
+      "slow_file": "FND-L15-D13_slow.mp3",
+      "sec": 2.86,
+      "slow_sec": 3.54
+    },
+    {
+      "id": "FND-L15-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "We'll take the next one instead.",
+      "file": "FND-L15-D14.mp3",
+      "slow_file": "FND-L15-D14_slow.mp3",
+      "sec": 2.28,
+      "slow_sec": 2.82
+    },
+    {
+      "id": "FND-L15-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Please have it delivered by Wednesday.",
+      "file": "FND-L15-D15.mp3",
+      "slow_file": "FND-L15-D15_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L15-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Daniel, could you choose four people from your shift?",
+      "file": "FND-L15-D16.mp3",
+      "slow_file": "FND-L15-D16_slow.mp3",
+      "sec": 3.17,
+      "slow_sec": 3.93
+    },
+    {
+      "id": "FND-L15-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "They switched floors with the design company.",
+      "file": "FND-L15-D17.mp3",
+      "slow_file": "FND-L15-D17_slow.mp3",
+      "sec": 3.02,
+      "slow_sec": 3.75
+    },
+    {
+      "id": "FND-L15-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "The tour guide isn't meeting us until noon.",
+      "file": "FND-L15-D18.mp3",
+      "slow_file": "FND-L15-D18_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L15-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Our travel costs were thirty percent higher than planned.",
+      "file": "FND-L15-D19.mp3",
+      "slow_file": "FND-L15-D19_slow.mp3",
+      "sec": 4.18,
+      "slow_sec": 5.19
+    },
+    {
+      "id": "FND-L15-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Flights should be booked at least three weeks in advance.",
+      "file": "FND-L15-D20.mp3",
+      "slow_file": "FND-L15-D20_slow.mp3",
+      "sec": 3.12,
+      "slow_sec": 3.87
+    }
+  ]
+}

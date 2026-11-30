@@ -1,0 +1,420 @@
+{
+  "set_id": "STR-S05-P",
+  "lesson": "S05",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S05-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W2",
+      "prompt_text": "Where is the restroom?",
+      "responses": {
+        "A": "Down the hall on the left.",
+        "B": "Yes, it is. It's very clean.",
+        "C": "At ten o'clock in the morning."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Where ถามสถานที่",
+      "distractor_notes_th": {
+        "B": "คำถาม Where ตอบ Yes ไม่ได้",
+        "C": "ตอบเวลา"
+      },
+      "trick_th": "Where → สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W4",
+      "prompt_text": "Who is your manager?",
+      "responses": {
+        "A": "In the sales department.",
+        "B": "Ms. Tanaka.",
+        "C": "Every Monday."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Who ถามคน ตอบชื่อ",
+      "distractor_notes_th": {
+        "A": "ตอบแผนก (Where)",
+        "C": "ตอบความถี่"
+      },
+      "trick_th": "Who → ชื่อคน / ตำแหน่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W3",
+      "prompt_text": "When is the next bus?",
+      "responses": {
+        "A": "By bus.",
+        "B": "At the bus stop.",
+        "C": "In ten minutes."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "When ถามเวลา ตอบอีก 10 นาที",
+      "distractor_notes_th": {
+        "A": "ทวนคำ bus ตอบวิธีเดินทาง",
+        "B": "ทวนคำ bus ตอบสถานที่"
+      },
+      "trick_th": "When → เวลา ตัวที่ทวนคำ bus เป็นตัวลวง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W1",
+      "prompt_text": "What do you do?",
+      "responses": {
+        "A": "I'm an accountant.",
+        "B": "I'm fine, thanks.",
+        "C": "I do it every day."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "What do you do? = ทำงานอะไร ตอบอาชีพ",
+      "distractor_notes_th": {
+        "B": "ตอบ How are you?",
+        "C": "ทวนคำ do ไม่ได้บอกอาชีพ"
+      },
+      "trick_th": "What do you do? = ถามอาชีพ จำเป็นวลี",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W5",
+      "prompt_text": "Why are you late?",
+      "responses": {
+        "A": "Yes, I am. I'm very sorry.",
+        "B": "Because the traffic was bad.",
+        "C": "At nine thirty this morning."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Why ถามเหตุผล ตอบ Because",
+      "distractor_notes_th": {
+        "A": "คำถาม Why ตอบ Yes ไม่ได้",
+        "C": "ตอบเวลา"
+      },
+      "trick_th": "Why → Because / Because of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W5",
+      "prompt_text": "How do you get to work?",
+      "responses": {
+        "A": "About an hour.",
+        "B": "Every morning.",
+        "C": "By motorbike."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "How ถามวิธี ตอบโดยมอเตอร์ไซค์",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา (How long)",
+        "B": "ตอบความถี่ (How often)"
+      },
+      "trick_th": "How do you get to...? → By + พาหนะ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W4",
+      "prompt_text": "Who wrote this report?",
+      "responses": {
+        "A": "Sam did.",
+        "B": "It's very long.",
+        "C": "Yesterday afternoon."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Who ถามคน ตอบ Sam did",
+      "distractor_notes_th": {
+        "B": "ตอบลักษณะรายงาน",
+        "C": "ตอบเวลา"
+      },
+      "trick_th": "Who → ชื่อคน (+ did / does)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W2",
+      "prompt_text": "Where do you live?",
+      "responses": {
+        "A": "For five years.",
+        "B": "Near the station.",
+        "C": "I love it."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Where ถามที่อยู่ ตอบใกล้สถานี",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา",
+        "C": "ตอบความรู้สึก"
+      },
+      "trick_th": "Where → near / next to / in + สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_which",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W1",
+      "prompt_text": "Which room is the meeting in?",
+      "responses": {
+        "A": "At two o'clock.",
+        "B": "The manager.",
+        "C": "Room 305."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "Which room ถามว่าห้องไหน ตอบห้อง 305",
+      "distractor_notes_th": {
+        "A": "ตอบเวลา",
+        "B": "ตอบคน"
+      },
+      "trick_th": "Which + คำนาม → เลือกอันใดอันหนึ่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W3",
+      "prompt_text": "What time do you finish work?",
+      "responses": {
+        "A": "Usually at six.",
+        "B": "In the office.",
+        "C": "Since 2020."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "What time ถามเวลา ตอบปกติหกโมง",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่",
+        "C": "ตอบตั้งแต่ปีไหน"
+      },
+      "trick_th": "What time → at + เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_whose",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W4",
+      "prompt_text": "Whose phone is this?",
+      "responses": {
+        "A": "It's new.",
+        "B": "I think it's Mai's.",
+        "C": "Call me later."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Whose ถามเจ้าของ ตอบของ Mai",
+      "distractor_notes_th": {
+        "A": "ตอบลักษณะ",
+        "C": "ทวนเรื่องโทรศัพท์ ไม่ได้ตอบ"
+      },
+      "trick_th": "Whose → ชื่อ + 's / mine / his",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W1",
+      "prompt_text": "What's the Wi-Fi password?",
+      "responses": {
+        "A": "Yes, we have Wi-Fi.",
+        "B": "It's very fast.",
+        "C": "It's on the card by the door."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ถามรหัส Wi-Fi ตอบอ้อมว่าดูที่การ์ดข้างประตู",
+      "distractor_notes_th": {
+        "A": "คำถาม What ตอบ Yes ไม่ได้",
+        "B": "ตอบความเร็ว ไม่ใช่รหัส"
+      },
+      "trick_th": "บางครั้งคำตอบที่ถูกบอกว่าหาข้อมูลได้ที่ไหน (ตอบอ้อม) ให้ตัดตัวที่ผิดแบบชัดเจนก่อน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W5",
+      "prompt_text": "Why is the office closed today?",
+      "responses": {
+        "A": "It's a public holiday.",
+        "B": "At eight a.m.",
+        "C": "Yes, it is."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Why ถามเหตุผล ตอบว่าเป็นวันหยุดราชการ (ไม่มี Because ก็ได้)",
+      "distractor_notes_th": {
+        "B": "ตอบเวลา",
+        "C": "คำถาม Why ตอบ Yes ไม่ได้"
+      },
+      "trick_th": "Why → เหตุผล บางครั้งไม่มีคำว่า Because",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-P14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W2",
+      "prompt_text": "Where can I buy a ticket?",
+      "responses": {
+        "A": "Two tickets, please.",
+        "B": "At the machine over there.",
+        "C": "It costs 50 baht."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Where ถามสถานที่ซื้อตั๋ว",
+      "distractor_notes_th": {
+        "A": "ทวนคำ ticket บอกจำนวน",
+        "C": "ตอบราคา (How much)"
+      },
+      "trick_th": "Where → สถานที่ ตัวที่ทวนคำ ticket เป็นตัวลวง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

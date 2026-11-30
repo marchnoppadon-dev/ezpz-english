@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K04-P",
+  "lesson": "K04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K04-P01",
+      "section": "grammar",
+      "question_type": "passive_future",
+      "rule": "PV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "will be introduced",
+        "B": "will introduce",
+        "C": "is introducing",
+        "D": "has introduced"
+      },
+      "key": "A",
+      "rationale_th": "หลักสูตรถูกนำมาใช้ (ถูกกระทำ) ในอนาคต will be + V3",
+      "distractor_notes_th": {
+        "B": "active: หลักสูตรนำตัวเองมาใช้ไม่ได้",
+        "C": "active และกาลไม่ตรง",
+        "D": "active และขัดกับ next year"
+      },
+      "trick_th": "ประธานทำเองไม่ได้ → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The new curriculum ______ next year."
+    },
+    {
+      "item_id": "KRU-K04-P02",
+      "section": "grammar",
+      "question_type": "passive_modal",
+      "rule": "PV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "mark",
+        "B": "marked",
+        "C": "be marked",
+        "D": "be marking"
+      },
+      "key": "C",
+      "rationale_th": "กระดาษคำตอบถูกตรวจ modal + be + V3",
+      "distractor_notes_th": {
+        "A": "active: กระดาษตรวจเองไม่ได้",
+        "B": "must ตามด้วย V1 เท่านั้น",
+        "D": "be + V-ing เป็นผู้ทำ"
+      },
+      "trick_th": "modal + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The exam papers must ______ before Friday."
+    },
+    {
+      "item_id": "KRU-K04-P03",
+      "section": "grammar",
+      "question_type": "causative_have",
+      "rule": "PV2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "repair",
+        "B": "repaired",
+        "C": "to repair",
+        "D": "repairing"
+      },
+      "key": "B",
+      "rationale_th": "have + สิ่งของ + V3 = ให้คนอื่นทำให้",
+      "distractor_notes_th": {
+        "A": "V1 ใช้เมื่อหลัง have เป็นคน",
+        "C": "have ไม่ตามด้วย to V",
+        "D": "V-ing ไม่ใช้ในความหมายนี้"
+      },
+      "trick_th": "have + สิ่งของ → V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I had my laptop ______ by the IT technician yesterday."
+    },
+    {
+      "item_id": "KRU-K04-P04",
+      "section": "grammar",
+      "question_type": "let_make",
+      "rule": "PV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "choose",
+        "B": "to choose",
+        "C": "choosing",
+        "D": "chose"
+      },
+      "key": "A",
+      "rationale_th": "let + คน + V1",
+      "distractor_notes_th": {
+        "B": "let ไม่ตามด้วย to V",
+        "C": "let ไม่ตามด้วย V-ing",
+        "D": "ใช้ V2 หลัง let ไม่ได้"
+      },
+      "trick_th": "make / let + คน → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The teacher let the students ______ their own topics."
+    },
+    {
+      "item_id": "KRU-K04-P05",
+      "section": "grammar",
+      "question_type": "passive_reporting",
+      "rule": "PV3",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "having",
+        "B": "to have",
+        "C": "has",
+        "D": "to having"
+      },
+      "key": "B",
+      "rationale_th": "ประธาน + is said to + V1",
+      "distractor_notes_th": {
+        "A": "is said ไม่ตามด้วย V-ing",
+        "C": "ซ้อนกริยาแท้",
+        "D": "to + V-ing ผิดโครงสร้าง"
+      },
+      "trick_th": "is said / believed / thought → to V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The school is said ______ the best English programme in the province."
+    },
+    {
+      "item_id": "KRU-K04-P06",
+      "section": "grammar",
+      "question_type": "verb_to_v",
+      "rule": "VP1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "postponing",
+        "B": "postpone",
+        "C": "postponed",
+        "D": "to postpone"
+      },
+      "key": "D",
+      "rationale_th": "decide + to V",
+      "distractor_notes_th": {
+        "A": "decide ไม่ตามด้วย V-ing",
+        "B": "ขาด to",
+        "C": "V3 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "decide / plan / agree / refuse → to V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The principal has decided ______ the sports day until December."
+    },
+    {
+      "item_id": "KRU-K04-P07",
+      "section": "grammar",
+      "question_type": "verb_ing",
+      "rule": "VP1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "to ask",
+        "B": "ask",
+        "C": "asked",
+        "D": "asking"
+      },
+      "key": "D",
+      "rationale_th": "avoid + V-ing",
+      "distractor_notes_th": {
+        "A": "avoid ไม่ตามด้วย to V",
+        "B": "ขาดรูปที่ถูกต้อง",
+        "C": "V3 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "avoid / enjoy / finish / suggest → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Many students avoid ______ questions in front of the class."
+    },
+    {
+      "item_id": "KRU-K04-P08",
+      "section": "grammar",
+      "question_type": "remember_to",
+      "rule": "VP2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "signing",
+        "B": "to sign",
+        "C": "sign",
+        "D": "signed"
+      },
+      "key": "B",
+      "rationale_th": "remember + to V = อย่าลืมทำ (สิ่งที่ต้องทำในอนาคต)",
+      "distractor_notes_th": {
+        "A": "remember + V-ing = จำได้ว่าเคยทำ ขัดกับ before you leave",
+        "C": "ขาด to",
+        "D": "V3 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "สิ่งที่ต้องทำต่อไป → to V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please remember ______ the attendance sheet before you leave."
+    },
+    {
+      "item_id": "KRU-K04-P09",
+      "section": "grammar",
+      "question_type": "remember_ing",
+      "rule": "VP2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "to learn",
+        "B": "learn",
+        "C": "learning",
+        "D": "learned"
+      },
+      "key": "C",
+      "rationale_th": "remember + V-ing = จำได้ว่าเคยทำในอดีต (in primary school)",
+      "distractor_notes_th": {
+        "A": "remember to V = อย่าลืมทำ ขัดกับเรื่องในอดีต",
+        "B": "ขาดรูปที่ถูกต้อง",
+        "D": "V2 ไม่ตามหลัง remember โดยตรง"
+      },
+      "trick_th": "เรื่องในอดีตที่ทำไปแล้ว → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I remember ______ this poem in primary school; it was my first English poem."
+    },
+    {
+      "item_id": "KRU-K04-P10",
+      "section": "grammar",
+      "question_type": "be_used_to",
+      "rule": "VP3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "speak",
+        "B": "spoke",
+        "C": "speaking",
+        "D": "be speaking"
+      },
+      "key": "C",
+      "rationale_th": "be used to + V-ing = คุ้นเคยกับ (to เป็นบุพบท)",
+      "distractor_notes_th": {
+        "A": "be used to ไม่ตามด้วย V1",
+        "B": "V2 ไม่เข้าโครงสร้าง",
+        "D": "to be V-ing ผิดโครงสร้าง"
+      },
+      "trick_th": "be / get used to → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Thai students are not used to ______ English in class all the time."
+    },
+    {
+      "item_id": "KRU-K04-P11",
+      "section": "grammar",
+      "question_type": "reported_backshift",
+      "rule": "RS1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "has finished",
+        "B": "finishes",
+        "C": "will finish",
+        "D": "had finished"
+      },
+      "key": "D",
+      "rationale_th": "said (อดีต) + the day before → ถอยกาลเป็น had + V3",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ถอยกาล",
+        "B": "ไม่ได้ถอยกาล",
+        "C": "อนาคต ขัดกับ the day before"
+      },
+      "trick_th": "the day before / the previous day → had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "She said that she ______ the report the day before."
+    },
+    {
+      "item_id": "KRU-K04-P12",
+      "section": "grammar",
+      "question_type": "reported_question",
+      "rule": "RS2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "I had studied English",
+        "B": "had I studied English",
+        "C": "did I study English",
+        "D": "do I study English"
+      },
+      "key": "A",
+      "rationale_th": "reported question ใช้ลำดับประโยคบอกเล่า (ประธาน + กริยา) และถอยกาล",
+      "distractor_notes_th": {
+        "B": "ลำดับคำถาม ใช้ใน reported question ไม่ได้",
+        "C": "ลำดับคำถาม",
+        "D": "ลำดับคำถามและไม่ถอยกาล"
+      },
+      "trick_th": "asked + wh- → ประธานก่อนกริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The examiner asked me where ______."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "set_id": "JOB-J01-P",
+  "lesson": "J01",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J01-P01",
+      "section": "interview",
+      "question_type": "self_intro",
+      "rule": "IN1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I was born in Chiang Mai and I have two older brothers.",
+        "B": "I'm a marketing graduate with two years' experience in social media campaigns.",
+        "C": "I like eating, travelling and watching movies at weekends.",
+        "D": "I need this job because my rent is very expensive now."
+      },
+      "key": "B",
+      "rationale_th": "เริ่มจากตัวตนทางอาชีพและประสบการณ์ที่เกี่ยวกับงาน",
+      "distractor_notes_th": {
+        "A": "ข้อมูลครอบครัวไม่เกี่ยวกับงาน",
+        "C": "งานอดิเรกไม่ใช่จุดเริ่มที่ดี",
+        "D": "เหตุผลส่วนตัว ไม่ใช่สิ่งที่นายจ้างอยากฟัง"
+      },
+      "trick_th": "เลือกประโยคที่พูดถึงงาน/ทักษะ ไม่ใช่ชีวิตส่วนตัว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best opening for \"Tell me about yourself\"?"
+    },
+    {
+      "item_id": "JOB-J01-P02",
+      "section": "interview",
+      "question_type": "self_intro_order",
+      "rule": "IN1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "hobbies → family → expected salary",
+        "B": "weaknesses → strengths → salary",
+        "C": "school grades → hobbies → questions",
+        "D": "present role → past experience → why this job"
+      },
+      "key": "D",
+      "rationale_th": "ปัจจุบัน → อดีต → อนาคต เป็นโครงที่ชัดและเชื่อมไปที่ตำแหน่งงาน",
+      "distractor_notes_th": {
+        "A": "ไม่เกี่ยวกับงาน",
+        "B": "ไม่ควรเริ่มด้วยจุดอ่อน",
+        "C": "ไม่เกี่ยวกับตำแหน่งงาน"
+      },
+      "trick_th": "Present → Past → Future",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which order works best for a \"Tell me about yourself\" answer?"
+    },
+    {
+      "item_id": "JOB-J01-P03",
+      "section": "interview",
+      "question_type": "job_vocab",
+      "rule": "IN2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "CV",
+        "B": "cover letter",
+        "C": "job description",
+        "D": "contract"
+      },
+      "key": "A",
+      "rationale_th": "CV (résumé) = เอกสารสรุปการศึกษา ประสบการณ์ ทักษะ",
+      "distractor_notes_th": {
+        "B": "จดหมายแนะนำตัวที่แนบไปกับ CV",
+        "C": "รายละเอียดหน้าที่ของตำแหน่ง",
+        "D": "สัญญาจ้าง"
+      },
+      "trick_th": "lists education + experience → CV",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A ______ is a short document that lists your education, work experience and skills."
+    },
+    {
+      "item_id": "JOB-J01-P04",
+      "section": "interview",
+      "question_type": "job_vocab",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "pay slip",
+        "B": "résumé",
+        "C": "job description",
+        "D": "reference"
+      },
+      "key": "C",
+      "rationale_th": "job description = รายละเอียดหน้าที่และคุณสมบัติ",
+      "distractor_notes_th": {
+        "A": "ใบแจ้งเงินเดือน",
+        "B": "เอกสารของผู้สมัคร",
+        "D": "การรับรองจากคนอื่น"
+      },
+      "trick_th": "duties + requirements → job description",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The list of duties and requirements for a position is called the ______."
+    },
+    {
+      "item_id": "JOB-J01-P05",
+      "section": "interview",
+      "question_type": "job_vocab",
+      "rule": "IN2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "referee",
+        "B": "recruiter",
+        "C": "receptionist",
+        "D": "retiree"
+      },
+      "key": "A",
+      "rationale_th": "referee = บุคคลอ้างอิง",
+      "distractor_notes_th": {
+        "B": "recruiter = ผู้สรรหาบุคลากร",
+        "C": "receptionist = พนักงานต้อนรับ",
+        "D": "retiree = ผู้เกษียณ"
+      },
+      "trick_th": "tell about your work → referee",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Someone who can tell an employer about your work and character is your ______."
+    },
+    {
+      "item_id": "JOB-J01-P06",
+      "section": "interview",
+      "question_type": "adjective_ed_ing",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "interesting",
+        "B": "interested",
+        "C": "interest",
+        "D": "interests"
+      },
+      "key": "B",
+      "rationale_th": "ความรู้สึกของคน → -ed (interested in)",
+      "distractor_notes_th": {
+        "A": "-ing ใช้กับสิ่งที่ทำให้รู้สึก",
+        "C": "เป็นคำนาม/กริยา",
+        "D": "เป็นกริยาเติม s"
+      },
+      "trick_th": "คนรู้สึก → -ed",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm very ______ in this position because it matches my customer-service experience."
+    },
+    {
+      "item_id": "JOB-J01-P07",
+      "section": "interview",
+      "question_type": "experience_ing",
+      "rule": "IN2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "to manage",
+        "B": "managing",
+        "C": "manage",
+        "D": "managed"
+      },
+      "key": "B",
+      "rationale_th": "experience (in) + V-ing",
+      "distractor_notes_th": {
+        "A": "experience ไม่ตามด้วย to V",
+        "C": "ต้องเป็น V-ing",
+        "D": "V3 ไม่เข้าโครงสร้าง"
+      },
+      "trick_th": "experience → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I have experience ______ large customer databases."
+    },
+    {
+      "item_id": "JOB-J01-P08",
+      "section": "interview",
+      "question_type": "professional_tone",
+      "rule": "IN1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I enjoy solving problems and working with different teams.",
+        "B": "I'm kind of good at stuff, I guess, maybe.",
+        "C": "My last boss was terrible, so I just quit.",
+        "D": "I don't really know what I want to do yet."
+      },
+      "key": "A",
+      "rationale_th": "บอกจุดแข็งชัดเจนและเป็นบวก",
+      "distractor_notes_th": {
+        "B": "ภาษาไม่เป็นทางการและไม่มั่นใจ",
+        "C": "พูดถึงหัวหน้าเก่าในแง่ลบ",
+        "D": "ไม่แสดงเป้าหมาย"
+      },
+      "trick_th": "สัมภาษณ์ = บวก ชัด เกี่ยวกับงาน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence sounds the most professional in an interview?"
+    },
+    {
+      "item_id": "JOB-J01-P09",
+      "section": "interview",
+      "question_type": "preposition",
+      "rule": "IN2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "education",
+      "options": {
+        "A": "of",
+        "B": "by",
+        "C": "to",
+        "D": "from"
+      },
+      "key": "D",
+      "rationale_th": "graduate from + มหาวิทยาลัย",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้ graduate of ในรูปกริยา",
+        "B": "ไม่ใช้ by",
+        "C": "ไม่ใช้ to"
+      },
+      "trick_th": "graduate from",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I graduated ______ Chiang Mai University in 2023."
+    },
+    {
+      "item_id": "JOB-J01-P10",
+      "section": "interview",
+      "question_type": "closing_line",
+      "rule": "IN1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "That's all. Do you have any questions?",
+        "B": "So, how much is the salary for this job?",
+        "C": "That's why I'm excited about this role at your company.",
+        "D": "Anyway, I'm still not sure about this job."
+      },
+      "key": "C",
+      "rationale_th": "ปิดด้วยการเชื่อมกลับไปที่ตำแหน่งงาน (อนาคต)",
+      "distractor_notes_th": {
+        "A": "จบห้วนเกินไป",
+        "B": "ถามเงินเดือนเร็วเกินไป",
+        "D": "แสดงความไม่มั่นใจ"
+      },
+      "trick_th": "ปิด = ทำไมงานนี้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which line best ends a self-introduction?"
+    }
+  ]
+}

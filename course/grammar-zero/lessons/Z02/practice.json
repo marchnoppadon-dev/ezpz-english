@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z02-P",
+  "lesson": "Z02",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z02-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I ______ a student.",
+      "options": {
+        "A": "am",
+        "B": "are",
+        "C": "be",
+        "D": "is"
+      },
+      "key": "A",
+      "rationale_th": "I + am เสมอ",
+      "distractor_notes_th": {
+        "B": "are ใช้กับ you / we / they",
+        "C": "be ต้องผันก่อนใช้",
+        "D": "is ใช้กับ he / she / it"
+      },
+      "trick_th": "I → am (คู่เดียวที่ต้องจำ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We ______ from Thailand.",
+      "options": {
+        "A": "am",
+        "B": "be",
+        "C": "are",
+        "D": "is"
+      },
+      "key": "C",
+      "rationale_th": "We พหูพจน์ → are",
+      "distractor_notes_th": {
+        "A": "am ใช้กับ I",
+        "B": "be ต้องผันก่อน",
+        "D": "is ใช้กับเอกพจน์"
+      },
+      "trick_th": "we / you / they → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "My father ______ to work by car.",
+      "options": {
+        "A": "is go",
+        "B": "going",
+        "C": "go",
+        "D": "goes"
+      },
+      "key": "D",
+      "rationale_th": "My father = he → goes",
+      "distractor_notes_th": {
+        "A": "is ใช้คู่กับ V1 ไม่ได้",
+        "B": "ขาด is",
+        "C": "ประธานคนเดียวต้องเติม es"
+      },
+      "trick_th": "เขา เธอ มัน เติม s · go ลงท้าย o เติม es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ your sister a doctor?",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Do",
+        "D": "Does"
+      },
+      "key": "B",
+      "rationale_th": "คำถามของ be: สลับ is ไปหน้าประธาน",
+      "distractor_notes_th": {
+        "A": "your sister เอกพจน์",
+        "C": "ประโยคมีคำนาม doctor ไม่มีกริยาแท้ จึงใช้ be",
+        "D": "ประโยคไม่มีกริยาแท้ ใช้ be"
+      },
+      "trick_th": "ไม่มีกริยาแท้ในประโยค → ถามด้วย is / are",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "They ______ at home now. They are at work.",
+      "options": {
+        "A": "aren't",
+        "B": "don't",
+        "C": "not",
+        "D": "isn't"
+      },
+      "key": "A",
+      "rationale_th": "ประโยคหลังบอกว่าอยู่ที่ทำงาน → ไม่ได้อยู่บ้าน",
+      "distractor_notes_th": {
+        "B": "ไม่มีกริยาแท้ ใช้ be",
+        "C": "ต้องมี are",
+        "D": "isn't ใช้กับเอกพจน์"
+      },
+      "trick_th": "ปฏิเสธ be: aren't / isn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She ______ two brothers.",
+      "options": {
+        "A": "haves",
+        "B": "is have",
+        "C": "have",
+        "D": "has"
+      },
+      "key": "D",
+      "rationale_th": "she + has",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้",
+        "B": "is ใช้คู่กับ V1 ไม่ได้",
+        "C": "she ต้องใช้ has"
+      },
+      "trick_th": "have → has กับ เขา เธอ มัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My cat ______ fish.",
+      "options": {
+        "A": "like",
+        "B": "likes",
+        "C": "liking",
+        "D": "is like"
+      },
+      "key": "B",
+      "rationale_th": "my cat = it → likes",
+      "distractor_notes_th": {
+        "A": "ประธานคนเดียวต้องเติม s",
+        "C": "ขาด is และ like ไม่ใช้รูป ing",
+        "D": "is ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "มีกริยาแท้แล้วไม่ต้องมี is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The shop ______ at 9 a.m.",
+      "options": {
+        "A": "open",
+        "B": "opening",
+        "C": "opens",
+        "D": "is open at"
+      },
+      "key": "C",
+      "rationale_th": "the shop = it → opens",
+      "distractor_notes_th": {
+        "A": "the shop เอกพจน์ต้องเติม s",
+        "B": "ขาด is",
+        "D": "ซ้ำคำ at"
+      },
+      "trick_th": "คำนามเอกพจน์ = it → เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "The box of pens ______ on the table.",
+      "options": {
+        "A": "be",
+        "B": "are",
+        "C": "is",
+        "D": "am"
+      },
+      "key": "C",
+      "rationale_th": "คำนามหลักคือ the box (เอกพจน์)",
+      "distractor_notes_th": {
+        "A": "ต้องผัน be",
+        "B": "หลักคือ box ไม่ใช่ pens",
+        "D": "am ใช้กับ I"
+      },
+      "trick_th": "ตัดส่วน of ... ทิ้ง แล้วดูคำนามข้างหน้า",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Everyone in my class ______ English.",
+      "options": {
+        "A": "are speaking at",
+        "B": "speaks",
+        "C": "speaking",
+        "D": "speak"
+      },
+      "key": "B",
+      "rationale_th": "everyone ใช้กริยาเอกพจน์",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ at และผิดรูป",
+        "C": "ขาด is",
+        "D": "everyone นับเป็นเอกพจน์"
+      },
+      "trick_th": "every- / each / -one / -body = เอกพจน์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He ______ in a hospital.",
+      "options": {
+        "A": "works",
+        "B": "working",
+        "C": "work",
+        "D": "is work"
+      },
+      "key": "A",
+      "rationale_th": "he + works",
+      "distractor_notes_th": {
+        "B": "ขาด is",
+        "C": "he ต้องเติม s",
+        "D": "is + V1 ผิด"
+      },
+      "trick_th": "ห้าม be + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "A: Are you tired?\nB: Yes, I ______.",
+      "options": {
+        "A": "do",
+        "B": "am",
+        "C": "is",
+        "D": "are"
+      },
+      "key": "B",
+      "rationale_th": "ตอบสั้น Yes, I am.",
+      "distractor_notes_th": {
+        "A": "ถามด้วย Are ตอบด้วย be",
+        "C": "is ใช้กับ he / she / it",
+        "D": "ตอบด้วย I ใช้ am"
+      },
+      "trick_th": "ถามด้วยตัวไหน ตอบด้วยตัวนั้นที่ผันตามประธาน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My friends and I ______ ready.",
+      "options": {
+        "A": "are",
+        "B": "be",
+        "C": "am",
+        "D": "is"
+      },
+      "key": "A",
+      "rationale_th": "A and B = พหูพจน์ → are",
+      "distractor_notes_th": {
+        "B": "ต้องผัน be",
+        "C": "ประธานคือ friends and I = we",
+        "D": "ประธานหลายคน"
+      },
+      "trick_th": "and รวมประธาน = เรา / พวกเขา → are",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z02-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "subject_verb_agreement",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "My brother ______ TV in the evening.",
+      "options": {
+        "A": "is watch",
+        "B": "watch",
+        "C": "watchs",
+        "D": "watches"
+      },
+      "key": "D",
+      "rationale_th": "watch ลงท้าย ch → watches",
+      "distractor_notes_th": {
+        "A": "is + V1 ผิด",
+        "B": "ต้องเติม es",
+        "C": "ลงท้าย ch ต้องเติม es"
+      },
+      "trick_th": "ลงท้าย s, sh, ch, x, o → es",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

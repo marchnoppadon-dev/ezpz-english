@@ -1,0 +1,427 @@
+{
+  "set_id": "UNI-U07-P",
+  "lesson": "U07",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U07-PR1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Should school start later?",
+          "body": "In many countries, high school classes begin before 8 a.m. However, research shows that teenagers' body clocks naturally make them sleepy later at night and keep them sleepy later in the morning. Because of this, early classes may not be the best time for learning.\n\nSome schools in the United States moved their start time from 7:30 to 8:30 a.m. After one year, students slept about 45 minutes longer each night. Their test scores improved, and fewer students were late or absent.\n\nNot everyone supports the change. Some parents say a later start makes it harder for them to drive their children to school before work. Bus companies also need to change their schedules. Still, many experts believe the benefits for students' health and learning are worth these problems."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U07-PR1-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "M2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Starting school later may help teenagers learn better.",
+            "B": "Teenagers should go to bed earlier.",
+            "C": "Bus companies are changing their schedules.",
+            "D": "American schools are better than Thai schools."
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้าแรกบอกว่าเรียนเช้าอาจไม่ดีต่อการเรียน และย่อหน้าที่ 2–3 บอกผลดีของการเริ่มสาย",
+          "distractor_notes_th": {
+            "B": "บทความไม่ได้แนะนำแบบนี้",
+            "C": "เป็นแค่รายละเอียดในย่อหน้าที่ 3",
+            "D": "ไม่ได้เปรียบเทียบกับไทย"
+          },
+          "trick_th": "ใจความหลัก: อ่านย่อหน้าแรกและประโยคสรุป ตัดตัวเลือกที่เป็นแค่รายละเอียดหรือเรื่องอื่น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main idea of the passage?"
+        },
+        {
+          "item_id": "UNI-U07-PR1-2",
+          "section": "reading",
+          "question_type": "title",
+          "rule": "M3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "How to Drive Your Children to School",
+            "B": "A Later Start for Better Students",
+            "C": "The History of School Buses",
+            "D": "Why Teenagers Don't Like Tests"
+          },
+          "key": "B",
+          "rationale_th": "ชื่อเรื่องที่ครอบคลุมทั้งบทความคือการเริ่มเรียนสายเพื่อผลการเรียนที่ดีขึ้น",
+          "distractor_notes_th": {
+            "A": "แคบเกินไป เป็นแค่ข้อเสียในย่อหน้า 3",
+            "C": "ไม่ได้พูดถึงประวัติ",
+            "D": "ไม่ได้พูดถึงความชอบข้อสอบ"
+          },
+          "trick_th": "ชื่อเรื่อง: ต้องครอบคลุมทั้งบทความ ตัดตัวที่แคบเกิน (ย่อหน้าเดียว) และตัวที่ไม่เกี่ยว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best title for the passage?"
+        },
+        {
+          "item_id": "UNI-U07-PR1-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Parents drove their children more often.",
+            "B": "Students went to bed earlier.",
+            "C": "Students' test scores improved.",
+            "D": "Classes became shorter."
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้าที่ 2: Their test scores improved",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอก ผู้ปกครองบ่นว่าส่งยากขึ้น",
+            "B": "ไม่ได้บอกว่านอนเร็วขึ้น แต่บอกว่าได้นอนนานขึ้น",
+            "D": "ไม่ได้พูดถึงความยาวของคาบ"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What happened after the schools changed their start time?"
+        },
+        {
+          "item_id": "UNI-U07-PR1-4",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To show that the change was a failure",
+            "B": "To advertise bus services",
+            "C": "To explain how teenagers' body clocks work",
+            "D": "To show that the change also has some disadvantages"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าที่ 3 ขึ้นต้นด้วย Not everyone supports the change เพื่อให้เห็นข้อเสีย",
+          "distractor_notes_th": {
+            "A": "ประโยคสุดท้ายบอกว่าประโยชน์คุ้มกว่า จึงไม่ใช่ความล้มเหลว",
+            "B": "ไม่ได้โฆษณา",
+            "C": "อธิบายนาฬิกาชีวิตอยู่ในย่อหน้าแรก"
+          },
+          "trick_th": "จุดประสงค์ของย่อหน้า: ดูประโยคแรกของย่อหน้านั้น (Not everyone supports = ข้อเสีย / มุมค้าน)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention parents and bus companies?"
+        },
+        {
+          "item_id": "UNI-U07-PR1-5",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The advantages are greater than the problems.",
+            "B": "They are a bad idea.",
+            "C": "Only American schools should use them.",
+            "D": "Parents should decide the start time."
+          },
+          "key": "A",
+          "rationale_th": "ประโยคสุดท้าย Still, ... the benefits ... are worth these problems",
+          "distractor_notes_th": {
+            "B": "ขัดกับประโยคสุดท้าย",
+            "C": "ไม่ได้จำกัดเฉพาะอเมริกา",
+            "D": "ไม่ได้พูดถึงการให้ผู้ปกครองตัดสิน"
+          },
+          "trick_th": "ความเห็นผู้เขียนอยู่ประโยคสุดท้าย คำว่า Still / However หลังข้อเสียบอกว่าผู้เขียนยังเห็นด้วย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What does the writer most likely think about later start times?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U07-PR2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "SUMMER CODING CAMP FOR HIGH SCHOOL STUDENTS\n\nHave you ever wanted to build your own app? Join our two-week Summer Coding Camp at Northern Tech University, 1–12 April.\n\nNo experience? No problem! Our camp is designed for beginners. You will learn the basics of programming in small groups of ten, guided by university students and teachers. In the second week, each group will design a simple app to solve a problem in their school or community.\n\nThe camp fee is 3,500 baht, including lunch and all materials. Students from schools outside Chiang Mai can stay in the university dormitory for an extra 1,000 baht.\n\nPlaces are limited to 60 students. Register online by 15 March. The best app will win a prize of 10,000 baht."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U07-PR2-1",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To report news about a university",
+            "B": "To encourage students to join a camp",
+            "C": "To explain how to program an app",
+            "D": "To ask teachers to apply for jobs"
+          },
+          "key": "B",
+          "rationale_th": "เป็นโฆษณาชวนสมัครค่าย (Join our... Register online)",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ข่าว",
+            "C": "ไม่ได้สอนเขียนโปรแกรม",
+            "D": "ไม่ได้รับสมัครครู"
+          },
+          "trick_th": "จุดประสงค์: ถามว่าผู้เขียนเขียนเพื่อทำอะไร (ขาย ชวน แจ้ง เตือน) ดูหัวเรื่องและประโยคสุดท้ายที่บอกให้ผู้อ่านทำอะไร",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the text?"
+        },
+        {
+          "item_id": "UNI-U07-PR2-2",
+          "section": "reading",
+          "question_type": "audience",
+          "rule": "M1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "University teachers in Chiang Mai",
+            "B": "Experienced programmers from companies",
+            "C": "High school students who are new to coding",
+            "D": "Parents of students in Chiang Mai"
+          },
+          "key": "C",
+          "rationale_th": "หัวเรื่อง FOR HIGH SCHOOL STUDENTS และ designed for beginners",
+          "distractor_notes_th": {
+            "A": "อาจารย์เป็นผู้ช่วยสอน",
+            "B": "ขัดกับ No experience? No problem!",
+            "D": "ไม่ได้จัดให้ผู้ปกครอง"
+          },
+          "trick_th": "ข้อ 'สำหรับใคร' ดูหัวเรื่องและประโยคที่บอกกลุ่มเป้าหมาย (for beginners)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Who is the camp mainly for?"
+        },
+        {
+          "item_id": "UNI-U07-PR2-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "A room in the dormitory",
+            "B": "A laptop",
+            "C": "The prize money",
+            "D": "Lunch and all materials"
+          },
+          "key": "D",
+          "rationale_th": "The camp fee is 3,500 baht, including lunch and all materials",
+          "distractor_notes_th": {
+            "A": "หอพักต้องจ่ายเพิ่ม 1,000 บาท",
+            "B": "ไม่ได้พูดถึงแล็ปท็อป",
+            "C": "เงินรางวัลให้แอปที่ดีที่สุด"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is included in the 3,500-baht fee?"
+        },
+        {
+          "item_id": "UNI-U07-PR2-4",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Design an app in groups",
+            "B": "Visit technology companies",
+            "C": "Take a final exam",
+            "D": "Teach younger students"
+          },
+          "key": "A",
+          "rationale_th": "In the second week, each group will design a simple app",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What will students do in the second week?"
+        },
+        {
+          "item_id": "UNI-U07-PR2-5",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They cannot join the camp.",
+            "B": "They probably do not need to stay in the dormitory.",
+            "C": "They pay 1,000 baht less than others.",
+            "D": "They will win the prize."
+          },
+          "key": "B",
+          "rationale_th": "หอพักมีไว้ให้นักเรียนจากนอกเชียงใหม่ นักเรียนในเชียงใหม่จึงน่าจะไม่ต้องพัก",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อจำกัดเรื่องจังหวัด",
+            "C": "ค่าค่ายเท่ากัน 1,000 บาทคือค่าหอเพิ่ม",
+            "D": "ไม่มีหลักฐาน"
+          },
+          "trick_th": "อนุมาน: ดูประโยคที่พูดถึงกลุ่มตรงข้าม (outside Chiang Mai) แล้วคิดกลับ ตัดตัวที่ไม่มีหลักฐาน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about students from Chiang Mai?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U07-PR3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "letter",
+          "title": "Subject: Arriving next week",
+          "body": "Dear Mr. and Mrs. Tanaka,\n\nThank you again for agreeing to host me during my exchange year. I am writing to let you know my travel plans. My flight will arrive at Narita Airport at 6:40 a.m. on Monday, 3 September. The exchange office said that someone from the school will meet me at the airport, so you do not need to pick me up.\n\nI am very excited to meet you and your daughter, Yuki. I have been studying Japanese for a year, but I am still a little nervous about speaking. I hope you will be patient with me!\n\nI am bringing some Thai snacks and a small gift from my parents. Please let me know if there is anything you cannot eat.\n\nBest wishes,\nNicha"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U07-PR3-1",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To ask for a place to stay",
+            "B": "To complain about the exchange office",
+            "C": "To give information about her arrival",
+            "D": "To invite the family to Thailand"
+          },
+          "key": "C",
+          "rationale_th": "I am writing to let you know my travel plans",
+          "distractor_notes_th": {
+            "A": "ครอบครัวตกลงรับแล้ว",
+            "B": "ไม่ได้บ่น",
+            "D": "ไม่ได้ชวน"
+          },
+          "trick_th": "จุดประสงค์จดหมาย: หาประโยค I am writing to... ในย่อหน้าแรก",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why did Nicha write the letter?"
+        },
+        {
+          "item_id": "UNI-U07-PR3-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Mr. and Mrs. Tanaka",
+            "B": "Yuki",
+            "C": "Her parents",
+            "D": "Someone from the school"
+          },
+          "key": "D",
+          "rationale_th": "someone from the school will meet me at the airport",
+          "distractor_notes_th": {
+            "A": "จดหมายบอกว่าไม่ต้องมารับ",
+            "B": "ยูกิเป็นลูกสาวของครอบครัว ไม่ได้มารับ",
+            "C": "พ่อแม่อยู่ไทย ส่งของขวัญมา"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Who will meet Nicha at the airport?"
+        },
+        {
+          "item_id": "UNI-U07-PR3-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Excited but a little worried",
+            "B": "Bored and tired of travelling",
+            "C": "Angry with her parents",
+            "D": "Not interested in the trip at all"
+          },
+          "key": "A",
+          "rationale_th": "I am very excited ... but I am still a little nervous",
+          "distractor_notes_th": {
+            "B": "ขัดกับ very excited",
+            "C": "ไม่มีหลักฐาน",
+            "D": "ขัดกับ very excited"
+          },
+          "trick_th": "ข้อความรู้สึก: หาคำแสดงอารมณ์ (excited, nervous) แล้วเลือกตัวที่ครอบคลุมทั้งสองคำ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "How does Nicha probably feel about the trip?"
+        },
+        {
+          "item_id": "UNI-U07-PR3-4",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Their address",
+            "B": "Any food they cannot eat",
+            "C": "The time of her flight",
+            "D": "How to speak Japanese"
+          },
+          "key": "B",
+          "rationale_th": "Please let me know if there is anything you cannot eat",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ขอที่อยู่",
+            "C": "เธอเป็นคนบอกเวลาเที่ยวบินเอง",
+            "D": "ไม่ได้ขอ"
+          },
+          "trick_th": "scan หา Please let me know (คำขอ) อ่านประโยคนั้น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What does Nicha ask the family to tell her?"
+        }
+      ]
+    }
+  ]
+}

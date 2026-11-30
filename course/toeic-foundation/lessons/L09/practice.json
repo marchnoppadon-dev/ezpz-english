@@ -1,0 +1,374 @@
+{
+  "set_id": "FND-L09-P",
+  "lesson": "L09",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "FND-L09-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "office_facilities",
+      "prompt_text": "Is the copier working again?",
+      "responses": {
+        "A": "He's walking to the station.",
+        "B": "I'll make a copy for you.",
+        "C": "Yes, it was fixed this morning."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "sound_alike",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ตอบ Yes แล้วบอกว่าซ่อมแล้ว",
+      "distractor_notes_th": {
+        "A": "walking เสียงคล้าย working",
+        "B": "copy ล่อจาก copier"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "dining_catering",
+      "prompt_text": "Where did you leave the menu?",
+      "responses": {
+        "A": "On the front counter.",
+        "B": "I live near the office.",
+        "C": "The new menu looks great."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ถาม Where ตอบสถานที่",
+      "distractor_notes_th": {
+        "B": "live เสียงคล้าย leave",
+        "C": "menu ซ้ำแต่ไม่ตอบ"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "purchasing_orders",
+      "prompt_text": "When did you order the supplies?",
+      "responses": {
+        "A": "In alphabetical order.",
+        "B": "Last Tuesday.",
+        "C": "It's a surprise."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "distractor_types": {
+        "A": "repeated_word",
+        "C": "sound_alike"
+      },
+      "rationale_th": "ถาม When ตอบเวลา",
+      "distractor_notes_th": {
+        "A": "order ซ้ำแต่แปลว่าลำดับ",
+        "C": "surprise เสียงคล้าย supplies"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "hr_recruiting",
+      "prompt_text": "Did you hire a new assistant?",
+      "responses": {
+        "A": "Yes, she starts on Monday.",
+        "B": "It's higher than last year.",
+        "C": "The assistant manager is out."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบ Yes แล้วบอกวันเริ่มงาน",
+      "distractor_notes_th": {
+        "B": "higher เสียงคล้าย hire",
+        "C": "assistant ซ้ำแต่คนละเรื่อง"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "shipping_logistics",
+      "prompt_text": "Who's checking the shipment?",
+      "responses": {
+        "A": "He's chatting with a client.",
+        "B": "I'll ship it today.",
+        "C": "Mr. Diaz from receiving."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "sound_alike",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ถาม Who ตอบคน",
+      "distractor_notes_th": {
+        "A": "chatting เสียงคล้าย checking",
+        "B": "ship ล่อจาก shipment"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "travel_hotels",
+      "prompt_text": "What's the fare to the city center?",
+      "responses": {
+        "A": "It's not very far.",
+        "B": "About twelve dollars.",
+        "C": "The city is beautiful."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "B",
+      "distractor_types": {
+        "A": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "fare = ค่าโดยสาร ตอบราคา",
+      "distractor_notes_th": {
+        "A": "far เสียงคล้าย fare",
+        "C": "city ซ้ำแต่ไม่ตอบ"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "office_meetings",
+      "prompt_text": "I can't find my meeting notes.",
+      "responses": {
+        "A": "Did you check your bag?",
+        "B": "Nice to meet you.",
+        "C": "I noticed that, too."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": true,
+      "key": "A",
+      "distractor_types": {
+        "B": "sound_alike",
+        "C": "sound_alike"
+      },
+      "rationale_th": "ตอบประโยคบอกเล่าด้วยคำแนะนำ: ลองดูในกระเป๋าหรือยัง",
+      "distractor_notes_th": {
+        "B": "meet เสียงคล้าย meeting",
+        "C": "noticed เสียงคล้าย notes"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "marketing_sales",
+      "prompt_text": "Should we advertise online or in newspapers?",
+      "responses": {
+        "A": "Yes, we should.",
+        "B": "I read the paper every morning.",
+        "C": "Online would reach more people."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "B": "repeated_word"
+      },
+      "rationale_th": "คำถามให้เลือก ตอบเลือกหนึ่งทาง",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes กับคำถามให้เลือกไม่ได้",
+        "B": "paper ล่อจาก newspapers"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "technology_it",
+      "prompt_text": "Have you installed the new printer?",
+      "responses": {
+        "A": "In stall number three.",
+        "B": "The technician is coming at two.",
+        "C": "I printed ten copies."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "B",
+      "distractor_types": {
+        "A": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: ช่างจะมาตอนบ่ายสอง (ยังไม่ได้ติดตั้ง)",
+      "distractor_notes_th": {
+        "A": "in stall เสียงคล้าย install",
+        "C": "printed ล่อจาก printer"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "finance_budget",
+      "prompt_text": "Why was the bill so high?",
+      "responses": {
+        "A": "We added a new service.",
+        "B": "Hi, how are you?",
+        "C": "I'll pay the bill."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ถาม Why ตอบเหตุผล",
+      "distractor_notes_th": {
+        "B": "Hi เสียงเหมือน high",
+        "C": "bill ซ้ำแต่ไม่ตอบเหตุผล"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative_or_tag",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "housing_property",
+      "prompt_text": "Isn't the rent due on the first of the month?",
+      "responses": {
+        "A": "The tent is in the garage.",
+        "B": "It changed to the fifth this year.",
+        "C": "First, sign the lease."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": true,
+      "key": "B",
+      "distractor_types": {
+        "A": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: เปลี่ยนเป็นวันที่ห้าแล้ว",
+      "distractor_notes_th": {
+        "A": "tent เสียงคล้าย rent",
+        "C": "first ซ้ำแต่แปลว่าอันดับแรก"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L09-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "health_clinic",
+      "prompt_text": "How did the patient feel after the treatment?",
+      "responses": {
+        "A": "She felt the fabric before buying it.",
+        "B": "Please be patient. The doctor is busy.",
+        "C": "Much better, according to the nurse."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ตอบอาการ: ดีขึ้นมาก",
+      "distractor_notes_th": {
+        "A": "felt ซ้ำแต่แปลว่าจับดู",
+        "B": "patient ซ้ำแต่แปลว่าอดทน"
+      },
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

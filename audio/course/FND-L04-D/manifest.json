@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L04-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L04-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "The table is being cleared.",
+      "file": "FND-L04-D01.mp3",
+      "slow_file": "FND-L04-D01_slow.mp3",
+      "sec": 1.94,
+      "slow_sec": 2.4
+    },
+    {
+      "id": "FND-L04-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "The boxes have been stacked by the door.",
+      "file": "FND-L04-D02.mp3",
+      "slow_file": "FND-L04-D02_slow.mp3",
+      "sec": 3.0,
+      "slow_sec": 3.72
+    },
+    {
+      "id": "FND-L04-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "A window is being washed.",
+      "file": "FND-L04-D03.mp3",
+      "slow_file": "FND-L04-D03_slow.mp3",
+      "sec": 2.76,
+      "slow_sec": 3.42
+    },
+    {
+      "id": "FND-L04-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "The chairs have been arranged in a circle.",
+      "file": "FND-L04-D04.mp3",
+      "slow_file": "FND-L04-D04_slow.mp3",
+      "sec": 3.0,
+      "slow_sec": 3.72
+    },
+    {
+      "id": "FND-L04-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Some flowers have been placed in a vase.",
+      "file": "FND-L04-D05.mp3",
+      "slow_file": "FND-L04-D05_slow.mp3",
+      "sec": 2.78,
+      "slow_sec": 3.45
+    },
+    {
+      "id": "FND-L04-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "A car is being repaired in a garage.",
+      "file": "FND-L04-D06.mp3",
+      "slow_file": "FND-L04-D06_slow.mp3",
+      "sec": 3.31,
+      "slow_sec": 4.11
+    },
+    {
+      "id": "FND-L04-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "The lights have been turned off.",
+      "file": "FND-L04-D07.mp3",
+      "slow_file": "FND-L04-D07_slow.mp3",
+      "sec": 2.76,
+      "slow_sec": 3.42
+    },
+    {
+      "id": "FND-L04-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "A sign is being put up outside a shop.",
+      "file": "FND-L04-D08.mp3",
+      "slow_file": "FND-L04-D08_slow.mp3",
+      "sec": 3.12,
+      "slow_sec": 3.87
+    },
+    {
+      "id": "FND-L04-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "The documents have been left on a desk.",
+      "file": "FND-L04-D09.mp3",
+      "slow_file": "FND-L04-D09_slow.mp3",
+      "sec": 2.69,
+      "slow_sec": 3.33
+    },
+    {
+      "id": "FND-L04-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Some plates are being stacked in a cupboard.",
+      "file": "FND-L04-D10.mp3",
+      "slow_file": "FND-L04-D10_slow.mp3",
+      "sec": 3.22,
+      "slow_sec": 3.99
+    },
+    {
+      "id": "FND-L04-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "A lamp is next to the sofa.",
+      "file": "FND-L04-D11.mp3",
+      "slow_file": "FND-L04-D11_slow.mp3",
+      "sec": 2.81,
+      "slow_sec": 3.48
+    },
+    {
+      "id": "FND-L04-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "Some boxes are stacked on top of each other.",
+      "file": "FND-L04-D12.mp3",
+      "slow_file": "FND-L04-D12_slow.mp3",
+      "sec": 2.88,
+      "slow_sec": 3.57
+    },
+    {
+      "id": "FND-L04-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Bicycles are lined up along the wall.",
+      "file": "FND-L04-D13.mp3",
+      "slow_file": "FND-L04-D13_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L04-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "A ladder is leaning against a building.",
+      "file": "FND-L04-D14.mp3",
+      "slow_file": "FND-L04-D14_slow.mp3",
+      "sec": 2.64,
+      "slow_sec": 3.27
+    },
+    {
+      "id": "FND-L04-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "A light is hanging from the ceiling.",
+      "file": "FND-L04-D15.mp3",
+      "slow_file": "FND-L04-D15_slow.mp3",
+      "sec": 2.88,
+      "slow_sec": 3.57
+    },
+    {
+      "id": "FND-L04-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Chairs have been placed around a table.",
+      "file": "FND-L04-D16.mp3",
+      "slow_file": "FND-L04-D16_slow.mp3",
+      "sec": 2.35,
+      "slow_sec": 2.91
+    },
+    {
+      "id": "FND-L04-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "A rug is spread across the floor.",
+      "file": "FND-L04-D17.mp3",
+      "slow_file": "FND-L04-D17_slow.mp3",
+      "sec": 2.45,
+      "slow_sec": 3.03
+    },
+    {
+      "id": "FND-L04-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Two benches are facing each other.",
+      "file": "FND-L04-D18.mp3",
+      "slow_file": "FND-L04-D18_slow.mp3",
+      "sec": 2.4,
+      "slow_sec": 2.97
+    },
+    {
+      "id": "FND-L04-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "A cart has been left beneath a shelf.",
+      "file": "FND-L04-D19.mp3",
+      "slow_file": "FND-L04-D19_slow.mp3",
+      "sec": 3.17,
+      "slow_sec": 3.93
+    },
+    {
+      "id": "FND-L04-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "Some trees are planted in a row.",
+      "file": "FND-L04-D20.mp3",
+      "slow_file": "FND-L04-D20_slow.mp3",
+      "sec": 2.16,
+      "slow_sec": 2.67
+    }
+  ]
+}

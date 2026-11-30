@@ -1,0 +1,5 @@
+{
+  "TF1": "True = บทความพูดความหมายเดียวกัน (อาจใช้คำต่าง: nearly = almost, up to = as many as)",
+  "TF2": "False = บทความพูดตรงข้าม ระวังคำบอกปริมาณ all / only / always / completely ↔ some / one third / declines",
+  "TF3": "Not Given = บทความไม่มีข้อมูลยืนยันหรือขัดแย้ง ห้ามใช้ความรู้ของตัวเอง"
+}

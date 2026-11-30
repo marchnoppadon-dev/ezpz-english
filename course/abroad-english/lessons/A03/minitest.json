@@ -1,0 +1,245 @@
+{
+  "set_id": "ABR-A03-M",
+  "lesson": "A03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 1 passage, 8 items, 12 min 0 s total (IELTS pace: about 20 min per 13-item passage); pass 6/8",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A03-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The Decline of Honeybees",
+          "body": "Honeybees play an important role in agriculture. About one third of the food crops eaten by humans depend on insect pollination, and bees are the most important pollinators. A single colony can contain up to 60,000 bees, most of which are female workers.\n\nSince 2006, beekeepers in North America and Europe have reported large losses of colonies, sometimes more than 30 percent in a single winter. Scientists believe there is no single cause. Pesticides, parasites, poor nutrition and climate change all seem to play a part.\n\nSome governments have restricted the use of certain pesticides, and many cities now encourage residents to plant flowers that provide food for bees."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A03-M01",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "About one third ไม่ใช่ทั้งหมด",
+          "distractor_notes_th": {
+            "A": "all ขัดกับ one third",
+            "C": "บทความระบุสัดส่วน"
+          },
+          "trick_th": "all ↔ one third → False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "All food crops depend on insect pollination."
+        },
+        {
+          "item_id": "ABR-A03-M02",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "most of which are female workers",
+          "distractor_notes_th": {
+            "B": "ตรงกับบทความ",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "paraphrase → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Most bees in a colony are female."
+        },
+        {
+          "item_id": "ABR-A03-M03",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "up to 60,000 bees",
+          "distractor_notes_th": {
+            "B": "up to = as many as",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "up to = as many as → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "A colony can have as many as 60,000 bees."
+        },
+        {
+          "item_id": "ABR-A03-M04",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความบอกเฉพาะ Since 2006 ไม่ได้บอกว่าก่อนหน้านั้นเกิดหรือไม่",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยัน",
+            "B": "Since 2006 ไม่ได้บอกว่าก่อนหน้าไม่เกิด"
+          },
+          "trick_th": "Since X ไม่ได้ปฏิเสธช่วงก่อน X → NG",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Colony losses began before 2000."
+        },
+        {
+          "item_id": "ABR-A03-M05",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "there is no single cause",
+          "distractor_notes_th": {
+            "A": "only ขัดกับ no single cause",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "only → หาคำว่า no single / several",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Scientists agree that pesticides are the only cause of colony losses."
+        },
+        {
+          "item_id": "ABR-A03-M06",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "climate change all seem to play a part",
+          "distractor_notes_th": {
+            "B": "ตรงกับบทความ",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "seem to play a part = may be a factor → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Climate change may be one factor in colony losses."
+        },
+        {
+          "item_id": "ABR-A03-M07",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "Some governments have restricted certain pesticides",
+          "distractor_notes_th": {
+            "A": "all/banned ขัดกับ some/restricted",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "some ↔ all → False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "All governments have banned pesticides."
+        },
+        {
+          "item_id": "ABR-A03-M08",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความไม่ได้เปรียบเทียบน้ำผึ้ง",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยัน",
+            "B": "ไม่มีข้อมูลขัดแย้ง"
+          },
+          "trick_th": "ไม่มีการเปรียบเทียบนี้ → NG",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Bees in cities produce more honey than bees in the countryside."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "set_id": "ABR-A06-M",
+  "lesson": "A06",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed like IELTS Listening: 8 s to read the questions, the recording plays once, 8 s per question; pass 7/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "ABR-A06-MT01",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "UK"
+      },
+      "script": [
+        "Today's topic is bilingual children. For many years, parents were told that learning two languages would confuse young children.",
+        "More recent studies, however, show the opposite. Bilingual children are often better at switching between tasks and ignoring distractions.",
+        "That said, bilingual children may know fewer words in each language at first, although their total vocabulary is usually similar.",
+        "The important thing for parents is to use each language consistently."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-MT01-1",
+          "section": "listening",
+          "question_type": "past_belief",
+          "rule": "LS2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Children should learn three languages.",
+            "B": "Two languages would confuse children.",
+            "C": "Bilingual children learn faster.",
+            "D": "Schools should teach in English only."
+          },
+          "key": "B",
+          "rationale_th": "parents were told that learning two languages would confuse young children",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "เป็นผลวิจัยใหม่ ไม่ใช่สิ่งที่บอกในอดีต",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "For many years, parents were told → ความเชื่อเก่า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What were parents told in the past?"
+        },
+        {
+          "item_id": "ABR-A06-MT01-2",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "spelling long words",
+            "B": "switching between tasks",
+            "C": "learning mathematics",
+            "D": "remembering names"
+          },
+          "key": "B",
+          "rationale_th": "better at switching between tasks and ignoring distractions",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "however → ข้อมูลใหม่",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "According to recent studies, bilingual children are often better at ______."
+        },
+        {
+          "item_id": "ABR-A06-MT01-3",
+          "section": "listening",
+          "question_type": "key_point",
+          "rule": "LS3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "using each language consistently",
+            "B": "starting lessons before age two",
+            "C": "correcting every mistake",
+            "D": "choosing one main language"
+          },
+          "key": "A",
+          "rationale_th": "The important thing for parents is to use each language consistently",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "The important thing → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is the important thing for parents?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A06-MT02",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "AU"
+      },
+      "script": [
+        "Next, I'd like to turn to a surprising example of farming in the desert.",
+        "In southern Jordan, a project uses seawater and sunlight to grow vegetables. Solar panels produce electricity, which is used to remove salt from seawater.",
+        "The fresh water is then used in greenhouses, where it is cooled by the same seawater.",
+        "The result is that crops can be grown using about one tenth of the fresh water needed on a normal farm.",
+        "The main limitation, of course, is the high cost of building the system."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-MT02-1",
+          "section": "listening",
+          "question_type": "place",
+          "rule": "LS1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "in northern Egypt",
+            "B": "in central Australia",
+            "C": "in southern Jordan",
+            "D": "on a Pacific island"
+          },
+          "key": "C",
+          "rationale_th": "In southern Jordan",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังชื่อสถานที่ช่วงต้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Where is the project located?"
+        },
+        {
+          "item_id": "ABR-A06-MT02-2",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "heating the greenhouses",
+            "B": "powering farm vehicles",
+            "C": "removing salt from seawater",
+            "D": "pumping groundwater"
+          },
+          "key": "C",
+          "rationale_th": "electricity, which is used to remove salt from seawater",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม เรือนกระจกถูกทำให้เย็น",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "which is used to → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is the electricity from the solar panels used for?"
+        },
+        {
+          "item_id": "ABR-A06-MT02-3",
+          "section": "listening",
+          "question_type": "limitation",
+          "rule": "LS3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "its high building cost",
+            "B": "its low crop quality",
+            "C": "its need for rain",
+            "D": "its loud noise"
+          },
+          "key": "A",
+          "rationale_th": "The main limitation ... is the high cost of building the system",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "The main limitation → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is the main limitation of the system?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A06-MT03",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "US"
+      },
+      "script": [
+        "Before we begin, a few words about taking notes in lectures.",
+        "Many students try to write down everything the lecturer says. This is usually a mistake.",
+        "Instead, listen for signposts such as firstly, however and to sum up. They tell you how the ideas are organised.",
+        "Research also shows that students who take notes by hand remember concepts better than those who type, probably because they have to summarise instead of copying.",
+        "So, keep your notes short and organised around the main points."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-MT03-1",
+          "section": "listening",
+          "question_type": "mistake",
+          "rule": "LS3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "not attending lectures",
+            "B": "typing too slowly",
+            "C": "asking too many questions",
+            "D": "trying to write down everything"
+          },
+          "key": "D",
+          "rationale_th": "try to write down everything ... This is usually a mistake",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "This is a mistake → ฟังประโยคก่อนหน้า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What mistake do many students make?"
+        },
+        {
+          "item_id": "ABR-A06-MT03-2",
+          "section": "listening",
+          "question_type": "purpose",
+          "rule": "LS1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "They show how ideas are organised.",
+            "B": "They are difficult to spell.",
+            "C": "They are often tested in exams.",
+            "D": "They are only used in writing."
+          },
+          "key": "A",
+          "rationale_th": "They tell you how the ideas are organised",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Why mention → ประโยคถัดไปอธิบาย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Why does the speaker mention words like \"firstly\" and \"however\"?"
+        },
+        {
+          "item_id": "ABR-A06-MT03-3",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "write more words",
+            "B": "finish lectures earlier",
+            "C": "make fewer spelling mistakes",
+            "D": "remember concepts better"
+          },
+          "key": "D",
+          "rationale_th": "students who take notes by hand remember concepts better",
+          "distractor_notes_th": {
+            "A": "ตรงข้าม (สรุปแทนการลอก)",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "by hand → remember concepts better",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Students who take notes by hand ______."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "R1": "relative: who (คน) · which/that (สิ่งของ) · whose + คำนาม · where + ประโยคครบ · หลังจุลภาคใช้ which/who ไม่ใช้ that",
+  "R2": "passive ทุกเวลา: was/were + V3 · has/have been + V3 · will be + V3 · are no longer + V3",
+  "R3": "participle และ V-ing: คำนาม + V-ing (กำลังทำ / ทำอยู่) · คำนาม + V3 (ถูกทำ) · V-ing เป็นประธาน · คน + -ed (รู้สึก)",
+  "R4": "เปรียบเทียบ: more + adj + than / -er than · much + ขั้นกว่า · the most / -est",
+  "R5": "สรรพนาม: them / themselves / their ดูว่าหมายถึงใคร และประธานกับกรรมเป็นคนเดียวกันไหม",
+  "R6": "ชนิดของคำ: ขยายกริยา → คำวิเศษณ์ (-ly)"
+}

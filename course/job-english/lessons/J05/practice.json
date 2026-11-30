@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J05-P",
+  "lesson": "J05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J05-P01",
+      "section": "email",
+      "question_type": "follow_up",
+      "rule": "EM6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "wrote",
+        "B": "write",
+        "C": "written",
+        "D": "writing"
+      },
+      "key": "D",
+      "rationale_th": "I am writing to... (present continuous)",
+      "distractor_notes_th": {
+        "A": "V2",
+        "B": "V1",
+        "C": "V3"
+      },
+      "trick_th": "I am writing to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am ______ to follow up on my application submitted on 3 May."
+    },
+    {
+      "item_id": "JOB-J05-P02",
+      "section": "email",
+      "question_type": "polite_request",
+      "rule": "EM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Change the interview to Thursday.",
+        "B": "I want Thursday, not Wednesday.",
+        "C": "Thursday is better for me, so do it.",
+        "D": "Would it be possible to move the interview to Thursday?"
+      },
+      "key": "D",
+      "rationale_th": "Would it be possible to...? สุภาพที่สุด",
+      "distractor_notes_th": {
+        "A": "คำสั่ง",
+        "B": "เรียกร้อง",
+        "C": "คำสั่ง"
+      },
+      "trick_th": "Would it be possible...?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the most polite request?"
+    },
+    {
+      "item_id": "JOB-J05-P03",
+      "section": "email",
+      "question_type": "apologies",
+      "rule": "EM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "apologies",
+        "B": "sorry",
+        "C": "apologise",
+        "D": "apologising"
+      },
+      "key": "A",
+      "rationale_th": "accept my apologies = ขอโทษ (คำนาม)",
+      "distractor_notes_th": {
+        "B": "sorry เป็นคุณศัพท์",
+        "C": "กริยา",
+        "D": "V-ing"
+      },
+      "trick_th": "accept my apologies",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please accept my ______ for the delay in replying."
+    },
+    {
+      "item_id": "JOB-J05-P04",
+      "section": "email",
+      "question_type": "attend",
+      "rule": "EM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "attend to",
+        "B": "attend",
+        "C": "join to",
+        "D": "participate"
+      },
+      "key": "B",
+      "rationale_th": "attend + สถานที่/งาน (ไม่มี to)",
+      "distractor_notes_th": {
+        "A": "attend to = ดูแล",
+        "C": "join ไม่มี to",
+        "D": "participate ต้องมี in"
+      },
+      "trick_th": "attend the meeting",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Unfortunately, I will be unable to ______ the meeting on Monday."
+    },
+    {
+      "item_id": "JOB-J05-P05",
+      "section": "email",
+      "question_type": "cover_letter",
+      "rule": "EM8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "state the job you are applying for and where you saw it",
+        "B": "list all of your hobbies and interests",
+        "C": "ask about the salary and holidays",
+        "D": "describe your family background"
+      },
+      "key": "A",
+      "rationale_th": "ย่อหน้าแรก: ตำแหน่ง + ที่มาของประกาศ",
+      "distractor_notes_th": {
+        "B": "ไม่เกี่ยว",
+        "C": "ไม่เหมาะ",
+        "D": "ไม่เกี่ยว"
+      },
+      "trick_th": "ย่อหน้า 1 = อะไร + จากไหน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The first paragraph of a cover letter should ______."
+    },
+    {
+      "item_id": "JOB-J05-P06",
+      "section": "email",
+      "question_type": "word_form",
+      "rule": "EM8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "candid",
+        "B": "candidate",
+        "C": "candidacy",
+        "D": "candle"
+      },
+      "key": "B",
+      "rationale_th": "a strong candidate = ผู้สมัครที่เหมาะสม",
+      "distractor_notes_th": {
+        "A": "คุณศัพท์ = ตรงไปตรงมา",
+        "C": "การเป็นผู้สมัคร (ไม่ใช้กับ a strong ... for)",
+        "D": "เทียน"
+      },
+      "trick_th": "a strong ___ → คน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I believe my retail experience makes me a strong ______ for this position."
+    },
+    {
+      "item_id": "JOB-J05-P07",
+      "section": "email",
+      "question_type": "check_whether",
+      "rule": "EM6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "checking",
+        "B": "checked",
+        "C": "to check",
+        "D": "check"
+      },
+      "key": "D",
+      "rationale_th": "wanted to + V1",
+      "distractor_notes_th": {
+        "A": "V-ing",
+        "B": "V2",
+        "C": "ซ้อน to"
+      },
+      "trick_th": "wanted to + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I have not received a reply yet, so I wanted to ______ whether you received my documents."
+    },
+    {
+      "item_id": "JOB-J05-P08",
+      "section": "email",
+      "question_type": "asap",
+      "rule": "EM7",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "as soon as possible",
+        "B": "as possible soon",
+        "C": "soon as possible",
+        "D": "as soon possible"
+      },
+      "key": "A",
+      "rationale_th": "วลีตายตัว as soon as possible",
+      "distractor_notes_th": {
+        "B": "ลำดับผิด",
+        "C": "ขาด as",
+        "D": "ขาด as"
+      },
+      "trick_th": "as soon as possible",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Thank you for your patience. We will send the documents ______."
+    },
+    {
+      "item_id": "JOB-J05-P09",
+      "section": "email",
+      "question_type": "discuss",
+      "rule": "EM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "discuss about",
+        "B": "talk",
+        "C": "discuss",
+        "D": "say"
+      },
+      "key": "C",
+      "rationale_th": "discuss + กรรม (ไม่มี about)",
+      "distractor_notes_th": {
+        "A": "discuss ไม่ต้องมี about",
+        "B": "talk ต้องมี about",
+        "D": "say ไม่ใช้กับ possibility"
+      },
+      "trick_th": "discuss something",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I would like to ______ the possibility of working remotely two days a week."
+    },
+    {
+      "item_id": "JOB-J05-P10",
+      "section": "email",
+      "question_type": "cover_letter_closing",
+      "rule": "EM8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Please call me now on my mobile so we can talk about the job.",
+        "B": "That's all I want to say in my letter, so bye for now.",
+        "C": "I would welcome the opportunity to discuss my application in an interview.",
+        "D": "I hope you choose me, because I really need money this month."
+      },
+      "key": "C",
+      "rationale_th": "ปิดด้วยการขอสัมภาษณ์อย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "คำสั่ง",
+        "B": "ไม่เป็นทางการ",
+        "D": "เหตุผลส่วนตัว"
+      },
+      "trick_th": "ย่อหน้าสุดท้าย = ขอสัมภาษณ์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best final sentence for a cover letter?"
+    },
+    {
+      "item_id": "JOB-J05-P11",
+      "section": "email",
+      "question_type": "due_to",
+      "rule": "EM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "of",
+        "B": "to",
+        "C": "for",
+        "D": "by"
+      },
+      "key": "B",
+      "rationale_th": "due to + คำนาม = เนื่องจาก",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "due to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Due ______ a technical problem, the file was not attached."
+    },
+    {
+      "item_id": "JOB-J05-P12",
+      "section": "email",
+      "question_type": "be_able_to",
+      "rule": "EM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "can't be able to",
+        "B": "am not able",
+        "C": "won't be able to",
+        "D": "won't can"
+      },
+      "key": "C",
+      "rationale_th": "won't be able to = จะทำไม่ได้ (อนาคต)",
+      "distractor_notes_th": {
+        "A": "can กับ be able to ซ้อนกัน",
+        "B": "ขาด to",
+        "D": "will กับ can ซ้อนกันไม่ได้"
+      },
+      "trick_th": "อนาคตของ can → will be able to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm afraid I ______ meet the deadline; could we extend it to Friday?"
+    }
+  ]
+}

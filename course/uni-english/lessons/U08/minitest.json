@@ -1,0 +1,252 @@
+{
+  "set_id": "UNI-U08-M",
+  "lesson": "U08",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 texts , 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U08-MN1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "A hospital for giants",
+          "body": "In northern Thailand, a small hospital treats patients that weigh up to five tons. The elephant hospital opened in 1993 after its founder saw an injured elephant that could not get medical care. Since then, it has treated more than 5,000 elephants, many of them hurt while working in forests.\n\nThe hospital's most famous patient was an elephant that lost part of her leg after stepping on a landmine. The hospital's team gave her an artificial leg, which allowed her to walk again. Her story was reported around the world and helped the hospital raise money.\n\nThe hospital does not charge elephant owners for treatment. It depends on donations from visitors and supporters. Visitors can watch the elephants from a safe distance, but they are not allowed to feed or ride them."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U08-MN1-1",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "It charges owners for treatment.",
+            "B": "Visitors can ride the elephants.",
+            "C": "It has treated thousands of elephants.",
+            "D": "It opened last year."
+          },
+          "key": "C",
+          "rationale_th": "it has treated more than 5,000 elephants",
+          "distractor_notes_th": {
+            "A": "does not charge",
+            "B": "not allowed to feed or ride",
+            "D": "เปิดปี 1993"
+          },
+          "trick_th": "ข้อ TRUE: เทียบตัวเลือกกับบทความทีละตัว ตัวลวงมักเปลี่ยนคำเดียว (every / all / only) ให้ผิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE about the hospital?"
+        },
+        {
+          "item_id": "UNI-U08-MN1-2",
+          "section": "reading",
+          "question_type": "reference",
+          "rule": "N4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "the artificial leg",
+            "B": "the landmine",
+            "C": "the hospital team",
+            "D": "her story"
+          },
+          "key": "A",
+          "rationale_th": "ขาเทียมทำให้ช้างเดินได้อีก",
+          "distractor_notes_th": {
+            "B": "กับระเบิดทำให้เสียขา ไม่ใช่เดินได้",
+            "C": "ทีมเป็นคนให้ขาเทียม ใส่แทนแล้วไม่เข้ารูปประโยค",
+            "D": "เรื่องราวช่วยหาเงิน ไม่ได้ทำให้เดิน"
+          },
+          "trick_th": "คำอ้างอิง: ใส่ตัวเลือกแทนคำนั้นในประโยค ตัวที่ความหมายเข้าคือคำตอบ (which หลังจุลภาคมักหมายถึงคำนามที่อยู่ติดก่อนหน้า)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 2, the word \"which\" in \"which allowed her to walk again\" refers to"
+        },
+        {
+          "item_id": "UNI-U08-MN1-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "It made the elephant angry.",
+            "B": "It was kept secret.",
+            "C": "It caused the hospital to close.",
+            "D": "It helped more people learn about the hospital."
+          },
+          "key": "D",
+          "rationale_th": "Her story was reported around the world and helped the hospital raise money",
+          "distractor_notes_th": {
+            "A": "ไม่มีหลักฐาน",
+            "B": "ขัดกับ reported around the world",
+            "C": "ขัดกับการหาเงินได้"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ไม่มีหลักฐาน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about the famous elephant's story?"
+        },
+        {
+          "item_id": "UNI-U08-MN1-4",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Watch the elephants",
+            "B": "Feed the elephants",
+            "C": "Make donations",
+            "D": "Visit the hospital"
+          },
+          "key": "B",
+          "rationale_th": "they are not allowed to feed or ride them",
+          "distractor_notes_th": {
+            "A": "ทำได้: watch from a safe distance",
+            "C": "โรงพยาบาลพึ่งเงินบริจาค",
+            "D": "นักท่องเที่ยวมาเยี่ยมได้"
+          },
+          "trick_th": "scan หา not allowed แล้วอ่านประโยคนั้น ระวังกิจกรรมที่ทำได้ในประโยคเดียวกัน (watch)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What are visitors NOT allowed to do?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U08-MN2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "",
+          "body": "JOBS AVAILABLE: CAMPUS CAFÉ\n\nThe Green Cup Café on the main campus is looking for part-time staff for the new semester. Duties include taking orders, making drinks and cleaning tables. No experience is necessary because full training will be given.\n\nApplicants must be current students and able to work at least 10 hours a week, including one weekend shift. The pay is 60 baht per hour, and staff can have one free drink per shift. Students who work for the whole semester will receive a certificate that can be used in their job applications.\n\nTo apply, send your class timetable and a short introduction about yourself by 30 June. Interviews will be held in the first week of July."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U08-MN2-1",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Training will be provided.",
+            "B": "Applicants need café experience.",
+            "C": "The job is for full-time staff.",
+            "D": "Staff work only on weekdays."
+          },
+          "key": "A",
+          "rationale_th": "full training will be given",
+          "distractor_notes_th": {
+            "B": "No experience is necessary",
+            "C": "part-time",
+            "D": "ต้องทำวันหยุด 1 กะ"
+          },
+          "trick_th": "ข้อ TRUE: เทียบตัวเลือกกับบทความทีละตัว ตัวลวงมักเปลี่ยนคำเดียว (every / all / only) ให้ผิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE about the job?"
+        },
+        {
+          "item_id": "UNI-U08-MN2-2",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Taxes",
+            "B": "Rules",
+            "C": "Tasks",
+            "D": "Prizes"
+          },
+          "key": "C",
+          "rationale_th": "Duties include taking orders, making drinks... = หน้าที่ งานที่ต้องทำ",
+          "distractor_notes_th": {
+            "A": "ภาษี เป็นความหมายหนึ่งของ duty แต่ไม่เข้าบริบท",
+            "B": "กฎ",
+            "D": "รางวัล"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนในประโยค ระวังความหมายตรงตัวที่คุ้นที่สุด",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 1, the word \"Duties\" is closest in meaning to"
+        },
+        {
+          "item_id": "UNI-U08-MN2-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To prove they are good students",
+            "B": "To get a free drink",
+            "C": "To receive a certificate",
+            "D": "So the café can plan their working hours"
+          },
+          "key": "D",
+          "rationale_th": "ต้องทำงานอย่างน้อย 10 ชั่วโมงต่อสัปดาห์ ร้านจึงต้องรู้ตารางเรียนเพื่อจัดกะ",
+          "distractor_notes_th": {
+            "A": "ไม่มีหลักฐาน",
+            "B": "ได้เครื่องดื่มทุกกะอยู่แล้ว",
+            "C": "ใบประกาศได้เมื่อทำครบเทอม"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ไม่มีหลักฐาน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why do applicants most likely need to send their class timetable?"
+        },
+        {
+          "item_id": "UNI-U08-MN2-4",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "A free drink per shift",
+            "B": "A discount on meals",
+            "C": "A certificate",
+            "D": "Pay of 60 baht per hour"
+          },
+          "key": "B",
+          "rationale_th": "ไม่มีส่วนลดค่าอาหาร",
+          "distractor_notes_th": {
+            "A": "มีในบทความ",
+            "C": "มีในบทความ",
+            "D": "มีในบทความ"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is NOT mentioned as a benefit of the job?"
+        }
+      ]
+    }
+  ]
+}

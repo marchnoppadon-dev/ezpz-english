@@ -1,0 +1,300 @@
+{
+  "set_id": "STR-S11-M",
+  "lesson": "S11",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sets": [
+    {
+      "group_id": "STR-S11-MH1",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "sign",
+          "title": "Sign on a door",
+          "body": "STAFF ONLY\nPlease do not enter.\nVisitors, please go to the reception desk on the ground floor."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-MH1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "Who can go through this door?",
+          "options": {
+            "A": "Visitors",
+            "B": "Customers",
+            "C": "Workers of the company",
+            "D": "Everyone"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "Staff only = เฉพาะพนักงาน",
+          "distractor_notes_th": {
+            "A": "ป้ายบอกให้ผู้มาติดต่อไปที่แผนกต้อนรับ",
+            "B": "ลูกค้าไม่ใช่พนักงาน",
+            "D": "เฉพาะพนักงาน ไม่ใช่ทุกคน"
+          },
+          "trick_th": "staff = workers",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-MH1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "Where should visitors go?",
+          "options": {
+            "A": "To the reception desk",
+            "B": "To the second floor",
+            "C": "Through this door",
+            "D": "To the parking lot"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "Visitors, please go to the reception desk",
+          "distractor_notes_th": {
+            "B": "แผนกต้อนรับอยู่ชั้นล่าง (ground floor)",
+            "C": "ห้ามเข้าประตูนี้",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "หาประโยคที่ขึ้นต้นด้วย Visitors",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-MH2",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Shop sign",
+          "body": "SUMMER SALE\nAll T-shirts 50% off\nJuly 1 – July 10\nOpen every day 10 a.m. – 9 p.m.\nFree bag for every order over 1,000 baht"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-MH2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E5",
+          "question": "How long is the sale?",
+          "options": {
+            "A": "One day",
+            "B": "Five days",
+            "C": "One month",
+            "D": "Ten days"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "1–10 กรกฎาคม = 10 วัน",
+          "distractor_notes_th": {
+            "A": "ใช้เลข 1 จาก July 1",
+            "B": "คิดเลขผิด",
+            "C": "ไม่ได้ลดทั้งเดือน"
+          },
+          "trick_th": "How long → นับวันจากวันแรกถึงวันสุดท้าย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-MH2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "How can customers get a free bag?",
+          "options": {
+            "A": "Buy one T-shirt",
+            "B": "Spend more than 1,000 baht",
+            "C": "Come before 10 a.m.",
+            "D": "Shop on July 1"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "order over 1,000 baht = ซื้อเกิน 1,000 บาท",
+          "distractor_notes_th": {
+            "A": "ซื้อเสื้อตัวเดียวอาจไม่ถึง 1,000 บาท",
+            "C": "ร้านเปิด 10 โมง",
+            "D": "ไม่ได้กำหนดวัน"
+          },
+          "trick_th": "over 1,000 = more than 1,000",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-MH2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "What time does the shop close?",
+          "options": {
+            "A": "10 a.m.",
+            "B": "1 p.m.",
+            "C": "9 p.m.",
+            "D": "10 p.m."
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "เปิด 10 a.m. – 9 p.m. ปิด 3 ทุ่ม",
+          "distractor_notes_th": {
+            "A": "เวลาเปิด",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "สลับ 10 กับ p.m."
+          },
+          "trick_th": "close → ตัวเลขหลังขีด (–)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-MH3",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "text_message",
+          "title": "Text message",
+          "body": "Hi Mr. Wong, this is Siam Dental Clinic. This is a reminder of your appointment on Tuesday, March 4, at 2:30 p.m. If you cannot come, please call us at 02-555-1234 one day before."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-MH3-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E3",
+          "question": "Why did the clinic send the message?",
+          "options": {
+            "A": "To remind Mr. Wong about an appointment",
+            "B": "To cancel an appointment",
+            "C": "To change the clinic's phone number",
+            "D": "To ask Mr. Wong to pay"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "This is a reminder of your appointment",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ยกเลิก",
+            "C": "ไม่ได้เปลี่ยนเบอร์",
+            "D": "ไม่ได้พูดถึงการจ่ายเงิน"
+          },
+          "trick_th": "reminder = เตือน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-MH3-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "What should Mr. Wong do if he cannot come?",
+          "options": {
+            "A": "Come on Wednesday",
+            "B": "Call the clinic by Monday",
+            "C": "Go to the clinic at 2:30",
+            "D": "Send a text message"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "นัดวันอังคาร โทรล่วงหน้า 1 วัน = ภายในวันจันทร์",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ให้มาวันพุธ",
+            "C": "ถ้ามาไม่ได้ก็ไม่ต้องไป",
+            "D": "ให้โทร ไม่ใช่ส่งข้อความ"
+          },
+          "trick_th": "one day before Tuesday = by Monday",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-MH3-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "When is the appointment?",
+          "options": {
+            "A": "Monday morning",
+            "B": "March 2",
+            "C": "Tuesday morning",
+            "D": "Tuesday afternoon"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "Tuesday, March 4, at 2:30 p.m. = บ่ายวันอังคาร",
+          "distractor_notes_th": {
+            "A": "วันผิด",
+            "B": "วันที่ผิด",
+            "C": "2:30 p.m. เป็นช่วงบ่าย"
+          },
+          "trick_th": "p.m. = หลังเที่ยง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

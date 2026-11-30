@@ -1,0 +1,246 @@
+{
+  "set_id": "STR-S10-M",
+  "lesson": "S10",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 8 items; pass 6/8",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S10-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R1",
+      "prompt_text": "Can you turn on the light?",
+      "responses": {
+        "A": "It's very light.",
+        "B": "Sure.",
+        "C": "I turned left."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ขอร้อง ตอบรับ Sure",
+      "distractor_notes_th": {
+        "A": "ทวนคำ light",
+        "C": "ทวนรากคำ turn"
+      },
+      "trick_th": "Can you...? → Sure",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R3",
+      "prompt_text": "Would you like some water?",
+      "responses": {
+        "A": "Yes, please.",
+        "B": "I like water.",
+        "C": "It's in the water."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "เสนอน้ำ ตอบรับ",
+      "distractor_notes_th": {
+        "B": "ตอบ Do you like",
+        "C": "ทวนคำ water"
+      },
+      "trick_th": "Would you like → Yes, please",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R4",
+      "prompt_text": "Let's start the meeting.",
+      "responses": {
+        "A": "I started it.",
+        "B": "Yes, it's a meeting.",
+        "C": "OK. Everyone is here."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "ชวนเริ่มประชุม ตอบรับว่าทุกคนมาครบแล้ว",
+      "distractor_notes_th": {
+        "A": "ทวนรากคำ start",
+        "B": "ทวนคำ meeting"
+      },
+      "trick_th": "Let's... → OK / Good idea",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "permission",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R2",
+      "prompt_text": "Can I borrow your pen?",
+      "responses": {
+        "A": "Sure. Here you are.",
+        "B": "Yes, I borrow it.",
+        "C": "It's a pen."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ขอยืม ตอบรับและยื่นให้",
+      "distractor_notes_th": {
+        "B": "ทวนคำ borrow และผิดความหมาย",
+        "C": "ทวนคำ pen"
+      },
+      "trick_th": "Can I borrow...? → Here you are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "arrangement",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R5",
+      "prompt_text": "Is Monday OK for the meeting?",
+      "responses": {
+        "A": "The meeting is long.",
+        "B": "Monday is fine.",
+        "C": "I'm OK, thanks."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "นัดวันจันทร์ ตอบว่าได้",
+      "distractor_notes_th": {
+        "A": "ทวนคำ meeting",
+        "C": "ตอบ How are you"
+      },
+      "trick_th": "Is ... OK? → ... is fine",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "offer",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "R3",
+      "prompt_text": "Would you like to see the menu?",
+      "responses": {
+        "A": "I'd like it.",
+        "B": "I see.",
+        "C": "Yes, thank you."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "เสนอเมนู ตอบรับและขอบคุณ",
+      "distractor_notes_th": {
+        "A": "ไม่เป็นธรรมชาติ",
+        "B": "I see = เข้าใจแล้ว ทวนคำ see"
+      },
+      "trick_th": "Would you like to...? → Yes, thank you / I'd love to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R4",
+      "prompt_text": "Shall we order pizza?",
+      "responses": {
+        "A": "Sounds good to me.",
+        "B": "We ordered it.",
+        "C": "Yes, we shall."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ชวนสั่งพิซซ่า ตอบรับ",
+      "distractor_notes_th": {
+        "B": "ทวนรากคำ order",
+        "C": "ตอบ shall ตรงตัว ไม่เป็นธรรมชาติ"
+      },
+      "trick_th": "Shall we...? → Sounds good",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S10-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "R1",
+      "prompt_text": "Could you repeat that, please?",
+      "responses": {
+        "A": "Yes, I could do it.",
+        "B": "Sure. The meeting is at 3.",
+        "C": "It was repeated twice."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ขอให้พูดซ้ำ ตอบรับแล้วพูดข้อมูลซ้ำ",
+      "distractor_notes_th": {
+        "A": "ตอบ could ตรงตัว",
+        "C": "ทวนรากคำ repeat"
+      },
+      "trick_th": "Could you...? → Sure + ทำตามที่ขอ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

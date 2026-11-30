@@ -1,0 +1,387 @@
+{
+  "set_id": "UNI-U06-P",
+  "lesson": "U06",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "UNI-U06-P01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "homework tasks",
+        "B": "grades",
+        "C": "classrooms",
+        "D": "exams"
+      },
+      "key": "A",
+      "rationale_th": "assignment = งานที่ได้รับมอบหมาย การบ้าน",
+      "distractor_notes_th": {
+        "B": "เกรด ส่งไม่ได้",
+        "C": "ห้องเรียน ส่งไม่ได้",
+        "D": "ข้อสอบ ไม่ได้ส่งก่อนวันศุกร์"
+      },
+      "trick_th": "ใส่ตัวเลือกแทน: submit their homework tasks ความหมายเข้า",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students must submit their assignments before Friday.\nThe word \"assignments\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E7",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "take",
+        "D": "have"
+      },
+      "key": "B",
+      "rationale_th": "make an effort = พยายาม",
+      "distractor_notes_th": {
+        "A": "do ไม่ใช้กับ effort",
+        "C": "take ไม่ใช้กับ effort",
+        "D": "have ไม่ใช้กับ effort ในความหมายนี้"
+      },
+      "trick_th": "effort คู่กับ make (make an effort)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I need to ______ an effort to improve my English."
+    },
+    {
+      "item_id": "UNI-U06-P03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "help",
+        "B": "food",
+        "C": "danger",
+        "D": "home"
+      },
+      "key": "C",
+      "rationale_th": "threat = ภัยคุกคาม อันตราย",
+      "distractor_notes_th": {
+        "A": "ความหมายตรงข้าม",
+        "B": "พลาสติกไม่ใช่อาหาร",
+        "D": "ไม่เข้ากับ serious"
+      },
+      "trick_th": "serious ___ to animals + พลาสติก (ของไม่ดี) → danger",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Plastic waste is a serious threat to sea animals.\nThe word \"threat\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "rise",
+        "B": "grow",
+        "C": "add",
+        "D": "reduce"
+      },
+      "key": "D",
+      "rationale_th": "reduce the risk = ลดความเสี่ยง",
+      "distractor_notes_th": {
+        "A": "rise ไม่มีกรรม และความหมายผิด",
+        "B": "การออกกำลังกายไม่ได้เพิ่มความเสี่ยง",
+        "C": "add ไม่ใช้กับ the risk แบบนี้"
+      },
+      "trick_th": "exercise (ดี) + the risk (ไม่ดี) → ลด = reduce",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Regular exercise can ______ the risk of heart disease."
+    },
+    {
+      "item_id": "UNI-U06-P05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "immediately",
+        "B": "slowly",
+        "C": "carefully",
+        "D": "secretly"
+      },
+      "key": "A",
+      "rationale_th": "instantly = ทันที",
+      "distractor_notes_th": {
+        "B": "ตรงข้าม",
+        "C": "อย่างระวัง",
+        "D": "อย่างลับ ๆ"
+      },
+      "trick_th": "instant (ทันที) + -ly → immediately ตัดคำตรงข้าม (slowly)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The app allows users to share photos instantly.\nThe word \"instantly\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "simple",
+        "B": "confusing",
+        "C": "short",
+        "D": "correct"
+      },
+      "key": "B",
+      "rationale_th": "clear = ชัดเจน ตรงข้ามคือ confusing = สับสน",
+      "distractor_notes_th": {
+        "A": "ความหมายใกล้กับ clear",
+        "C": "สั้น ไม่ใช่ตรงข้าม",
+        "D": "ถูกต้อง ไม่ใช่ตรงข้าม"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน (simple) ก่อน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The instructions were clear.\nWhich word is OPPOSITE in meaning to \"clear\"? ______"
+    },
+    {
+      "item_id": "UNI-U06-P07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "skill",
+        "B": "skillfully",
+        "C": "skilled",
+        "D": "skills"
+      },
+      "key": "C",
+      "rationale_th": "หน้าคำนาม workers ต้องเป็นคำคุณศัพท์ skilled = มีทักษะ",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "คำวิเศษณ์",
+        "D": "คำนามพหูพจน์"
+      },
+      "trick_th": "___ + คำนาม (workers) → คำคุณศัพท์ (-ed)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The company is looking for ______ workers who can speak English and Chinese."
+    },
+    {
+      "item_id": "UNI-U06-P08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "a ticket for a flight abroad",
+        "B": "a part-time job at a university",
+        "C": "a visa to live in another country",
+        "D": "money given to pay for a course"
+      },
+      "key": "D",
+      "rationale_th": "scholarship = ทุนการศึกษา",
+      "distractor_notes_th": {
+        "A": "ตั๋ว",
+        "B": "งาน",
+        "C": "วีซ่า เกี่ยวกับต่างประเทศแต่ไม่ใช่ทุน"
+      },
+      "trick_th": "awarded + to study → เงินที่ได้รับมาช่วยจ่ายค่าเรียน",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "She was awarded a scholarship to study in Australia.\nThe word \"scholarship\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P09",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "reduce",
+        "B": "raise",
+        "C": "improve",
+        "D": "expand"
+      },
+      "key": "A",
+      "rationale_th": "increase = เพิ่ม ตรงข้ามคือ reduce = ลด",
+      "distractor_notes_th": {
+        "B": "ความหมายเหมือน",
+        "C": "ปรับปรุง ไปทางเดียวกัน",
+        "D": "ขยาย ความหมายเหมือน"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัด raise / expand ที่ความหมายเหมือน",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The government wants to increase the use of renewable energy.\nWhich word is OPPOSITE in meaning to \"increase\"? ______"
+    },
+    {
+      "item_id": "UNI-U06-P10",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "safe",
+        "B": "save",
+        "C": "keep",
+        "D": "store"
+      },
+      "key": "B",
+      "rationale_th": "save the file = บันทึกไฟล์",
+      "distractor_notes_th": {
+        "A": "safe เป็นคำคุณศัพท์ สะกดคล้าย",
+        "C": "keep ไม่ใช้กับการบันทึกไฟล์",
+        "D": "store ไม่ใช่คำที่ใช้กับการบันทึกไฟล์ในโปรแกรม"
+      },
+      "trick_th": "file / work ในคอมพิวเตอร์ คู่กับ save ระวัง safe ที่สะกดคล้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please ______ the file before you close the program, or you will lose your work."
+    },
+    {
+      "item_id": "UNI-U06-P11",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "enjoy",
+        "B": "avoid",
+        "C": "experience something bad",
+        "D": "study"
+      },
+      "key": "C",
+      "rationale_th": "suffer from = ทุกข์ทรมานจาก ประสบกับสิ่งไม่ดี",
+      "distractor_notes_th": {
+        "A": "ตรงข้าม",
+        "B": "หลีกเลี่ยง",
+        "D": "เรียน"
+      },
+      "trick_th": "suffer from + stress / illness → ประสบสิ่งไม่ดี",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Some students suffer from stress before exams.\nThe phrase \"suffer from\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P12",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "very clear and easy to follow",
+        "B": "much too long and detailed",
+        "C": "easy to believe and accept",
+        "D": "not able to make people believe it"
+      },
+      "key": "D",
+      "rationale_th": "un- = ไม่ + convincing (ทำให้เชื่อ) = ไม่น่าเชื่อ",
+      "distractor_notes_th": {
+        "A": "ไม่ได้พูดถึงความชัดเจน",
+        "B": "ไม่ได้พูดถึงความยาว",
+        "C": "ความหมายตรงข้าม (ตัด un- ทิ้ง)"
+      },
+      "trick_th": "un- = ไม่ → หาตัวเลือกที่มี not ระวังตัวที่เป็นความหมายของคำโดยไม่มี un- (easy to believe)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "His explanation was unconvincing.\nIn this sentence, \"unconvincing\" means ______."
+    },
+    {
+      "item_id": "UNI-U06-P13",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "quickly",
+        "B": "slowly",
+        "C": "steadily",
+        "D": "rarely"
+      },
+      "key": "A",
+      "rationale_th": "rapidly = อย่างรวดเร็ว",
+      "distractor_notes_th": {
+        "B": "ตรงข้าม",
+        "C": "อย่างสม่ำเสมอ ไม่ได้บอกว่าเร็ว",
+        "D": "แทบไม่"
+      },
+      "trick_th": "rapid = เร็ว → quickly ระวัง steadily ที่ความหมายใกล้",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The number of elderly people in Thailand is rising rapidly.\nThe word \"rapidly\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-P14",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E7",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "have",
+        "D": "do"
+      },
+      "key": "B",
+      "rationale_th": "take effect = มีผลบังคับใช้",
+      "distractor_notes_th": {
+        "A": "make effect ไม่ใช่สำนวน",
+        "C": "have an effect on = มีผลต่อ (ใช้กับ on + สิ่งที่ถูกกระทบ) ไม่ใช่วันที่",
+        "D": "do ไม่ใช้กับ effect"
+      },
+      "trick_th": "law + ___ effect + on + วันที่ → take effect (มีผลบังคับใช้)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The new law will ______ effect on 1 January."
+    }
+  ]
+}

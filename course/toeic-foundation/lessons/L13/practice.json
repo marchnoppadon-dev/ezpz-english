@@ -1,0 +1,523 @@
+{
+ "set_id": "FND-L13-P",
+ "lesson": "L13",
+ "part": 3,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the 3 questions, play the conversation (up to 2 times), answer, then see the transcript",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "conversations": [
+  {
+   "conv_id": "FND-L13-PC01",
+   "domain": "travel_hotels",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "US"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "UK"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Good evening. I have a reservation under the name Diaz. I'm here for the sales conference."
+    },
+    {
+     "speaker": "M",
+     "text": "Welcome, Ms. Diaz. Yes, I see your booking for three nights. Your room is on the eighth floor, and breakfast is served in the lobby cafe from six thirty."
+    },
+    {
+     "speaker": "W",
+     "text": "Great. Is there somewhere I can print a few documents before tomorrow's session?"
+    },
+    {
+     "speaker": "M",
+     "text": "Of course. Our business center is next to the elevators, and it's open all night. I'll write the access code on your key card envelope."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-P01",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "travel_hotels",
+     "question": "Where most likely are the speakers?",
+     "options": {
+      "A": "At a conference hall",
+      "B": "At a hotel front desk",
+      "C": "In a cafe",
+      "D": "At a print shop"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rationale_th": "มีการเช็กอินห้องพัก (reservation, three nights, your room) จึงอยู่ที่เคาน์เตอร์โรงแรม",
+     "distractor_notes_th": {
+      "A": "งานสัมมนาถูกพูดถึง แต่ยังไม่ได้ไป",
+      "C": "คาเฟ่เป็นที่เสิร์ฟอาหารเช้า ไม่ใช่ที่คุยกัน",
+      "D": "พูดถึงการพิมพ์เอกสาร แต่ไม่ใช่ร้านพิมพ์"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P02",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "travel_hotels",
+     "question": "Why is the woman visiting the city?",
+     "options": {
+      "A": "To interview for a job",
+      "B": "To open a new office",
+      "C": "To attend a conference",
+      "D": "To visit a client"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "ผู้หญิงบอกว่ามาร่วม sales conference (attend a conference)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "เกี่ยวกับงานขายแต่ไม่ได้พูดถึงลูกค้า"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P03",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "What will the man give the woman?",
+     "options": {
+      "A": "An access code",
+      "B": "A breakfast voucher",
+      "C": "A conference schedule",
+      "D": "A printed document"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "association",
+      "D": "repeated_word"
+     },
+     "rationale_th": "ผู้ชายจะเขียนรหัสเข้าห้องธุรกิจให้ (write the access code)",
+     "distractor_notes_th": {
+      "B": "พูดถึงอาหารเช้าแต่ไม่มีคูปอง",
+      "C": "ไม่มีการให้ตารางงาน",
+      "D": "print ซ้ำ แต่ผู้หญิงเป็นคนจะพิมพ์เอง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L13-PC02",
+   "domain": "office_meetings",
+   "speakers": [
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "AU"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "CA"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M",
+     "text": "Hi Grace, the projector in Conference Room B still isn't working, so I don't think we can hold the marketing review there this afternoon."
+    },
+    {
+     "speaker": "W",
+     "text": "That's a problem. The new campaign designs need to be shown on a big screen."
+    },
+    {
+     "speaker": "M",
+     "text": "Room D has a new screen, but it's booked until three. Should we push the review back an hour?"
+    },
+    {
+     "speaker": "W",
+     "text": "Let's do that. I'll send everyone an updated invitation now."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-P04",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "office_meetings",
+     "question": "What are the speakers mainly discussing?",
+     "options": {
+      "A": "Booking a business trip",
+      "B": "Buying a new projector",
+      "C": "Designing a campaign",
+      "D": "Changing a meeting arrangement"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "C": "mentioned_not_answer"
+     },
+     "rationale_th": "ทั้งบทคุยเรื่องเปลี่ยนห้องและเวลาประชุม",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "โปรเจกเตอร์เสีย แต่ไม่ได้คุยเรื่องซื้อ",
+      "C": "แคมเปญถูกพูดถึงแต่ไม่ใช่เรื่องหลัก"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P05",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What problem does the man mention?",
+     "options": {
+      "A": "Some designs are late",
+      "B": "A room is too small",
+      "C": "A device is not working",
+      "D": "A colleague is absent"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "โปรเจกเตอร์เสีย (projector = device)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P06",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What will the woman do next?",
+     "options": {
+      "A": "Send a revised invitation",
+      "B": "Repair the projector",
+      "C": "Call the design team",
+      "D": "Book a room for tomorrow"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "not_in_stimulus",
+      "D": "wrong_time"
+     },
+     "rationale_th": "ผู้หญิงจะส่งคำเชิญที่อัปเดตแล้ว (updated = revised)",
+     "distractor_notes_th": {
+      "B": "เป็นเรื่องในบทสนทนาแต่ไม่มีใครจะซ่อม",
+      "C": "ไม่มีการพูดถึง",
+      "D": "เลื่อนแค่ชั่วโมงเดียว ไม่ใช่พรุ่งนี้"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L13-PC03",
+   "domain": "dining_catering",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "UK"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Hello, this is Laura from Pine Street Bakery. I'm calling about the lunch order for your company's training day on Friday."
+    },
+    {
+     "speaker": "M",
+     "text": "Yes, thanks for calling. We ordered sandwiches for forty people, right?"
+    },
+    {
+     "speaker": "W",
+     "text": "That's right. But our supplier just told us they're out of whole-wheat bread this week. Would white or multigrain be OK instead?"
+    },
+    {
+     "speaker": "M",
+     "text": "Multigrain is fine. And could you add a few vegetarian options? A couple of new staff members don't eat meat."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-P07",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "Where does the woman work?",
+     "options": {
+      "A": "At a training center",
+      "B": "At a bakery",
+      "C": "At a supermarket",
+      "D": "At a farm"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "association",
+      "D": "association"
+     },
+     "rationale_th": "ผู้หญิงแนะนำตัวว่ามาจาก Pine Street Bakery",
+     "distractor_notes_th": {
+      "A": "งานอบรมเป็นของบริษัทผู้ชาย",
+      "C": "เกี่ยวกับอาหารแต่ไม่ได้พูดถึง",
+      "D": "เกี่ยวกับวัตถุดิบแต่ไม่ได้พูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P08",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What is the problem?",
+     "options": {
+      "A": "The price has increased",
+      "B": "An order was canceled",
+      "C": "A delivery truck broke down",
+      "D": "An ingredient is unavailable"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ขนมปังโฮลวีตหมด (out of whole-wheat bread = an ingredient is unavailable)",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการยกเลิก",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P09",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "suggestion_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "dining_catering",
+     "question": "What does the man request?",
+     "options": {
+      "A": "Whole-wheat bread",
+      "B": "A discount",
+      "C": "An earlier delivery",
+      "D": "Additional menu choices"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ขอเพิ่มเมนูมังสวิรัติ (add vegetarian options = additional menu choices)",
+     "distractor_notes_th": {
+      "A": "ขนมปังโฮลวีตหมดแล้ว",
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L13-PC04",
+   "domain": "technology_it",
+   "speakers": [
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "CA"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M",
+     "text": "Hi, I'm having trouble logging into the new expense system. It keeps saying my password has expired."
+    },
+    {
+     "speaker": "W",
+     "text": "That happens to everyone the first time. The system requires a new password every ninety days. Did you get an email from IT last week?"
+    },
+    {
+     "speaker": "M",
+     "text": "I might have deleted it by mistake. I get so many messages."
+    },
+    {
+     "speaker": "W",
+     "text": "No problem. I'll reset it from here. You'll receive a temporary password by text message in a minute."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L13-P10",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "Who most likely is the woman?",
+     "options": {
+      "A": "An IT support worker",
+      "B": "An accountant",
+      "C": "A sales manager",
+      "D": "A new employee"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้หญิงรีเซ็ตรหัสผ่านให้ได้ จึงน่าจะเป็นฝ่ายไอที",
+     "distractor_notes_th": {
+      "B": "ระบบเป็นเรื่องค่าใช้จ่าย แต่เธอไม่ได้ทำบัญชี",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P11",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "According to the woman, how often must passwords be changed?",
+     "options": {
+      "A": "Once a year",
+      "B": "Every week",
+      "C": "Every three months",
+      "D": "Every month"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "every ninety days = ทุก 3 เดือน",
+     "distractor_notes_th": {
+      "A": "ไม่ใช่",
+      "B": "ไม่ใช่",
+      "D": "ไม่ใช่"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L13-P12",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "question": "How will the man receive a temporary password?",
+     "options": {
+      "A": "By email",
+      "B": "By text message",
+      "C": "By phone call",
+      "D": "In person"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้หญิงบอกว่าจะส่งรหัสชั่วคราวทาง text message",
+     "distractor_notes_th": {
+      "A": "อีเมลคือที่ IT ส่งมาก่อนหน้า",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

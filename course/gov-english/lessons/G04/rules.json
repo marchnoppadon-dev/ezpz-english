@@ -1,0 +1,8 @@
+{
+  "SV1": "หาประธานจริง: ตัดวลีคั่นออก (of..., in..., on..., with..., together with..., as well as...) แล้วผันกริยาตามคำหน้าวลี",
+  "SV2": "neither...nor / either...or: กริยาตามคำนามตัวที่อยู่ใกล้ช่องที่สุด",
+  "SV3": "เอกพจน์เสมอ: each, every, everyone, everything, the number of · พหูพจน์: a number of, both...and",
+  "PV1": "passive: ประธานเป็นผู้ถูกกระทำ หลังช่องไม่มีกรรม หรือมี by... → be + V3",
+  "PV2": "be ใน passive ผันตามเวลาและประธาน: is/are, was/were, has/have been, will be, is/are being + V3",
+  "PV3": "passive ในกฎระเบียบ: must / should / can / will + be + V3 (must be submitted)"
+}

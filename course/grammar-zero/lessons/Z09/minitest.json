@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z09-M",
+  "lesson": "Z09",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z09-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The phone is ringing. I ______ answer it.",
+      "options": {
+        "A": "will",
+        "B": "am going",
+        "C": "did",
+        "D": "am"
+      },
+      "key": "A",
+      "rationale_th": "ตัดสินใจตอนนั้น → will",
+      "distractor_notes_th": {
+        "B": "ขาด to และเป็นการตัดสินใจทันที",
+        "C": "เป็นอดีต",
+        "D": "am + V1 ผิด"
+      },
+      "trick_th": "ตัดสินใจทันที → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "He ______ sell his car. He has put an advert online.",
+      "options": {
+        "A": "will to",
+        "B": "is go to",
+        "C": "going to",
+        "D": "is going to"
+      },
+      "key": "D",
+      "rationale_th": "วางแผนแล้ว (ลงประกาศขายแล้ว)",
+      "distractor_notes_th": {
+        "A": "will ไม่ตามด้วย to",
+        "B": "ผิดรูป",
+        "C": "ขาด is"
+      },
+      "trick_th": "มีแผน → going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "We ______ Tom for lunch tomorrow. We booked a table.",
+      "options": {
+        "A": "meet at",
+        "B": "are meeting",
+        "C": "met",
+        "D": "are meet"
+      },
+      "key": "B",
+      "rationale_th": "นัดแล้ว (จองโต๊ะแล้ว) → are + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "tomorrow เป็นอนาคต",
+        "D": "are + V1 ผิด"
+      },
+      "trick_th": "นัดแล้ว → be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Before you ______, please turn off the lights.",
+      "options": {
+        "A": "will leave",
+        "B": "leave",
+        "C": "leaving",
+        "D": "left"
+      },
+      "key": "B",
+      "rationale_th": "before + อนาคต → V1",
+      "distractor_notes_th": {
+        "A": "หลัง before ใช้ Present Simple",
+        "C": "ขาดกริยาแท้",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "before / when / if → V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "At 10 a.m. tomorrow, she ______ an exam.",
+      "options": {
+        "A": "takes",
+        "B": "will take at",
+        "C": "will be taking",
+        "D": "took"
+      },
+      "key": "C",
+      "rationale_th": "จุดเวลาในอนาคต + กำลังทำ",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "ผิดรูป",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "will be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "A: This bag is heavy.\nB: I ______ help you.",
+      "options": {
+        "A": "will",
+        "B": "do",
+        "C": "am",
+        "D": "was"
+      },
+      "key": "A",
+      "rationale_th": "เสนอช่วยทันที → will",
+      "distractor_notes_th": {
+        "B": "ไม่ใช่ปัจจุบันทั่วไป",
+        "C": "am + V1 ผิด",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "เสนอช่วย → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "By next June, they ______ married for 20 years.",
+      "options": {
+        "A": "have been",
+        "B": "will be at",
+        "C": "were",
+        "D": "will have been"
+      },
+      "key": "D",
+      "rationale_th": "ครบ 20 ปีก่อนจุดในอนาคต → will have + V3 (been)",
+      "distractor_notes_th": {
+        "A": "next June ต้องมี will",
+        "B": "ผิดรูป",
+        "C": "เป็นอดีต"
+      },
+      "trick_th": "By + อนาคต → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z09-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "future_forms",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Be careful! You ______ fall.",
+      "options": {
+        "A": "will to",
+        "B": "are fall",
+        "C": "are going to",
+        "D": "go to"
+      },
+      "key": "C",
+      "rationale_th": "เห็นหลักฐานตรงหน้า (กำลังจะล้ม)",
+      "distractor_notes_th": {
+        "A": "will ไม่ตามด้วย to",
+        "B": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "เห็นเหตุการณ์ใกล้เกิด → going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J06-M",
+  "lesson": "J06",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J06-M01",
+      "section": "cv",
+      "question_type": "strong_bullet",
+      "rule": "CV4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Delivery time was something I worked on.",
+        "B": "Reduced delivery time from five days to two.",
+        "C": "I think I made delivery faster.",
+        "D": "Responsible for delivery and other tasks."
+      },
+      "key": "B",
+      "rationale_th": "กริยาเชิงรุก + ผลที่วัดได้",
+      "distractor_notes_th": {
+        "A": "passive คลุมเครือ",
+        "C": "ไม่มั่นใจ",
+        "D": "บอกแค่หน้าที่ ไม่บอกผล"
+      },
+      "trick_th": "action verb + ผล",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the strongest CV bullet point?"
+    },
+    {
+      "item_id": "JOB-J06-M02",
+      "section": "cv",
+      "question_type": "parallel",
+      "rule": "CV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "negotiating",
+        "B": "negotiate",
+        "C": "negotiated",
+        "D": "to negotiate"
+      },
+      "key": "A",
+      "rationale_th": "ขนานกับ planning, managing → V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ขนาน",
+        "C": "ไม่ขนาน",
+        "D": "ไม่ขนาน"
+      },
+      "trick_th": "ดูรูปของรายการอื่น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Skills: planning events, managing budgets and ______ with suppliers."
+    },
+    {
+      "item_id": "JOB-J06-M03",
+      "section": "cv",
+      "question_type": "past_role",
+      "rule": "CV3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Prepare",
+        "B": "Prepared",
+        "C": "Preparing",
+        "D": "Have prepared"
+      },
+      "key": "B",
+      "rationale_th": "งานที่จบแล้ว → V2",
+      "distractor_notes_th": {
+        "A": "ใช้กับงานปัจจุบัน",
+        "C": "ไม่ใช่รูปที่ใช้",
+        "D": "ไม่ใช้ใน CV"
+      },
+      "trick_th": "งานเก่า → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "2019–2022, Siam Foods: ______ monthly reports for the finance director."
+    },
+    {
+      "item_id": "JOB-J06-M04",
+      "section": "cv",
+      "question_type": "section_heading",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Experience",
+        "B": "Interests",
+        "C": "Education",
+        "D": "References"
+      },
+      "key": "C",
+      "rationale_th": "Education = การศึกษา",
+      "distractor_notes_th": {
+        "A": "ประสบการณ์ทำงาน",
+        "B": "งานอดิเรก",
+        "D": "บุคคลอ้างอิง"
+      },
+      "trick_th": "degree → Education",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which CV section lists your degrees?"
+    },
+    {
+      "item_id": "JOB-J06-M05",
+      "section": "cv",
+      "question_type": "word_form",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "communication",
+        "B": "communicate",
+        "C": "communicative",
+        "D": "communicator"
+      },
+      "key": "A",
+      "rationale_th": "communication skills (คำนามขยายคำนาม)",
+      "distractor_notes_th": {
+        "B": "กริยา",
+        "C": "คุณศัพท์ (ไม่ใช้ใน collocation นี้)",
+        "D": "ผู้สื่อสาร"
+      },
+      "trick_th": "___ skills → communication",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Excellent ______ skills in English and Thai."
+    },
+    {
+      "item_id": "JOB-J06-M06",
+      "section": "cv",
+      "question_type": "internship",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "intern",
+        "B": "interview",
+        "C": "interval",
+        "D": "internship"
+      },
+      "key": "D",
+      "rationale_th": "internship = การฝึกงาน",
+      "distractor_notes_th": {
+        "A": "intern = ตัวผู้ฝึกงาน",
+        "B": "การสัมภาษณ์",
+        "C": "ช่วงพัก"
+      },
+      "trick_th": "position → internship",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A short position for students to gain work experience is an ______."
+    },
+    {
+      "item_id": "JOB-J06-M07",
+      "section": "cv",
+      "question_type": "action_verb",
+      "rule": "CV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Looked",
+        "B": "Did",
+        "C": "Got",
+        "D": "Supervised"
+      },
+      "key": "D",
+      "rationale_th": "Supervised = ควบคุมดูแล แสดงบทบาทชัด",
+      "distractor_notes_th": {
+        "A": "ไม่ได้ความหมาย",
+        "B": "อ่อน",
+        "C": "อ่อน"
+      },
+      "trick_th": "in charge of → supervised / managed",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which verb best replaces \"was in charge of\" in a CV bullet?"
+    },
+    {
+      "item_id": "JOB-J06-M08",
+      "section": "cv",
+      "question_type": "preposition",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "with",
+        "C": "of",
+        "D": "for"
+      },
+      "key": "C",
+      "rationale_th": "a score of + ตัวเลข",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "a score of",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Achieved a TOEIC score ______ 850 in 2025."
+    }
+  ]
+}

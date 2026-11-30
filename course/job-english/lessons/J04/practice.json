@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J04-P",
+  "lesson": "J04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J04-P01",
+      "section": "email",
+      "question_type": "greeting",
+      "rule": "EM1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Hey there,",
+        "B": "Dear Friend,",
+        "C": "Dear Hiring Manager,",
+        "D": "Hi boss,"
+      },
+      "key": "C",
+      "rationale_th": "ไม่รู้ชื่อ → ระบุตำแหน่งผู้รับ",
+      "distractor_notes_th": {
+        "A": "ไม่เป็นทางการ",
+        "B": "ไม่เหมาะกับอีเมลงาน",
+        "D": "ไม่เป็นทางการ"
+      },
+      "trick_th": "ไม่รู้ชื่อ → Dear + ตำแหน่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If you don't know the reader's name, the best greeting is ______."
+    },
+    {
+      "item_id": "JOB-J04-P02",
+      "section": "email",
+      "question_type": "closing_faithfully",
+      "rule": "EM1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Yours sincerely",
+        "B": "Yours faithfully",
+        "C": "Cheers",
+        "D": "Love"
+      },
+      "key": "B",
+      "rationale_th": "ไม่รู้ชื่อ (Sir or Madam) → Yours faithfully",
+      "distractor_notes_th": {
+        "A": "ใช้เมื่อรู้ชื่อ",
+        "C": "ไม่เป็นทางการ",
+        "D": "ใช้กับคนสนิท"
+      },
+      "trick_th": "Sir/Madam → faithfully · ชื่อ → sincerely",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In British formal letters, \"Dear Sir or Madam\" is usually followed by ______ at the end."
+    },
+    {
+      "item_id": "JOB-J04-P03",
+      "section": "email",
+      "question_type": "purpose_to",
+      "rule": "EM3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "to",
+        "B": "for",
+        "C": "in order",
+        "D": "so"
+      },
+      "key": "A",
+      "rationale_th": "I am writing to + V1 (บอกจุดประสงค์)",
+      "distractor_notes_th": {
+        "B": "for ตามด้วยคำนาม",
+        "C": "in order ต้องมี to",
+        "D": "so ไม่ใช้ในโครงสร้างนี้"
+      },
+      "trick_th": "I am writing to + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am writing ______ apply for the position of Sales Coordinator."
+    },
+    {
+      "item_id": "JOB-J04-P04",
+      "section": "email",
+      "question_type": "attached",
+      "rule": "EM4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "attach",
+        "B": "attached",
+        "C": "attaching",
+        "D": "attachment"
+      },
+      "key": "B",
+      "rationale_th": "Please find attached = กรุณาดูไฟล์แนบ",
+      "distractor_notes_th": {
+        "A": "กริยารูปเดิม",
+        "C": "V-ing",
+        "D": "คำนาม"
+      },
+      "trick_th": "Please find attached",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please find ______ my CV and cover letter."
+    },
+    {
+      "item_id": "JOB-J04-P05",
+      "section": "email",
+      "question_type": "register",
+      "rule": "EM2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Send me the details about the job today.",
+        "B": "Can u send me the details about the job?",
+        "C": "Gimme the details about the job, thanks.",
+        "D": "I would be grateful if you could send me the details."
+      },
+      "key": "D",
+      "rationale_th": "I would be grateful if you could... ทางการที่สุด",
+      "distractor_notes_th": {
+        "A": "คำสั่ง",
+        "B": "ใช้คำย่อ u",
+        "C": "สแลง"
+      },
+      "trick_th": "formal = would / could / grateful",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is the most formal?"
+    },
+    {
+      "item_id": "JOB-J04-P06",
+      "section": "email",
+      "question_type": "in_response_to",
+      "rule": "EM3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "in respond of",
+        "B": "in response to",
+        "C": "responding for",
+        "D": "for response"
+      },
+      "key": "B",
+      "rationale_th": "in response to + คำนาม = เพื่อตอบ ...",
+      "distractor_notes_th": {
+        "A": "ผิดรูปคำ",
+        "C": "ผิดบุพบท",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "in response to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I am writing ______ your advertisement on JobsDB."
+    },
+    {
+      "item_id": "JOB-J04-P07",
+      "section": "email",
+      "question_type": "as_discussed",
+      "rule": "EM4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "discussed",
+        "B": "discussing",
+        "C": "discuss",
+        "D": "to discuss"
+      },
+      "key": "A",
+      "rationale_th": "As discussed = ตามที่คุยกัน (ลดรูป passive)",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "As discussed / As requested",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "As ______ on the phone, I attach the signed form."
+    },
+    {
+      "item_id": "JOB-J04-P08",
+      "section": "email",
+      "question_type": "closing_line",
+      "rule": "EM1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Hope to hear from you soon OK?",
+        "B": "Write back to me fast.",
+        "C": "Waiting for your answer now.",
+        "D": "I look forward to hearing from you."
+      },
+      "key": "D",
+      "rationale_th": "ประโยคปิดมาตรฐานของอีเมลทางการ",
+      "distractor_notes_th": {
+        "A": "ไม่เป็นทางการ",
+        "B": "เป็นคำสั่ง",
+        "C": "ฟังดูเร่ง"
+      },
+      "trick_th": "I look forward to hearing from you.",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best closing line for a formal email?"
+    },
+    {
+      "item_id": "JOB-J04-P09",
+      "section": "email",
+      "question_type": "subject_line",
+      "rule": "EM3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Application – Accounting Assistant (Ref. AC-102)",
+        "B": "Hello, I hope you are having a great day",
+        "C": "Job (please check my documents)",
+        "D": "Please read this email as soon as you can"
+      },
+      "key": "A",
+      "rationale_th": "บอกเรื่อง ตำแหน่ง และรหัสอ้างอิง",
+      "distractor_notes_th": {
+        "B": "ไม่บอกเรื่อง",
+        "C": "คลุมเครือ",
+        "D": "ไม่บอกเรื่อง"
+      },
+      "trick_th": "subject = เรื่อง + ตำแหน่ง + Ref.",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the clearest subject line for a job application?"
+    },
+    {
+      "item_id": "JOB-J04-P10",
+      "section": "email",
+      "question_type": "collocation",
+      "rule": "EM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "making",
+        "B": "giving",
+        "C": "taking",
+        "D": "doing"
+      },
+      "key": "C",
+      "rationale_th": "take the time = สละเวลา",
+      "distractor_notes_th": {
+        "A": "make time = จัดเวลา (ไม่มี the)",
+        "B": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "take the time",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Thank you for ______ the time to read my application."
+    },
+    {
+      "item_id": "JOB-J04-P11",
+      "section": "email",
+      "question_type": "kind_regards",
+      "rule": "EM1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "to open an email",
+        "B": "only in text messages",
+        "C": "only in emails to close friends",
+        "D": "to close a semi-formal email"
+      },
+      "key": "D",
+      "rationale_th": "Kind regards = คำลงท้ายกึ่งทางการ",
+      "distractor_notes_th": {
+        "A": "ใช้ลงท้าย ไม่ใช่ขึ้นต้น",
+        "B": "ใช้ในอีเมลงานทั่วไป",
+        "C": "ใช้กับคนที่ไม่สนิทได้"
+      },
+      "trick_th": "regards = ลงท้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Kind regards\" is used ______."
+    },
+    {
+      "item_id": "JOB-J04-P12",
+      "section": "email",
+      "question_type": "word_choice",
+      "rule": "EM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "conform",
+        "B": "confide",
+        "C": "confirm",
+        "D": "confine"
+      },
+      "key": "C",
+      "rationale_th": "confirm receipt = ยืนยันว่าได้รับ",
+      "distractor_notes_th": {
+        "A": "ทำตาม",
+        "B": "ไว้ใจบอกความลับ",
+        "D": "จำกัด"
+      },
+      "trick_th": "confirm receipt",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Could you please ______ receipt of this email?"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+ "set_id": "FND-L14-P",
+ "lesson": "L14",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+ "items": [
+  {
+   "item_id": "FND-L14-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K1",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "The candidate ______ we interviewed yesterday has accepted the offer.",
+   "options": {
+    "A": "which",
+    "B": "whom",
+    "C": "whose",
+    "D": "where"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "แทนคน (candidate) ในตำแหน่งกรรม: whom",
+   "distractor_notes_th": {
+    "A": "which ใช้กับสิ่งของ",
+    "C": "whose ต้องตามด้วยคำนาม",
+    "D": "where ใช้กับสถานที่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K3",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "Ms. Lin plans ______ the proposal to the board on Monday.",
+   "options": {
+    "A": "to present",
+    "B": "presenting",
+    "C": "presented",
+    "D": "present"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "plan + to V",
+   "distractor_notes_th": {
+    "B": "plan ไม่ตามด้วย V-ing",
+    "C": "V3 ใช้ไม่ได้",
+    "D": "ต้องมี to"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "customer_service",
+   "stem": "Thank you for ______ our customer survey.",
+   "options": {
+    "A": "completed",
+    "B": "complete",
+    "C": "to complete",
+    "D": "completing"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "หลังบุพบท for ใช้ V-ing",
+   "distractor_notes_th": {
+    "A": "V3 ใช้ไม่ได้",
+    "B": "ต้องเป็น V-ing หลังบุพบท",
+    "C": "for + to V ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K1",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "stem": "The hotel, ______ is located near the beach, offers free breakfast.",
+   "options": {
+    "A": "whose",
+    "B": "who",
+    "C": "which",
+    "D": "what"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "แทนสิ่งของ (hotel) เป็นประธาน หลังจุลภาค: which",
+   "distractor_notes_th": {
+    "A": "whose ต้องตามด้วยคำนาม",
+    "B": "who ใช้กับคน",
+    "D": "what ใช้แบบนี้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "The results of the campaign were very ______.",
+   "options": {
+    "A": "encouraging",
+    "B": "encouraged",
+    "C": "encourage",
+    "D": "encouragement"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ผลลัพธ์ทำให้รู้สึก (สิ่งที่ก่อความรู้สึก): -ing",
+   "distractor_notes_th": {
+    "B": "-ed ใช้กับคนที่รู้สึก",
+    "C": "กริยา",
+    "D": "คำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Please avoid ______ large files during business hours.",
+   "options": {
+    "A": "to download",
+    "B": "downloading",
+    "C": "download",
+    "D": "downloaded"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "avoid + V-ing",
+   "distractor_notes_th": {
+    "A": "avoid ไม่ตามด้วย to V",
+    "C": "ต้องเป็น V-ing",
+    "D": "V3 ใช้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K1",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "stem": "Suppliers ______ products fail inspection will not be paid.",
+   "options": {
+    "A": "whom",
+    "B": "who",
+    "C": "which",
+    "D": "whose"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "ตามด้วยคำนาม (products) แสดงความเป็นเจ้าของ: whose",
+   "distractor_notes_th": {
+    "A": "whom เป็นกรรม",
+    "B": "who ต้องตามด้วยกริยา",
+    "C": "which ใช้กับสิ่งของ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The company decided ______ its spending on advertising.",
+   "options": {
+    "A": "reduced",
+    "B": "reducing",
+    "C": "to reduce",
+    "D": "reduce"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "decide + to V",
+   "distractor_notes_th": {
+    "A": "V3 ใช้ไม่ได้",
+    "B": "decide ไม่ตามด้วย V-ing",
+    "D": "ต้องมี to"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K4",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "entertainment_community",
+   "stem": "Visitors were ______ by the size of the new art museum.",
+   "options": {
+    "A": "impressing",
+    "B": "impressed",
+    "C": "impressive",
+    "D": "impression"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "คนรู้สึกประทับใจ (be + -ed + by)",
+   "distractor_notes_th": {
+    "A": "-ing ใช้กับสิ่งที่ทำให้ประทับใจ",
+    "C": "คุณศัพท์บรรยายสิ่งของ ใช้กับ by ไม่ได้",
+    "D": "คำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "stem": "All equipment needs ______ before the factory reopens.",
+   "options": {
+    "A": "to be inspected",
+    "B": "to inspect",
+    "C": "inspected",
+    "D": "inspect"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "อุปกรณ์ถูกตรวจ: need + to be + V3",
+   "distractor_notes_th": {
+    "B": "active: อุปกรณ์ตรวจเองไม่ได้",
+    "C": "ขาด to be",
+    "D": "ขาด to"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "Mr. Park is responsible for ______ new employees.",
+   "options": {
+    "A": "to train",
+    "B": "train",
+    "C": "training",
+    "D": "trained"
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "หลัง for ใช้ V-ing",
+   "distractor_notes_th": {
+    "A": "for + to V ไม่ได้",
+    "B": "ต้องเป็น V-ing",
+    "D": "V3 ใช้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K1",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_facilities",
+   "stem": "The room ______ the training will take place has been reserved.",
+   "options": {
+    "A": "what",
+    "B": "which",
+    "C": "whose",
+    "D": "where"
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "grammar",
+    "B": "grammar",
+    "C": "grammar"
+   },
+   "rationale_th": "แทนสถานที่ตามด้วยประโยคสมบูรณ์: where (= in which)",
+   "distractor_notes_th": {
+    "A": "what ใช้แบบนี้ไม่ได้",
+    "B": "which ต้องมีบุพบท in which",
+    "C": "whose ต้องตามด้วยคำนาม"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K5",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "stem": "The building is currently ______ and will reopen in May.",
+   "options": {
+    "A": "being renovated",
+    "B": "renovating",
+    "C": "renovate",
+    "D": "to renovate"
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "ตึกกำลังถูกปรับปรุง: is being + V3",
+   "distractor_notes_th": {
+    "B": "active: ตึกปรับปรุงเองไม่ได้",
+    "C": "ใช้หลัง is ไม่ได้",
+    "D": "ความหมายไม่ถูก"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L14-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "pronoun_determiner",
+   "rule": "K3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "shipping_logistics",
+   "stem": "The new system allows customers ______ their packages in real time.",
+   "options": {
+    "A": "tracking",
+    "B": "to track",
+    "C": "track",
+    "D": "tracked"
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "grammar",
+    "C": "grammar",
+    "D": "grammar"
+   },
+   "rationale_th": "allow + คน + to V",
+   "distractor_notes_th": {
+    "A": "allow คน + V-ing ไม่ได้",
+    "C": "ต้องมี to",
+    "D": "V3 ใช้ไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

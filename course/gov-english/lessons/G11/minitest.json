@@ -1,0 +1,279 @@
+{
+  "set_id": "GOV-G11-M",
+  "lesson": "G11",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 10 items, 7 min 30 s total (45 s per item, the ก.พ. pace); pass 7/10",
+  "items": [
+    {
+      "item_id": "GOV-G11-M01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Thanks for the information.\nB: ______",
+      "options": {
+        "A": "Don't mention it.",
+        "B": "Never mind.",
+        "C": "Same to you.",
+        "D": "I'm sorry."
+      },
+      "key": "A",
+      "rationale_th": "ตอบคำขอบคุณ Don't mention it",
+      "distractor_notes_th": {
+        "B": "ตอบคำขอโทษ",
+        "C": "ตอบคำอวยพร",
+        "D": "ขอโทษ"
+      },
+      "trick_th": "Thanks → Don't mention it / You're welcome",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M02",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "We ______ here since 2018.",
+      "options": {
+        "A": "live",
+        "B": "have lived",
+        "C": "lived",
+        "D": "are living"
+      },
+      "key": "B",
+      "rationale_th": "since 2018 ใช้ present perfect",
+      "distractor_notes_th": {
+        "A": "ปัจจุบันใช้กับ since ไม่ได้",
+        "C": "อดีตใช้กับ since ไม่ได้",
+        "D": "continuous ใช้กับ since ไม่ได้"
+      },
+      "trick_th": "since → have + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "We must ______ a decision by Friday.",
+      "options": {
+        "A": "do",
+        "B": "take part",
+        "C": "make",
+        "D": "carry"
+      },
+      "key": "C",
+      "rationale_th": "make a decision = ตัดสินใจ",
+      "distractor_notes_th": {
+        "A": "do ไม่ใช้กับ decision",
+        "B": "take part ต้องตามด้วย in",
+        "D": "carry ไม่ใช้กับ decision"
+      },
+      "trick_th": "decision คู่กับ make",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: How far is the city hall from here?\nB: ______",
+      "options": {
+        "A": "By taxi.",
+        "B": "At 8:30.",
+        "C": "It's very big.",
+        "D": "About two kilometres."
+      },
+      "key": "D",
+      "rationale_th": "How far ถามระยะทาง",
+      "distractor_notes_th": {
+        "A": "ตอบวิธีเดินทาง",
+        "B": "ตอบเวลา",
+        "C": "ตอบขนาด"
+      },
+      "trick_th": "How far → ระยะทาง / เวลาเดินทาง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M05",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Everyone ______ to attend the safety training.",
+      "options": {
+        "A": "is required",
+        "B": "are required",
+        "C": "require",
+        "D": "requiring"
+      },
+      "key": "A",
+      "rationale_th": "Everyone เป็นเอกพจน์ และถูกกำหนดให้เข้าอบรม จึงใช้ is required",
+      "distractor_notes_th": {
+        "B": "are เป็นพหูพจน์",
+        "C": "active และไม่เติม s",
+        "D": "V-ing เป็นกริยาแท้ไม่ได้"
+      },
+      "trick_th": "Everyone → เอกพจน์ + ถูกกำหนดให้ → is required",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The form was incomplete.\nWhich word is OPPOSITE in meaning to \"incomplete\"? ______",
+      "options": {
+        "A": "missing",
+        "B": "complete",
+        "C": "late",
+        "D": "wrong"
+      },
+      "key": "B",
+      "rationale_th": "ตัด in- ออกได้ complete คำตรงข้าม",
+      "distractor_notes_th": {
+        "A": "missing = ขาดหาย ความหมายใกล้กับ incomplete",
+        "C": "late = ช้า",
+        "D": "wrong = ผิด"
+      },
+      "trick_th": "ตัด prefix in- ได้คำตรงข้ามทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M07",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If I ______ the director, I would change the rule.",
+      "options": {
+        "A": "am",
+        "B": "will be",
+        "C": "were",
+        "D": "have been"
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลักใช้ would จึงเป็น if แบบที่ 2 ใช้ were กับทุกประธาน",
+      "distractor_notes_th": {
+        "A": "ใช้คู่กับ will",
+        "B": "ห้ามใช้ will ในประโยค if",
+        "D": "ไม่ใช้ใน if แบบที่ 2"
+      },
+      "trick_th": "อีกประโยคมี would → if + V2 (were)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The province will allocate more money to education.\nThe word \"allocate\" is closest in meaning to ______.",
+      "options": {
+        "A": "borrow",
+        "B": "count",
+        "C": "spend all",
+        "D": "set aside"
+      },
+      "key": "D",
+      "rationale_th": "allocate = จัดสรร กันเงินไว้สำหรับเรื่องหนึ่ง",
+      "distractor_notes_th": {
+        "A": "กู้ยืม",
+        "B": "นับ",
+        "C": "ใช้หมด ไม่ใช่จัดสรร"
+      },
+      "trick_th": "allocate + money + to → กันเงินไว้ให้ = set aside",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M09",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "MD",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Staff ______ smoke inside the building. It is against the rules.",
+      "options": {
+        "A": "must not",
+        "B": "don't have to",
+        "C": "needn't",
+        "D": "may"
+      },
+      "key": "A",
+      "rationale_th": "against the rules = ผิดกฎ จึงใช้ must not = ห้าม",
+      "distractor_notes_th": {
+        "B": "ไม่จำเป็น ไม่ได้แปลว่าห้าม",
+        "C": "ไม่จำเป็น",
+        "D": "อนุญาต ตรงข้าม"
+      },
+      "trick_th": "ประโยคหลังบอกว่าผิดกฎ → must not",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G11-M10",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "This is the village ______ the new school was built.",
+      "options": {
+        "A": "which",
+        "B": "where",
+        "C": "who",
+        "D": "whose"
+      },
+      "key": "B",
+      "rationale_th": "the village เป็นสถานที่ และหลังช่องเป็นประโยคครบ (the new school was built) จึงใช้ where",
+      "distractor_notes_th": {
+        "A": "which ต้องทำหน้าที่ประธานหรือกรรมของประโยคหลัง แต่ประโยคครบแล้ว",
+        "C": "who ใช้กับคน",
+        "D": "whose ตามด้วยคำนามที่เป็นของคำหน้า"
+      },
+      "trick_th": "สถานที่ + ประโยคครบ → where",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

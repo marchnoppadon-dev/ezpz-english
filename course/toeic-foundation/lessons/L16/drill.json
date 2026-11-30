@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L16-D",
+  "lesson": "L16",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังประโยคแรกแล้วบอกประเภททอล์ก",
+      "prompt_th": "ทอล์กนี้เป็นแบบไหน",
+      "instructions_th": "ฟังประโยคเปิดของทอล์ก แล้วเลือกประเภท ถ้ารู้ประเภทเร็ว จะรู้ว่าคำตอบอยู่ช่วงไหน",
+      "items": [
+        {"id": "FND-L16-D01", "accent": "US", "text": "Hello, this message is for Ms. Rivera. This is Paul calling from City Dental.", "answer": "ข้อความโทรศัพท์", "other": "โฆษณา"},
+        {"id": "FND-L16-D02", "accent": "UK", "text": "Attention, shoppers. The store will close in fifteen minutes.", "answer": "ประกาศ", "other": "ข่าว"},
+        {"id": "FND-L16-D03", "accent": "AU", "text": "Are you tired of slow internet? Then try Starlink Home Plus.", "answer": "โฆษณา", "other": "ข้อความโทรศัพท์"},
+        {"id": "FND-L16-D04", "accent": "CA", "text": "Welcome to the Old Town Museum. I'll be your guide this morning.", "answer": "นำเที่ยว", "other": "แนะนำผู้บรรยาย"},
+        {"id": "FND-L16-D05", "accent": "US", "text": "This is Morning Radio with your local business news.", "answer": "ข่าว", "other": "ประกาศ"},
+        {"id": "FND-L16-D06", "accent": "UK", "text": "Before we finish today's meeting, I'd like to discuss the budget.", "answer": "ประชุม", "other": "นำเที่ยว"},
+        {"id": "FND-L16-D07", "accent": "AU", "text": "Our next speaker has worked in hotel management for twenty years.", "answer": "แนะนำผู้บรรยาย", "other": "ประชุม"},
+        {"id": "FND-L16-D08", "accent": "CA", "text": "Hi Tom, it's Grace. I'm returning your call about the apartment.", "answer": "ข้อความโทรศัพท์", "other": "ประกาศ"},
+        {"id": "FND-L16-D09", "accent": "US", "text": "Attention, passengers on the five fifteen train to Boston.", "answer": "ประกาศ", "other": "นำเที่ยว"},
+        {"id": "FND-L16-D10", "accent": "UK", "text": "Looking for a gift for someone special? Visit Rosewood Jewelers this weekend.", "answer": "โฆษณา", "other": "ข่าว"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: ประโยคขอให้ทำ",
+      "instructions_th": "คำถามข้อสุดท้ายของ Part 4 มักถามว่าผู้ฟังถูกขอให้ทำอะไร ฟังประโยคขอร้องเหล่านี้แล้วพิมพ์คำที่หายไป",
+      "items": [
+        {"id": "FND-L16-D11", "accent": "CA", "text": "Please call me back by Thursday.", "gap": "Please call me ______ by Thursday.", "answer": "back", "note_th": "ขอให้โทรกลับ"},
+        {"id": "FND-L16-D12", "accent": "US", "text": "Please have your boarding pass ready.", "gap": "Please have your boarding pass ______.", "answer": "ready", "note_th": "ขอให้เตรียมบัตรขึ้นเครื่อง"},
+        {"id": "FND-L16-D13", "accent": "UK", "text": "I'd like each of you to sign up by Friday.", "gap": "I'd like each of you to ______ up by Friday.", "answer": "sign", "note_th": "ขอให้ลงชื่อ"},
+        {"id": "FND-L16-D14", "accent": "AU", "text": "Make sure you stay behind the yellow lines.", "gap": "Make ______ you stay behind the yellow lines.", "answer": "sure", "note_th": "ขอให้ทำตามกฎ"},
+        {"id": "FND-L16-D15", "accent": "CA", "text": "Remember to bring your insurance card.", "gap": "Remember to ______ your insurance card.", "answer": "bring", "note_th": "ขอให้นำบัตรมา"},
+        {"id": "FND-L16-D16", "accent": "US", "text": "Visit our website to see all our services.", "gap": "______ our website to see all our services.", "answer": "visit", "note_th": "ขอให้เข้าเว็บไซต์ (ท้ายโฆษณา)"},
+        {"id": "FND-L16-D17", "accent": "UK", "text": "Drivers are advised to use Hill Street instead.", "gap": "Drivers are ______ to use Hill Street instead.", "answer": "advised", "note_th": "คำแนะนำในข่าว"},
+        {"id": "FND-L16-D18", "accent": "AU", "text": "Please write your questions on the cards.", "gap": "Please write your ______ on the cards.", "answer": "questions", "note_th": "ขอให้เขียนคำถาม"},
+        {"id": "FND-L16-D19", "accent": "CA", "text": "Don't forget to turn off your phones.", "gap": "Don't ______ to turn off your phones.", "answer": "forget", "note_th": "เตือนให้ปิดโทรศัพท์"},
+        {"id": "FND-L16-D20", "accent": "US", "text": "Please join me in welcoming Dr. Helen Cho.", "gap": "Please join me in ______ Dr. Helen Cho.", "answer": "welcoming", "note_th": "ปิดท้ายการแนะนำผู้บรรยาย"}
+      ]
+    }
+  ]
+}

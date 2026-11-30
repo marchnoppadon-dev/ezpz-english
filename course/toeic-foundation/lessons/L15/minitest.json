@@ -1,0 +1,426 @@
+{
+  "set_id": "FND-L15-M",
+  "lesson": "L15",
+  "part": 3,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "timed like the real Part 3: each conversation plays once; 8 s per question (12 s for graphic) after it ends; pass 7/9",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "conversations": [
+    {
+      "conv_id": "FND-L15-MC01",
+      "domain": "office_facilities",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "AU"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hi, I'm here for a two o'clock meeting with Ms. Rivera at Summit Accounting. I was told her office is on the fourth floor."
+        },
+        {
+          "speaker": "W",
+          "text": "Actually, Summit Accounting moved last week. They switched floors with the design company, so they're now where Nova Design used to be."
+        },
+        {
+          "speaker": "M",
+          "text": "I see. And the directory hasn't been updated yet?"
+        },
+        {
+          "speaker": "W",
+          "text": "Not yet. The new signs arrive on Monday. You can take the elevator on your left."
+        }
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Westgate Tower: Floor Directory",
+        "columns": [
+          "Floor",
+          "Company"
+        ],
+        "rows": [
+          [
+            "Floor 2",
+            "Nova Design"
+          ],
+          [
+            "Floor 3",
+            "Orbit Legal"
+          ],
+          [
+            "Floor 4",
+            "Summit Accounting"
+          ],
+          [
+            "Floor 5",
+            "Bluewave Media"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "FND-L15-M01",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_facilities",
+          "question": "Look at the graphic. Which floor will the man go to?",
+          "options": {
+            "A": "Floor 2",
+            "B": "Floor 3",
+            "C": "Floor 4",
+            "D": "Floor 5"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "mentioned_not_answer",
+            "D": "association"
+          },
+          "rationale_th": "Summit สลับชั้นกับบริษัทดีไซน์ ไปอยู่ที่เดิมของ Nova Design ดูตารางคือชั้น 2",
+          "distractor_notes_th": {
+            "B": "Orbit Legal ไม่เกี่ยว",
+            "C": "ชั้น 4 คือที่เดิมก่อนย้าย",
+            "D": "Bluewave Media ไม่เกี่ยว"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M02",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason_problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "question": "Why is the directory incorrect?",
+          "options": {
+            "A": "The elevator was repaired",
+            "B": "A company has closed",
+            "C": "New signs have not arrived yet",
+            "D": "The building was renamed"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ป้ายใหม่จะมาวันจันทร์",
+          "distractor_notes_th": {
+            "A": "ลิฟต์พูดถึงแต่ไม่เกี่ยว",
+            "B": "ไม่มีบริษัทปิด",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M03",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "question": "What time is the man's meeting?",
+          "options": {
+            "A": "At noon",
+            "B": "At four o'clock",
+            "C": "On Monday",
+            "D": "At two o'clock"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "repeated_word",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "two o'clock meeting",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "four ล่อจาก fourth floor",
+            "C": "วันจันทร์คือวันป้ายมา"
+          },
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "FND-L15-MC02",
+      "domain": "marketing_sales",
+      "speakers": [
+        {
+          "label": "W1",
+          "gender": "F",
+          "accent": "CA"
+        },
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "UK"
+        },
+        {
+          "label": "W2",
+          "gender": "F",
+          "accent": "US"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "W1",
+          "text": "Thanks for joining. As you know, our new smartwatch launches next month. Kevin, are the online ads ready?"
+        },
+        {
+          "speaker": "M",
+          "text": "Almost. The video ad is finished, but we're still waiting for the product photos from the design team."
+        },
+        {
+          "speaker": "W2",
+          "text": "I can help with that. I'll call the photographer this afternoon and ask her to send the files by Wednesday."
+        },
+        {
+          "speaker": "W1",
+          "text": "Perfect. Then let's aim to have everything online by Friday."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L15-M04",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "gist",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What product are the speakers discussing?",
+          "options": {
+            "A": "A video camera",
+            "B": "A smartwatch",
+            "C": "A phone app",
+            "D": "A photo printer"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "not_in_stimulus",
+            "D": "association"
+          },
+          "rationale_th": "our new smartwatch",
+          "distractor_notes_th": {
+            "A": "เกี่ยวกับวิดีโอโฆษณา ไม่ใช่สินค้า",
+            "C": "ไม่มีการพูดถึง",
+            "D": "เกี่ยวกับรูปภาพ ไม่ใช่สินค้า"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M05",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What is the team waiting for?",
+          "options": {
+            "A": "Budget approval",
+            "B": "A video ad",
+            "C": "Customer reviews",
+            "D": "Product photos"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "mentioned_not_answer",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "still waiting for the product photos",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "วิดีโอเสร็จแล้ว",
+            "C": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M06",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "What will the second woman do this afternoon?",
+          "options": {
+            "A": "Contact a photographer",
+            "B": "Finish a video",
+            "C": "Post the ads online",
+            "D": "Meet with the design team"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "wrong_speaker",
+            "C": "wrong_time",
+            "D": "association"
+          },
+          "rationale_th": "W2 จะโทรหาช่างภาพบ่ายนี้",
+          "distractor_notes_th": {
+            "B": "วิดีโอเสร็จแล้วโดยทีม Kevin",
+            "C": "ขึ้นออนไลน์คือวันศุกร์",
+            "D": "ทีมดีไซน์ถูกพูดถึงแต่ไม่ได้นัดประชุม"
+          },
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "conv_id": "FND-L15-MC03",
+      "domain": "housing_property",
+      "speakers": [
+        {
+          "label": "M",
+          "gender": "M",
+          "accent": "CA"
+        },
+        {
+          "label": "W",
+          "gender": "F",
+          "accent": "UK"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "M",
+          "text": "Hello, I'm calling about the two-bedroom apartment on Maple Avenue. Is it still available?"
+        },
+        {
+          "speaker": "W",
+          "text": "It is. The rent is twelve hundred dollars a month, and that includes water and internet."
+        },
+        {
+          "speaker": "M",
+          "text": "That sounds good. I work from home, so fast internet is important. When could I see it?"
+        },
+        {
+          "speaker": "W",
+          "text": "The current tenant moves out on the fifteenth, but I can show it to you this Saturday morning if you don't mind seeing it furnished."
+        }
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "FND-L15-M07",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "question": "What is included in the rent?",
+          "options": {
+            "A": "Electricity and parking",
+            "B": "Water and internet",
+            "C": "Furniture",
+            "D": "A cleaning service"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "includes water and internet",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "C": "furnished คือเฟอร์นิเจอร์ของผู้เช่าเดิม",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M08",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "reason_problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "question": "Why is internet important to the man?",
+          "options": {
+            "A": "He studies online",
+            "B": "He streams movies",
+            "C": "He works from home",
+            "D": "He runs a website"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "I work from home",
+          "distractor_notes_th": {
+            "A": "ไม่มีการพูดถึง",
+            "B": "ไม่มีการพูดถึง",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "FND-L15-M09",
+          "part": 3,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "housing_property",
+          "question": "What does the woman say about Saturday's visit?",
+          "options": {
+            "A": "It must be in the afternoon, not the morning",
+            "B": "The apartment will still have furniture in it",
+            "C": "The tenant will be away on a business trip",
+            "D": "It is the only day the agent is available"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "seeing it furnished = ห้องยังมีเฟอร์นิเจอร์ของผู้เช่าเดิม",
+          "distractor_notes_th": {
+            "A": "เธอเสนอตอนเช้า",
+            "C": "ไม่มีการพูดถึง",
+            "D": "ไม่มีการพูดถึง"
+          },
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

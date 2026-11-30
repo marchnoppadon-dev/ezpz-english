@@ -1,0 +1,328 @@
+{
+  "set_id": "ABR-A04-P",
+  "lesson": "A04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice: 2 passages, 10 items, explanation after each item",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A04-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The Rise of Remote Work",
+          "body": "Before 2020, only a small share of employees worked from home regularly. The COVID-19 pandemic changed this almost overnight. Surveys in several countries found that around 40 percent of office workers were working remotely during 2020. Since then, many companies have adopted a hybrid model, in which staff spend two or three days a week in the office.\n\nResearchers disagree about the effects. Professor Nicholas Bloom of Stanford University found that hybrid workers were just as productive as office workers and were less likely to quit. Other studies, however, suggest that new employees learn more slowly when they rarely meet experienced colleagues face to face. Managers also report that informal conversations, which often lead to new ideas, are harder to organise online."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A04-P01",
+          "section": "reading",
+          "question_type": "summary",
+          "rule": "SC1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "compulsory",
+            "B": "illegal",
+            "C": "uncommon",
+            "D": "very popular"
+          },
+          "key": "C",
+          "rationale_th": "only a small share = ไม่ค่อยพบ (uncommon)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บังคับ",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ตรงข้าม"
+          },
+          "trick_th": "summary → หา paraphrase ของ only a small share",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Complete the summary: Before 2020, working from home was ______."
+        },
+        {
+          "item_id": "ABR-A04-P02",
+          "section": "reading",
+          "question_type": "summary",
+          "rule": "SC1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "every working day",
+            "B": "only once a month",
+            "C": "never",
+            "D": "two or three days a week"
+          },
+          "key": "D",
+          "rationale_th": "hybrid = two or three days a week in the office",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ hybrid",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ใช่ hybrid"
+          },
+          "trick_th": "hybrid → in which ...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "In the hybrid model, staff work in the office ______."
+        },
+        {
+          "item_id": "ABR-A04-P03",
+          "section": "reading",
+          "question_type": "matching",
+          "rule": "SC2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "the managers",
+            "B": "Professor Nicholas Bloom",
+            "C": "new employees",
+            "D": "experienced colleagues"
+          },
+          "key": "B",
+          "rationale_th": "Nicholas Bloom ... less likely to quit",
+          "distractor_notes_th": {
+            "A": "ผู้จัดการพูดเรื่องการคุยนอกรอบ",
+            "C": "เป็นกลุ่มที่ถูกศึกษา",
+            "D": "ไม่ได้เป็นผู้วิจัย"
+          },
+          "trick_th": "matching → หาชื่อแล้วอ่านประโยคเดียวกัน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Who found that hybrid workers were less likely to quit?"
+        },
+        {
+          "item_id": "ABR-A04-P04",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "quit more often",
+            "B": "learn more slowly",
+            "C": "become more productive",
+            "D": "earn less money"
+          },
+          "key": "B",
+          "rationale_th": "new employees learn more slowly",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึงกับพนักงานใหม่",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "rarely meet → ประโยค Other studies",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, new employees may ______ when they rarely meet colleagues."
+        },
+        {
+          "item_id": "ABR-A04-P05",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "often lead to new ideas",
+            "B": "reduce travel costs",
+            "C": "make meetings much shorter",
+            "D": "help managers check work"
+          },
+          "key": "A",
+          "rationale_th": "informal conversations, which often lead to new ideas",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "which ... → คำอธิบายของคำนามก่อนหน้า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Informal conversations are described as important because they ______."
+        }
+      ]
+    },
+    {
+      "group_id": "ABR-A04-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Why So Little Plastic Is Recycled",
+          "body": "Although plastic is used everywhere, only around 9 percent of all plastic ever produced has been recycled. A further 12 percent has been burned, and the rest has ended up in landfills or the natural environment. One reason for the low recycling rate is that there are many different types of plastic, and they cannot easily be recycled together. Food containers are often too dirty to process, and some products combine plastic with paper or metal.\n\nSeveral countries are trying new approaches. Norway introduced a deposit system for plastic bottles, in which customers pay a small extra charge and get it back when they return the bottle. As a result, more than 95 percent of plastic bottles in Norway are now collected. In contrast, chemical recycling, which breaks plastic down into its basic chemicals, is still expensive and uses a lot of energy."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A04-P06",
+          "section": "reading",
+          "question_type": "summary",
+          "rule": "SC1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "12 percent",
+            "B": "79 percent",
+            "C": "95 percent",
+            "D": "9 percent"
+          },
+          "key": "D",
+          "rationale_th": "only around 9 percent ... recycled",
+          "distractor_notes_th": {
+            "A": "12% ถูกเผา",
+            "B": "ส่วนที่เหลือ (ไปบ่อขยะ/ธรรมชาติ)",
+            "C": "95% คือขวดที่เก็บได้ในนอร์เวย์"
+          },
+          "trick_th": "หาคำว่า recycled ข้างตัวเลข",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Only about ______ of all plastic ever produced has been recycled."
+        },
+        {
+          "item_id": "ABR-A04-P07",
+          "section": "reading",
+          "question_type": "not_mentioned",
+          "rule": "SC3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Plastic is too expensive to collect.",
+            "B": "Different plastics cannot easily be mixed.",
+            "C": "Food containers are often dirty.",
+            "D": "Some products combine different materials."
+          },
+          "key": "A",
+          "rationale_th": "บทความไม่ได้พูดถึงค่าเก็บขยะ",
+          "distractor_notes_th": {
+            "B": "มีในบทความ",
+            "C": "มีในบทความ",
+            "D": "มีในบทความ"
+          },
+          "trick_th": "NOT → ติ๊กตัวที่เจอในบทความออกทีละตัว",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is NOT given as a reason for the low recycling rate?"
+        },
+        {
+          "item_id": "ABR-A04-P08",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "get the extra charge back when they return bottles",
+            "B": "pay a fine for throwing bottles away",
+            "C": "receive free bottles from shops",
+            "D": "must recycle all plastic at home"
+          },
+          "key": "A",
+          "rationale_th": "pay a small extra charge and get it back when they return the bottle",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "deposit system → ประโยค in which ...",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In Norway's deposit system, customers ______."
+        },
+        {
+          "item_id": "ABR-A04-P09",
+          "section": "reading",
+          "question_type": "matching",
+          "rule": "SC2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "in most European countries",
+            "B": "in all countries with recycling",
+            "C": "in Norway",
+            "D": "in Sweden"
+          },
+          "key": "C",
+          "rationale_th": "more than 95 percent of plastic bottles in Norway",
+          "distractor_notes_th": {
+            "A": "เกินจากบทความ",
+            "B": "เกินจากบทความ",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "95 percent → ชื่อประเทศในประโยคเดียวกัน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "question": "Where are more than 95 percent of plastic bottles collected?"
+        },
+        {
+          "item_id": "ABR-A04-P10",
+          "section": "reading",
+          "question_type": "description",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "cheap but rather slow",
+            "B": "costly and energy-intensive",
+            "C": "the most popular method",
+            "D": "illegal in Norway"
+          },
+          "key": "B",
+          "rationale_th": "still expensive and uses a lot of energy",
+          "distractor_notes_th": {
+            "A": "ขัดกับ expensive",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "expensive = costly · uses a lot of energy = energy-intensive",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Chemical recycling is described as ______."
+        }
+      ]
+    }
+  ]
+}

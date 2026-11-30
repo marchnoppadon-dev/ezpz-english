@@ -1,0 +1,479 @@
+{
+  "set_id": "BST-B06-P",
+  "lesson": "B06",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the 3 questions, play the talk (up to 2 times), answer, then see the transcript",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "BST-B06-PT01",
+      "talk_type": "voicemail",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Hi Mr. Novak, this is Grace from Lakeside Dental Clinic, calling about your appointment on Thursday at ten.",
+        "Unfortunately, Dr. Hale has to attend a medical conference that day, so we need to reschedule.",
+        "She has openings on Friday at nine or on Monday afternoon.",
+        "Please call us back at 555-0142 before five today so we can hold the time for you. Thank you."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B06-PT01-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "Why is the speaker calling?",
+          "options": {
+            "A": "To change an appointment",
+            "B": "To confirm a payment",
+            "C": "To advertise a service",
+            "D": "To invite Mr. Novak to a conference"
+          },
+          "key": "A",
+          "rationale_th": "need to reschedule = เปลี่ยนนัด",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงการจ่ายเงิน",
+            "C": "ไม่ได้โฆษณา",
+            "D": "หมอไปประชุม ไม่ได้เชิญ"
+          },
+          "trick_th": "voicemail: เหตุผลที่โทรอยู่ 2 ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT01-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "Why is the dentist unavailable on Thursday?",
+          "options": {
+            "A": "She is on vacation",
+            "B": "She will be at a conference",
+            "C": "She is ill",
+            "D": "The clinic is closed"
+          },
+          "key": "B",
+          "rationale_th": "attend a medical conference",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Why ... unavailable → ฟังหลัง Unfortunately",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT01-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "request",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K5",
+          "question": "What is the listener asked to do?",
+          "options": {
+            "A": "Arrive early",
+            "B": "Send an e-mail",
+            "C": "Return the call",
+            "D": "Bring a document"
+          },
+          "key": "C",
+          "rationale_th": "Please call us back = return the call",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ให้โทรกลับ ไม่ใช่ส่งอีเมล",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "asked to do → Please... ท้ายทอล์ก · call back = return the call",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B06-PT02",
+      "talk_type": "announcement",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Attention, passengers on Flight PX 380 to Tokyo.",
+        "Because of a maintenance check on the aircraft, your departure gate has been changed.",
+        "You will now board from the gate currently listed for the flight to Taipei.",
+        "Boarding will begin at 2:40, about twenty minutes later than scheduled.",
+        "We apologize for the inconvenience. Passengers may pick up a meal voucher at the service desk next to Gate B5."
+      ],
+      "graphic": {
+        "type": "departures",
+        "title": "Departures – Terminal 2",
+        "columns": [
+          "Flight",
+          "Destination",
+          "Gate"
+        ],
+        "rows": [
+          [
+            "PX 214",
+            "Singapore",
+            "B4"
+          ],
+          [
+            "PX 380",
+            "Tokyo",
+            "B7"
+          ],
+          [
+            "PX 512",
+            "Seoul",
+            "C2"
+          ],
+          [
+            "PX 609",
+            "Taipei",
+            "C5"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B06-PT02-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K3",
+          "question": "Look at the graphic. Which gate will Flight PX 380 now leave from?",
+          "options": {
+            "A": "B4",
+            "B": "B7",
+            "C": "C2",
+            "D": "C5"
+          },
+          "key": "D",
+          "rationale_th": "ประตูของเที่ยวบินไป Taipei = C5",
+          "distractor_notes_th": {
+            "A": "ประตูเที่ยวบินสิงคโปร์",
+            "B": "ประตูเดิมของ PX 380 ก่อนเปลี่ยน",
+            "C": "ประตูเที่ยวบินโซล"
+          },
+          "trick_th": "ได้ยินชื่อเมือง (Taipei) → ตอบประตูจากตาราง · ระวังประตูเดิม",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT02-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "Why has the gate changed?",
+          "options": {
+            "A": "Bad weather",
+            "B": "A maintenance check",
+            "C": "A crew change",
+            "D": "A security problem"
+          },
+          "key": "B",
+          "rationale_th": "Because of a maintenance check",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Why → Because of...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT02-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "What can passengers get at the service desk?",
+          "options": {
+            "A": "A seat upgrade",
+            "B": "A refund",
+            "C": "A meal voucher",
+            "D": "A new ticket"
+          },
+          "key": "C",
+          "rationale_th": "pick up a meal voucher at the service desk",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "service desk → ฟังประโยคที่มีคำนี้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B06-PT03",
+      "talk_type": "tour",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "Welcome to Greenleaf Tea's factory tour. I'm Emma, and I'll be your guide this morning.",
+        "We'll start in the drying room, where our leaves are processed, and finish in the tasting room, where you can try five of our blends.",
+        "For safety reasons, please wear the hairnets you were given at the entrance, and don't touch any of the machines.",
+        "Photos are welcome everywhere except the packaging area, because our new product designs haven't been released yet."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "BST-B06-PT03-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "listeners",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "K2",
+          "question": "Who most likely are the listeners?",
+          "options": {
+            "A": "Factory workers",
+            "B": "Tea farmers",
+            "C": "Product designers",
+            "D": "Visitors on a tour"
+          },
+          "key": "D",
+          "rationale_th": "factory tour + I'll be your guide",
+          "distractor_notes_th": {
+            "A": "คนงานไม่ต้องมีไกด์",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ดีไซน์ถูกพูดถึงแต่ผู้ฟังไม่ใช่นักออกแบบ"
+          },
+          "trick_th": "tour + guide → visitors / tourists",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT03-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "What will listeners do at the end of the tour?",
+          "options": {
+            "A": "Taste some tea",
+            "B": "Watch a video",
+            "C": "Buy a hairnet",
+            "D": "Meet the designers"
+          },
+          "key": "A",
+          "rationale_th": "finish in the tasting room, where you can try five of our blends",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ได้รับหมวกคลุมผมแล้ว",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "end / finish → ฟังคำว่า finish · try blends = taste tea",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT03-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "reason",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "Why are photos not allowed in the packaging area?",
+          "options": {
+            "A": "It is dangerous",
+            "B": "The machines are loud",
+            "C": "New designs are confidential",
+            "D": "The room is too dark"
+          },
+          "key": "C",
+          "rationale_th": "new product designs haven't been released yet = ยังเป็นความลับ",
+          "distractor_notes_th": {
+            "A": "ความปลอดภัยเกี่ยวกับเครื่องจักร ไม่ใช่เหตุผลห้ามถ่ายรูป",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "haven't been released = confidential / not public yet",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "talk_id": "BST-B06-PT04",
+      "talk_type": "meeting_excerpt",
+      "domain": "business_general",
+      "speaker": {
+        "gender": "M",
+        "accent": "CA"
+      },
+      "script": [
+        "Before we finish, let's look at the third-quarter sales figures.",
+        "Overall, we did well. The East had another record quarter, thanks to the new distribution center there.",
+        "But one region sold fewer units than all the others, and that's where we'll focus next quarter.",
+        "I've asked Mia from marketing to visit that region's stores next week and report back on what customers are saying."
+      ],
+      "graphic": {
+        "type": "table",
+        "title": "Q3 Sales by Region (units)",
+        "columns": [
+          "Region",
+          "Units"
+        ],
+        "rows": [
+          [
+            "North",
+            "4,200"
+          ],
+          [
+            "South",
+            "3,100"
+          ],
+          [
+            "East",
+            "5,600"
+          ],
+          [
+            "West",
+            "2,400"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "item_id": "BST-B06-PT04-1",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K4",
+          "question": "What does the speaker say helped the East region?",
+          "options": {
+            "A": "A new distribution center",
+            "B": "A price cut",
+            "C": "A TV advertisement",
+            "D": "More sales staff"
+          },
+          "key": "A",
+          "rationale_th": "thanks to the new distribution center",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "thanks to = เพราะ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT04-2",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "graphic",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K3",
+          "question": "Look at the graphic. Which region will the company focus on next quarter?",
+          "options": {
+            "A": "North",
+            "B": "South",
+            "C": "East",
+            "D": "West"
+          },
+          "key": "D",
+          "rationale_th": "ภูมิภาคที่ขายน้อยที่สุด = West (2,400)",
+          "distractor_notes_th": {
+            "A": "ขายมากเป็นอันดับ 2",
+            "B": "ไม่ใช่น้อยที่สุด",
+            "C": "ขายมากที่สุด"
+          },
+          "trick_th": "ได้ยิน fewer than all the others → หาค่าน้อยสุดในตาราง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B06-PT04-3",
+          "part": 4,
+          "skill": "listening",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "K5",
+          "question": "What will Mia do next week?",
+          "options": {
+            "A": "Hire new staff",
+            "B": "Visit some stores",
+            "C": "Prepare a budget",
+            "D": "Lead a meeting"
+          },
+          "key": "B",
+          "rationale_th": "visit that region's stores next week",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ชื่อคน + next week → ฟังประโยคที่มีชื่อนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

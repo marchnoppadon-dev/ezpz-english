@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L02-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L02-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "He's walking along the hallway.",
+      "file": "FND-L02-D01.mp3",
+      "slow_file": "FND-L02-D01_slow.mp3",
+      "sec": 2.21,
+      "slow_sec": 2.73
+    },
+    {
+      "id": "FND-L02-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "She's folding some towels.",
+      "file": "FND-L02-D02.mp3",
+      "slow_file": "FND-L02-D02_slow.mp3",
+      "sec": 2.69,
+      "slow_sec": 3.33
+    },
+    {
+      "id": "FND-L02-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "A waiter is setting a table.",
+      "file": "FND-L02-D03.mp3",
+      "slow_file": "FND-L02-D03_slow.mp3",
+      "sec": 2.69,
+      "slow_sec": 3.33
+    },
+    {
+      "id": "FND-L02-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "They're watching a presentation.",
+      "file": "FND-L02-D04.mp3",
+      "slow_file": "FND-L02-D04_slow.mp3",
+      "sec": 2.4,
+      "slow_sec": 2.97
+    },
+    {
+      "id": "FND-L02-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "He's parking a van near the entrance.",
+      "file": "FND-L02-D05.mp3",
+      "slow_file": "FND-L02-D05_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L02-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "A woman is leaning against a railing.",
+      "file": "FND-L02-D06.mp3",
+      "slow_file": "FND-L02-D06_slow.mp3",
+      "sec": 3.1,
+      "slow_sec": 3.84
+    },
+    {
+      "id": "FND-L02-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "A mechanic is fixing a tire.",
+      "file": "FND-L02-D07.mp3",
+      "slow_file": "FND-L02-D07_slow.mp3",
+      "sec": 2.93,
+      "slow_sec": 3.63
+    },
+    {
+      "id": "FND-L02-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "She's typing on a keyboard.",
+      "file": "FND-L02-D08.mp3",
+      "slow_file": "FND-L02-D08_slow.mp3",
+      "sec": 2.52,
+      "slow_sec": 3.12
+    },
+    {
+      "id": "FND-L02-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "He's holding a ladder steady.",
+      "file": "FND-L02-D09.mp3",
+      "slow_file": "FND-L02-D09_slow.mp3",
+      "sec": 2.06,
+      "slow_sec": 2.55
+    },
+    {
+      "id": "FND-L02-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Some workers are loading a truck.",
+      "file": "FND-L02-D10.mp3",
+      "slow_file": "FND-L02-D10_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L02-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "She's wearing a safety helmet.",
+      "file": "FND-L02-D11.mp3",
+      "slow_file": "FND-L02-D11_slow.mp3",
+      "sec": 2.83,
+      "slow_sec": 3.51
+    },
+    {
+      "id": "FND-L02-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "He's putting on his jacket.",
+      "file": "FND-L02-D12.mp3",
+      "slow_file": "FND-L02-D12_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L02-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "The woman is reaching for a file.",
+      "file": "FND-L02-D13.mp3",
+      "slow_file": "FND-L02-D13_slow.mp3",
+      "sec": 2.52,
+      "slow_sec": 3.12
+    },
+    {
+      "id": "FND-L02-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "They're facing each other.",
+      "file": "FND-L02-D14.mp3",
+      "slow_file": "FND-L02-D14_slow.mp3",
+      "sec": 1.87,
+      "slow_sec": 2.32
+    },
+    {
+      "id": "FND-L02-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "A man is examining a document.",
+      "file": "FND-L02-D15.mp3",
+      "slow_file": "FND-L02-D15_slow.mp3",
+      "sec": 3.07,
+      "slow_sec": 3.81
+    },
+    {
+      "id": "FND-L02-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Some boxes are being carried inside.",
+      "file": "FND-L02-D16.mp3",
+      "slow_file": "FND-L02-D16_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L02-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "The chairs have been stacked against the wall.",
+      "file": "FND-L02-D17.mp3",
+      "slow_file": "FND-L02-D17_slow.mp3",
+      "sec": 2.95,
+      "slow_sec": 3.66
+    },
+    {
+      "id": "FND-L02-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "A customer is handing over a credit card.",
+      "file": "FND-L02-D18.mp3",
+      "slow_file": "FND-L02-D18_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L02-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Two colleagues are greeting each other.",
+      "file": "FND-L02-D19.mp3",
+      "slow_file": "FND-L02-D19_slow.mp3",
+      "sec": 2.98,
+      "slow_sec": 3.69
+    },
+    {
+      "id": "FND-L02-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "He's adjusting the height of a chair.",
+      "file": "FND-L02-D20.mp3",
+      "slow_file": "FND-L02-D20_slow.mp3",
+      "sec": 2.21,
+      "slow_sec": 2.73
+    }
+  ]
+}

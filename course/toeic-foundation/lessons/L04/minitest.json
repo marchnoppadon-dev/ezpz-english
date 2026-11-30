@@ -1,0 +1,206 @@
+{
+ "set_id": "FND-L04-M",
+ "lesson": "L04",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed like the real Part 1: each item plays once, 5 s to answer; 6 items; pass 5/6",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L04-M01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "accent": "CA",
+   "photo_brief": "An empty meeting room with a long table. A projector sits in the middle of the table, and chairs are placed around it. A blank whiteboard hangs on the wall. Nobody is present.",
+   "photo": "photos/FND-L04-M01.jpg",
+   "statements": {
+    "A": "A meeting is in progress.",
+    "B": "A projector has been set on a table.",
+    "C": "A whiteboard is being cleaned.",
+    "D": "Chairs are stacked by the door."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "เครื่องฉายถูกวางบนโต๊ะ",
+   "distractor_notes_th": {
+    "A": "ไม่มีคนประชุม",
+    "C": "กับดัก being: ไม่มีใครเช็ดกระดาน",
+    "D": "เก้าอี้อยู่รอบโต๊ะ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-M02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "accent": "US",
+   "photo_brief": "An accountant's desk with neatly stacked folders, a calculator and a pen holder. The desk chair is empty. Binders are lined up in a row on a shelf behind the desk. Nobody is present.",
+   "photo": "photos/FND-L04-M02.jpg",
+   "statements": {
+    "A": "Someone is using a calculator.",
+    "B": "Folders are being filed.",
+    "C": "Papers are scattered on the floor.",
+    "D": "Binders are lined up on a shelf."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "C": "contradiction"
+   },
+   "rationale_th": "แฟ้มเรียงเป็นแถวบนชั้น (lined up)",
+   "distractor_notes_th": {
+    "A": "ไม่มีคนในภาพ",
+    "B": "กับดัก being: ไม่มีใครเก็บแฟ้ม",
+    "C": "พื้นเรียบร้อย ไม่มีกระดาษกระจาย"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-M03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "accent": "AU",
+   "photo_brief": "A stockroom with metal shelves holding plastic bins of supplies with blank labels. A folded step ladder leans against the side of one shelf. Nobody is present.",
+   "photo": "photos/FND-L04-M03.jpg",
+   "statements": {
+    "A": "A ladder is leaning against some shelves.",
+    "B": "A worker is climbing a ladder.",
+    "C": "Bins are being carried out.",
+    "D": "The shelves are being assembled."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "not_in_stimulus",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "บันไดพิงชั้นวางอยู่ (leaning against)",
+   "distractor_notes_th": {
+    "B": "ไม่มีคนในภาพ",
+    "C": "กับดัก being: ไม่มีใครขนกล่อง",
+    "D": "กับดัก being: ชั้นประกอบเสร็จแล้ว"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-M04",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "health_clinic",
+   "accent": "UK",
+   "photo_brief": "An empty clinic waiting room. Chairs line the wall facing a reception desk, and a few magazines lie on a low table in the middle. A water dispenser stands in the corner. Nobody is present.",
+   "photo": "photos/FND-L04-M04.jpg",
+   "statements": {
+    "A": "Patients are waiting to be seen.",
+    "B": "Magazines are being handed out.",
+    "C": "Magazines have been left on a table.",
+    "D": "The chairs are arranged in a circle."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "นิตยสารถูกวางไว้บนโต๊ะ (have been left)",
+   "distractor_notes_th": {
+    "A": "ไม่มีผู้ป่วยในภาพ",
+    "B": "กับดัก being: ไม่มีใครแจก",
+    "D": "เก้าอี้เรียงชิดผนัง ไม่ได้ล้อมเป็นวง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-M05",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_position",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "travel_hotels",
+   "accent": "CA",
+   "photo_brief": "An empty airport gate waiting area with rows of seats. Through a large glass window, an airplane is parked at the gate next to the terminal. Nobody is present.",
+   "photo": "photos/FND-L04-M05.jpg",
+   "statements": {
+    "A": "Passengers are boarding a plane.",
+    "B": "An airplane is taking off.",
+    "C": "Seats are being removed.",
+    "D": "An aircraft is parked near the terminal."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "C": "meaning"
+   },
+   "rationale_th": "เครื่องบินจอดอยู่ใกล้อาคารผู้โดยสาร (airplane = aircraft)",
+   "distractor_notes_th": {
+    "A": "ไม่มีผู้โดยสาร",
+    "B": "เครื่องบินจอดนิ่ง ไม่ได้กำลังขึ้น",
+    "C": "กับดัก being: ไม่มีใครถอดเก้าอี้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L04-M06",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "object_state",
+   "difficulty_level": 7,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "accent": "US",
+   "photo_brief": "A freshly painted empty room. Paint cans, a roller and a tray sit on a plastic drop cloth on the floor. A folded ladder leans against the wall. Nobody is present.",
+   "photo": "photos/FND-L04-M06.jpg",
+   "statements": {
+    "A": "Painting supplies have been left on the floor.",
+    "B": "A wall is being painted.",
+    "C": "Workers are taking a break.",
+    "D": "The floor has been covered with carpet."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "not_in_stimulus",
+    "D": "meaning"
+   },
+   "rationale_th": "อุปกรณ์ทาสีถูกวางทิ้งไว้บนพื้น",
+   "distractor_notes_th": {
+    "B": "กับดัก being: สีใหม่แต่ไม่มีใครกำลังทา",
+    "C": "ไม่มีคนงาน",
+    "D": "พื้นปูผ้าพลาสติก ไม่ใช่พรม"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

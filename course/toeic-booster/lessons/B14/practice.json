@@ -1,0 +1,424 @@
+{
+  "set_id": "BST-B14-P",
+  "lesson": "B14",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the questions first, then the documents",
+  "sets": [
+    {
+      "group_id": "BST-B14-PG1",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "title": "Online chat",
+          "body": "Lena Park (10:02): Hi Omar, the client from Osaka just moved our meeting to 3 p.m. today.\nOmar Haddad (10:04): Today? I'm at the warehouse until 2:30.\nLena Park (10:05): Can you make it back in time?\nOmar Haddad (10:06): It'll be tight. Could you start without me and present the sales figures first?\nLena Park (10:07): No problem. I'll print copies of the contract too.\nOmar Haddad (10:08): You're a lifesaver."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B14-PG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "Why did Ms. Park contact Mr. Haddad?",
+          "options": {
+            "A": "To report a schedule change",
+            "B": "To ask about warehouse stock",
+            "C": "To cancel a contract",
+            "D": "To request sales figures"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "the client just moved our meeting to 3 p.m.",
+          "distractor_notes_th": {
+            "B": "warehouse คือที่ที่เขาอยู่",
+            "C": "ไม่ได้ยกเลิก",
+            "D": "เธอจะนำเสนอเอง"
+          },
+          "trick_th": "purpose → ข้อความแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "intent",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R3",
+          "question": "At 10:06, what does Mr. Haddad most likely mean when he writes, \"It'll be tight\"?",
+          "options": {
+            "A": "The contract has strict terms",
+            "B": "He may barely arrive on time",
+            "C": "The warehouse is too small",
+            "D": "He is busy all week"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "ตอบคำถาม Can you make it back in time? = เวลาเฉียดมาก",
+          "distractor_notes_th": {
+            "A": "ความหมายอื่นของ tight",
+            "C": "ความหมายอื่นของ tight",
+            "D": "พูดถึงวันนี้เท่านั้น"
+          },
+          "trick_th": "อ่านข้อความก่อนหน้า (make it back in time?) แล้วตีความ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What will Ms. Park most likely do first at the meeting?",
+          "options": {
+            "A": "Sign the contract",
+            "B": "Introduce Mr. Haddad",
+            "C": "Present the sales figures",
+            "D": "Give a warehouse tour"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "start without me and present the sales figures first + No problem",
+          "distractor_notes_th": {
+            "A": "พิมพ์สัญญา ไม่ใช่เซ็น",
+            "B": "เขามาไม่ทัน",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "first → คำว่า first ในข้อความ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "intent",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R3",
+          "question": "At 10:08, what does Mr. Haddad mean when he writes, \"You're a lifesaver\"?",
+          "options": {
+            "A": "Ms. Park works in health care",
+            "B": "He is worried about safety",
+            "C": "He wants to cancel the meeting",
+            "D": "He is grateful for Ms. Park's help"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ขอบคุณที่ช่วยเริ่มแทนและพิมพ์สัญญา",
+          "distractor_notes_th": {
+            "A": "ความหมายตรงตัว",
+            "B": "ไม่เกี่ยว",
+            "C": "ไม่เกี่ยว"
+          },
+          "trick_th": "สำนวนขอบคุณ: You're a lifesaver = Thank you so much",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B14-PG2",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "City Library Launches Weekend Program",
+          "body": "Starting in June, the Eastside City Library will open on Sundays from 10 a.m. to 4 p.m. The new hours were made possible by a grant from the Morrison Foundation. In addition to regular services, Sunday visitors can join free reading sessions for children, borrow laptops for use in the library, and attend monthly workshops on job applications. Parking will be free on Sundays. Library director Amy Cho said the change responds to a survey in which many residents said they could not visit on weekdays."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B14-PG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R2",
+          "question": "What is NOT mentioned as a Sunday service?",
+          "options": {
+            "A": "Reading sessions for children",
+            "B": "Laptop loans",
+            "C": "Job application workshops",
+            "D": "Language classes"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "บริการ 3 อย่าง ไม่มีคลาสภาษา",
+          "distractor_notes_th": {
+            "A": "free reading sessions for children",
+            "B": "borrow laptops",
+            "C": "workshops on job applications"
+          },
+          "trick_th": "NOT → ตัด 3 ตัวที่เจอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What is suggested about the library's previous schedule?",
+          "options": {
+            "A": "It was not open on Sundays",
+            "B": "It closed at noon",
+            "C": "It charged for parking every day",
+            "D": "It was open only to students"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "Starting in June ... will open on Sundays = เดิมไม่เปิด",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ฟรีวันอาทิตย์ ไม่ได้บอกเรื่องวันอื่น",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Starting / will now → เดิมไม่เป็นแบบนี้",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "How was the change funded?",
+          "options": {
+            "A": "Through higher fees",
+            "B": "By a grant",
+            "C": "By the city council",
+            "D": "By local businesses"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "made possible by a grant",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "เป็นมูลนิธิ"
+          },
+          "trick_th": "funded = made possible by",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG2-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "reason",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "Why did the library make the change?",
+          "options": {
+            "A": "To attract more tourists to the city",
+            "B": "To compete with another nearby library",
+            "C": "Because many residents could not visit on weekdays",
+            "D": "Because of new parking rules downtown"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "responds to a survey ... could not visit on weekdays",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ที่จอดฟรีเป็นผล ไม่ใช่เหตุผล"
+          },
+          "trick_th": "responds to = เพราะ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B14-PG3",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: All Front Desk Staff | From: Rachel Moore | Subject: Busy weekend ahead",
+          "body": "Hi everyone,\nAs you know, the International Dental Conference begins on Friday, and nearly all of our 300 rooms are booked. Please arrive 15 minutes early for your shifts this weekend. Check-in lines are expected to be long on Friday afternoon, so I have arranged for two staff members from the restaurant to help with luggage. Remember that conference guests receive a 10 percent discount at the spa. Thank you for your hard work.\nRachel"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B14-PG3-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R4",
+          "question": "Who most likely is Ms. Moore?",
+          "options": {
+            "A": "A conference speaker",
+            "B": "A hotel manager",
+            "C": "A dentist",
+            "D": "A restaurant chef"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "สั่งงาน front desk และจัดพนักงาน = ผู้จัดการโรงแรม",
+          "distractor_notes_th": {
+            "A": "งานประชุมจัดที่โรงแรม",
+            "C": "ทันตแพทย์คือแขก",
+            "D": "พนักงานร้านอาหารมาช่วย"
+          },
+          "trick_th": "ดูจากสิ่งที่ทำ (สั่งงาน จัดคน)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG3-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What are staff asked to do?",
+          "options": {
+            "A": "Arrive early for their shifts",
+            "B": "Work in the restaurant",
+            "C": "Book extra rooms",
+            "D": "Attend the conference"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "Please arrive 15 minutes early",
+          "distractor_notes_th": {
+            "B": "พนักงานร้านอาหารมาช่วย ไม่ใช่กลับกัน",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "asked → Please...",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG3-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What is suggested about Friday afternoon?",
+          "options": {
+            "A": "The spa will be closed",
+            "B": "The conference will end",
+            "C": "Many guests will check in",
+            "D": "Staff will have a meeting"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "Check-in lines are expected to be long",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "งานเริ่มวันศุกร์",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "long lines = many guests",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-PG3-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R2",
+          "question": "What is NOT mentioned in the e-mail?",
+          "options": {
+            "A": "A spa discount",
+            "B": "Help with luggage",
+            "C": "The number of rooms",
+            "D": "Free breakfast"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ไม่มีเรื่องอาหารเช้า",
+          "distractor_notes_th": {
+            "A": "10 percent discount at the spa",
+            "B": "help with luggage",
+            "C": "300 rooms"
+          },
+          "trick_th": "NOT → ตัด 3 ตัวที่เจอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

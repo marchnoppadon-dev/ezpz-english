@@ -1,0 +1,308 @@
+{
+  "set_id": "ABR-A03-P",
+  "lesson": "A03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice: 2 passages, 10 items, explanation after each item",
+  "part": 7,
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "ABR-A03-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The Spread of Coffee",
+          "body": "Coffee is believed to have been first used in Ethiopia, where, according to legend, a goat herder noticed that his animals became energetic after eating the red berries of a certain plant. By the 15th century, coffee was being grown in Yemen, and coffee houses had become popular meeting places in cities such as Mecca and Cairo.\n\nCoffee reached Europe in the 17th century. At first, some religious leaders criticised the drink, but it quickly became fashionable, and by 1675 London had more than 3,000 coffee houses. Today, Brazil produces about one third of the world's coffee, while Vietnam is the second-largest producer."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A03-P01",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความบอกแค่ว่าใช้ครั้งแรกที่เอธิโอเปีย ไม่ได้พูดถึงการปลูกเชิงพาณิชย์",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยันเรื่องการปลูกเชิงพาณิชย์",
+            "B": "ไม่มีข้อมูลที่ขัดแย้งโดยตรง"
+          },
+          "trick_th": "first used ≠ first grown commercially → ข้อมูลไม่พอ = NG",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Coffee was first grown commercially in Ethiopia."
+        },
+        {
+          "item_id": "ABR-A03-P02",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "By the 15th century ... coffee houses had become popular ... Cairo",
+          "distractor_notes_th": {
+            "B": "บทความยืนยันตรง ๆ",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "paraphrase ตรงกัน → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Coffee houses were popular in Cairo by the 15th century."
+        },
+        {
+          "item_id": "ABR-A03-P03",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "some religious leaders criticised the drink → ไม่ใช่ทุกคน",
+          "distractor_notes_th": {
+            "A": "everyone ขัดกับ some ... criticised",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "everyone / all → หาข้อยกเว้น",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Everyone in Europe welcomed coffee when it first arrived."
+        },
+        {
+          "item_id": "ABR-A03-P04",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "by 1675 London had more than 3,000 coffee houses",
+          "distractor_notes_th": {
+            "B": "ตัวเลขตรงกัน",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "ตัวเลข + ปีตรงกัน → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "London had over 3,000 coffee houses by 1675."
+        },
+        {
+          "item_id": "ABR-A03-P05",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "Brazil ผลิตมากที่สุด Vietnam อันดับสอง",
+          "distractor_notes_th": {
+            "A": "ขัดกับบทความ",
+            "C": "บทความเปรียบเทียบไว้ชัด"
+          },
+          "trick_th": "second-largest → น้อยกว่าอันดับหนึ่ง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Vietnam produces more coffee than Brazil."
+        }
+      ]
+    },
+    {
+      "group_id": "ABR-A03-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Learning a Language as an Adult",
+          "body": "Many people believe that adults cannot learn a new language well. Research suggests the picture is more complicated. Children who start young usually achieve better pronunciation, but adults often learn grammar and vocabulary faster in the early stages, because they can use study strategies and their knowledge of their first language.\n\nA large online study of nearly 670,000 people found that the ability to learn grammar remains strong until about the age of 17 and then declines slowly. However, the researchers stressed that adults can still reach a very high level with enough practice. Motivation and the amount of contact with the language appear to matter more than age alone."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ABR-A03-P06",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "adults often learn grammar and vocabulary faster in the early stages",
+          "distractor_notes_th": {
+            "A": "ขัดกับบทความ (faster)",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "ตรงข้าม (slowly ↔ faster) → False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Adults usually learn vocabulary more slowly than children at the beginning."
+        },
+        {
+          "item_id": "ABR-A03-P07",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "Children who start young usually achieve better pronunciation",
+          "distractor_notes_th": {
+            "B": "ข้อความตรงกับบทความ",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "achieve better = have better → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Children who start young usually have better pronunciation."
+        },
+        {
+          "item_id": "ABR-A03-P08",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "nearly 670,000 people",
+          "distractor_notes_th": {
+            "B": "nearly = almost",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "nearly ≈ almost → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "The online study involved almost 670,000 people."
+        },
+        {
+          "item_id": "ABR-A03-P09",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "declines slowly ไม่ใช่ stops completely",
+          "distractor_notes_th": {
+            "A": "stops completely ขัดกับ declines slowly",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "คำแรงเกินจริง (completely) → มักเป็น False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "The study found that the ability to learn grammar stops completely at 17."
+        },
+        {
+          "item_id": "ABR-A03-P10",
+          "section": "reading",
+          "question_type": "tfng",
+          "rule": "TF3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความไม่ได้บอกว่าผู้เข้าร่วมเป็นใคร",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยัน",
+            "B": "ไม่มีข้อมูลขัดแย้ง"
+          },
+          "trick_th": "หาไม่เจอทั้งสองทาง → NG",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Most participants in the online study were university students."
+        }
+      ]
+    }
+  ]
+}

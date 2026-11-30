@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z16-M",
+  "lesson": "Z16",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z16-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "They enjoy ______ football on Sundays.",
+      "options": {
+        "A": "play",
+        "B": "playing",
+        "C": "played",
+        "D": "to play"
+      },
+      "key": "B",
+      "rationale_th": "enjoy + V-ing",
+      "distractor_notes_th": {
+        "A": "enjoy + V-ing",
+        "C": "enjoy + V-ing",
+        "D": "enjoy + V-ing"
+      },
+      "trick_th": "enjoy → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I need ______ some money.",
+      "options": {
+        "A": "borrowing",
+        "B": "borrowed",
+        "C": "to borrow",
+        "D": "borrow"
+      },
+      "key": "C",
+      "rationale_th": "need + to V1",
+      "distractor_notes_th": {
+        "A": "need + to V1",
+        "B": "ต้องเป็น to V1",
+        "D": "ขาด to"
+      },
+      "trick_th": "need → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Thank you for ______ me.",
+      "options": {
+        "A": "helped",
+        "B": "help",
+        "C": "to help",
+        "D": "helping"
+      },
+      "key": "D",
+      "rationale_th": "หลังบุพบท for → V-ing",
+      "distractor_notes_th": {
+        "A": "หลัง for ใช้ V-ing",
+        "B": "หลัง for ใช้ V-ing",
+        "C": "หลัง for ใช้ V-ing"
+      },
+      "trick_th": "หลังบุพบท → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She hopes ______ abroad next year.",
+      "options": {
+        "A": "study",
+        "B": "studying",
+        "C": "studied",
+        "D": "to study"
+      },
+      "key": "D",
+      "rationale_th": "hope + to V1",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "B": "hope + to V1",
+        "C": "ต้องเป็น to V1"
+      },
+      "trick_th": "hope → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "He kept ______ during the movie.",
+      "options": {
+        "A": "talking",
+        "B": "to talk",
+        "C": "talked",
+        "D": "talk"
+      },
+      "key": "A",
+      "rationale_th": "keep + V-ing",
+      "distractor_notes_th": {
+        "B": "keep + V-ing",
+        "C": "keep + V-ing",
+        "D": "keep + V-ing"
+      },
+      "trick_th": "keep → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She saves money ______ a house.",
+      "options": {
+        "A": "for buying a",
+        "B": "buy",
+        "C": "to buy",
+        "D": "buying"
+      },
+      "key": "C",
+      "rationale_th": "เพื่อซื้อบ้าน → to V1",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ขาด to",
+        "D": "บอกจุดประสงค์ใช้ to V1"
+      },
+      "trick_th": "เพื่อ → to V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Wash your hands before ______.",
+      "options": {
+        "A": "to eat",
+        "B": "eating",
+        "C": "ate",
+        "D": "eat"
+      },
+      "key": "B",
+      "rationale_th": "before + V-ing",
+      "distractor_notes_th": {
+        "A": "หลัง before ใช้ V-ing",
+        "C": "หลัง before ใช้ V-ing",
+        "D": "หลัง before ใช้ V-ing"
+      },
+      "trick_th": "before / after → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I remember ______ him at the party last year.",
+      "options": {
+        "A": "meeting",
+        "B": "to meet",
+        "C": "met",
+        "D": "meet"
+      },
+      "key": "A",
+      "rationale_th": "จำได้ว่าเคยเจอ → remember + V-ing",
+      "distractor_notes_th": {
+        "B": "จำได้ว่าเคยเจอแล้ว ใช้ V-ing",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "เรื่องที่ทำไปแล้ว → V-ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "set_id": "BST-B12-M",
+  "lesson": "B12",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 2 min 48 s total (21 s per item, real Part 5 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "BST-B12-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "P2",
+      "stem": "The results of the survey ______ surprising.",
+      "options": {
+        "A": "was",
+        "B": "is",
+        "C": "were",
+        "D": "has been"
+      },
+      "key": "C",
+      "rationale_th": "The results (พหูพจน์)",
+      "distractor_notes_th": {
+        "A": "เอกพจน์",
+        "B": "เอกพจน์",
+        "D": "เอกพจน์"
+      },
+      "trick_th": "กริยาตามคำนามแรก results",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P1",
+      "stem": "Please complete the form ______; do not ask a colleague to do it.",
+      "options": {
+        "A": "yourself",
+        "B": "your",
+        "C": "yours",
+        "D": "you"
+      },
+      "key": "A",
+      "rationale_th": "ทำเอง → yourself",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยคำนาม",
+        "C": "ของคุณ",
+        "D": "ไม่เน้นทำเอง"
+      },
+      "trick_th": "do not ask someone else → -self",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P3",
+      "stem": "The new laptop is twice as light ______ the old model.",
+      "options": {
+        "A": "than",
+        "B": "that",
+        "C": "so",
+        "D": "as"
+      },
+      "key": "D",
+      "rationale_th": "as ... as",
+      "distractor_notes_th": {
+        "A": "ใช้กับขั้นกว่า",
+        "B": "ผิด",
+        "C": "ผิด"
+      },
+      "trick_th": "twice as + adj + as",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P5",
+      "stem": "We should avoid ______ meetings on Monday mornings.",
+      "options": {
+        "A": "schedule",
+        "B": "scheduling",
+        "C": "to schedule",
+        "D": "scheduled"
+      },
+      "key": "B",
+      "rationale_th": "avoid + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "avoid ไม่ตามด้วย to V",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "avoid + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P4",
+      "stem": "This brochure is out of date. Could you bring me ______ one?",
+      "options": {
+        "A": "another",
+        "B": "other",
+        "C": "others",
+        "D": "the others"
+      },
+      "key": "A",
+      "rationale_th": "อีกเล่ม (เอกพจน์) → another",
+      "distractor_notes_th": {
+        "B": "other + พหูพจน์",
+        "C": "พหูพจน์",
+        "D": "พหูพจน์"
+      },
+      "trick_th": "one → another one",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P2",
+      "stem": "A number of customers ______ asked about the new product.",
+      "options": {
+        "A": "has",
+        "B": "is",
+        "C": "have",
+        "D": "was"
+      },
+      "key": "C",
+      "rationale_th": "A number of → พหูพจน์",
+      "distractor_notes_th": {
+        "A": "The number of",
+        "B": "ผิด",
+        "D": "เอกพจน์"
+      },
+      "trick_th": "A number of → have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P3",
+      "stem": "The earlier you register, the ______ the fee.",
+      "options": {
+        "A": "low",
+        "B": "lowest",
+        "C": "lower than",
+        "D": "lower"
+      },
+      "key": "D",
+      "rationale_th": "The + ขั้นกว่า, the + ขั้นกว่า",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ขั้นกว่า",
+        "B": "ขั้นสุด",
+        "C": "ไม่มี than"
+      },
+      "trick_th": "The ___er, the ___er",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P1",
+      "stem": "Our prices are lower than ______.",
+      "options": {
+        "A": "their",
+        "B": "theirs",
+        "C": "them",
+        "D": "themselves"
+      },
+      "key": "B",
+      "rationale_th": "ราคาของพวกเขา → theirs (ไม่มีคำนามตาม)",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยคำนาม",
+        "C": "เทียบราคากับคนไม่ได้",
+        "D": "ผิดความหมาย"
+      },
+      "trick_th": "ไม่มีคำนามตาม → theirs / hers / ours",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "R1": "who = คน · which = สิ่งของ / สัตว์ · that = ใช้ได้ทั้งคนและสิ่งของ (ในประโยคที่ไม่มี comma)",
+  "R2": "whose = ของ (คน/สิ่งของ) + คำนาม: the man whose car was stolen · where = สถานที่: the hotel where we stayed · when = เวลา: the day when we met",
+  "R3": "ละ who / which / that ได้เมื่อตามด้วยประธานใหม่ (เป็นกรรม): The book (that) I bought is good. · ละไม่ได้เมื่อตามด้วยกริยา: The man who lives here ...",
+  "R4": "มี comma (ข้อมูลเสริม) ห้ามใช้ that: My mother, who is a nurse, ... · Bangkok, which is the capital, ...",
+  "R5": "กริยาใน relative clause ผันตามคำนามที่มันขยาย: the students who are ... · the girl who lives ... · ห้ามใส่ประธานซ้ำ: the man who he lives ✗"
+}

@@ -1,0 +1,251 @@
+{
+  "set_id": "KRU-K02-M",
+  "lesson": "K02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, about the pace of ภาค ข วิชาเอก); pass 6/8",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K02-M01",
+      "section": "grammar",
+      "question_type": "past_perfect",
+      "rule": "TA2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "has already started",
+        "B": "already starts",
+        "C": "had already started",
+        "D": "will have started"
+      },
+      "key": "C",
+      "rationale_th": "มาถึงตอนที่การนำเสนอเริ่มไปแล้ว เหตุการณ์ที่เกิดก่อนในอดีตใช้ had + V3",
+      "distractor_notes_th": {
+        "A": "present perfect ไม่ใช้กับ when + V2",
+        "B": "present simple ขัดกับ got",
+        "D": "อนาคต ขัดกับ got"
+      },
+      "trick_th": "when + V2 แล้วอีกเรื่องเกิดก่อน → had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "When I got to the meeting room, the presentation ______."
+    },
+    {
+      "item_id": "KRU-K02-M02",
+      "section": "grammar",
+      "question_type": "future_perfect",
+      "rule": "TA1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "will have sent",
+        "B": "has sent",
+        "C": "sends",
+        "D": "sent"
+      },
+      "key": "A",
+      "rationale_th": "by + ปีในอนาคต ใช้ will have + V3",
+      "distractor_notes_th": {
+        "B": "นับถึงปัจจุบัน ไม่ใช่ถึง 2030",
+        "C": "present simple ไม่บอกการเสร็จก่อนจุดเวลา",
+        "D": "อดีต ขัดกับ 2030"
+      },
+      "trick_th": "by + อนาคต → will have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "By 2030, the ministry ______ English teachers to every primary school."
+    },
+    {
+      "item_id": "KRU-K02-M03",
+      "section": "grammar",
+      "question_type": "present_perfect_continuous",
+      "rule": "TA3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "have you been teaching",
+        "B": "are you teaching",
+        "C": "do you teach",
+        "D": "had you taught"
+      },
+      "key": "A",
+      "rationale_th": "How long ถามระยะเวลาที่ทำมาจนถึงตอนนี้ ใช้ have been + V-ing",
+      "distractor_notes_th": {
+        "B": "continuous ปัจจุบันไม่ใช้กับ how long",
+        "C": "present simple ไม่ใช้ถามระยะเวลาสะสม",
+        "D": "past perfect ต้องมีจุดอ้างอิงในอดีต"
+      },
+      "trick_th": "How long + ยังทำอยู่ → have been V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "How long ______ English at this school?"
+    },
+    {
+      "item_id": "KRU-K02-M04",
+      "section": "grammar",
+      "question_type": "conditional_3",
+      "rule": "IF1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "would go",
+        "B": "would have gone",
+        "C": "will go",
+        "D": "had gone"
+      },
+      "key": "B",
+      "rationale_th": "if + had V3 (อดีต) → ผล would have + V3",
+      "distractor_notes_th": {
+        "A": "would + V1 ใช้กับ if แบบที่ 2",
+        "C": "will ใช้กับ if แบบที่ 1",
+        "D": "had gone ไม่ใช่รูปของประโยคผล"
+      },
+      "trick_th": "if had V3 → would have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If the projector hadn't broken, the lesson ______ much more smoothly."
+    },
+    {
+      "item_id": "KRU-K02-M05",
+      "section": "grammar",
+      "question_type": "inverted_conditional",
+      "rule": "IF2",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "Had",
+        "B": "Were",
+        "C": "Would",
+        "D": "Should"
+      },
+      "key": "D",
+      "rationale_th": "Should you need = If you need (เงื่อนไขที่อาจเกิด) ตามด้วยคำสั่ง please contact",
+      "distractor_notes_th": {
+        "A": "Had ต้องตามด้วย V3",
+        "B": "Were ต้องตามด้วย to V / คำนาม",
+        "C": "Would ไม่ขึ้นต้นประโยคเงื่อนไข"
+      },
+      "trick_th": "Should + ประธาน + V1 = If",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "______ you need any help with the software, please contact the IT office."
+    },
+    {
+      "item_id": "KRU-K02-M06",
+      "section": "grammar",
+      "question_type": "subjunctive",
+      "rule": "SJ1",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "arrives",
+        "B": "arrived",
+        "C": "will arrive",
+        "D": "arrive"
+      },
+      "key": "D",
+      "rationale_th": "It is vital that + ประธาน + V1 ไม่ผัน",
+      "distractor_notes_th": {
+        "A": "เติม s แต่โครงสร้างนี้ไม่ผัน",
+        "B": "อดีตไม่ใช้ในโครงสร้างนี้",
+        "C": "ไม่ใช้ will"
+      },
+      "trick_th": "vital / essential / important that → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It is vital that each candidate ______ on time for the interview."
+    },
+    {
+      "item_id": "KRU-K02-M07",
+      "section": "grammar",
+      "question_type": "if_only",
+      "rule": "SJ2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "pay",
+        "B": "paid",
+        "C": "had paid",
+        "D": "will pay"
+      },
+      "key": "B",
+      "rationale_th": "if only เรื่องปัจจุบัน (now) ใช้ V2",
+      "distractor_notes_th": {
+        "A": "V1 ไม่ใช้หลัง if only",
+        "C": "had paid เป็นเรื่องอดีต ขัดกับ now",
+        "D": "ไม่ใช้ will"
+      },
+      "trick_th": "wish / if only + now → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If only the students ______ more attention in class now!"
+    },
+    {
+      "item_id": "KRU-K02-M08",
+      "section": "grammar",
+      "question_type": "inverted_conditional",
+      "rule": "IF2",
+      "difficulty_level": 7,
+      "cefr": "C1",
+      "domain": "education",
+      "options": {
+        "A": "will hire",
+        "B": "hires",
+        "C": "would hire",
+        "D": "had hired"
+      },
+      "key": "C",
+      "rationale_th": "Were the budget larger = If the budget were larger (แบบที่ 2) ผลเป็น would + V1",
+      "distractor_notes_th": {
+        "A": "will ใช้กับ if แบบที่ 1",
+        "B": "present simple ไม่ใช่รูปของประโยคผล",
+        "D": "had hired ไม่ใช่รูปของประโยคผล"
+      },
+      "trick_th": "Were + ประธาน = if แบบ 2 → would V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Were the budget larger, the school ______ more native-speaker teachers."
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z08-P",
+  "lesson": "Z08",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z08-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I ______ for the bus for 30 minutes. It's still not here.",
+      "options": {
+        "A": "have been waiting",
+        "B": "am waiting for",
+        "C": "have waiting",
+        "D": "waited"
+      },
+      "key": "A",
+      "rationale_th": "รอต่อเนื่องจนถึงตอนนี้ → have been + V-ing",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ขาด been",
+        "D": "ยังรออยู่ ไม่ใช่จบในอดีต"
+      },
+      "trick_th": "for + ยังทำอยู่ → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "When we arrived, the film ______.",
+      "options": {
+        "A": "was start",
+        "B": "starts",
+        "C": "had started",
+        "D": "has started"
+      },
+      "key": "C",
+      "rationale_th": "หนังเริ่มก่อนเรามาถึง → had + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "เป็นปัจจุบัน",
+        "D": "arrived เป็นอดีต ใช้ had"
+      },
+      "trick_th": "เกิดก่อน = had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "It ______ since this morning.",
+      "options": {
+        "A": "has been raining",
+        "B": "rains",
+        "C": "rained",
+        "D": "is raining since"
+      },
+      "key": "A",
+      "rationale_th": "since + ต่อเนื่องถึงตอนนี้",
+      "distractor_notes_th": {
+        "B": "เป็นปัจจุบันทั่วไป",
+        "C": "since = ต่อเนื่องถึงตอนนี้",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "since + กิจกรรมต่อเนื่อง → has been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She ______ three cups of coffee today.",
+      "options": {
+        "A": "drinks",
+        "B": "has been drinking",
+        "C": "has drunk",
+        "D": "is drinking"
+      },
+      "key": "C",
+      "rationale_th": "บอกจำนวนที่ทำเสร็จ → has + V3",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ทำเป็นประจำ",
+        "B": "บอกจำนวน (three cups) ใช้ Perfect",
+        "D": "บอกจำนวนที่ดื่มแล้ว"
+      },
+      "trick_th": "มีจำนวน (3 ถ้วย) → have V3 · เน้นระยะเวลา → have been ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By the time the police came, the thief ______.",
+      "options": {
+        "A": "has escaped",
+        "B": "had escaped",
+        "C": "escapes",
+        "D": "was escape"
+      },
+      "key": "B",
+      "rationale_th": "หนีไปก่อนตำรวจมา → had + V3",
+      "distractor_notes_th": {
+        "A": "came เป็นอดีต ใช้ had",
+        "C": "เป็นปัจจุบัน",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "By the time + V2 → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I didn't watch the movie because I ______ it before.",
+      "options": {
+        "A": "saw at",
+        "B": "have seen",
+        "C": "see",
+        "D": "had seen"
+      },
+      "key": "D",
+      "rationale_th": "เคยดูมาก่อนเหตุการณ์ในอดีต → had + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "didn't watch เป็นอดีต",
+        "C": "เป็นปัจจุบัน"
+      },
+      "trick_th": "before + อดีต → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "How long ______ you been learning English?",
+      "options": {
+        "A": "have",
+        "B": "are",
+        "C": "did",
+        "D": "do"
+      },
+      "key": "A",
+      "rationale_th": "have been + V-ing",
+      "distractor_notes_th": {
+        "B": "been ต้องใช้คู่กับ have",
+        "C": "did + been ผิด",
+        "D": "do + been ผิด"
+      },
+      "trick_th": "เห็น been → ตัวช่วยคือ have / has / had",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "His eyes were red because he ______.",
+      "options": {
+        "A": "has been crying",
+        "B": "is crying",
+        "C": "cries",
+        "D": "had been crying"
+      },
+      "key": "D",
+      "rationale_th": "ร้องไห้มาก่อนจุดในอดีต (บอกสาเหตุ) → had been + V-ing",
+      "distractor_notes_th": {
+        "A": "were เป็นอดีต ใช้ had",
+        "B": "เป็นปัจจุบัน",
+        "C": "เป็นปัจจุบัน"
+      },
+      "trick_th": "สาเหตุที่ทำมาก่อนในอดีต → had been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "After she ______ her homework, she went to bed.",
+      "options": {
+        "A": "finishes",
+        "B": "was finishing at",
+        "C": "has finished",
+        "D": "had finished"
+      },
+      "key": "D",
+      "rationale_th": "ทำการบ้านเสร็จก่อนเข้านอน → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "ผิดรูป",
+        "C": "went เป็นอดีต"
+      },
+      "trick_th": "after + เหตุการณ์ที่เกิดก่อน → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I'm tired. I ______ all day.",
+      "options": {
+        "A": "have worked at",
+        "B": "have been working",
+        "C": "work",
+        "D": "am working all"
+      },
+      "key": "B",
+      "rationale_th": "เหนื่อยเพราะทำต่อเนื่องทั้งวัน",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "ไม่ใช่ทำเป็นประจำ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "all day + ผลตอนนี้ (เหนื่อย) → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The shop ______ when I got there, so I went home.",
+      "options": {
+        "A": "has closed",
+        "B": "closing",
+        "C": "had closed",
+        "D": "closes"
+      },
+      "key": "C",
+      "rationale_th": "ร้านปิดก่อนฉันไปถึง",
+      "distractor_notes_th": {
+        "A": "got เป็นอดีต",
+        "B": "ขาดกริยาแท้",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "เกิดก่อน → had V3 · เกิดทีหลัง → V2",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "They ______ for two hours when the bus finally arrived.",
+      "options": {
+        "A": "are waiting",
+        "B": "had been waiting",
+        "C": "have been waiting",
+        "D": "waited at"
+      },
+      "key": "B",
+      "rationale_th": "รอมาตลอด 2 ชั่วโมงจนถึงจุดในอดีต",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "arrived เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "for + จุดในอดีต → had been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She told me that she ______ the report already.",
+      "options": {
+        "A": "sends",
+        "B": "had sent",
+        "C": "has sent",
+        "D": "was send"
+      },
+      "key": "B",
+      "rationale_th": "ส่งรายงานไปก่อนที่เธอจะบอก → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "told เป็นอดีต เล่าเรื่องที่เกิดก่อน",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "told / said + เรื่องที่เกิดก่อน → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We ______ this project since January, and it's almost finished.",
+      "options": {
+        "A": "have been doing",
+        "B": "had been doing",
+        "C": "are doing since",
+        "D": "did"
+      },
+      "key": "A",
+      "rationale_th": "ทำต่อเนื่องตั้งแต่มกราคมจนถึงตอนนี้",
+      "distractor_notes_th": {
+        "B": "it's almost finished เป็นปัจจุบัน",
+        "C": "ผิดรูป",
+        "D": "since = ต่อเนื่องถึงตอนนี้"
+      },
+      "trick_th": "since + ตอนนี้ → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

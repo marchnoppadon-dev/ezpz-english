@@ -1,0 +1,252 @@
+{
+  "set_id": "GOV-G06-M",
+  "lesson": "G06",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 passages, 8 items, 9 min 0 s total (about 1 min per item); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "GOV-G06-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Ms. Kanya Somboon | From: Muang District Office | Subject: Your business license application",
+          "body": "Dear Ms. Kanya,\n\nThank you for your application for a food shop license, which we received on 3 March. After checking your documents, we found that your application is not yet complete. A copy of the rental agreement for your shop is missing.\n\nPlease send this document within 15 days of the date of this email. You may send a scanned copy by email to this address or bring a copy to Counter 4 at the district office between 8:30 a.m. and 4:30 p.m. on weekdays.\n\nIf we do not receive the document within this time, your application will be cancelled and you will need to apply again. Once your application is complete, it usually takes about ten working days to issue the license.\n\nSincerely,\nLicensing Section, Muang District Office"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G06-M01",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why did the district office write to Ms. Kanya?",
+          "options": {
+            "A": "To tell her that a document is missing",
+            "B": "To give her a food shop license",
+            "C": "To invite her to open a shop",
+            "D": "To ask her to pay a fee"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้าแรก: your application is not yet complete ... is missing จึงเขียนมาแจ้งว่าเอกสารขาด",
+          "distractor_notes_th": {
+            "B": "ยังออกใบอนุญาตไม่ได้เพราะเอกสารไม่ครบ",
+            "C": "เธอเป็นคนยื่นขออนุญาตเอง ไม่ได้ถูกเชิญ",
+            "D": "ไม่ได้พูดถึงค่าธรรมเนียม"
+          },
+          "trick_th": "ข้อจุดประสงค์/ใจความหลัก: อ่านหัวเรื่องและย่อหน้าแรกพอ ตัดตัวเลือกที่เป็นแค่รายละเอียดในย่อหน้าหลัง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M02",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What does Ms. Kanya need to send?",
+          "options": {
+            "A": "Her ID card",
+            "B": "A copy of her shop's rental contract",
+            "C": "A photo of her shop",
+            "D": "Her food safety certificate"
+          },
+          "key": "B",
+          "rationale_th": "A copy of the rental agreement for your shop is missing คำตอบเปลี่ยน agreement เป็น contract",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ขอบัตรประชาชน",
+            "C": "ไม่ได้ขอรูปร้าน",
+            "D": "ไม่ได้พูดถึงใบรับรองความปลอดภัยอาหาร"
+          },
+          "trick_th": "scan หา missing แล้วเทียบคำ rental agreement = rental contract",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M03",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "How long does Ms. Kanya have to send the document?",
+          "options": {
+            "A": "Ten working days",
+            "B": "Until 3 March",
+            "C": "15 days",
+            "D": "Until 4:30 p.m. today"
+          },
+          "key": "C",
+          "rationale_th": "Please send this document within 15 days of the date of this email",
+          "distractor_notes_th": {
+            "A": "10 วันทำการคือเวลาออกใบอนุญาตหลังเอกสารครบ",
+            "B": "3 มีนาคมคือวันที่ได้รับใบสมัคร",
+            "D": "16.30 น. คือเวลาปิดเคาน์เตอร์"
+          },
+          "trick_th": "คำถาม How long + send → scan หา within ระวังตัวเลขอื่นที่เป็นเรื่องอื่น (ten working days, 3 March)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M04",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What will happen if the document does not arrive in time?",
+          "options": {
+            "A": "She will pay a fine.",
+            "B": "The license will take longer.",
+            "C": "Counter 4 will call her.",
+            "D": "She will have to apply again."
+          },
+          "key": "D",
+          "rationale_th": "your application will be cancelled and you will need to apply again",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงค่าปรับ",
+            "B": "ถ้าไม่ส่งตามเวลา ใบสมัครจะถูกยกเลิก ไม่ใช่แค่ล่าช้า",
+            "C": "Counter 4 เป็นจุดส่งเอกสาร ไม่ได้บอกว่าจะโทรหา"
+          },
+          "trick_th": "scan หา If we do not receive อ่านประโยคนั้นจนจบ คำตอบคือส่วนท้ายประโยค (apply again)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G06-MG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Provincial Waterworks: Water supply interruption",
+          "body": "NOTICE: WATER SUPPLY INTERRUPTION\n\nThe Provincial Waterworks Authority will repair a main water pipe on Tuesday, 21 October. Water supply will be stopped from 9:00 a.m. to 5:00 p.m. in Zones 3 and 4, including the market area and the district hospital.\n\nResidents in these areas are advised to store enough water for drinking and cooking before 9:00 a.m. The hospital has its own water tank and will not be affected.\n\nA water truck will be parked in front of Wat Si Mueang from 10:00 a.m. to 4:00 p.m. Please bring your own containers. Water pressure may be low for a few hours after the repair is finished.\n\nWe apologize for any inconvenience. For more information, please call 1662."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G06-M05",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why will the water supply be stopped?",
+          "options": {
+            "A": "Because the water is unsafe to drink",
+            "B": "Because a main pipe will be repaired",
+            "C": "Because the market is closing",
+            "D": "Because the hospital needs more water"
+          },
+          "key": "B",
+          "rationale_th": "ประโยคแรก: will repair a main water pipe",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าน้ำไม่ปลอดภัย",
+            "C": "ตลาดเป็นแค่พื้นที่ที่น้ำไม่ไหล",
+            "D": "โรงพยาบาลมีแท็งก์น้ำของตัวเอง ไม่ได้ต้องการน้ำเพิ่ม"
+          },
+          "trick_th": "ข้อเหตุผลหลักของประกาศ → อ่านประโยคแรก ประกาศราชการมักบอกเหตุผลก่อนรายละเอียด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M06",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "S2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "For how long will there be no water in Zones 3 and 4?",
+          "options": {
+            "A": "Eight hours",
+            "B": "Six hours",
+            "C": "Nine hours",
+            "D": "A few hours"
+          },
+          "key": "A",
+          "rationale_th": "9:00 a.m. ถึง 5:00 p.m. = 8 ชั่วโมง",
+          "distractor_notes_th": {
+            "B": "6 ชั่วโมงคือเวลาที่รถน้ำจอด (10:00–16:00)",
+            "C": "นับผิด 9 คือเวลาเริ่ม ไม่ใช่จำนวนชั่วโมง",
+            "D": "a few hours คือช่วงที่น้ำอาจไหลอ่อนหลังซ่อมเสร็จ"
+          },
+          "trick_th": "คำตอบต้องคำนวณ: scan หาเวลาหยุดน้ำ (9:00–5:00) แล้วนับ ระวังช่วงเวลาอื่น (รถน้ำ 10:00–4:00)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M07",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What are residents advised to do?",
+          "options": {
+            "A": "Go to the hospital for water",
+            "B": "Call 1662 before 9:00 a.m.",
+            "C": "Keep water ready in advance",
+            "D": "Buy new containers"
+          },
+          "key": "C",
+          "rationale_th": "Residents ... are advised to store enough water ... before 9:00 a.m. คำตอบเปลี่ยน store เป็น keep water ready in advance",
+          "distractor_notes_th": {
+            "A": "โรงพยาบาลไม่ได้แจกน้ำ แค่มีแท็งก์ของตัวเอง",
+            "B": "1662 เป็นเบอร์สอบถาม ไม่ได้บอกให้โทรก่อน 9 โมง",
+            "D": "ให้นำภาชนะของตัวเองมา ไม่ได้บอกให้ซื้อใหม่"
+          },
+          "trick_th": "scan หา advised แล้วเทียบคำ: store water before 9:00 = keep water ready in advance",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G06-M08",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "S5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT true about the water truck?",
+          "options": {
+            "A": "It will be in front of a temple.",
+            "B": "People should bring their own containers.",
+            "C": "It will stay until 4:00 p.m.",
+            "D": "It will go to the district hospital."
+          },
+          "key": "D",
+          "rationale_th": "ประกาศบอกว่ารถน้ำจอดหน้าวัดศรีเมือง 10.00–16.00 น. และให้นำภาชนะมาเอง แต่ไม่ได้บอกว่าไปโรงพยาบาล",
+          "distractor_notes_th": {
+            "A": "จริง: in front of Wat Si Mueang",
+            "B": "จริง: Please bring your own containers",
+            "C": "จริง: from 10:00 a.m. to 4:00 p.m."
+          },
+          "trick_th": "ข้อ NOT: เทียบตัวเลือกกับย่อหน้าที่ 3 ทีละตัว 3 ตัวที่เจอคือตัวที่ตัดทิ้ง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "set_id": "UNI-U07-M",
+  "lesson": "U07",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 texts , 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U07-MR1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Farms in the sky",
+          "body": "On the roof of a shopping mall in central Bangkok, rows of lettuce, basil and tomatoes grow in the sun. The farm, which opened two years ago, now produces about 300 kilograms of vegetables every month. Most of them are sold to restaurants inside the mall.\n\nRooftop farms like this one have several benefits. They reduce the distance food travels from farm to plate, which cuts pollution from trucks. Plants also help keep buildings cooler, so less electricity is needed for air conditioning.\n\nHowever, building a rooftop farm is not cheap. The roof must be strong enough to hold soil and water, and some older buildings would need expensive repairs. Even so, the city plans to offer lower taxes to building owners who start rooftop gardens."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U07-MR1-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "M2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "How to grow tomatoes at home",
+            "B": "Restaurants in Bangkok shopping malls",
+            "C": "Farms on top of city buildings and their benefits",
+            "D": "Why old buildings need repairs"
+          },
+          "key": "C",
+          "rationale_th": "ทั้งบทความพูดถึงฟาร์มบนดาดฟ้า ข้อดี และความยาก",
+          "distractor_notes_th": {
+            "A": "ไม่ได้สอนปลูกที่บ้าน",
+            "B": "ร้านอาหารเป็นแค่ผู้ซื้อผัก",
+            "D": "เป็นแค่รายละเอียดในย่อหน้าสุดท้าย"
+          },
+          "trick_th": "ใจความหลัก: อ่านย่อหน้าแรกและประโยคสรุป ตัดตัวเลือกที่เป็นแค่รายละเอียดหรือเรื่องอื่น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the passage mainly about?"
+        },
+        {
+          "item_id": "UNI-U07-MR1-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To restaurants in the mall",
+            "B": "At local markets in the city",
+            "C": "To shops in other cities",
+            "D": "Online, through a website"
+          },
+          "key": "A",
+          "rationale_th": "Most of them are sold to restaurants inside the mall",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Where are most of the vegetables sold?"
+        },
+        {
+          "item_id": "UNI-U07-MR1-3",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To show that rooftop farms are dangerous",
+            "B": "To advertise repair services",
+            "C": "To explain why the farm opened",
+            "D": "To show one difficulty of building rooftop farms"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าสุดท้ายขึ้นต้นด้วย However, ... is not cheap อาคารเก่าเป็นตัวอย่างของความยาก",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าอันตราย",
+            "B": "ไม่ได้โฆษณา",
+            "C": "ไม่เกี่ยวกับเหตุผลที่ฟาร์มเปิด"
+          },
+          "trick_th": "จุดประสงค์ของรายละเอียด: ดูประโยคแรกของย่อหน้าที่มีรายละเอียดนั้น (However ... not cheap = ข้อเสีย)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention older buildings?"
+        },
+        {
+          "item_id": "UNI-U07-MR1-4",
+          "section": "reading",
+          "question_type": "title",
+          "rule": "M3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Shopping in Bangkok",
+            "B": "Growing Food Above the City",
+            "C": "The Price of Vegetables",
+            "D": "Air Conditioning Problems"
+          },
+          "key": "B",
+          "rationale_th": "ชื่อเรื่องที่ครอบคลุมคือการปลูกผักบนอาคารในเมือง",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่เรื่องช้อปปิ้ง",
+            "C": "ไม่ได้พูดถึงราคาผัก",
+            "D": "แอร์เป็นแค่รายละเอียดหนึ่ง"
+          },
+          "trick_th": "ชื่อเรื่อง: ต้องครอบคลุมทั้งบทความ ตัดตัวที่แคบเกิน (ย่อหน้าเดียว) และตัวที่ไม่เกี่ยว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best title for the passage?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U07-MR2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "",
+          "body": "NOTICE: NEW LIBRARY RULES\n\nFrom 1 June, students may borrow up to five books at a time, instead of three. Books can be kept for two weeks and renewed once online, as long as no one else has reserved them.\n\nStudents who return books late will not be fined. Instead, they will not be able to borrow new books until all late books are returned. Lost or damaged books must be replaced or paid for.\n\nThe library will also stay open until 6 p.m. on weekdays during the exam period, 1–20 August. Quiet study rooms can be booked at the front desk for groups of up to four students."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U07-MR2-1",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "M4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "To inform students about changes to library rules",
+            "B": "To ask students to donate books",
+            "C": "To announce that the library will close",
+            "D": "To advertise a new bookshop"
+          },
+          "key": "A",
+          "rationale_th": "หัวเรื่อง NEW LIBRARY RULES และทั้งประกาศบอกกฎใหม่",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ขอรับบริจาค",
+            "C": "ห้องสมุดเปิดนานขึ้นด้วยซ้ำ",
+            "D": "ไม่ใช่ร้านหนังสือ"
+          },
+          "trick_th": "จุดประสงค์: ถามว่าผู้เขียนเขียนเพื่อทำอะไร (ขาย ชวน แจ้ง เตือน) ดูหัวเรื่องและประโยคสุดท้ายที่บอกให้ผู้อ่านทำอะไร",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main purpose of the notice?"
+        },
+        {
+          "item_id": "UNI-U07-MR2-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Two",
+            "B": "Three",
+            "C": "Five",
+            "D": "Four"
+          },
+          "key": "C",
+          "rationale_th": "students may borrow up to five books at a time, instead of three",
+          "distractor_notes_th": {
+            "A": "ไม่มีในบทความ",
+            "B": "3 เล่มคือกฎเดิม",
+            "D": "4 คือจำนวนคนต่อห้องอ่านหนังสือ"
+          },
+          "trick_th": "scan หาตัวเลขที่ตอบคำถาม ระวังตัวเลขเดิม (instead of three) และตัวเลขของเรื่องอื่น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "How many books can students borrow at a time from 1 June?"
+        },
+        {
+          "item_id": "UNI-U07-MR2-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They have to pay a small fine.",
+            "B": "They lose their library card for a month.",
+            "C": "They must buy a new copy of the book.",
+            "D": "They cannot borrow more books until they return it."
+          },
+          "key": "D",
+          "rationale_th": "Instead, they will not be able to borrow new books until all late books are returned",
+          "distractor_notes_th": {
+            "A": "ประกาศบอกว่าไม่มีค่าปรับ",
+            "B": "ไม่ได้พูดถึง",
+            "C": "ต้องซื้อใหม่เมื่อทำหายหรือเสียหาย ไม่ใช่ส่งช้า"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What happens if a student returns a book late?"
+        },
+        {
+          "item_id": "UNI-U07-MR2-4",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "M5",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Pay fines",
+            "B": "Book a quiet study room",
+            "C": "Renew books",
+            "D": "Buy snacks"
+          },
+          "key": "B",
+          "rationale_th": "Quiet study rooms can be booked at the front desk for groups",
+          "distractor_notes_th": {
+            "A": "ไม่มีค่าปรับ",
+            "C": "ต่ออายุทำออนไลน์",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "รายละเอียด: scan หาคำสำคัญจากคำถามในบทความ อ่านแค่ประโยคนั้น แล้วเทียบคำที่ถูกเปลี่ยน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can groups of students do at the front desk?"
+        }
+      ]
+    }
+  ]
+}

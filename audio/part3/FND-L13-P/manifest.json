@@ -1,0 +1,369 @@
+{
+  "set_id": "FND-L13-P",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "pauses_sec": {
+    "after_directions": 2.0,
+    "after_intro": 1.0,
+    "between_turns": 0.3,
+    "after_conversation": 1.5,
+    "after_number": 0.3,
+    "after_question": 8,
+    "after_graphic_question": 12
+  },
+  "exam_file": "FND-L13-P_exam.mp3",
+  "exam_duration_sec": 330.7,
+  "exam_timeline": [
+    {
+      "segment": "directions",
+      "start": 0.0,
+      "end": 22.22
+    },
+    {
+      "segment": "FND-L13-PC01:intro",
+      "start": 24.22,
+      "end": 28.81
+    },
+    {
+      "segment": "FND-L13-PC01:line0",
+      "start": 29.81,
+      "end": 35.98,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC01:line1",
+      "start": 36.28,
+      "end": 48.47,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC01:line2",
+      "start": 48.77,
+      "end": 53.62,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC01:line3",
+      "start": 53.92,
+      "end": 64.28,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-P01:question",
+      "start": 65.78,
+      "end": 70.3,
+      "number": 1
+    },
+    {
+      "segment": "FND-L13-P02:question",
+      "start": 78.3,
+      "end": 82.95,
+      "number": 2
+    },
+    {
+      "segment": "FND-L13-P03:question",
+      "start": 90.95,
+      "end": 95.3,
+      "number": 3
+    },
+    {
+      "segment": "FND-L13-PC02:intro",
+      "start": 103.3,
+      "end": 107.83
+    },
+    {
+      "segment": "FND-L13-PC02:line0",
+      "start": 108.83,
+      "end": 116.58,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC02:line1",
+      "start": 116.88,
+      "end": 123.27,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC02:line2",
+      "start": 123.57,
+      "end": 129.83,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC02:line3",
+      "start": 130.13,
+      "end": 136.06,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-P04:question",
+      "start": 137.56,
+      "end": 142.36,
+      "number": 4
+    },
+    {
+      "segment": "FND-L13-P05:question",
+      "start": 150.36,
+      "end": 155.06,
+      "number": 5
+    },
+    {
+      "segment": "FND-L13-P06:question",
+      "start": 163.06,
+      "end": 167.55,
+      "number": 6
+    },
+    {
+      "segment": "FND-L13-PC03:intro",
+      "start": 175.55,
+      "end": 180.23
+    },
+    {
+      "segment": "FND-L13-PC03:line0",
+      "start": 181.23,
+      "end": 189.61,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC03:line1",
+      "start": 189.91,
+      "end": 195.24,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC03:line2",
+      "start": 195.54,
+      "end": 204.42,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC03:line3",
+      "start": 204.72,
+      "end": 211.84,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-P07:question",
+      "start": 213.34,
+      "end": 217.45,
+      "number": 7
+    },
+    {
+      "segment": "FND-L13-P08:question",
+      "start": 225.45,
+      "end": 229.22,
+      "number": 8
+    },
+    {
+      "segment": "FND-L13-P09:question",
+      "start": 237.22,
+      "end": 241.49,
+      "number": 9
+    },
+    {
+      "segment": "FND-L13-PC04:intro",
+      "start": 249.49,
+      "end": 254.05
+    },
+    {
+      "segment": "FND-L13-PC04:line0",
+      "start": 255.05,
+      "end": 262.49,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC04:line1",
+      "start": 262.79,
+      "end": 274.33,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-PC04:line2",
+      "start": 274.63,
+      "end": 279.74,
+      "speaker": "M"
+    },
+    {
+      "segment": "FND-L13-PC04:line3",
+      "start": 280.04,
+      "end": 289.14,
+      "speaker": "W"
+    },
+    {
+      "segment": "FND-L13-P10:question",
+      "start": 290.64,
+      "end": 294.96,
+      "number": 10
+    },
+    {
+      "segment": "FND-L13-P11:question",
+      "start": 302.96,
+      "end": 309.25,
+      "number": 11
+    },
+    {
+      "segment": "FND-L13-P12:question",
+      "start": 317.25,
+      "end": 322.67,
+      "number": 12
+    }
+  ],
+  "conversations": [
+    {
+      "conv_id": "FND-L13-PC01",
+      "practice_file": "conversations/FND-L13-PC01.mp3",
+      "voices": {
+        "W": "en-US-EmmaNeural",
+        "M": "en-GB-RyanNeural"
+      },
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "practice_timeline": [
+        {
+          "segment": "FND-L13-PC01:line0",
+          "start": 0.0,
+          "end": 6.17,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC01:line1",
+          "start": 6.47,
+          "end": 18.66,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC01:line2",
+          "start": 18.96,
+          "end": 23.81,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC01:line3",
+          "start": 24.11,
+          "end": 34.48,
+          "speaker": "M"
+        }
+      ]
+    },
+    {
+      "conv_id": "FND-L13-PC02",
+      "practice_file": "conversations/FND-L13-PC02.mp3",
+      "voices": {
+        "M": "en-AU-WilliamMultilingualNeural",
+        "W": "en-CA-ClaraNeural"
+      },
+      "numbers": [
+        4,
+        5,
+        6
+      ],
+      "practice_timeline": [
+        {
+          "segment": "FND-L13-PC02:line0",
+          "start": 0.0,
+          "end": 7.75,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC02:line1",
+          "start": 8.05,
+          "end": 14.44,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC02:line2",
+          "start": 14.74,
+          "end": 21.0,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC02:line3",
+          "start": 21.3,
+          "end": 27.23,
+          "speaker": "W"
+        }
+      ]
+    },
+    {
+      "conv_id": "FND-L13-PC03",
+      "practice_file": "conversations/FND-L13-PC03.mp3",
+      "voices": {
+        "W": "en-GB-SoniaNeural",
+        "M": "en-US-AndrewNeural"
+      },
+      "numbers": [
+        7,
+        8,
+        9
+      ],
+      "practice_timeline": [
+        {
+          "segment": "FND-L13-PC03:line0",
+          "start": 0.0,
+          "end": 8.38,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC03:line1",
+          "start": 8.68,
+          "end": 14.0,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC03:line2",
+          "start": 14.3,
+          "end": 23.18,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC03:line3",
+          "start": 23.48,
+          "end": 30.61,
+          "speaker": "M"
+        }
+      ]
+    },
+    {
+      "conv_id": "FND-L13-PC04",
+      "practice_file": "conversations/FND-L13-PC04.mp3",
+      "voices": {
+        "M": "en-CA-LiamNeural",
+        "W": "en-AU-NatashaNeural"
+      },
+      "numbers": [
+        10,
+        11,
+        12
+      ],
+      "practice_timeline": [
+        {
+          "segment": "FND-L13-PC04:line0",
+          "start": 0.0,
+          "end": 7.44,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC04:line1",
+          "start": 7.74,
+          "end": 19.28,
+          "speaker": "W"
+        },
+        {
+          "segment": "FND-L13-PC04:line2",
+          "start": 19.58,
+          "end": 24.7,
+          "speaker": "M"
+        },
+        {
+          "segment": "FND-L13-PC04:line3",
+          "start": 25.0,
+          "end": 34.09,
+          "speaker": "W"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G09-M",
+  "lesson": "G09",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G09-M01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The meeting has been put off until next month.\nThe phrase \"put off\" is closest in meaning to ______.",
+      "options": {
+        "A": "cancelled",
+        "B": "moved forward",
+        "C": "postponed",
+        "D": "ended"
+      },
+      "key": "C",
+      "rationale_th": "put off = เลื่อนออกไป ตรงกับ postponed",
+      "distractor_notes_th": {
+        "A": "cancelled = ยกเลิก ตัวลวงความหมายใกล้ แต่ until next month บอกว่ายังจัด",
+        "B": "moved forward = เลื่อนให้เร็วขึ้น ทิศตรงข้าม",
+        "D": "ended = จบแล้ว"
+      },
+      "trick_th": "put off + until (เวลาใหม่) = postpone ถ้ายกเลิกจะไม่มีเวลาใหม่ until next month ช่วยตัด cancelled",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The director was dissatisfied with the report.\nWhich word is OPPOSITE in meaning to \"dissatisfied\"? ______",
+      "options": {
+        "A": "pleased",
+        "B": "angry",
+        "C": "disappointed",
+        "D": "unhappy"
+      },
+      "key": "A",
+      "rationale_th": "dis- = ไม่ dissatisfied = ไม่พอใจ ตรงข้ามคือ pleased = พอใจ",
+      "distractor_notes_th": {
+        "B": "angry = โกรธ ไปทางเดียวกับไม่พอใจ",
+        "C": "disappointed = ผิดหวัง ความหมายใกล้",
+        "D": "unhappy = ไม่มีความสุข ความหมายใกล้"
+      },
+      "trick_th": "ตัด prefix dis- ได้ satisfied (พอใจ) → หาคำความหมายเดียวกัน pleased ตัด 3 ตัวที่ไปทางลบ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The hall can accommodate up to 500 people, so it is suitable for large events.\nThe word \"accommodate\" is closest in meaning to ______.",
+      "options": {
+        "A": "decorate",
+        "B": "rent",
+        "C": "feed",
+        "D": "hold"
+      },
+      "key": "D",
+      "rationale_th": "up to 500 people และ suitable for large events บอกว่าห้องรองรับคนได้ 500 คน accommodate = รองรับ จุ",
+      "distractor_notes_th": {
+        "A": "decorate = ตกแต่ง",
+        "B": "rent = เช่า",
+        "C": "feed = ให้อาหาร"
+      },
+      "trick_th": "ใส่ตัวเลือกแทนในประโยค 'can hold up to 500 people' ความหมายเข้ากับ large events",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "VS",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Please verify your personal information before you submit the form.\nThe word \"verify\" is closest in meaning to ______.",
+      "options": {
+        "A": "change",
+        "B": "check",
+        "C": "delete",
+        "D": "print"
+      },
+      "key": "B",
+      "rationale_th": "verify = ตรวจสอบความถูกต้อง ใกล้กับ check",
+      "distractor_notes_th": {
+        "A": "change = เปลี่ยน",
+        "C": "delete = ลบ",
+        "D": "print = พิมพ์"
+      },
+      "trick_th": "verify ... before you submit → สิ่งที่ทำก่อนส่งแบบฟอร์มคือตรวจทาน = check",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PH",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The new rules will come into effect on 1 January.\nThe phrase \"come into effect\" is closest in meaning to ______.",
+      "options": {
+        "A": "start to apply",
+        "B": "be announced",
+        "C": "be cancelled",
+        "D": "be discussed"
+      },
+      "key": "A",
+      "rationale_th": "come into effect = มีผลบังคับใช้ ตรงกับ start to apply",
+      "distractor_notes_th": {
+        "B": "ประกาศอาจเกิดก่อนวันมีผล ไม่ใช่ความหมายเดียวกัน",
+        "C": "ความหมายตรงข้าม",
+        "D": "หารือเกิดก่อนออกกฎ"
+      },
+      "trick_th": "come into effect / take effect = เริ่มมีผลบังคับใช้ สำนวนนี้อยู่ในประกาศราชการเกือบทุกฉบับ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The staff were reluctant to work on Sundays, but they agreed when they were offered extra pay.\nThe word \"reluctant\" is closest in meaning to ______.",
+      "options": {
+        "A": "happy",
+        "B": "ready",
+        "C": "unwilling",
+        "D": "able"
+      },
+      "key": "C",
+      "rationale_th": "but they agreed ... extra pay บอกว่าตอนแรกไม่อยากทำ ต้องจ่ายเพิ่มจึงยอม reluctant = ไม่เต็มใจ",
+      "distractor_notes_th": {
+        "A": "happy = ยินดี ขัดกับ but ที่บอกว่าเปลี่ยนใจ",
+        "B": "ready = พร้อม ขัดกับ but",
+        "D": "able = สามารถ ไม่เกี่ยวกับความเต็มใจ"
+      },
+      "trick_th": "but + agreed (ยอม) บอกว่าตอนแรกตรงข้าม → ไม่ยอม = unwilling ตัด happy / ready ที่ไม่ต้องใช้ but",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "PF",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Incomplete applications will not be considered.\nIn this sentence, \"incomplete\" means ______.",
+      "options": {
+        "A": "late",
+        "B": "wrong",
+        "C": "copied",
+        "D": "not finished"
+      },
+      "key": "D",
+      "rationale_th": "in- = ไม่ incomplete = ไม่สมบูรณ์ ไม่ครบ ตรงกับ not finished",
+      "distractor_notes_th": {
+        "A": "late = ส่งช้า เป็นอีกเหตุผลที่ไม่รับ แต่ไม่ใช่ความหมายของ incomplete",
+        "B": "wrong = ผิด ไม่ใช่ไม่ครบ",
+        "C": "copied = ลอกมา"
+      },
+      "trick_th": "in- + complete (ครบ) = ไม่ครบ หาตัวเลือกที่มี not",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G09-M08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "VS",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The mayor praised the volunteers for their hard work.\nWhich word is OPPOSITE in meaning to \"praised\"? ______",
+      "options": {
+        "A": "thanked",
+        "B": "criticized",
+        "C": "paid",
+        "D": "trained"
+      },
+      "key": "B",
+      "rationale_th": "praise = ชมเชย ตรงข้ามคือ criticize = ตำหนิ วิจารณ์",
+      "distractor_notes_th": {
+        "A": "thanked = ขอบคุณ ความหมายไปทางเดียวกับชม",
+        "C": "paid = จ่ายเงิน ไม่ใช่คำตรงข้าม",
+        "D": "trained = ฝึกอบรม ไม่ใช่คำตรงข้าม"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำทางบวกที่ใกล้กัน (thanked) แล้วหาคำทางลบ praise ↔ criticize",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

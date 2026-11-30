@@ -1,0 +1,402 @@
+{
+  "set_id": "BST-B12-P",
+  "lesson": "B12",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 6, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "BST-B12-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "P2",
+      "stem": "The list of approved suppliers ______ updated every month.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "were",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "คำนามหลักคือ The list (เอกพจน์)",
+      "distractor_notes_th": {
+        "B": "ดูผิดที่ suppliers",
+        "C": "พหูพจน์และอดีต",
+        "D": "ไม่ผัน"
+      },
+      "trick_th": "The ___ of + พหูพจน์ → กริยาตามคำแรก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "P1",
+      "stem": "The new employees introduced ______ at the start of the meeting.",
+      "options": {
+        "A": "them",
+        "B": "themselves",
+        "C": "their",
+        "D": "theirs"
+      },
+      "key": "B",
+      "rationale_th": "แนะนำตัวเอง (ประธานกับกรรมเป็นคนเดียวกัน) → themselves",
+      "distractor_notes_th": {
+        "A": "them = คนอื่น",
+        "C": "ต้องตามด้วยคำนาม",
+        "D": "ของพวกเขา"
+      },
+      "trick_th": "ประธาน = กรรม → -self / -selves",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P3",
+      "stem": "This year's conference was ______ than last year's.",
+      "options": {
+        "A": "much well attended",
+        "B": "more better attended",
+        "C": "better attended",
+        "D": "best attended"
+      },
+      "key": "C",
+      "rationale_th": "เปรียบเทียบ 2 ปี + than → better attended",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ขั้นกว่า",
+        "B": "ขั้นกว่าซ้อน 2 ชั้น",
+        "D": "ขั้นสุดใช้กับ than ไม่ได้"
+      },
+      "trick_th": "than → ขั้นกว่า (well → better)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P5",
+      "stem": "The manager suggested ______ the launch until the spring.",
+      "options": {
+        "A": "postpone",
+        "B": "to postpone",
+        "C": "postponed",
+        "D": "postponing"
+      },
+      "key": "D",
+      "rationale_th": "suggest + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "suggest ไม่ตามด้วย to V",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "suggest / recommend / avoid / consider + V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P2",
+      "stem": "Each of the applicants ______ required to submit two references.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "were",
+        "D": "have"
+      },
+      "key": "A",
+      "rationale_th": "Each of + พหูพจน์ → กริยาเอกพจน์",
+      "distractor_notes_th": {
+        "B": "ดูผิดที่ applicants",
+        "C": "พหูพจน์",
+        "D": "พหูพจน์และผิดโครงสร้าง"
+      },
+      "trick_th": "each / every / one of → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P4",
+      "stem": "One printer is in the lobby, and ______ is in the copy room.",
+      "options": {
+        "A": "other",
+        "B": "another",
+        "C": "others",
+        "D": "the others"
+      },
+      "key": "B",
+      "rationale_th": "อีกเครื่องหนึ่ง (เอกพจน์ ไม่ระบุ) → another",
+      "distractor_notes_th": {
+        "A": "other ต้องตามด้วยคำนาม",
+        "C": "พหูพจน์",
+        "D": "พหูพจน์"
+      },
+      "trick_th": "เอกพจน์ไม่มีคำนามตาม + is → another",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P1",
+      "stem": "Ms. Kwan prefers to book her flights ______ rather than through the travel office.",
+      "options": {
+        "A": "her",
+        "B": "hers",
+        "C": "herself",
+        "D": "she"
+      },
+      "key": "C",
+      "rationale_th": "จองเองโดยไม่ผ่านแผนก → herself",
+      "distractor_notes_th": {
+        "A": "กรรม",
+        "B": "ของเธอ",
+        "D": "ประธาน"
+      },
+      "trick_th": "ทำเองโดยไม่มีคนช่วย → -self",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P3",
+      "stem": "The ______ we respond to complaints, the happier our customers will be.",
+      "options": {
+        "A": "fast",
+        "B": "fastest",
+        "C": "faster than",
+        "D": "faster"
+      },
+      "key": "D",
+      "rationale_th": "The + ขั้นกว่า ..., the + ขั้นกว่า",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ขั้นกว่า",
+        "B": "ขั้นสุด",
+        "C": "ไม่มี than ในโครงสร้างนี้"
+      },
+      "trick_th": "The more..., the more... → ขั้นกว่าทั้ง 2 ฝั่ง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P2",
+      "stem": "The number of online orders ______ doubled since the website was redesigned.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
+      },
+      "key": "A",
+      "rationale_th": "The number of → เอกพจน์ + since → has",
+      "distractor_notes_th": {
+        "B": "ใช้กับ A number of",
+        "C": "ผิดโครงสร้าง",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "The number of → has · A number of → have",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P5",
+      "stem": "The new policy allows employees ______ from home two days a week.",
+      "options": {
+        "A": "work",
+        "B": "to work",
+        "C": "working",
+        "D": "worked"
+      },
+      "key": "B",
+      "rationale_th": "allow someone to V",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "allow / enable / encourage + คน + to V",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P4",
+      "stem": "Some guests prefer the pool, while ______ enjoy the spa.",
+      "options": {
+        "A": "another",
+        "B": "other",
+        "C": "others",
+        "D": "the other one"
+      },
+      "key": "C",
+      "rationale_th": "แขกคนอื่น ๆ (พหูพจน์ ไม่มีคำนามตาม) → others",
+      "distractor_notes_th": {
+        "A": "เอกพจน์",
+        "B": "ต้องตามด้วยคำนาม",
+        "D": "เอกพจน์"
+      },
+      "trick_th": "some ..., others ... (ไม่มีคำนามตาม)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P1",
+      "stem": "The two companies agreed to keep the terms of the deal between ______.",
+      "options": {
+        "A": "their",
+        "B": "theirs",
+        "C": "they",
+        "D": "themselves"
+      },
+      "key": "D",
+      "rationale_th": "ระหว่างกันเอง → between themselves",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยคำนาม",
+        "B": "ของพวกเขา",
+        "C": "ประธาน"
+      },
+      "trick_th": "between / among + themselves",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P3",
+      "stem": "Of all the proposals, Mr. Lim's was by far the ______ practical.",
+      "options": {
+        "A": "most",
+        "B": "more",
+        "C": "much",
+        "D": "very"
+      },
+      "key": "A",
+      "rationale_th": "Of all + by far the → ขั้นสุด",
+      "distractor_notes_th": {
+        "B": "ขั้นกว่า",
+        "C": "ใช้ขยายขั้นกว่า",
+        "D": "the very practical ผิดโครงสร้าง"
+      },
+      "trick_th": "of all / by far the → most",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B12-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "P5",
+      "stem": "The training session made the staff ______ more confident with the new software.",
+      "options": {
+        "A": "to feel",
+        "B": "feel",
+        "C": "feeling",
+        "D": "felt"
+      },
+      "key": "B",
+      "rationale_th": "make someone V1",
+      "distractor_notes_th": {
+        "A": "make ไม่มี to",
+        "C": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "make / let / have + คน + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

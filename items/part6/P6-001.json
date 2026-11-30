@@ -1,0 +1,197 @@
+{
+  "set_id": "P6-001",
+  "part": 6,
+  "version": 1,
+  "created": "2026-11-23",
+  "start_number": 131,
+  "texts": [
+    {
+      "text_id": "P6-001-T01", "text_type": "email", "domain": "hr_recruiting",
+      "heading": "To: Maria Santos\nFrom: Anna Weber, Human Resources\nSubject: Your first day",
+      "body": "Dear Ms. Santos,\n\nWelcome to Northgate Engineering! We are pleased that you [1] our team as a junior project coordinator. Your first day will be Monday, June 2. Please arrive at the main reception desk at 8:45 A.M., where your manager, Mr. Lee, will meet you. [2] During the morning, you will complete some paperwork and receive your security badge. In the afternoon, Mr. Lee will give you a tour of the [3] and introduce you to your colleagues.\n\nIf you have any questions before Monday, please do not hesitate to contact me. We look forward to [4] you.\n\nSincerely,\nAnna Weber",
+      "items": [
+        {
+          "item_id": "P6-001-01", "part": 6, "skill": "reading", "question_type": "tense_voice_agreement", "blank": 1,
+          "difficulty_level": 3, "cefr": "A2", "domain": "hr_recruiting",
+          "options": {"A": "have joined", "B": "joining", "C": "to join", "D": "has joined"},
+          "key": "A",
+          "distractor_types": {"B": "grammar", "C": "grammar", "D": "grammar"},
+          "rationale_th": "หลัง that ต้องเป็นประโยคที่มีกริยาแท้ และประธาน you ใช้คู่กับ have จึงเป็น have joined (เข้าร่วมทีมแล้ว)",
+          "distractor_notes_th": {"B": "-ing เป็นกริยาแท้ของประโยคไม่ได้", "C": "to + V1 เป็นกริยาแท้ไม่ได้", "D": "has ใช้กับประธานเอกพจน์บุรุษที่ 3 ไม่ใช้กับ you"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-02", "part": 6, "skill": "reading", "question_type": "sentence_insertion", "blank": 2,
+          "difficulty_level": 5, "cefr": "B1", "domain": "hr_recruiting",
+          "options": {"A": "The position was advertised last month.", "B": "Please bring a photo ID so that we can prepare your badge.", "C": "Applications must be submitted by Friday.", "D": "Your interview is scheduled for next week."},
+          "key": "B",
+          "distractor_types": {"A": "wrong_time", "C": "contradiction", "D": "contradiction"},
+          "rationale_th": "ประโยคถัดไปบอกว่าจะได้รับบัตรรักษาความปลอดภัย การขอให้นำบัตรที่มีรูปถ่ายมาเพื่อทำบัตรจึงเชื่อมกันพอดี",
+          "distractor_notes_th": {"A": "เป็นเรื่องในอดีตที่ไม่เกี่ยวกับวันเริ่มงาน", "C": "ขัดกับเนื้อความ เพราะผู้รับอีเมลได้งานแล้ว", "D": "ขัดกับเนื้อความ เพราะผ่านการสัมภาษณ์มาแล้ว"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-03", "part": 6, "skill": "reading", "question_type": "vocabulary_collocation", "blank": 3,
+          "difficulty_level": 4, "cefr": "B1", "domain": "hr_recruiting",
+          "options": {"A": "agenda", "B": "occasion", "C": "quality", "D": "facility"},
+          "key": "D",
+          "distractor_types": {"A": "meaning", "B": "meaning", "C": "meaning"},
+          "rationale_th": "give a tour of the facility = พาเดินชมสถานที่ (อาคารหรือสำนักงาน) ซึ่งเข้ากับการแนะนำพนักงานใหม่",
+          "distractor_notes_th": {"A": "agenda = วาระการประชุม พาเดินชมไม่ได้", "B": "occasion = โอกาสหรืองาน พาเดินชมไม่ได้", "C": "quality = คุณภาพ ความหมายไม่เข้ากัน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-04", "part": 6, "skill": "reading", "question_type": "word_form", "blank": 4,
+          "difficulty_level": 4, "cefr": "B1", "domain": "hr_recruiting",
+          "options": {"A": "meet", "B": "met", "C": "meeting", "D": "be meeting"},
+          "key": "C",
+          "distractor_types": {"A": "grammar", "B": "grammar", "D": "grammar"},
+          "rationale_th": "look forward to ในวลีนี้ to เป็นคำบุพบท จึงต้องตามด้วย V-ing: look forward to meeting you",
+          "distractor_notes_th": {"A": "กับดักหลัก: คนมักคิดว่า to + V1 แต่ในวลีนี้ to เป็นคำบุพบท", "B": "V2 ใช้หลังคำบุพบทไม่ได้", "D": "ไม่มีโครงสร้างนี้หลัง look forward to"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "text_id": "P6-001-T02", "text_type": "notice", "domain": "office_facilities",
+      "heading": "NOTICE TO ALL TENANTS",
+      "body": "Please be advised that the elevators in the east wing of Harmon Tower will be out of service from Saturday, April 12, to Sunday, April 13. During this time, technicians will [1] the old control systems with new, energy-efficient models. Tenants needing to reach the upper floors may use the west wing elevators, which will operate [2]. [3]\n\nWe expect all work to be completed by Monday morning, and normal service in the east wing should resume by 7:00 A.M. However, if any delays [4], we will post an update in the lobby.\n\nThank you for your understanding.\nHarmon Tower Management",
+      "items": [
+        {
+          "item_id": "P6-001-05", "part": 6, "skill": "reading", "question_type": "vocabulary_collocation", "blank": 1,
+          "difficulty_level": 4, "cefr": "B1", "domain": "office_facilities",
+          "options": {"A": "repair", "B": "replace", "C": "remove", "D": "return"},
+          "key": "B",
+          "distractor_types": {"A": "collocation", "C": "collocation", "D": "meaning"},
+          "rationale_th": "replace A with B = เปลี่ยน A เป็น B (เปลี่ยนระบบควบคุมเก่าเป็นรุ่นใหม่)",
+          "distractor_notes_th": {"A": "repair ไม่ใช้กับ with + ของใหม่", "C": "remove A with B ไม่มีความหมาย", "D": "return = คืน ความหมายไม่เข้ากัน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-06", "part": 6, "skill": "reading", "question_type": "word_form", "blank": 2,
+          "difficulty_level": 4, "cefr": "B1", "domain": "office_facilities",
+          "options": {"A": "normal", "B": "normality", "C": "normalize", "D": "normally"},
+          "key": "D",
+          "distractor_types": {"A": "word_form", "B": "word_form", "C": "word_form"},
+          "rationale_th": "ช่องว่างขยายกริยา operate จึงต้องเป็นกริยาวิเศษณ์ operate normally = ทำงานตามปกติ",
+          "distractor_notes_th": {"A": "normal เป็นคุณศัพท์ ขยายกริยาไม่ได้", "B": "normality เป็นคำนาม", "C": "normalize เป็นกริยา"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-07", "part": 6, "skill": "reading", "question_type": "sentence_insertion", "blank": 3,
+          "difficulty_level": 6, "cefr": "B2", "domain": "office_facilities",
+          "options": {"A": "Please note that these elevators may be more crowded than usual.", "B": "The east wing was renovated three years ago.", "C": "Parking fees will increase next month.", "D": "All tenants must move out by Saturday."},
+          "key": "A",
+          "distractor_types": {"B": "wrong_time", "C": "association", "D": "contradiction"},
+          "rationale_th": "ต่อจากเรื่องที่ให้ใช้ลิฟต์ฝั่งตะวันตก จึงเตือนว่าลิฟต์ฝั่งนั้นอาจมีคนมากกว่าปกติ (these elevators หมายถึงลิฟต์ฝั่งตะวันตก)",
+          "distractor_notes_th": {"B": "เป็นข้อมูลในอดีตที่ไม่เชื่อมกับเนื้อความ", "C": "เป็นเรื่องของอาคารเหมือนกัน แต่ไม่ต่อจากเรื่องลิฟต์", "D": "ขัดกับเนื้อความ เพราะเป็นแค่การซ่อมลิฟต์สุดสัปดาห์"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-08", "part": 6, "skill": "reading", "question_type": "tense_voice_agreement", "blank": 4,
+          "difficulty_level": 5, "cefr": "B1", "domain": "office_facilities",
+          "options": {"A": "occurs", "B": "occurring", "C": "occur", "D": "to occur"},
+          "key": "C",
+          "distractor_types": {"A": "grammar", "B": "grammar", "D": "grammar"},
+          "rationale_th": "ประธาน any delays เป็นพหูพจน์ และประโยค if ใช้ Present Simple เมื่อพูดถึงอนาคต จึงใช้ occur",
+          "distractor_notes_th": {"A": "occurs ใช้กับประธานเอกพจน์", "B": "-ing เป็นกริยาแท้ไม่ได้", "D": "to + V1 เป็นกริยาแท้ไม่ได้"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "text_id": "P6-001-T03", "text_type": "press_release", "domain": "technology_it",
+      "heading": "FOR IMMEDIATE RELEASE",
+      "body": "CAPE TOWN (May 5) — Brightway Bank today announced the launch of its redesigned mobile banking app. The new version allows customers to open savings accounts, pay bills, and apply for loans [1] visiting a branch.\n\n\"Our customers told us they wanted to do more from their phones,\" said Lerato Mokoena, the bank's head of digital services. [2] In a recent survey, 78 percent of users said the new design was easier to use than the previous one.\n\nThe app also includes a budgeting tool that sends customers an alert when their spending [3] a limit they set. The updated app is available [4] for both Android and iOS devices.",
+      "items": [
+        {
+          "item_id": "P6-001-09", "part": 6, "skill": "reading", "question_type": "preposition", "blank": 1,
+          "difficulty_level": 6, "cefr": "B2", "domain": "technology_it",
+          "options": {"A": "without", "B": "despite", "C": "except", "D": "unless"},
+          "key": "A",
+          "distractor_types": {"B": "meaning", "C": "meaning", "D": "grammar"},
+          "rationale_th": "without + V-ing = โดยไม่ต้อง… (ทำธุรกรรมได้โดยไม่ต้องไปสาขา) ตรงกับจุดเด่นของแอป",
+          "distractor_notes_th": {"B": "despite = แม้ว่า ความหมายไม่สมเหตุสมผล", "C": "except = ยกเว้น ความหมายผิด", "D": "unless เป็นคำเชื่อม ต้องตามด้วยประโยค"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-10", "part": 6, "skill": "reading", "question_type": "sentence_insertion", "blank": 2,
+          "difficulty_level": 7, "cefr": "B2", "domain": "technology_it",
+          "options": {"A": "Customers must visit a branch to apply for a loan.", "B": "The bank plans to close its mobile app next year.", "C": "Brightway Bank's branches will extend their opening hours.", "D": "She added that the redesign was based on two years of customer feedback."},
+          "key": "D",
+          "distractor_types": {"A": "contradiction", "B": "contradiction", "C": "association"},
+          "rationale_th": "ต่อจากคำพูดของ Ms. Mokoena เรื่องความต้องการของลูกค้า จึงต่อด้วย She added ที่อ้างถึงความเห็นของลูกค้า แล้วต่อด้วยผลสำรวจ",
+          "distractor_notes_th": {"A": "ขัดกับเนื้อความ เพราะสมัครสินเชื่อผ่านแอปได้แล้ว", "B": "ขัดกับข่าวเปิดตัวแอปใหม่", "C": "เกี่ยวกับธนาคาร แต่ไม่ต่อจากเรื่องแอป"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-11", "part": 6, "skill": "reading", "question_type": "tense_voice_agreement", "blank": 3,
+          "difficulty_level": 6, "cefr": "B2", "domain": "technology_it",
+          "options": {"A": "exceed", "B": "exceeds", "C": "exceeding", "D": "have exceeded"},
+          "key": "B",
+          "distractor_types": {"A": "grammar", "C": "grammar", "D": "grammar"},
+          "rationale_th": "ประธาน their spending เป็นคำนามนับไม่ได้ (ใช้แบบเอกพจน์) จึงใช้ exceeds",
+          "distractor_notes_th": {"A": "exceed ใช้กับประธานพหูพจน์ (กับดัก: their ทำให้ดูเหมือนพหูพจน์)", "C": "-ing เป็นกริยาแท้ไม่ได้", "D": "have ใช้กับประธานพหูพจน์"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-12", "part": 6, "skill": "reading", "question_type": "word_form", "blank": 4,
+          "difficulty_level": 5, "cefr": "B1", "domain": "technology_it",
+          "options": {"A": "immediate", "B": "immediacy", "C": "immediately", "D": "immediateness"},
+          "key": "C",
+          "distractor_types": {"A": "word_form", "B": "word_form", "D": "word_form"},
+          "rationale_th": "ช่องว่างขยาย is available จึงต้องเป็นกริยาวิเศษณ์ available immediately = ใช้ได้ทันที",
+          "distractor_notes_th": {"A": "immediate เป็นคุณศัพท์ ต้องมีคำนามตาม", "B": "immediacy เป็นคำนาม", "D": "immediateness เป็นคำนาม"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "text_id": "P6-001-T04", "text_type": "advertisement", "domain": "travel_hotels",
+      "heading": "Plan Your Next Corporate Event at the Lakeshore Grand",
+      "body": "Whether you are organizing a board meeting for ten or a conference for five hundred, the Lakeshore Grand has the space you need. Our twelve meeting rooms can be [1] to suit events of any size, and each is equipped with high-speed Internet and the latest audiovisual technology. [2] Our experienced event coordinators will handle every detail, from catering to guest accommodations, so you can focus on your agenda.\n\nBook any event of more than 100 guests before September 30 and receive a complimentary dinner reception for all attendees. This offer cannot be combined with other discounts. [3], it applies only to events held before the end of the year. To request a quote, [4] our events team at events@lakeshoregrand.com.",
+      "items": [
+        {
+          "item_id": "P6-001-13", "part": 6, "skill": "reading", "question_type": "word_form", "blank": 1,
+          "difficulty_level": 6, "cefr": "B2", "domain": "travel_hotels",
+          "options": {"A": "arranging", "B": "arranged", "C": "arrangement", "D": "arranges"},
+          "key": "B",
+          "distractor_types": {"A": "grammar", "C": "word_form", "D": "grammar"},
+          "rationale_th": "ห้องเป็นสิ่งที่ถูกจัด จึงใช้ Passive: can be arranged = จัดได้",
+          "distractor_notes_th": {"A": "be + -ing หลัง can ความหมายผิด (ห้องจัดเองไม่ได้)", "C": "arrangement เป็นคำนาม", "D": "หลัง can be ใช้กริยาผันไม่ได้"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-14", "part": 6, "skill": "reading", "question_type": "sentence_insertion", "blank": 2,
+          "difficulty_level": 7, "cefr": "B2", "domain": "travel_hotels",
+          "options": {"A": "Unfortunately, the hotel will be closed for renovations all year.", "B": "Guests must check out by 11 A.M.", "C": "In addition, our rooftop terrace offers stunning lake views for outdoor receptions.", "D": "Please complete the survey about your recent stay."},
+          "key": "C",
+          "distractor_types": {"A": "contradiction", "B": "association", "D": "association"},
+          "rationale_th": "ย่อหน้านี้บรรยายพื้นที่จัดงาน In addition จึงเพิ่มพื้นที่จัดงานอีกแห่งต่อจากห้องประชุมได้พอดี",
+          "distractor_notes_th": {"A": "ขัดกับโฆษณาที่เชิญให้มาจัดงาน", "B": "เป็นกฎของโรงแรมที่ไม่เกี่ยวกับการจัดงาน", "D": "พูดกับแขกที่เคยมาพักแล้ว ไม่เข้ากับโฆษณา"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-15", "part": 6, "skill": "reading", "question_type": "conjunction_connector", "blank": 3,
+          "difficulty_level": 7, "cefr": "B2", "domain": "travel_hotels",
+          "options": {"A": "Furthermore", "B": "Otherwise", "C": "Nevertheless", "D": "Instead"},
+          "key": "A",
+          "distractor_types": {"B": "meaning", "C": "meaning", "D": "meaning"},
+          "rationale_th": "ประโยคก่อนหน้าบอกข้อจำกัดหนึ่ง ประโยคนี้เพิ่มข้อจำกัดอีกข้อ จึงใช้ Furthermore (นอกจากนี้)",
+          "distractor_notes_th": {"B": "Otherwise = มิฉะนั้น ใช้กับเงื่อนไข", "C": "Nevertheless = อย่างไรก็ตาม ใช้กับความขัดแย้ง แต่สองประโยคนี้ไม่ได้ขัดกัน", "D": "Instead = แทนที่จะ ความหมายไม่เข้ากัน"},
+          "status": "draft", "pool": "member_new"
+        },
+        {
+          "item_id": "P6-001-16", "part": 6, "skill": "reading", "question_type": "vocabulary_collocation", "blank": 4,
+          "difficulty_level": 6, "cefr": "B2", "domain": "travel_hotels",
+          "options": {"A": "reply", "B": "respond", "C": "talk", "D": "contact"},
+          "key": "D",
+          "distractor_types": {"A": "grammar", "B": "grammar", "C": "grammar"},
+          "rationale_th": "contact + กรรมตรง (contact our events team) ไม่ต้องมีคำบุพบท",
+          "distractor_notes_th": {"A": "ต้องใช้ reply to", "B": "ต้องใช้ respond to", "C": "ต้องใช้ talk to"},
+          "status": "draft", "pool": "member_new"
+        }
+      ]
+    }
+  ]
+}

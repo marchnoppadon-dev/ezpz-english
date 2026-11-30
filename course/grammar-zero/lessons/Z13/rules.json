@@ -1,0 +1,7 @@
+{
+  "R1": "modal + V1 เสมอ: ไม่เติม s ไม่มี to ไม่มี ing (She can swim ✓ · She cans swim ✗ · She can to swim ✗)",
+  "R2": "can = ทำได้ / ขออนุญาต · could = ทำได้ในอดีต / ขอร้องสุภาพ (Could you ...?)",
+  "R3": "should = ควร (แนะนำ) · must = ต้อง (กฎหรือผู้พูดเห็นว่าจำเป็น) · mustn't = ห้าม",
+  "R4": "have to = ต้อง (เพราะสถานการณ์/กฎภายนอก ผันตามประธานและ tense: has to, had to) · don't have to = ไม่จำเป็นต้อง (ต่างจาก mustn't = ห้าม)",
+  "R5": "may / might = อาจจะ (ไม่แน่ใจ) · must be = ต้องเป็นแน่ๆ (เดาอย่างมั่นใจ) · can't be = เป็นไปไม่ได้"
+}

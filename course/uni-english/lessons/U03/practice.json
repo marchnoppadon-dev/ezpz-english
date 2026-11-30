@@ -1,0 +1,427 @@
+{
+  "set_id": "UNI-U03-P",
+  "lesson": "U03",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U03-PD1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Officer: Good morning, Faculty of Science. [1]\nPloy: Hi. I'd like to ask about the open house next month.\nOfficer: Sure. It's on Saturday, 14 March, from 9 a.m. to 3 p.m.\nPloy: [2]\nOfficer: No, you don't need to register. Just come to the main hall.\nPloy: Great. [3]\nOfficer: Yes, there will be a short talk about the admission rounds at 10.\nPloy: [4] I'll bring my parents, too.\nOfficer: [5] We look forward to seeing you."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U03-PD1-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "How can I help you?",
+            "B": "Goodbye.",
+            "C": "I'd like to ask a question.",
+            "D": "Who are you?"
+          },
+          "key": "A",
+          "rationale_th": "เจ้าหน้าที่รับสายแล้วถามว่าให้ช่วยอะไร พลอยจึงตอบว่าอยากถามเรื่องงานเปิดบ้าน",
+          "distractor_notes_th": {
+            "B": "ใช้ตอนวางสาย",
+            "C": "เป็นประโยคของผู้โทร ไม่ใช่เจ้าหน้าที่",
+            "D": "ไม่สุภาพ และพลอยไม่ได้ตอบชื่อ"
+          },
+          "trick_th": "บทบาท: เจ้าหน้าที่รับสาย → How can I help you? ตัดประโยคของผู้โทร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U03-PD1-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Is it free?",
+            "B": "Do I need to register first?",
+            "C": "What time is it now?",
+            "D": "I registered yesterday."
+          },
+          "key": "B",
+          "rationale_th": "เจ้าหน้าที่ตอบ No, you don't need to register แปลว่าพลอยถามเรื่องการลงทะเบียน",
+          "distractor_notes_th": {
+            "A": "คำตอบพูดถึงการลงทะเบียน ไม่ใช่ค่าใช้จ่าย",
+            "C": "คำตอบไม่ใช่เวลา",
+            "D": "ถ้าลงทะเบียนแล้ว เจ้าหน้าที่จะไม่ตอบว่าไม่ต้องลงทะเบียน"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบ (you don't need to register) แล้วหาคำถามที่ตรง: Do I need to register?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U03-PD1-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Is it on Sunday this week?",
+            "B": "I don't really like long talks.",
+            "C": "Will there be information about TCAS?",
+            "D": "Where can I park my bike?"
+          },
+          "key": "C",
+          "rationale_th": "เจ้าหน้าที่ตอบว่ามีการบรรยายเรื่องรอบการรับสมัคร คำถามจึงถามเรื่องข้อมูล TCAS",
+          "distractor_notes_th": {
+            "A": "บอกไปแล้วว่าวันเสาร์ และคำตอบไม่ได้พูดถึงวัน",
+            "B": "คำตอบขึ้นต้นด้วย Yes จึงต้องเป็นคำถาม",
+            "D": "คำตอบไม่ได้พูดถึงที่จอดรถ"
+          },
+          "trick_th": "คำตอบ Yes, there will be a talk about admission → คำถาม Will there be...? เรื่องการรับสมัคร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U03-PD1-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "That's too early.",
+            "B": "I'm not interested.",
+            "C": "Me neither.",
+            "D": "Perfect."
+          },
+          "key": "D",
+          "rationale_th": "พลอยพอใจ และบอกว่าจะพาผู้ปกครองมาด้วย",
+          "distractor_notes_th": {
+            "A": "ถ้าเช้าเกินไปจะไม่พาผู้ปกครองมา",
+            "B": "ขัดกับที่จะพาผู้ปกครองมา",
+            "C": "ใช้เห็นด้วยกับประโยคปฏิเสธ"
+          },
+          "trick_th": "ประโยคหลังช่องบอกว่าจะมา (I'll bring my parents) → ช่องต้องเป็นท่าทีบวก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U03-PD1-5",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's a good idea.",
+            "B": "Sorry, parents can't come.",
+            "C": "You're welcome.",
+            "D": "Never mind."
+          },
+          "key": "A",
+          "rationale_th": "เจ้าหน้าที่เห็นด้วยที่จะพาผู้ปกครองมา และบอกว่ายินดีต้อนรับ",
+          "distractor_notes_th": {
+            "B": "ขัดกับ We look forward to seeing you",
+            "C": "ใช้ตอบคำขอบคุณ พลอยยังไม่ได้ขอบคุณ",
+            "D": "ใช้ตอบคำขอโทษ"
+          },
+          "trick_th": "ตอบคนที่เสนอจะทำอะไร (I'll bring...) → That's a good idea ประโยคหลังช่องยืนยันว่ายินดี",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U03-PD2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Mew: Hey, Arm. Have you started the slides for our group project?\nArm: [1] I was busy with my part-time job.\nMew: That's OK. We still have three days. [2]\nArm: Sure. I'll do the first half, and you can do the second half.\nMew: Sounds fair. [3]\nArm: Let's meet at the library on Thursday to put everything together.\nMew: [4] I have a dance class until five.\nArm: Then how about 5:30?\nMew: [5] See you then."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U03-PD2-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Yes, I finished them.",
+            "B": "Not yet, sorry.",
+            "C": "I don't have a job.",
+            "D": "Yes, I'm busy."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังบอกว่ายุ่งกับงานพิเศษ และมิวตอบว่า That's OK แปลว่ายังไม่ได้เริ่ม",
+          "distractor_notes_th": {
+            "A": "ขัดกับ I was busy",
+            "C": "ขัดกับ part-time job",
+            "D": "Have you started? ตอบด้วย I'm busy ไม่ตรง"
+          },
+          "trick_th": "ประโยคหลังช่องให้เหตุผลว่ายุ่ง → ยังไม่ได้ทำ (Not yet)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U03-PD2-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Why are you busy?",
+            "B": "Did you like the job?",
+            "C": "Shall we divide the work?",
+            "D": "I'll do everything."
+          },
+          "key": "C",
+          "rationale_th": "อาร์มตอบว่าจะทำครึ่งแรก ให้มิวทำครึ่งหลัง แปลว่ามิวเสนอให้แบ่งงาน",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ได้บอกเหตุผล",
+            "B": "คำตอบไม่ได้พูดถึงงานพิเศษ",
+            "D": "ถ้ามิวทำทั้งหมด อาร์มจะไม่แบ่งครึ่ง"
+          },
+          "trick_th": "คำตอบ Sure + แบ่งงาน → ช่องคือข้อเสนอ Shall we divide...?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U03-PD2-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Who's in our group?",
+            "B": "I hate slides.",
+            "C": "Is it on Monday?",
+            "D": "When should we meet?"
+          },
+          "key": "D",
+          "rationale_th": "อาร์มตอบว่านัดเจอที่ห้องสมุดวันพฤหัส คำถามจึงถามว่าเจอกันเมื่อไร",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ใช่ชื่อคน",
+            "B": "ขัดกับ Sounds fair",
+            "C": "คำตอบไม่ได้ตอบ Yes/No"
+          },
+          "trick_th": "คำตอบเป็นวันและสถานที่นัด → When should we meet?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U03-PD2-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Could we make it a bit later?",
+            "B": "Thursday is perfect for me.",
+            "C": "I'm at the library now.",
+            "D": "Let's not meet."
+          },
+          "key": "A",
+          "rationale_th": "มิวมีเรียนเต้นถึง 5 โมง และอาร์มเสนอ 5.30 จึงเป็นการขอเลื่อนเวลา",
+          "distractor_notes_th": {
+            "B": "ถ้าเวลาเหมาะแล้ว อาร์มจะไม่เสนอเวลาใหม่",
+            "C": "ไม่เกี่ยวกับเวลานัด",
+            "D": "ขัดกับที่นัดกันต่อ"
+          },
+          "trick_th": "ดูทั้งประโยคหลังช่อง (เรียนถึงห้าโมง) และคำตอบ (how about 5:30) → ขอเลื่อนเวลา",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U03-PD2-5",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's too late.",
+            "B": "That works for me.",
+            "C": "I can't.",
+            "D": "Where?"
+          },
+          "key": "B",
+          "rationale_th": "มิวตอบรับเวลาใหม่ แล้วบอก See you then",
+          "distractor_notes_th": {
+            "A": "ขัดกับ See you then",
+            "C": "ขัดกับ See you then",
+            "D": "บอกสถานที่ไปแล้ว (ห้องสมุด)"
+          },
+          "trick_th": "ประโยคหลังช่อง See you then → ตอบรับ (That works for me / OK)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U03-PD3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Staff: Hello. Can I help you?\nCustomer: Yes. I bought these earphones here last week, but the left side doesn't work.\nStaff: [1] Do you have the receipt?\nCustomer: [2]\nStaff: Thank you. Would you like a refund or a new pair?\nCustomer: [3] I still like this model.\nStaff: No problem. [4]\nCustomer: Thanks. That was quick."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U03-PD3-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Congratulations.",
+            "B": "That's great.",
+            "C": "I'm sorry about that.",
+            "D": "You're welcome."
+          },
+          "key": "C",
+          "rationale_th": "ลูกค้าบอกปัญหา พนักงานขอโทษก่อนถามใบเสร็จ",
+          "distractor_notes_th": {
+            "A": "ใช้กับข่าวดี",
+            "B": "ปัญหาไม่ใช่เรื่องดี",
+            "D": "ใช้ตอบคำขอบคุณ"
+          },
+          "trick_th": "ลูกค้าแจ้งปัญหา → พนักงานขอโทษ (I'm sorry about that)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U03-PD3-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "No, I don't need it.",
+            "B": "I bought them last week.",
+            "C": "The receipt is broken.",
+            "D": "Yes, here it is."
+          },
+          "key": "D",
+          "rationale_th": "พนักงานตอบ Thank you แปลว่าลูกค้ายื่นใบเสร็จให้",
+          "distractor_notes_th": {
+            "A": "ถ้าไม่มีใบเสร็จ พนักงานจะไม่ขอบคุณ",
+            "B": "บอกไปแล้ว และไม่ได้ตอบเรื่องใบเสร็จ",
+            "C": "ใบเสร็จเสียไม่ได้ ทวนคำ receipt"
+          },
+          "trick_th": "ประโยคหลังช่อง Thank you → ยื่นของให้ (Yes, here it is)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U03-PD3-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "A new pair, please.",
+            "B": "A refund, please.",
+            "C": "Neither, thanks.",
+            "D": "I'd like to buy two."
+          },
+          "key": "A",
+          "rationale_th": "ลูกค้าบอกว่ายังชอบรุ่นนี้ จึงขอเปลี่ยนเป็นคู่ใหม่",
+          "distractor_notes_th": {
+            "B": "ขอคืนเงิน ขัดกับ I still like this model",
+            "C": "ขัดกับที่มาขอเปลี่ยน",
+            "D": "ไม่ได้ตอบคำถามว่าคืนเงินหรือเปลี่ยน"
+          },
+          "trick_th": "คำถาม A or B → เลือกหนึ่งอย่าง ประโยคหลังช่อง (ยังชอบรุ่นนี้) ตัดสินว่าเลือกของใหม่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U03-PD3-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Please come back next month.",
+            "B": "Here's a new pair. I've tested them for you.",
+            "C": "I'm afraid we're closed.",
+            "D": "That will be 300 baht."
+          },
+          "key": "B",
+          "rationale_th": "ลูกค้าบอก That was quick แปลว่าได้ของใหม่ทันที",
+          "distractor_notes_th": {
+            "A": "ขัดกับ That was quick",
+            "C": "ขัดกับ No problem และ That was quick",
+            "D": "เปลี่ยนสินค้าที่เสียไม่ต้องจ่ายเพิ่ม"
+          },
+          "trick_th": "ประโยคหลังช่อง That was quick → ได้ของทันที",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+ "set_id": "FND-L15-P",
+ "lesson": "L15",
+ "part": 3,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the 3 questions, play the conversation (up to 2 times), answer, then see the transcript",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "conversations": [
+  {
+   "conv_id": "FND-L15-PC01",
+   "domain": "purchasing_orders",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "CA"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Hi Ben. I'm placing our monthly order for office supplies. Do we need more printer paper?"
+    },
+    {
+     "speaker": "M",
+     "text": "Yes, we're almost out. Last month we ordered ten boxes, but let's get fifteen this time. The training department is printing a lot of handouts."
+    },
+    {
+     "speaker": "W",
+     "text": "OK. The supplier is offering free delivery on orders over two hundred dollars, so I'll add some toner cartridges to reach that amount."
+    },
+    {
+     "speaker": "M",
+     "text": "Good idea. Please have it delivered by Wednesday, though. The training starts on Thursday."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L15-P01",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "How many boxes of paper will the woman order?",
+     "options": {
+      "A": "Fifteen",
+      "B": "Ten",
+      "C": "Two hundred",
+      "D": "Twelve"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "let's get fifteen this time",
+     "distractor_notes_th": {
+      "B": "สิบกล่องคือเดือนที่แล้ว",
+      "C": "สองร้อยคือยอดเงินขั้นต่ำส่งฟรี",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P02",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "Why will the woman add toner cartridges?",
+     "options": {
+      "A": "To prepare for the training",
+      "B": "Because they are on sale",
+      "C": "Because the printer is new",
+      "D": "To qualify for free delivery"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "เพิ่มของให้ถึง 200 ดอลลาร์เพื่อได้ส่งฟรี",
+     "distractor_notes_th": {
+      "A": "อบรมใช้กระดาษ ไม่ใช่เหตุผลเรื่องหมึก",
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P03",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "question": "When does the training begin?",
+     "options": {
+      "A": "On Wednesday",
+      "B": "On Thursday",
+      "C": "Next month",
+      "D": "On Monday"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "The training starts on Thursday",
+     "distractor_notes_th": {
+      "A": "วันพุธคือวันส่งของ",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L15-PC02",
+   "domain": "manufacturing",
+   "speakers": [
+    {
+     "label": "M1",
+     "gender": "M",
+     "accent": "UK"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "US"
+    },
+    {
+     "label": "M2",
+     "gender": "M",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M1",
+     "text": "Before we finish, let's talk about the new packaging machine. Sophie, how's the installation going?"
+    },
+    {
+     "speaker": "W",
+     "text": "It's on schedule. The technicians will finish on Friday, and we can start testing on Monday."
+    },
+    {
+     "speaker": "M2",
+     "text": "Will our staff need training to operate it?"
+    },
+    {
+     "speaker": "W",
+     "text": "Yes. The manufacturer is sending a trainer next week. Daniel, could you choose four people from your shift to attend?"
+    },
+    {
+     "speaker": "M2",
+     "text": "Sure. I'll send you their names by tomorrow."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L15-P04",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "question": "What are the speakers mainly discussing?",
+     "options": {
+      "A": "A factory tour",
+      "B": "A product design",
+      "C": "A new machine",
+      "D": "A hiring plan"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "คุยเรื่องติดตั้งและอบรมเครื่องบรรจุภัณฑ์ใหม่",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "D": "เลือกพนักงานไปอบรม ไม่ใช่จ้างใหม่"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P05",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "question": "When will testing start?",
+     "options": {
+      "A": "On Friday",
+      "B": "On Monday",
+      "C": "Next month",
+      "D": "Tomorrow"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "not_in_stimulus",
+      "D": "mentioned_not_answer"
+     },
+     "rationale_th": "we can start testing on Monday",
+     "distractor_notes_th": {
+      "A": "วันศุกร์คือวันติดตั้งเสร็จ",
+      "C": "ไม่มีการพูดถึง",
+      "D": "พรุ่งนี้คือวันส่งรายชื่อ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P06",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "question": "What does Daniel agree to do?",
+     "options": {
+      "A": "Select some employees for training",
+      "B": "Contact the manufacturer",
+      "C": "Install the machine",
+      "D": "Lead a training session"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "wrong_speaker",
+      "D": "wrong_speaker"
+     },
+     "rationale_th": "Daniel (M2) จะเลือกคน 4 คนและส่งชื่อ",
+     "distractor_notes_th": {
+      "B": "ผู้ผลิตเป็นคนส่งเทรนเนอร์มาเอง",
+      "C": "ช่างเป็นคนติดตั้ง",
+      "D": "เทรนเนอร์จากผู้ผลิตเป็นคนสอน"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L15-PC03",
+   "domain": "travel_hotels",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "UK"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "CA"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Hi, we're a group of twelve from Bright Path Travel. We'd like to take a ferry to Green Island this morning."
+    },
+    {
+     "speaker": "M",
+     "text": "Sure. Unfortunately, the ten o'clock ferry is fully booked, but there's plenty of space on the next one."
+    },
+    {
+     "speaker": "W",
+     "text": "That works. Our tour guide on the island isn't meeting us until noon anyway."
+    },
+    {
+     "speaker": "M",
+     "text": "Great. Tickets are fifteen dollars each, but groups of ten or more get a twenty percent discount."
+    }
+   ],
+   "graphic": {
+    "type": "schedule",
+    "title": "Riverside Ferry: Departures to Green Island",
+    "columns": [
+     "Ferry",
+     "Departs"
+    ],
+    "rows": [
+     [
+      "Ferry A",
+      "8:30 A.M."
+     ],
+     [
+      "Ferry B",
+      "10:00 A.M."
+     ],
+     [
+      "Ferry C",
+      "11:30 A.M."
+     ],
+     [
+      "Ferry D",
+      "1:00 P.M."
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "FND-L15-P07",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "graphic",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "travel_hotels",
+     "question": "Look at the graphic. Which ferry will the group most likely take?",
+     "options": {
+      "A": "Ferry A",
+      "B": "Ferry B",
+      "C": "Ferry C",
+      "D": "Ferry D"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "association",
+      "B": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rationale_th": "เรือ 10 โมงเต็ม จึงไปลำถัดไป ดูตารางคือ 11:30 = Ferry C",
+     "distractor_notes_th": {
+      "A": "ออกเช้าเกินและไม่ได้พูดถึง",
+      "B": "ลำ 10 โมงเต็มแล้ว",
+      "D": "ไม่ใช่ลำถัดไป"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P08",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "travel_hotels",
+     "question": "When will the group meet their tour guide?",
+     "options": {
+      "A": "At one o'clock",
+      "B": "At ten o'clock",
+      "C": "At eight thirty",
+      "D": "At noon"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "mentioned_not_answer",
+      "C": "association"
+     },
+     "rationale_th": "isn't meeting us until noon",
+     "distractor_notes_th": {
+      "A": "เวลาในตาราง ไม่ใช่เวลานัด",
+      "B": "10 โมงคือเรือที่เต็ม",
+      "C": "เวลาในตาราง ไม่ใช่เวลานัด"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P09",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "travel_hotels",
+     "question": "What does the man say about the tickets?",
+     "options": {
+      "A": "Groups receive a discount",
+      "B": "They are sold out",
+      "C": "They must be bought online",
+      "D": "Prices increased this year"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "not_in_stimulus",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "กลุ่ม 10 คนขึ้นไปลด 20%",
+     "distractor_notes_th": {
+      "B": "มีที่ว่างในลำถัดไป",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "conv_id": "FND-L15-PC04",
+   "domain": "finance_budget",
+   "speakers": [
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "US"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M",
+     "text": "Rachel, I've just reviewed the quarterly report. Our travel costs were thirty percent higher than planned."
+    },
+    {
+     "speaker": "W",
+     "text": "I noticed that too. Most of it came from last-minute flights for the client visits in March."
+    },
+    {
+     "speaker": "M",
+     "text": "We need to book trips earlier. Could you remind the team that flights should be booked at least three weeks in advance?"
+    },
+    {
+     "speaker": "W",
+     "text": "I'll put it in Monday's team email. I'll also ask the travel agency whether they offer a corporate rate."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L15-P10",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "finance_budget",
+     "question": "What problem does the man mention?",
+     "options": {
+      "A": "A client visit was canceled",
+      "B": "Spending was higher than expected",
+      "C": "A report was submitted late",
+      "D": "A flight was delayed"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "repeated_word",
+      "D": "association"
+     },
+     "rationale_th": "ค่าเดินทางสูงกว่าแผน 30%",
+     "distractor_notes_th": {
+      "A": "ลูกค้าพูดถึงแต่ไม่ได้ยกเลิก",
+      "C": "report ซ้ำแต่ไม่ได้ส่งช้า",
+      "D": "พูดถึงเที่ยวบินแต่ไม่ได้ล่าช้า"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P11",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "finance_budget",
+     "question": "According to the woman, what caused the problem?",
+     "options": {
+      "A": "Longer business trips",
+      "B": "Higher hotel prices",
+      "C": "A new travel agency",
+      "D": "Flights booked at the last minute"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "not_in_stimulus",
+      "C": "association"
+     },
+     "rationale_th": "last-minute flights",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "ไม่มีการพูดถึง",
+      "C": "agency พูดถึงตอนท้าย แต่ไม่ใช่สาเหตุ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L15-P12",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "finance_budget",
+     "question": "What will the woman ask the travel agency about?",
+     "options": {
+      "A": "Changing a booking",
+      "B": "Earlier flight times",
+      "C": "A special business price",
+      "D": "A refund"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "corporate rate = ราคาพิเศษสำหรับบริษัท",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "เกี่ยวกับเที่ยวบินแต่ไม่ได้ถาม",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

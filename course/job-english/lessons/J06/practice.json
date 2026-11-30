@@ -1,0 +1,351 @@
+{
+  "set_id": "JOB-J06-P",
+  "lesson": "J06",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J06-P01",
+      "section": "cv",
+      "question_type": "strong_bullet",
+      "rule": "CV4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I was responsible for some sales things.",
+        "B": "Increased online sales by 20% in six months.",
+        "C": "Sales were done by me sometimes.",
+        "D": "Doing sales and other stuff."
+      },
+      "key": "B",
+      "rationale_th": "กริยาเชิงรุก + ตัวเลข + ระยะเวลา",
+      "distractor_notes_th": {
+        "A": "คลุมเครือ ใช้ I",
+        "C": "passive และคลุมเครือ",
+        "D": "ไม่เป็นทางการ"
+      },
+      "trick_th": "action verb + ตัวเลข",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the strongest CV bullet point?"
+    },
+    {
+      "item_id": "JOB-J06-P02",
+      "section": "cv",
+      "question_type": "parallel",
+      "rule": "CV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "process",
+        "B": "processed",
+        "C": "processing",
+        "D": "to process"
+      },
+      "key": "C",
+      "rationale_th": "รายการเดียวกันต้องเป็นรูปเดียวกัน (V-ing)",
+      "distractor_notes_th": {
+        "A": "ไม่ขนาน",
+        "B": "ไม่ขนาน",
+        "D": "ไม่ขนาน"
+      },
+      "trick_th": "ดูรูปของรายการอื่น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Responsibilities: answering customer emails, ______ orders and updating the database."
+    },
+    {
+      "item_id": "JOB-J06-P03",
+      "section": "cv",
+      "question_type": "past_role",
+      "rule": "CV3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Handle",
+        "B": "Handling",
+        "C": "Handled",
+        "D": "Have handled"
+      },
+      "key": "C",
+      "rationale_th": "งานที่จบแล้ว → V2",
+      "distractor_notes_th": {
+        "A": "V1 ใช้กับงานปัจจุบัน",
+        "B": "ไม่ใช่รูปที่ใช้กับงานเก่า",
+        "D": "ไม่ใช้ have ใน CV"
+      },
+      "trick_th": "งานเก่า → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "2021–2023, Hotel ABC: ______ guest complaints at the front desk."
+    },
+    {
+      "item_id": "JOB-J06-P04",
+      "section": "cv",
+      "question_type": "current_role",
+      "rule": "CV3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Manage",
+        "B": "Managed",
+        "C": "Had managed",
+        "D": "Was managed"
+      },
+      "key": "A",
+      "rationale_th": "งานปัจจุบัน (present) → V1",
+      "distractor_notes_th": {
+        "B": "V2 ใช้กับงานเก่า",
+        "C": "ผิดกาล",
+        "D": "passive ผิดความหมาย"
+      },
+      "trick_th": "present → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "2023–present, Bright Co.: ______ a team of four sales staff."
+    },
+    {
+      "item_id": "JOB-J06-P05",
+      "section": "cv",
+      "question_type": "action_verb",
+      "rule": "CV1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Helped with",
+        "B": "Was part of",
+        "C": "Tried",
+        "D": "Led"
+      },
+      "key": "D",
+      "rationale_th": "Led แสดงบทบาทนำ",
+      "distractor_notes_th": {
+        "A": "อ่อนกว่า",
+        "B": "ไม่แสดงบทบาท",
+        "C": "แสดงว่าไม่สำเร็จ"
+      },
+      "trick_th": "เลือกกริยาที่แสดงบทบาทชัด",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the strongest action verb for a CV?"
+    },
+    {
+      "item_id": "JOB-J06-P06",
+      "section": "cv",
+      "question_type": "preposition",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "of"
+      },
+      "key": "B",
+      "rationale_th": "proficient in = ชำนาญ",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "proficient in",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Proficient ______ Microsoft Excel and Google Sheets."
+    },
+    {
+      "item_id": "JOB-J06-P07",
+      "section": "cv",
+      "question_type": "word_form",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "fluency",
+        "B": "fluently",
+        "C": "flow",
+        "D": "fluent"
+      },
+      "key": "D",
+      "rationale_th": "คุณศัพท์บอกระดับภาษา",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "กริยาวิเศษณ์",
+        "C": "คำนามอื่น"
+      },
+      "trick_th": "native / fluent / intermediate",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Languages: Thai (native), English (______)"
+    },
+    {
+      "item_id": "JOB-J06-P08",
+      "section": "cv",
+      "question_type": "what_to_omit",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "your work experience",
+        "B": "your blood type",
+        "C": "your education",
+        "D": "your contact details"
+      },
+      "key": "B",
+      "rationale_th": "ข้อมูลส่วนตัวที่ไม่เกี่ยวกับงานไม่ควรใส่",
+      "distractor_notes_th": {
+        "A": "ควรใส่",
+        "C": "ควรใส่",
+        "D": "ควรใส่"
+      },
+      "trick_th": "NOT → ข้อมูลส่วนตัวที่ไม่เกี่ยว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which should NOT usually appear on a CV for an international company?"
+    },
+    {
+      "item_id": "JOB-J06-P09",
+      "section": "cv",
+      "question_type": "profile",
+      "rule": "CV5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "professional profile",
+        "B": "job advertisement",
+        "C": "cover page",
+        "D": "reference letter"
+      },
+      "key": "A",
+      "rationale_th": "profile = สรุปตัวเองด้านบน CV",
+      "distractor_notes_th": {
+        "B": "ประกาศของบริษัท",
+        "C": "ไม่ใช่ส่วนของ CV",
+        "D": "จดหมายจากผู้อื่น"
+      },
+      "trick_th": "top summary → profile",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A short summary at the top of a CV describing your skills and goals is a ______."
+    },
+    {
+      "item_id": "JOB-J06-P10",
+      "section": "cv",
+      "question_type": "quantify",
+      "rule": "CV4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Trained many people over the years.",
+        "B": "Did a lot of training for the team.",
+        "C": "Was good at training new people.",
+        "D": "Trained 15 new staff in customer service."
+      },
+      "key": "D",
+      "rationale_th": "มีตัวเลขและเรื่องที่ชัด",
+      "distractor_notes_th": {
+        "A": "ไม่มีตัวเลข",
+        "B": "คลุมเครือ",
+        "C": "ไม่มีหลักฐาน"
+      },
+      "trick_th": "หา bullet ที่มีตัวเลข",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which bullet point is the most specific?"
+    },
+    {
+      "item_id": "JOB-J06-P11",
+      "section": "cv",
+      "question_type": "upon_request",
+      "rule": "CV5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "upon",
+        "B": "in",
+        "C": "at",
+        "D": "by"
+      },
+      "key": "A",
+      "rationale_th": "available upon request = มีให้เมื่อร้องขอ",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "upon request",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "References available ______ request."
+    },
+    {
+      "item_id": "JOB-J06-P12",
+      "section": "cv",
+      "question_type": "spelling",
+      "rule": "CV5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "responsable",
+        "B": "resposible",
+        "C": "responsible",
+        "D": "responsibel"
+      },
+      "key": "C",
+      "rationale_th": "responsible สะกดด้วย -ible",
+      "distractor_notes_th": {
+        "A": "-able ผิด",
+        "B": "ขาด n",
+        "D": "สลับ le"
+      },
+      "trick_th": "-sible",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which word is spelled correctly?"
+    }
+  ]
+}

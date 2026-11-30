@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@700;800&display=swap">
+<style>
+/* Logo lockups rendered by tools/render_lockups.ps1 with headless Chrome (transparent background).
+   ?v=A horizontal · B stacked · C sticker tag · D app icon ; ?t=light | dark sets the text colour */
+html, body { margin: 0; background: transparent; }
+body { --ink: #0f1b33; font-family: "Kanit", sans-serif; }
+body.dark { --ink: #f2f4fb; }
+.box { display: inline-flex; padding: 30px; }
+.A { align-items: flex-end; gap: 30px; }
+.A img { height: 300px; }
+.A .w { font: 800 150px/1 "Kanit", sans-serif; color: var(--ink); letter-spacing: -.01em; margin-bottom: 34px; }
+.B { flex-direction: column; align-items: center; gap: 4px; }
+.B img { width: 900px; }
+.B .w { font: 700 92px/1 "Kanit", sans-serif; color: var(--ink); letter-spacing: .42em; margin-right: -.42em; }
+.C { position: relative; padding-bottom: 70px; }
+.C img { width: 900px; }
+.C .w { position: absolute; right: 26px; bottom: 26px; transform: rotate(-6deg); font: 800 74px/1 "Kanit", sans-serif;
+  color: #fff; background: #0f1b33; border-radius: 999px; padding: 10px 40px 18px; box-shadow: 0 10px 24px rgb(15 27 51 / .35); }
+body.dark .C .w { color: #0f1b33; background: #fff; box-shadow: 0 10px 24px rgb(0 0 0 / .5); }
+.D { width: 512px; height: 512px; padding: 0; display: grid; place-items: center; border-radius: 112px;
+  background: radial-gradient(120% 120% at 20% 0%, #24305c, #0b0f1e 70%); }
+.D img { width: 450px; } .D .w, .E .w { display: none; }
+.E { width: 512px; height: 512px; padding: 0; display: grid; place-items: center; border-radius: 112px;
+  background: radial-gradient(120% 120% at 20% 0%, #24305c, #0b0f1e 70%); }
+.E img { height: 400px; }
+</style></head>
+<body>
+<div id="box" class="box"><img id="img" src="mark.png" alt=""><span class="w"></span></div>
+<script>
+const q = new URLSearchParams(location.search), v = q.get("v") || "A";
+document.body.className = q.get("t") === "dark" ? "dark" : "";
+const box = document.getElementById("box"); box.classList.add(v); if (v === "E") document.getElementById("img").src = "mark-E.png";
+box.querySelector(".w").textContent = v === "B" ? "ENGLISH" : v === "D" ? "" : "English";
+</script>
+</body></html>

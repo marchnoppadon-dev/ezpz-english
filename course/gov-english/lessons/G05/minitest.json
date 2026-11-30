@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G05-M",
+  "lesson": "G05",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G05-M01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Please ______ the form and return it to the front desk.",
+      "options": {
+        "A": "fill in",
+        "B": "fill up",
+        "C": "fill on",
+        "D": "fill at"
+      },
+      "key": "A",
+      "rationale_th": "fill in the form = กรอกแบบฟอร์ม",
+      "distractor_notes_th": {
+        "B": "fill up ใช้กับการเติมให้เต็ม เช่น fill up the tank",
+        "C": "fill on ไม่ใช่สำนวน",
+        "D": "fill at ไม่ใช่สำนวน"
+      },
+      "trick_th": "form คู่กับ fill in (หรือ fill out) จำเป็นคู่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Who will ______ the meeting while the director is away?",
+      "options": {
+        "A": "seat",
+        "B": "charge",
+        "C": "chair",
+        "D": "table"
+      },
+      "key": "C",
+      "rationale_th": "chair the meeting = เป็นประธานการประชุม chair ใช้เป็นกริยาได้",
+      "distractor_notes_th": {
+        "A": "seat = ให้นั่ง ไม่ได้แปลว่าเป็นประธาน",
+        "B": "charge = เรียกเก็บเงิน หรือ in charge of ต้องมี in",
+        "D": "table ใช้กับการเสนอเรื่องเข้าที่ประชุม ไม่ใช่การเป็นประธาน"
+      },
+      "trick_th": "___ the meeting + ในขณะที่ผู้อำนวยการไม่อยู่ → คนทำหน้าที่ประธาน → chair (ของในห้องประชุมกลายเป็นกริยา)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The ministry reduced its expenditure on travel this year.\nThe word \"expenditure\" is closest in meaning to ______.",
+      "options": {
+        "A": "income",
+        "B": "profit",
+        "C": "plans",
+        "D": "spending"
+      },
+      "key": "D",
+      "rationale_th": "expenditure = รายจ่าย ใกล้กับ spending (การใช้จ่าย)",
+      "distractor_notes_th": {
+        "A": "income = รายได้ ความหมายตรงข้าม",
+        "B": "profit = กำไร",
+        "C": "plans = แผน"
+      },
+      "trick_th": "reduce + ___ + on travel → ลดการใช้เงินด้านเดินทาง → spending ตัด income ที่ตรงข้าม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The department plans to recruit 30 new officers.\nThe word \"recruit\" is closest in meaning to ______.",
+      "options": {
+        "A": "train",
+        "B": "hire",
+        "C": "transfer",
+        "D": "dismiss"
+      },
+      "key": "B",
+      "rationale_th": "recruit = รับสมัครคนเข้าทำงาน ใกล้กับ hire (จ้าง)",
+      "distractor_notes_th": {
+        "A": "train = ฝึกอบรม",
+        "C": "transfer = ย้าย",
+        "D": "dismiss = ไล่ออก ความหมายตรงข้าม"
+      },
+      "trick_th": "recruit + new officers → รับคนใหม่เข้า → hire ตัด dismiss ที่ตรงข้าม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The local office will ______ a survey of residents in March.",
+      "options": {
+        "A": "make up",
+        "B": "take off",
+        "C": "carry out",
+        "D": "put off"
+      },
+      "key": "C",
+      "rationale_th": "carry out a survey = ทำการสำรวจ",
+      "distractor_notes_th": {
+        "A": "make up = แต่งเรื่อง หรือแต่งหน้า",
+        "B": "take off = ถอด หรือเครื่องบินขึ้น",
+        "D": "put off = เลื่อน ถ้าเลื่อนจะไม่ระบุว่าทำในเดือนมีนาคม"
+      },
+      "trick_th": "survey / project / plan / research คู่กับ carry out (ดำเนินการ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A certified copy of your degree certificate is required.\nIn this sentence, \"certified\" means ______.",
+      "options": {
+        "A": "officially confirmed as true",
+        "B": "printed in full colour",
+        "C": "sent to you by post",
+        "D": "written by hand in ink"
+      },
+      "key": "A",
+      "rationale_th": "certified copy = สำเนาที่รับรองแล้ว คือมีการยืนยันว่าตรงกับต้นฉบับ",
+      "distractor_notes_th": {
+        "B": "พิมพ์สี ไม่เกี่ยวกับการรับรอง",
+        "C": "ส่งทางไปรษณีย์ ไม่เกี่ยวกับการรับรอง",
+        "D": "เขียนด้วยมือ ไม่เกี่ยวกับการรับรอง"
+      },
+      "trick_th": "certified copy = สำเนารับรองถูกต้อง เจอบ่อยในประกาศรับสมัครงานราชการ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The proposal was rejected because it was too costly.\nWhich word is OPPOSITE in meaning to \"rejected\"? ______",
+      "options": {
+        "A": "refused",
+        "B": "delayed",
+        "C": "discussed",
+        "D": "accepted"
+      },
+      "key": "D",
+      "rationale_th": "rejected = ถูกปฏิเสธ ตรงข้ามคือ accepted (ได้รับการยอมรับ)",
+      "distractor_notes_th": {
+        "A": "refused = ปฏิเสธ ความหมายเหมือน",
+        "B": "delayed = ถูกเลื่อน",
+        "C": "discussed = ถูกพิจารณา ยังไม่ได้ตัดสิน"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน (refused) ก่อน reject ↔ accept / approve",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G05-M08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The meeting could not start because there was no quorum.\nThe word \"quorum\" is closest in meaning to ______.",
+      "options": {
+        "A": "the agenda for the day",
+        "B": "minimum number of members needed",
+        "C": "the meeting room itself",
+        "D": "the chairperson of the group"
+      },
+      "key": "B",
+      "rationale_th": "quorum = องค์ประชุม คือจำนวนสมาชิกขั้นต่ำที่ต้องมาครบจึงเริ่มประชุมได้",
+      "distractor_notes_th": {
+        "A": "agenda = วาระการประชุม ถ้าไม่มีวาระยังเริ่มประชุมได้",
+        "C": "ห้องประชุมไม่ใช่ความหมายของ quorum",
+        "D": "ประธานไม่ใช่ความหมายของ quorum"
+      },
+      "trick_th": "could not start because there was no ___ → สิ่งที่ขาดแล้วประชุมไม่ได้ = คนไม่ครบ ศัพท์ราชการที่ควรจำ: quorum = องค์ประชุม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

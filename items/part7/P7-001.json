@@ -1,0 +1,2055 @@
+{
+  "set_id": "P7-001",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-23",
+  "start_number": 147,
+  "sets": [
+    {
+      "group_id": "P7-001-G01",
+      "passage_kind": "single",
+      "domain": "office_meetings",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "title": "Text messages",
+          "body": "Nadia Perez [10:02 A.M.]\nHi Sam, are you still in the office? I left my laptop charger in Conference Room B.\n\nSam Okoro [10:04 A.M.]\nI'm here. Do you want me to bring it to the client's office?\n\nNadia Perez [10:05 A.M.]\nThat would be great, but you're not coming until two, right? My battery won't last that long.\n\nSam Okoro [10:07 A.M.]\nI can take a taxi over now. The report I'm working on can wait.\n\nNadia Perez [10:08 A.M.]\nYou're a lifesaver. I'll meet you in the lobby."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-01",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "office_meetings",
+          "question": "What problem does Ms. Perez have?",
+          "options": {
+            "A": "She left something at the office.",
+            "B": "She missed a client meeting.",
+            "C": "She cannot find a taxi.",
+            "D": "She has not finished a report."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "repeated_word",
+            "D": "wrong_speaker"
+          },
+          "rationale_th": "Ms. Perez บอกว่าลืมสายชาร์จโน้ตบุ๊กไว้ในห้องประชุม (I left my laptop charger) = ลืมของไว้ที่ออฟฟิศ",
+          "distractor_notes_th": {
+            "B": "เธออยู่ที่ออฟฟิศลูกค้าแล้ว ไม่ได้พลาดการประชุม",
+            "C": "มีคำว่า taxi แต่เป็นคนละเรื่อง",
+            "D": "รายงานเป็นงานของ Mr. Okoro"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-02",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer_intent",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "office_meetings",
+          "question": "At 10:07 A.M., what does Mr. Okoro most likely mean when he writes, \"The report I'm working on can wait\"?",
+          "options": {
+            "A": "He has already finished the report.",
+            "B": "He needs help with the report.",
+            "C": "He is willing to stop his current task.",
+            "D": "The client has asked for the report."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "meaning",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "เขาจะนั่งแท็กซี่ไปส่งสายชาร์จทันที โดยบอกว่ารายงานรอได้ จึงหมายความว่ายอมหยุดงานที่ทำอยู่ไว้ก่อน",
+          "distractor_notes_th": {
+            "A": "ขัดกับข้อความ เพราะยังทำอยู่ (I'm working on)",
+            "B": "ไม่ได้ขอความช่วยเหลือ",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G02",
+      "passage_kind": "single",
+      "domain": "entertainment_community",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Westfield Public Library",
+          "body": "Starting July 1, the library will open at 9:00 A.M. instead of 10:00 A.M. from Monday to Friday to better serve working residents. Weekend hours will remain unchanged (10:00 A.M. to 5:00 P.M.).\n\nIn addition, the second-floor study rooms can now be reserved online up to one week in advance. Visit www.westfieldlibrary.org/rooms to book. Library card holders may reserve a room for up to three hours per day."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-03",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "entertainment_community",
+          "question": "What is the purpose of the notice?",
+          "options": {
+            "A": "To announce a temporary closure",
+            "B": "To describe changes to library services",
+            "C": "To invite residents to volunteer",
+            "D": "To request feedback from visitors"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ประกาศแจ้งเวลาเปิดที่เปลี่ยนไป และระบบจองห้องอ่านหนังสือออนไลน์ จึงเป็นการแจ้งการเปลี่ยนแปลงบริการ",
+          "distractor_notes_th": {
+            "A": "ห้องสมุดเปิดเร็วขึ้น ไม่ได้ปิด",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-04",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "entertainment_community",
+          "question": "What is true about the study rooms?",
+          "options": {
+            "A": "They are on the first floor.",
+            "B": "They are open only on weekends.",
+            "C": "They can be used for any length of time.",
+            "D": "They can be reserved in advance online."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "not_in_stimulus",
+            "C": "contradiction"
+          },
+          "rationale_th": "can now be reserved online up to one week in advance = จองออนไลน์ล่วงหน้าได้",
+          "distractor_notes_th": {
+            "A": "ห้องอยู่ชั้นสอง",
+            "B": "ไม่ได้บอกว่าเปิดเฉพาะวันหยุด",
+            "C": "จองได้ไม่เกินวันละ 3 ชั่วโมง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G03",
+      "passage_kind": "single",
+      "domain": "hr_recruiting",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Part-Time Bookkeeper Wanted",
+          "body": "Delmont Bakery, a family-owned business with three locations, is looking for a part-time bookkeeper to manage invoices, payroll, and monthly financial reports. The position requires about 20 hours per week, and the schedule is flexible.\n\nApplicants should have at least two years of bookkeeping experience and be familiar with standard accounting software. Experience in the food industry is a plus but not required.\n\nTo apply, send a résumé and two references to jobs@delmontbakery.com by August 15."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-05",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "question": "What is NOT mentioned as a duty of the position?",
+          "options": {
+            "A": "Processing invoices",
+            "B": "Handling payroll",
+            "C": "Ordering ingredients",
+            "D": "Preparing financial reports"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "หน้าที่ที่ระบุไว้คือ invoices, payroll และ financial reports ไม่มีการสั่งวัตถุดิบ (แม้จะเป็นร้านเบเกอรี่)",
+          "distractor_notes_th": {
+            "A": "ระบุไว้: manage invoices",
+            "B": "ระบุไว้: payroll",
+            "D": "ระบุไว้: monthly financial reports"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-06",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "hr_recruiting",
+          "question": "What is indicated about the job?",
+          "options": {
+            "A": "The working hours can be adjusted.",
+            "B": "Food industry experience is required.",
+            "C": "It is a full-time position.",
+            "D": "The bakery has only one location."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "the schedule is flexible = ปรับเวลาทำงานได้",
+          "distractor_notes_th": {
+            "B": "เป็นแค่ข้อได้เปรียบ ไม่ใช่ข้อบังคับ (a plus but not required)",
+            "C": "เป็นงาน part-time",
+            "D": "มีสามสาขา"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G04",
+      "passage_kind": "single",
+      "domain": "customer_service",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Customer Service, Ardent Office Furniture | From: Hiroshi Tanaka | Subject: Order #55210",
+          "body": "Dear Customer Service Team,\n\nI am writing about the standing desk I ordered from your Web site on March 3 (order #55210). The desk arrived on time, and the assembly instructions were easy to follow. However, the electric motor that raises and lowers the desk stopped working after only one week.\n\nI have already tried the troubleshooting steps listed in the user manual, but none of them solved the problem. Since the desk is still under its two-year warranty, I would like a technician to repair it or, if that is not possible, a replacement. I work from home, so I am available for a service visit on any weekday.\n\nPlease let me know how you would like to address this issue.\n\nSincerely,\nHiroshi Tanaka"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-07",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "question": "Why did Mr. Tanaka write the e-mail?",
+          "options": {
+            "A": "To order more office furniture",
+            "B": "To complain about a late delivery",
+            "C": "To ask for assembly instructions",
+            "D": "To report a problem with a product"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "contradiction",
+            "C": "contradiction"
+          },
+          "rationale_th": "มอเตอร์ของโต๊ะเสียหลังใช้ไปหนึ่งสัปดาห์ จึงเขียนมาแจ้งปัญหาของสินค้า",
+          "distractor_notes_th": {
+            "A": "เป็นเรื่องเฟอร์นิเจอร์เหมือนกัน แต่ไม่ได้สั่งเพิ่ม",
+            "B": "ของมาถึงตรงเวลา",
+            "C": "คู่มือประกอบอ่านง่ายอยู่แล้ว"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-08",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "question": "What has Mr. Tanaka already done?",
+          "options": {
+            "A": "Returned the desk to the store",
+            "B": "Followed the manual's advice for solving problems",
+            "C": "Scheduled a visit from a technician",
+            "D": "Purchased an extended warranty"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "wrong_time",
+            "D": "association"
+          },
+          "rationale_th": "I have already tried the troubleshooting steps listed in the user manual = ลองทำตามวิธีแก้ปัญหาในคู่มือแล้ว",
+          "distractor_notes_th": {
+            "A": "ยังไม่ได้คืนสินค้า",
+            "C": "เขาเพิ่งขอให้ส่งช่างมา ยังไม่ได้นัด",
+            "D": "มีประกันสองปีอยู่แล้ว ไม่ได้ซื้อเพิ่ม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-09",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "question": "In the e-mail, the word \"address\" in paragraph 3, line 1, is closest in meaning to",
+          "options": {
+            "A": "deliver",
+            "B": "speak to",
+            "C": "deal with",
+            "D": "write on"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "address an issue = จัดการกับปัญหา (deal with)",
+          "distractor_notes_th": {
+            "A": "address ที่เป็นคำนาม = ที่อยู่ ทำให้นึกถึงการส่งของ",
+            "B": "address someone = พูดกับใคร ใช้กับคน ไม่ใช่ปัญหา",
+            "D": "ความหมายของ address ซองจดหมาย ไม่ตรงบริบท"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G05",
+      "passage_kind": "single",
+      "domain": "marketing_sales",
+      "passages": [
+        {
+          "passage_type": "online_chat",
+          "title": "Online chat",
+          "body": "Priya Raman [2:15 P.M.]\nThe printer just told me the brochures for the trade show won't be ready until Thursday morning.\n\nTom Becker [2:16 P.M.]\nThursday? We fly to Berlin on Wednesday night.\n\nPriya Raman [2:17 P.M.]\nI know. They said their main machine broke down.\n\nGrace Liu [2:19 P.M.]\nI have a friend who manages a print shop near the convention center in Berlin. I could ask if they can print them there.\n\nTom Becker [2:20 P.M.]\nThat could work. We'd just need to send them the files.\n\nPriya Raman [2:21 P.M.]\nI'll cancel the order with our printer, then. Grace, can you check with your friend today?\n\nGrace Liu [2:22 P.M.]\nCalling her right now."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-10",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What problem are the writers discussing?",
+          "options": {
+            "A": "A print job will not be finished on time.",
+            "B": "A flight to Berlin has been canceled.",
+            "C": "A trade show has been postponed.",
+            "D": "Some files have been lost."
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "association",
+            "D": "repeated_word"
+          },
+          "rationale_th": "โรงพิมพ์บอกว่าโบรชัวร์จะเสร็จวันพฤหัสบดี แต่ทีมบินไปเบอร์ลินคืนวันพุธ จึงเสร็จไม่ทัน",
+          "distractor_notes_th": {
+            "B": "เที่ยวบินยังเหมือนเดิม",
+            "C": "งานแสดงสินค้าไม่ได้เลื่อน",
+            "D": "มีคำว่า files แต่ไฟล์ไม่ได้หาย"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-11",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "writer_intent",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "At 2:16 P.M., what does Mr. Becker most likely mean when he writes, \"We fly to Berlin on Wednesday night\"?",
+          "options": {
+            "A": "He wants to change the flight.",
+            "B": "The brochures will not be ready before the team leaves.",
+            "C": "He has not booked the tickets yet.",
+            "D": "He prefers to travel in the morning."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "เขาตอบเรื่องโบรชัวร์ที่เสร็จวันพฤหัสบดีด้วยการบอกว่าจะบินคืนวันพุธ จึงหมายความว่าโบรชัวร์เสร็จไม่ทันก่อนเดินทาง",
+          "distractor_notes_th": {
+            "A": "ไม่มีใครเสนอให้เปลี่ยนเที่ยวบิน",
+            "C": "พูดเหมือนกำหนดการชัดเจนแล้ว",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-12",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What will Ms. Liu most likely do next?",
+          "options": {
+            "A": "Cancel an order",
+            "B": "Send some files to a printer",
+            "C": "Fly to Berlin early",
+            "D": "Contact an acquaintance"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "wrong_speaker",
+            "B": "wrong_speaker",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "Ms. Liu บอกว่า Calling her right now คือจะโทรหาเพื่อนที่ดูแลร้านพิมพ์ (friend = acquaintance)",
+          "distractor_notes_th": {
+            "A": "Ms. Raman เป็นคนยกเลิกออร์เดอร์",
+            "B": "การส่งไฟล์ถูกพูดถึง แต่ยังไม่ได้ให้ Ms. Liu ทำ",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G06",
+      "passage_kind": "single",
+      "domain": "manufacturing",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Verda Solar to Open Second Factory",
+          "body": "KELSO RIVER (June 18) — Verda Solar, a manufacturer of rooftop solar panels, will open a second factory in Kelso River next spring. — [1] — The new facility, located in the Eastgate Industrial Park, is expected to create about 350 jobs. — [2] —\n\nCompany president Ruth Adeyemi said the expansion was necessary because orders have nearly doubled over the past two years. \"Our current plant is running at full capacity,\" she said. — [3] —\n\nVerda Solar plans to hold a job fair at the Kelso River Community Center on July 10 for positions in production, quality control, and logistics. — [4] — Applicants can also apply online at www.verdasolar.com/careers."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-13",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "manufacturing",
+          "question": "What is the article mainly about?",
+          "options": {
+            "A": "A company's plans to grow",
+            "B": "A new line of products",
+            "C": "A change in company leadership",
+            "D": "Rising prices of solar panels"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "บทความพูดถึงการเปิดโรงงานแห่งที่สองและการจ้างงานเพิ่ม จึงเป็นแผนขยายกิจการของบริษัท",
+          "distractor_notes_th": {
+            "B": "ยังเป็นแผงโซลาร์เหมือนเดิม ไม่ใช่สินค้าใหม่",
+            "C": "มีชื่อประธานบริษัท แต่ไม่ได้มีการเปลี่ยนตัว",
+            "D": "ไม่ได้พูดถึงราคา"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-14",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "question": "What does Ms. Adeyemi say about the company's current factory?",
+          "options": {
+            "A": "It will close next spring.",
+            "B": "It cannot increase its production.",
+            "C": "It is located in the Eastgate Industrial Park.",
+            "D": "It needs new equipment."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "running at full capacity = ผลิตเต็มกำลังแล้ว จึงผลิตเพิ่มไม่ได้",
+          "distractor_notes_th": {
+            "A": "โรงงานใหม่เป็นแห่งที่เปิดฤดูใบไม้ผลิหน้า ไม่มีการปิดโรงงานเดิม",
+            "C": "Eastgate เป็นที่ตั้งของโรงงานใหม่",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-15",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "manufacturing",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"As a result, the company has had to turn away some new customers.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "As a result ต้องตามหลังสาเหตุ ซึ่งคือโรงงานเดิมผลิตเต็มกำลังแล้ว (running at full capacity) จึงต้องปฏิเสธลูกค้าใหม่บางราย ประโยคนี้จึงวางที่ [3]",
+          "distractor_notes_th": {
+            "A": "การเปิดโรงงานใหม่ไม่ใช่สาเหตุที่ต้องปฏิเสธลูกค้า",
+            "B": "การจ้างงานเพิ่มไม่ใช่สาเหตุที่ต้องปฏิเสธลูกค้า",
+            "D": "อยู่ในย่อหน้าเรื่องงานรับสมัครพนักงาน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G07",
+      "passage_kind": "single",
+      "domain": "dining_catering",
+      "passages": [
+        {
+          "passage_type": "invoice",
+          "title": "Golden Fork Catering — INVOICE",
+          "body": "Invoice number: GF-2291\nDate: October 4\nBill to: Ms. Ellen Park, Office Manager, Rivera & Cole Law Offices\nEvent: Staff appreciation lunch, October 2, 45 guests\n\nLunch buffet (45 guests × $22): $990.00\nDessert platter: $120.00\nBeverage service: $135.00\nDelivery and setup: $60.00\nSubtotal: $1,305.00\nDeposit paid (September 20): –$300.00\nAmount due: $1,005.00\n\nPayment is due within 30 days of the invoice date. A 2% discount applies to payments received within 10 days. Questions? Call our billing office at 555-0172."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-16",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "question": "What is suggested about Rivera & Cole Law Offices?",
+          "options": {
+            "A": "It employs 45 lawyers.",
+            "B": "It has paid the full amount.",
+            "C": "It hired Golden Fork Catering for a dinner.",
+            "D": "It made a payment before the event."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "contradiction",
+            "C": "contradiction"
+          },
+          "rationale_th": "มีมัดจำ (deposit) จ่ายไปเมื่อ 20 กันยายน ซึ่งก่อนงานวันที่ 2 ตุลาคม",
+          "distractor_notes_th": {
+            "A": "45 คือจำนวนแขก ไม่ใช่จำนวนทนาย",
+            "B": "ยังมียอดค้างชำระ $1,005",
+            "C": "เป็นมื้อกลางวัน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-17",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "dining_catering",
+          "question": "What is indicated about the event?",
+          "options": {
+            "A": "It took place on October 4.",
+            "B": "It was held for a company's employees.",
+            "C": "It was canceled at the last minute.",
+            "D": "It did not include beverages."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "wrong_time",
+            "C": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "Staff appreciation lunch = มื้อกลางวันขอบคุณพนักงาน",
+          "distractor_notes_th": {
+            "A": "4 ตุลาคมเป็นวันที่ออกใบแจ้งหนี้ ส่วนงานคือวันที่ 2",
+            "C": "ไม่ได้พูดถึง",
+            "D": "มีค่าบริการเครื่องดื่ม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-18",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "dining_catering",
+          "question": "What will happen if Ms. Park pays the invoice by October 14?",
+          "options": {
+            "A": "She will receive a free dessert platter.",
+            "B": "The delivery fee will be removed.",
+            "C": "The amount she owes will be reduced.",
+            "D": "Her deposit will be returned."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "repeated_word",
+            "B": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "ถ้าจ่ายภายใน 10 วันนับจากวันออกใบแจ้งหนี้ (4 ต.ค. บวก 10 วัน = 14 ต.ค.) จะได้ส่วนลด 2%",
+          "distractor_notes_th": {
+            "A": "เป็นรายการในใบแจ้งหนี้ ไม่ใช่ของแถม",
+            "B": "เป็นรายการในใบแจ้งหนี้ ไม่ได้บอกว่ายกเว้นค่าส่ง",
+            "D": "ไม่ได้พูดถึงการคืนมัดจำ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G08",
+      "passage_kind": "single",
+      "domain": "travel_hotels",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "City Expands Bike-Share Program",
+          "body": "PORTVILLE — Portville's bike-share program, CycleGo, will add 40 new stations and 400 bicycles by the end of the year, the city's transportation department announced on Monday. The expansion will extend the service to the Northside and Harbor districts, which currently have no stations.\n\nSince its launch three years ago, CycleGo has become more popular than city officials expected. Riders took more than 1.2 million trips last year, nearly twice the number originally projected. \"Residents are using the bikes not only for recreation but also to commute to work,\" said transportation director Felix Ortega.\n\nAbout a quarter of the new bicycles will be electric, making it easier for riders to climb the steep hills in the Northside district. Electric bikes will cost an extra 10 cents per minute to ride.\n\nThe expansion is being funded through a combination of city funds and a sponsorship agreement with Portville Credit Union, whose logo will appear on the new bicycles. Annual memberships will remain at $85."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-19",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "question": "What is the purpose of the article?",
+          "options": {
+            "A": "To report on the growth of a transportation service",
+            "B": "To announce the opening of a new bank",
+            "C": "To explain an increase in membership fees",
+            "D": "To describe the construction of new bike lanes"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "contradiction",
+            "D": "association"
+          },
+          "rationale_th": "บทความรายงานการขยายโครงการจักรยานให้เช่า (สถานีและจักรยานเพิ่ม พื้นที่บริการกว้างขึ้น)",
+          "distractor_notes_th": {
+            "B": "Credit Union เป็นผู้สนับสนุน ไม่ได้เปิดใหม่",
+            "C": "ค่าสมาชิกยังเท่าเดิม $85",
+            "D": "ไม่ได้พูดถึงเลนจักรยาน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-20",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "According to the article, what has been surprising about CycleGo?",
+          "options": {
+            "A": "Its high operating costs",
+            "B": "Its safety record",
+            "C": "The number of tourists using it",
+            "D": "How much it has been used"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "not_in_stimulus",
+            "C": "association"
+          },
+          "rationale_th": "more popular than city officials expected และจำนวนเที่ยวเกือบสองเท่าของที่คาดไว้ = มีคนใช้มากเกินคาด",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "ไม่ได้พูดถึง",
+            "C": "บทความพูดถึงผู้อยู่อาศัย ไม่ใช่นักท่องเที่ยว"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-21",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "What is NOT stated about the new bicycles?",
+          "options": {
+            "A": "Some of them will be electric.",
+            "B": "They will display a sponsor's logo.",
+            "C": "Members will be able to ride them for free.",
+            "D": "They will serve areas that currently have no stations."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "D": "mentioned_not_answer"
+          },
+          "rationale_th": "บทความไม่ได้บอกว่าสมาชิกขี่ฟรี และจักรยานไฟฟ้ายังต้องจ่ายเพิ่มนาทีละ 10 เซนต์",
+          "distractor_notes_th": {
+            "A": "ระบุไว้: ประมาณหนึ่งในสี่เป็นจักรยานไฟฟ้า",
+            "B": "ระบุไว้: มีโลโก้ Portville Credit Union",
+            "D": "ระบุไว้: Northside และ Harbor ยังไม่มีสถานี"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-22",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "The word \"steep\" in paragraph 3, line 2, is closest in meaning to",
+          "options": {
+            "A": "expensive",
+            "B": "sharply rising",
+            "C": "crowded",
+            "D": "narrow"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "steep hills = เนินที่ชัน จึงต้องใช้จักรยานไฟฟ้าช่วย (sharply rising)",
+          "distractor_notes_th": {
+            "A": "steep ใช้กับราคาได้ (steep price = แพง) และย่อหน้านี้มีเรื่องค่าใช้จ่ายด้วย จึงเป็นกับดักหลัก",
+            "C": "ไม่ใช่ความหมายของ steep",
+            "D": "ไม่ใช่ความหมายของ steep"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G09",
+      "passage_kind": "single",
+      "domain": "finance_budget",
+      "passages": [
+        {
+          "passage_type": "memo",
+          "title": "MEMO | To: All Sales Staff | From: Dana Whitfield, Finance Director | Date: November 3 | Subject: Changes to travel reimbursement",
+          "body": "Effective December 1, all travel expenses must be submitted within 15 days of the end of a trip. — [1] — Previously, staff had up to 60 days. This change will allow the finance team to close each month's accounts on time. — [2] —\n\nIn addition, hotel bookings for business trips must now be made through our corporate travel portal, TravelDesk. — [3] — Bookings made outside the portal will be reimbursed only if the rate is lower than the portal's lowest available rate for the same dates. — [4] —\n\nPlease contact me with any questions."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-23",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "finance_budget",
+          "question": "Why was the memo written?",
+          "options": {
+            "A": "To explain new rules for expense claims",
+            "B": "To announce new sales targets",
+            "C": "To introduce a new finance director",
+            "D": "To cancel upcoming business trips"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "association",
+            "C": "association",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "บันทึกแจ้งกฎใหม่เรื่องกำหนดเวลาส่งเบิกค่าเดินทางและการจองโรงแรม",
+          "distractor_notes_th": {
+            "B": "ส่งถึงฝ่ายขาย แต่ไม่ได้พูดเรื่องเป้ายอดขาย",
+            "C": "ผู้อำนวยการการเงินเป็นผู้เขียน ไม่ได้แนะนำตัว",
+            "D": "ไม่ได้ยกเลิกการเดินทาง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-24",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "finance_budget",
+          "question": "What will change for sales staff after December 1?",
+          "options": {
+            "A": "They will travel less often.",
+            "B": "They will have 60 days to submit expenses.",
+            "C": "They will be required to use a company credit card.",
+            "D": "They will have less time to submit expense claims."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "wrong_time",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "เดิมมี 60 วัน แต่ตั้งแต่ 1 ธันวาคมเหลือ 15 วัน จึงมีเวลาส่งเบิกน้อยลง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "60 วันเป็นกฎเดิม",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-25",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "finance_budget",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Training sessions on how to use this system will be held next week.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "this system หมายถึงระบบ TravelDesk ที่เพิ่งแนะนำในประโยคก่อน [3] จึงวางที่ [3]",
+          "distractor_notes_th": {
+            "A": "ยังไม่มีระบบให้ this system อ้างถึง",
+            "B": "ยังไม่มีระบบให้ this system อ้างถึง",
+            "D": "อยู่หลังเงื่อนไขการเบิก ห่างจากที่แนะนำระบบเกินไป"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G10",
+      "passage_kind": "single",
+      "domain": "housing_property",
+      "passages": [
+        {
+          "passage_type": "letter",
+          "title": "Maple Court Apartments, 1450 Linden Avenue | March 2",
+          "body": "Dear Residents,\n\nWe are pleased to announce that renovations to the Maple Court fitness center will begin on April 1. — [1] — The work will include new flooring, updated exercise equipment, and the addition of a yoga studio. The fitness center will be closed during the renovation, which is expected to last six weeks.\n\nDuring this period, residents may use the Linden Sports Club, located two blocks away, free of charge. — [2] — Simply show your resident key card at the club's front desk.\n\nWe understand that the closure may be inconvenient. — [3] — To thank you for your patience, we will host a reopening party in the new yoga studio once the work is finished. Details will be shared in May.\n\n— [4] — If you have suggestions about equipment you would like to see in the new fitness center, please e-mail the management office at office@maplecourt.com by March 15.\n\nSincerely,\nOwen Mercer, Property Manager"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-26",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "question": "What is the purpose of the letter?",
+          "options": {
+            "A": "To announce a rent increase",
+            "B": "To inform residents about a facility upgrade",
+            "C": "To advertise a sports club",
+            "D": "To invite residents to a meeting"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "mentioned_not_answer",
+            "D": "association"
+          },
+          "rationale_th": "จดหมายแจ้งการปรับปรุงฟิตเนสของอพาร์ตเมนต์ (renovations to the fitness center)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงค่าเช่า",
+            "C": "สโมสรกีฬาเป็นแค่ที่ให้ใช้ชั่วคราว",
+            "D": "งานเลี้ยงเปิดฟิตเนสไม่ใช่การประชุม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-27",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "housing_property",
+          "question": "How can residents use the Linden Sports Club?",
+          "options": {
+            "A": "By presenting their key card",
+            "B": "By paying a monthly fee",
+            "C": "By registering online",
+            "D": "By joining a yoga class"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "not_in_stimulus",
+            "D": "repeated_word"
+          },
+          "rationale_th": "Simply show your resident key card at the club's front desk = แสดงคีย์การ์ด",
+          "distractor_notes_th": {
+            "B": "ใช้ได้ฟรี (free of charge)",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ห้องโยคะเป็นส่วนใหม่ของฟิตเนสที่อพาร์ตเมนต์"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-28",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "housing_property",
+          "question": "What is suggested about the renovation?",
+          "options": {
+            "A": "It will be completed by the end of April.",
+            "B": "It is being paid for by residents.",
+            "C": "It was requested by the sports club.",
+            "D": "It is expected to end in mid-May."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "wrong_time",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "เริ่ม 1 เมษายนและใช้เวลาประมาณ 6 สัปดาห์ จึงน่าจะเสร็จกลางเดือนพฤษภาคม (และรายละเอียดงานเลี้ยงจะแจ้งในเดือนพฤษภาคม)",
+          "distractor_notes_th": {
+            "A": "6 สัปดาห์จาก 1 เมษายนเลยสิ้นเดือนเมษายนไปแล้ว",
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-29",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "sentence_position",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "housing_property",
+          "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The club's swimming pool and sauna are also available to you.\"",
+          "options": {
+            "A": "[1]",
+            "B": "[2]",
+            "C": "[3]",
+            "D": "[4]"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "meaning",
+            "C": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "The club's ต้องอ้างถึง Linden Sports Club ที่เพิ่งพูดถึงในประโยคก่อน [2]",
+          "distractor_notes_th": {
+            "A": "ยังไม่ได้พูดถึงสโมสร",
+            "C": "อยู่ในย่อหน้าเรื่องงานเลี้ยง",
+            "D": "อยู่ในย่อหน้าเรื่องขอความเห็นเรื่องอุปกรณ์"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G11",
+      "passage_kind": "double",
+      "domain": "marketing_sales",
+      "passages": [
+        {
+          "passage_type": "web_page",
+          "title": "Northeast Small Business Expo — Workshop Schedule, Saturday, May 17",
+          "body": "9:30 A.M. | Social Media on a Budget | Room 101 | Kim Alvarez\n11:00 A.M. | Hiring Your First Employee | Room 104 | Marcus Webb\n1:30 P.M. | Managing Cash Flow | Room 101 | Leah Novak\n3:00 P.M. | Exporting for Beginners | Room 210 | Daniel Osei\n\nWorkshops are free for registered Expo attendees. Seating is limited to 40 people per room; arrive early to secure a seat. Exhibitor booths are open from 9:00 A.M. to 5:00 P.M. in the Main Hall."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: info@nesbexpo.org | From: Sandra Kim | Date: May 12 | Subject: Workshop question",
+          "body": "Hello,\n\nI have registered for the Expo, and I am especially interested in the workshop about paying staff and the legal steps involved in taking on a first worker. Unfortunately, I am exhibiting at a booth that morning and cannot leave it until noon. Will the session be recorded, or will the speaker give the same talk again later in the day?\n\nAlso, my business partner, who has not registered, would like to join me for the afternoon workshops. Is that possible?\n\nThank you,\nSandra Kim\nOwner, Kim's Handmade Soaps"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-30",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "marketing_sales",
+          "question": "What is indicated about the workshops?",
+          "options": {
+            "A": "They require an additional fee.",
+            "B": "They take place in the Main Hall.",
+            "C": "Each one has a limited number of seats.",
+            "D": "Each one lasts all morning."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "mentioned_not_answer",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Seating is limited to 40 people per room = ที่นั่งมีจำกัด",
+          "distractor_notes_th": {
+            "A": "ฟรีสำหรับผู้ลงทะเบียน",
+            "B": "Main Hall เป็นที่ตั้งบูธ เวิร์กช็อปจัดในห้องต่างๆ",
+            "D": "ไม่ได้ระบุ และมีรอบใหม่ทุกประมาณ 1.5 ชั่วโมง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-31",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "Which workshop is Ms. Kim most interested in?",
+          "options": {
+            "A": "Hiring Your First Employee",
+            "B": "Social Media on a Budget",
+            "C": "Managing Cash Flow",
+            "D": "Exporting for Beginners"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "meaning",
+            "C": "association",
+            "D": "meaning"
+          },
+          "rationale_th": "อีเมลบอกว่าสนใจเรื่องจ่ายเงินพนักงานและขั้นตอนทางกฎหมายในการจ้างพนักงานคนแรก เมื่อดูตารางคือ Hiring Your First Employee",
+          "distractor_notes_th": {
+            "B": "ไม่เกี่ยวกับการจ้างงาน",
+            "C": "paying staff ทำให้นึกถึงเรื่องเงินหมุนเวียน (กับดักหลัก)",
+            "D": "ไม่เกี่ยวกับการจ้างงาน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-32",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "Why is Ms. Kim unable to attend the workshop she wants?",
+          "options": {
+            "A": "It is already full.",
+            "B": "She has not registered for the Expo.",
+            "C": "Her business partner cannot attend.",
+            "D": "She will be at her booth at that time."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "contradiction",
+            "C": "repeated_word"
+          },
+          "rationale_th": "เวิร์กช็อปเริ่ม 11:00 น. แต่เธอต้องอยู่ที่บูธจนถึงเที่ยง",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าเต็ม",
+            "B": "เธอลงทะเบียนแล้ว",
+            "C": "หุ้นส่วนเป็นอีกเรื่องหนึ่งที่ถามเกี่ยวกับช่วงบ่าย"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-33",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "needs_passages": [
+            2
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "In the e-mail, the phrase \"taking on\" in paragraph 1, line 2, is closest in meaning to",
+          "options": {
+            "A": "competing with",
+            "B": "accepting a challenge",
+            "C": "hiring",
+            "D": "carrying"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "association",
+            "D": "meaning"
+          },
+          "rationale_th": "taking on a first worker = รับพนักงานคนแรกเข้าทำงาน (hiring)",
+          "distractor_notes_th": {
+            "A": "take on ใช้ในความหมายแข่งขันกับคู่แข่งได้ แต่ไม่ใช่ในบริบทนี้",
+            "B": "take on a challenge = รับความท้าทาย ไม่ตรงบริบท",
+            "D": "ไม่ใช่ความหมายในบริบทนี้"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-34",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "marketing_sales",
+          "question": "What is suggested about Ms. Kim's business partner?",
+          "options": {
+            "A": "He works for the Expo organizers.",
+            "B": "He may not be admitted to the workshops.",
+            "C": "He will lead an afternoon workshop.",
+            "D": "He will take care of the booth in the morning."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "เวิร์กช็อปฟรีเฉพาะผู้ที่ลงทะเบียนงาน แต่หุ้นส่วนยังไม่ได้ลงทะเบียน จึงอาจเข้าร่วมไม่ได้",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "C": "เขาอยากเข้าฟัง ไม่ใช่เป็นผู้บรรยาย",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G12",
+      "passage_kind": "double",
+      "domain": "customer_service",
+      "passages": [
+        {
+          "passage_type": "review",
+          "title": "★★☆☆☆ BrewMaster 300 Coffee Maker | Reviewed by J. Moreau, March 9",
+          "body": "I bought this coffee maker three weeks ago because of its programmable timer and large 12-cup capacity. The coffee tastes great, and the machine is easy to clean. However, the timer resets every time the power goes out, which happens often in my neighborhood. Twice now I've woken up to no coffee. The instruction booklet doesn't mention this problem at all. For a machine that costs $149, I expected better. I'd give it more stars if the timer issue were fixed."
+        },
+        {
+          "passage_type": "email",
+          "title": "Response from Hollis Appliances | March 11",
+          "body": "Dear J. Moreau,\n\nThank you for your feedback. We're sorry the timer on your BrewMaster 300 has been causing problems. Units manufactured before February of this year do not have a backup battery for the clock, so the settings are lost during a power outage. Newer units include this battery. Because you purchased your machine recently, it may have been made before the change.\n\nWe would be happy to exchange your coffee maker for a newer unit at no cost. Please contact our customer care team at 1-800-555-0119 and mention reference code BM-REV-0311.\n\nHollis Appliances Customer Care"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-35",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "customer_service",
+          "question": "Why did J. Moreau write the review?",
+          "options": {
+            "A": "To give feedback on a recent purchase",
+            "B": "To ask for a refund",
+            "C": "To compare two coffee makers",
+            "D": "To recommend a store"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "รีวิวให้ความเห็นทั้งข้อดีและข้อเสียของเครื่องชงกาแฟที่เพิ่งซื้อ",
+          "distractor_notes_th": {
+            "B": "ไม่ได้ขอคืนเงิน",
+            "C": "พูดถึงเครื่องเดียว",
+            "D": "ไม่ได้พูดถึงร้าน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-36",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "customer_service",
+          "question": "What problem does J. Moreau mention?",
+          "options": {
+            "A": "The machine leaks water onto the counter.",
+            "B": "The coffee tastes bitter in the morning.",
+            "C": "The product arrived later than promised.",
+            "D": "A setting is lost when the power goes out."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "contradiction",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "the timer resets every time the power goes out = การตั้งเวลาหายเมื่อไฟดับ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "กาแฟรสชาติดี",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-37",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            2
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "customer_service",
+          "question": "According to the response, what is true about newer BrewMaster 300 units?",
+          "options": {
+            "A": "They cost less than older units.",
+            "B": "They contain an additional part.",
+            "C": "They have a larger capacity.",
+            "D": "They do not include a timer."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "C": "not_in_stimulus",
+            "D": "contradiction"
+          },
+          "rationale_th": "Newer units include this battery = รุ่นใหม่มีแบตเตอรี่สำรองเพิ่มเข้ามา",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงราคา",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ยังมีตัวตั้งเวลา"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-38",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "customer_service",
+          "question": "What is suggested about J. Moreau's coffee maker?",
+          "options": {
+            "A": "It was bought at a discount.",
+            "B": "It came with a backup battery.",
+            "C": "It was probably made before February.",
+            "D": "It has an extended warranty."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "เครื่องของ J. Moreau ตั้งเวลาหายเมื่อไฟดับ (จากรีวิว) ซึ่งเกิดกับเครื่องที่ผลิตก่อนกุมภาพันธ์และไม่มีแบตเตอรี่ (จากคำตอบ)",
+          "distractor_notes_th": {
+            "A": "ราคา $149 ไม่ได้บอกว่าลด",
+            "B": "ถ้ามีแบตเตอรี่ การตั้งเวลาจะไม่หาย",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-39",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            2
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "customer_service",
+          "question": "What is J. Moreau asked to do?",
+          "options": {
+            "A": "Call a customer service number",
+            "B": "Return the machine to the store",
+            "C": "Replace a battery",
+            "D": "Update the online review"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "not_in_stimulus",
+            "C": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "Please contact our customer care team at 1-800-555-0119 = โทรหาฝ่ายบริการลูกค้า",
+          "distractor_notes_th": {
+            "B": "จะเปลี่ยนเครื่องผ่านฝ่ายบริการลูกค้า ไม่ได้ให้นำไปคืนที่ร้าน",
+            "C": "มีคำว่า battery แต่ไม่ได้ให้เปลี่ยนเอง",
+            "D": "ไม่ได้ขอ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G13",
+      "passage_kind": "triple",
+      "domain": "health_clinic",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "From: Lucia Ferreira, Office Manager | To: All Staff, Ridgeway Architects | Date: September 8 | Subject: First-aid training",
+          "body": "Dear colleagues,\n\nTo meet new workplace safety guidelines, Ridgeway Architects will offer a free first-aid certification course for employees. Each department must have at least two certified staff members by the end of October. The course, run by the Lakeview Red Cross Center, takes place over two afternoons.\n\nPlease sign up for one of the sessions listed on the attached schedule by September 19. Priority will be given to employees who have never taken a first-aid course.\n\nLucia"
+        },
+        {
+          "passage_type": "schedule",
+          "title": "First-Aid Certification Course: Sessions (both afternoons required, 1:00–5:00 P.M.)",
+          "body": "Session A | September 24 and 25 | Training Room 2 | 12 seats\nSession B | October 8 and 9 | Training Room 2 | 12 seats\nSession C | October 22 and 23 | Lakeview Red Cross Center | 20 seats\n\nNote: Session C participants must arrange their own transportation."
+        },
+        {
+          "passage_type": "email",
+          "title": "From: Ben Adler | To: Lucia Ferreira | Date: September 15 | Subject: RE: First-aid training",
+          "body": "Hi Lucia,\n\nI'd like to sign up for the first-aid course. I'm the only person in the interior design team who has registered so far, so I'll ask Mei Tanaka to join too.\n\nI'll be visiting a client site in Denver for most of the week of October 6, and I'd rather not wait until the last session, since I may be asked to lead the Hartfield project starting then. So the earliest dates would work best for me. I took a basic course about ten years ago, but my certificate has expired.\n\nThanks,\nBen"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-40",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "health_clinic",
+          "question": "What is the purpose of the first e-mail?",
+          "options": {
+            "A": "To announce the opening of a new office",
+            "B": "To introduce staff from a Red Cross center",
+            "C": "To ask employees to register for training",
+            "D": "To report an accident at work"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "not_in_stimulus",
+            "B": "repeated_word",
+            "D": "association"
+          },
+          "rationale_th": "อีเมลแจ้งคอร์สปฐมพยาบาลและขอให้พนักงานลงชื่อเข้าอบรม (Please sign up)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "Red Cross เป็นผู้จัดคอร์ส ไม่ได้แนะนำเจ้าหน้าที่",
+            "D": "เป็นเรื่องความปลอดภัย แต่ไม่มีอุบัติเหตุ"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-41",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1,
+            2
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "health_clinic",
+          "question": "What is indicated about the course?",
+          "options": {
+            "A": "Employees must pay a fee to attend.",
+            "B": "It is completed in a single day.",
+            "C": "All sessions are held in the company's training room.",
+            "D": "Participants must attend on two days."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "C": "contradiction"
+          },
+          "rationale_th": "takes place over two afternoons และตารางระบุว่าต้องเข้าทั้งสองบ่าย",
+          "distractor_notes_th": {
+            "A": "คอร์สฟรี",
+            "B": "ต้องเรียนสองวัน",
+            "C": "Session C จัดที่ศูนย์กาชาด"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-42",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            2,
+            3
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "health_clinic",
+          "question": "Which session will Mr. Adler most likely attend?",
+          "options": {
+            "A": "Session A",
+            "B": "Session B",
+            "C": "Session C",
+            "D": "None of the sessions"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "meaning"
+          },
+          "rationale_th": "เขาต้องการวันที่เร็วที่สุด ไม่ว่างสัปดาห์ 6 ตุลาคม (Session B) และไม่อยากรอรอบสุดท้าย (Session C) จึงเหลือ Session A (24–25 กันยายน)",
+          "distractor_notes_th": {
+            "B": "ตรงกับสัปดาห์ที่เขาไป Denver",
+            "C": "เป็นรอบสุดท้ายที่เขาไม่อยากรอ",
+            "D": "Session A ยังเข้าได้"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-43",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1,
+            3
+          ],
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "health_clinic",
+          "question": "What is suggested about Mr. Adler?",
+          "options": {
+            "A": "He works in the finance department.",
+            "B": "He may not be given priority for a seat.",
+            "C": "He currently holds a valid first-aid certificate.",
+            "D": "He will help lead the training."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "contradiction",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "อีเมลแรกบอกว่าจะให้สิทธิ์ก่อนแก่คนที่ไม่เคยเรียนปฐมพยาบาล แต่ Mr. Adler เคยเรียนมาแล้วเมื่อสิบปีก่อน จึงอาจไม่ได้สิทธิ์ก่อน",
+          "distractor_notes_th": {
+            "A": "เขาอยู่ทีมออกแบบภายใน",
+            "C": "ใบรับรองหมดอายุแล้ว",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-44",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            3
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "health_clinic",
+          "question": "What does Mr. Adler say he will do?",
+          "options": {
+            "A": "Visit the Red Cross center",
+            "B": "Arrange his own transportation",
+            "C": "Ask a coworker to sign up",
+            "D": "Postpone a client visit"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "association",
+            "B": "repeated_word",
+            "D": "not_in_stimulus"
+          },
+          "rationale_th": "I'll ask Mei Tanaka to join too = จะชวนเพื่อนร่วมงานมาลงชื่อ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "เป็นเงื่อนไขของ Session C ที่เขาไม่ได้เลือก",
+            "D": "ไม่ได้บอกว่าจะเลื่อน"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G14",
+      "passage_kind": "triple",
+      "domain": "office_facilities",
+      "passages": [
+        {
+          "passage_type": "advertisement",
+          "title": "Work Smarter at HubSpace Downtown",
+          "body": "Need a professional place to work without the cost of a full office? HubSpace Downtown offers flexible memberships for freelancers and small teams. All members enjoy high-speed Wi-Fi, free coffee and tea, and access to our rooftop lounge. Meeting rooms can be booked through our app.\n\nNew members who sign up before June 30 receive their first month at half price. Visit us at 220 Commerce Street for a free one-day trial."
+        },
+        {
+          "passage_type": "table",
+          "title": "HubSpace Downtown: Membership Options",
+          "body": "Plan | Monthly fee | Access | Meeting room hours per month\nFlex | $120 | Any 10 days per month | 2\nDaily | $220 | Weekdays, 8 A.M.–8 P.M. | 5\nDedicated Desk | $350 | 24/7, personal desk | 10\nTeam Suite (up to 4 people) | $1,100 | 24/7, private office | 20"
+        },
+        {
+          "passage_type": "email",
+          "title": "To: memberships@hubspacedowntown.com | From: Alicia Gomez | Date: June 20 | Subject: Membership",
+          "body": "Hello,\n\nI tried HubSpace last Tuesday and really enjoyed it. I'm a freelance translator, and I work every weekday, usually starting around 7 A.M. because many of my clients are in Europe. I need my own desk where I can leave my reference books overnight. I also meet clients about twice a week for an hour each time.\n\nCould you tell me how to sign up for the plan that fits these needs?\n\nBest regards,\nAlicia Gomez"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-45",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "needs_passages": [
+            1
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "office_facilities",
+          "question": "What is NOT mentioned as a benefit for all members?",
+          "options": {
+            "A": "Internet access",
+            "B": "Free drinks",
+            "C": "A rooftop area",
+            "D": "Free parking"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "B": "mentioned_not_answer",
+            "C": "mentioned_not_answer"
+          },
+          "rationale_th": "สิทธิ์ของสมาชิกทุกคนคือ Wi-Fi, กาแฟและชาฟรี, และเลานจ์บนดาดฟ้า ไม่มีที่จอดรถฟรี",
+          "distractor_notes_th": {
+            "A": "ระบุไว้: high-speed Wi-Fi",
+            "B": "ระบุไว้: free coffee and tea",
+            "C": "ระบุไว้: rooftop lounge"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-46",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            1,
+            3
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "office_facilities",
+          "question": "What is indicated about Ms. Gomez?",
+          "options": {
+            "A": "She works for a European company.",
+            "B": "She has already visited HubSpace.",
+            "C": "She is planning to move to Europe.",
+            "D": "She needs an office for a team."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "association",
+            "C": "association",
+            "D": "contradiction"
+          },
+          "rationale_th": "I tried HubSpace last Tuesday = เคยมาลองใช้แล้ว (ทดลองฟรีหนึ่งวันตามโฆษณา)",
+          "distractor_notes_th": {
+            "A": "เธอเป็นฟรีแลนซ์ ลูกค้าบางรายอยู่ยุโรป",
+            "C": "ไม่ได้พูดถึง",
+            "D": "เธอทำงานคนเดียว"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-47",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            2,
+            3
+          ],
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "office_facilities",
+          "question": "Which plan will Ms. Gomez most likely choose?",
+          "options": {
+            "A": "Dedicated Desk",
+            "B": "Flex",
+            "C": "Daily",
+            "D": "Team Suite"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "contradiction",
+            "C": "contradiction",
+            "D": "meaning"
+          },
+          "rationale_th": "เธอต้องการโต๊ะของตัวเอง เริ่มงาน 7 โมงเช้า และใช้ห้องประชุมประมาณ 8 ชั่วโมงต่อเดือน จึงต้องเป็น Dedicated Desk (เข้าได้ 24 ชั่วโมง มีโต๊ะส่วนตัว ห้องประชุม 10 ชั่วโมง)",
+          "distractor_notes_th": {
+            "B": "ใช้ได้แค่ 10 วันต่อเดือน และไม่มีโต๊ะส่วนตัว",
+            "C": "เปิด 8 โมงเช้า ไม่ทัน 7 โมง (กับดักหลัก: ทำงานทุกวันธรรมดาเหมือนกัน)",
+            "D": "สำหรับทีม และแพงเกินจำเป็น"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-48",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            1,
+            2,
+            3
+          ],
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "office_facilities",
+          "question": "How much will Ms. Gomez most likely pay for her first month?",
+          "options": {
+            "A": "$60",
+            "B": "$110",
+            "C": "$175",
+            "D": "$350"
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "meaning",
+            "B": "meaning",
+            "D": "meaning"
+          },
+          "rationale_th": "แผน Dedicated Desk ราคา $350 และเธอสมัครก่อน 30 มิถุนายน (อีเมลส่งวันที่ 20) จึงได้ลดครึ่งราคาเดือนแรก = $175",
+          "distractor_notes_th": {
+            "A": "ครึ่งราคาของแผน Flex",
+            "B": "ครึ่งราคาของแผน Daily",
+            "D": "ราคาเต็ม ลืมคิดส่วนลดสมาชิกใหม่"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-49",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary_in_context",
+          "needs_passages": [
+            3
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "office_facilities",
+          "question": "In the e-mail, the word \"leave\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "depart",
+            "B": "abandon",
+            "C": "permit",
+            "D": "keep"
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "association",
+            "B": "meaning",
+            "C": "meaning"
+          },
+          "rationale_th": "leave my reference books overnight = วางหนังสือทิ้งไว้ที่โต๊ะข้ามคืน (keep)",
+          "distractor_notes_th": {
+            "A": "leave ที่แปลว่าออกจากที่หนึ่ง ซึ่งเป็นความหมายที่พบบ่อยที่สุด",
+            "B": "ทิ้งไปเลย ความหมายแรงเกินไป",
+            "C": "leave ไม่ได้แปลว่าอนุญาต"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    },
+    {
+      "group_id": "P7-001-G15",
+      "passage_kind": "triple",
+      "domain": "travel_hotels",
+      "passages": [
+        {
+          "passage_type": "schedule",
+          "title": "Travel Itinerary for Mr. Raymond Choi, Kestrel Engineering | Prepared by Corwin Travel",
+          "body": "Monday, May 5 | Flight KA 302 | Depart Vancouver 8:10 A.M. | Arrive Seattle 9:05 A.M.\nMay 5–7 | Harborview Hotel, Seattle (3 nights) | Confirmation #HV8841\nThursday, May 8 | Flight KA 517 | Depart Seattle 6:40 P.M. | Arrive Vancouver 7:35 P.M.\n\nNote: Kestrel Engineering's corporate rate includes breakfast and airport shuttle service."
+        },
+        {
+          "passage_type": "email",
+          "title": "From: Raymond Choi | To: Pamela Ross, Corwin Travel | Date: April 28 | Subject: Change to my trip",
+          "body": "Hi Pamela,\n\nThe client in Seattle has asked me to stay one extra day to attend a final review meeting on the morning of Friday, May 9. Could you change my return flight to the first available one that afternoon and extend my hotel stay accordingly? Also, I'll be renting a car for that last day, so I won't need the shuttle back to the airport.\n\nThank you,\nRaymond"
+        },
+        {
+          "passage_type": "invoice",
+          "title": "Harborview Hotel — Guest Receipt",
+          "body": "Guest: Raymond Choi | Company: Kestrel Engineering\nArrival: May 5 | Departure: May 9\n\nRoom (corporate rate), 4 nights × $189: $756.00\nRestaurant (dinner, May 6): $48.50\nParking (May 8–9): $32.00\nTotal: $836.50\n\nPaid by: Corporate credit card ending in 4471"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "P7-001-50",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea_purpose",
+          "needs_passages": [
+            2
+          ],
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "travel_hotels",
+          "question": "Why did Mr. Choi write to Ms. Ross?",
+          "options": {
+            "A": "To reserve a rental car",
+            "B": "To change his travel arrangements",
+            "C": "To complain about a hotel",
+            "D": "To schedule a meeting with a client"
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "mentioned_not_answer",
+            "C": "not_in_stimulus",
+            "D": "wrong_speaker"
+          },
+          "rationale_th": "เขาขอเปลี่ยนเที่ยวบินขากลับและขยายวันพักโรงแรม",
+          "distractor_notes_th": {
+            "A": "เขาจะเช่ารถเอง ไม่ได้ขอให้ Ms. Ross จอง",
+            "C": "ไม่ได้ร้องเรียน",
+            "D": "ลูกค้าเป็นคนนัดประชุม"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-51",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "needs_passages": [
+            2,
+            3
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "When did Mr. Choi most likely return to Vancouver?",
+          "options": {
+            "A": "On May 9",
+            "B": "On May 8",
+            "C": "On May 7",
+            "D": "On May 10"
+          },
+          "key": "A",
+          "distractor_types": {
+            "B": "wrong_time",
+            "C": "wrong_time",
+            "D": "wrong_time"
+          },
+          "rationale_th": "เขาขอเปลี่ยนเป็นเที่ยวบินบ่ายวันศุกร์ที่ 9 พฤษภาคม และใบเสร็จโรงแรมแสดงว่าเช็กเอาต์วันที่ 9",
+          "distractor_notes_th": {
+            "B": "เป็นวันกลับตามแผนเดิม",
+            "C": "เป็นคืนสุดท้ายที่พักตามแผนเดิม",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-52",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            1,
+            3
+          ],
+          "difficulty_level": 8,
+          "cefr": "C1",
+          "domain": "travel_hotels",
+          "question": "What is suggested about Mr. Choi's hotel stay?",
+          "options": {
+            "A": "He paid for breakfast separately.",
+            "B": "He ate dinner at the hotel every night.",
+            "C": "He was not charged extra for breakfast.",
+            "D": "He used the airport shuttle on May 9."
+          },
+          "key": "C",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "contradiction",
+            "D": "contradiction"
+          },
+          "rationale_th": "อัตราสำหรับบริษัทรวมอาหารเช้าแล้ว (จากกำหนดการ) และใบเสร็จไม่มีค่าอาหารเช้า",
+          "distractor_notes_th": {
+            "A": "ใบเสร็จไม่มีค่าอาหารเช้า",
+            "B": "มีค่าอาหารเย็นแค่วันที่ 6",
+            "D": "เขาเช่ารถเองในวันสุดท้าย"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-53",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "needs_passages": [
+            2,
+            3
+          ],
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "Why was Mr. Choi most likely charged for parking?",
+          "options": {
+            "A": "He drove to Seattle from Vancouver.",
+            "B": "He reserved a parking space in advance.",
+            "C": "The hotel's shuttle was not running.",
+            "D": "He rented a car for the end of his trip."
+          },
+          "key": "D",
+          "distractor_types": {
+            "A": "contradiction",
+            "B": "not_in_stimulus",
+            "C": "not_in_stimulus"
+          },
+          "rationale_th": "อีเมลบอกว่าจะเช่ารถในวันสุดท้าย และใบเสร็จมีค่าจอดรถวันที่ 8–9",
+          "distractor_notes_th": {
+            "A": "เขาบินมาซีแอตเทิล",
+            "B": "ไม่ได้พูดถึง",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        },
+        {
+          "item_id": "P7-001-54",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "needs_passages": [
+            3
+          ],
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "travel_hotels",
+          "question": "What is indicated on the receipt?",
+          "options": {
+            "A": "Mr. Choi paid with a personal card.",
+            "B": "Mr. Choi was charged for four nights.",
+            "C": "Mr. Choi had dinner on May 7.",
+            "D": "Mr. Choi arrived on May 4."
+          },
+          "key": "B",
+          "distractor_types": {
+            "A": "contradiction",
+            "C": "wrong_time",
+            "D": "wrong_time"
+          },
+          "rationale_th": "4 nights × $189 = คิดค่าห้อง 4 คืน",
+          "distractor_notes_th": {
+            "A": "จ่ายด้วยบัตรเครดิตของบริษัท",
+            "C": "อาหารเย็นวันที่ 6",
+            "D": "มาถึงวันที่ 5"
+          },
+          "status": "draft",
+          "pool": "member_new"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z18-P",
+  "lesson": "Z18",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z18-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The woman ______ works in the bank is my aunt.",
+      "options": {
+        "A": "where",
+        "B": "whose",
+        "C": "which",
+        "D": "who"
+      },
+      "key": "D",
+      "rationale_th": "คน → who",
+      "distractor_notes_th": {
+        "A": "where ใช้กับสถานที่",
+        "B": "whose ต้องตามด้วยคำนาม",
+        "C": "which ใช้กับสิ่งของ"
+      },
+      "trick_th": "คน → who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I lost the watch ______ my father gave me.",
+      "options": {
+        "A": "where",
+        "B": "which",
+        "C": "whose",
+        "D": "who"
+      },
+      "key": "B",
+      "rationale_th": "สิ่งของ → which",
+      "distractor_notes_th": {
+        "A": "watch ไม่ใช่สถานที่",
+        "C": "whose ต้องตามด้วยคำนาม",
+        "D": "who ใช้กับคน"
+      },
+      "trick_th": "ของ → which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This is the restaurant ______ we had our first date.",
+      "options": {
+        "A": "where",
+        "B": "whose",
+        "C": "who",
+        "D": "which"
+      },
+      "key": "A",
+      "rationale_th": "สถานที่ + ประโยคครบ → where",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยคำนาม",
+        "C": "ร้านอาหารไม่ใช่คน",
+        "D": "หลังช่องว่างมีประโยคครบ (we had our first date) ต้องใช้ where"
+      },
+      "trick_th": "สถานที่ + ประโยคครบ → where",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I know a girl ______ father is a pilot.",
+      "options": {
+        "A": "who",
+        "B": "where",
+        "C": "whose",
+        "D": "which"
+      },
+      "key": "C",
+      "rationale_th": "ของใคร + คำนาม → whose",
+      "distractor_notes_th": {
+        "A": "ตามด้วยคำนาม father = ของเธอ ใช้ whose",
+        "B": "ไม่ใช่สถานที่",
+        "D": "ใช้กับสิ่งของ"
+      },
+      "trick_th": "ช่องว่าง + คำนาม (father) → whose",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The dog ______ lives next door barks all night.",
+      "options": {
+        "A": "whose",
+        "B": "that",
+        "C": "where",
+        "D": "who"
+      },
+      "key": "B",
+      "rationale_th": "สัตว์ → which / that",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยคำนาม",
+        "C": "dog ไม่ใช่สถานที่",
+        "D": "who ใช้กับคน"
+      },
+      "trick_th": "สัตว์ / ของ → which / that",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The people who ______ next to us are very friendly.",
+      "options": {
+        "A": "live",
+        "B": "lives",
+        "C": "they live",
+        "D": "living are"
+      },
+      "key": "A",
+      "rationale_th": "กริยาผันตาม the people (พหูพจน์)",
+      "distractor_notes_th": {
+        "B": "the people พหูพจน์",
+        "C": "ห้ามใส่ประธานซ้ำ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "กริยาผันตามคำนามหน้า who",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The film ______ we watched last night was boring.",
+      "options": {
+        "A": "where",
+        "B": "who",
+        "C": "that",
+        "D": "whose"
+      },
+      "key": "C",
+      "rationale_th": "ของ → that (ละได้เพราะตามด้วย we)",
+      "distractor_notes_th": {
+        "A": "film ไม่ใช่สถานที่",
+        "B": "film ไม่ใช่คน",
+        "D": "ไม่ได้ตามด้วยคำนามที่เป็นของ"
+      },
+      "trick_th": "ตามด้วยประธานใหม่ → ละได้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My sister, ______ lives in Japan, is visiting us.",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "where",
+        "D": "which"
+      },
+      "key": "B",
+      "rationale_th": "มี comma + คน → who",
+      "distractor_notes_th": {
+        "A": "มี comma ห้ามใช้ that",
+        "C": "sister ไม่ใช่สถานที่",
+        "D": "sister เป็นคน"
+      },
+      "trick_th": "มี comma → ห้าม that",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The man ______ lives upstairs is a chef.",
+      "options": {
+        "A": "who",
+        "B": "who he",
+        "C": "which",
+        "D": "whose"
+      },
+      "key": "A",
+      "rationale_th": "who + กริยา (ไม่ใส่ he ซ้ำ)",
+      "distractor_notes_th": {
+        "B": "ห้ามใส่ประธานซ้ำ",
+        "C": "ใช้กับสิ่งของ",
+        "D": "ต้องตามด้วยคำนาม"
+      },
+      "trick_th": "who แทนประธานแล้ว ห้ามใส่ he ซ้ำ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Do you remember the day ______ we first met?",
+      "options": {
+        "A": "where",
+        "B": "who",
+        "C": "which",
+        "D": "when"
+      },
+      "key": "D",
+      "rationale_th": "เวลา + ประโยคครบ → when",
+      "distractor_notes_th": {
+        "A": "day เป็นเวลา ไม่ใช่สถานที่",
+        "B": "day ไม่ใช่คน",
+        "C": "หลังช่องว่างมีประโยคครบ"
+      },
+      "trick_th": "เวลา → when · สถานที่ → where",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Chiang Mai, ______ is in the north, is famous for its temples.",
+      "options": {
+        "A": "which",
+        "B": "where",
+        "C": "who",
+        "D": "that"
+      },
+      "key": "A",
+      "rationale_th": "มี comma + สิ่ง/สถานที่ + กริยาตาม → which",
+      "distractor_notes_th": {
+        "B": "หลังช่องว่างไม่มีประธาน (is ...) ต้องใช้ which",
+        "C": "เมืองไม่ใช่คน",
+        "D": "มี comma ห้ามใช้ that"
+      },
+      "trick_th": "สถานที่ + กริยาตาม → which (ไม่ใช่ where)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The man you met yesterday ______ my boss.",
+      "options": {
+        "A": "which is",
+        "B": "is",
+        "C": "who is",
+        "D": "he is"
+      },
+      "key": "B",
+      "rationale_th": "The man (who) you met yesterday + is → ละ who ไปแล้ว",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "ประโยคหลักต้องมีกริยา ไม่ใช่ who",
+        "D": "ใส่ประธานซ้ำ"
+      },
+      "trick_th": "หาประโยคหลัก: The man ... is my boss",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "That's the company ______ products are sold all over Asia.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
+      },
+      "key": "D",
+      "rationale_th": "ของบริษัท + คำนาม → whose",
+      "distractor_notes_th": {
+        "A": "ต้องการความหมาย 'ของ'",
+        "B": "ตามด้วยคำนาม products = ของบริษัท",
+        "C": "ไม่ได้บอกสถานที่"
+      },
+      "trick_th": "whose ใช้กับสิ่งของได้ด้วย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The book which ______ on the table belongs to Anna.",
+      "options": {
+        "A": "are",
+        "B": "be",
+        "C": "is",
+        "D": "it is"
+      },
+      "key": "C",
+      "rationale_th": "กริยาผันตาม the book",
+      "distractor_notes_th": {
+        "A": "the book เอกพจน์",
+        "B": "ต้องผัน",
+        "D": "ห้ามใส่ประธานซ้ำ"
+      },
+      "trick_th": "ผันตามคำนามหน้า which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

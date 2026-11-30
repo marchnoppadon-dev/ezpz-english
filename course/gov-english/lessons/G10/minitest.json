@@ -1,0 +1,252 @@
+{
+  "set_id": "GOV-G10-M",
+  "lesson": "G10",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 passages, 8 items, 9 min 0 s total (about 1 min per item); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "GOV-G10-MG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Rubber farmers join together",
+          "body": "Rubber prices fell sharply last year, and many small farmers in Trang struggled to earn enough to support their families. To reduce their risk, about 60 farmers in Na Yong District formed a cooperative in March. By selling their rubber together, members can negotiate better prices with factories instead of accepting whatever price a middleman offers.\n\nThe cooperative has also started growing vegetables and raising chickens between the rubber trees. \"We cannot control rubber prices,\" said the cooperative's chairperson, Mrs. Sunee Thongdee. \"But if we have more than one source of income, a bad year for rubber will not be a disaster for our families.\"\n\nThe provincial agriculture office has provided training on vegetable farming and plans to help the cooperative sell its products at local markets."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G10-M01",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "N4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is the article mainly about?",
+          "options": {
+            "A": "Why rubber prices fell last year",
+            "B": "How to grow vegetables between trees",
+            "C": "How farmers are reducing their dependence on rubber",
+            "D": "A new factory in Na Yong District"
+          },
+          "key": "C",
+          "rationale_th": "ทั้งบทความเล่าว่าเกษตรกรรวมกลุ่มขายยาง และหารายได้ทางอื่น เพื่อไม่ต้องพึ่งยางอย่างเดียว",
+          "distractor_notes_th": {
+            "A": "ราคายางตกเป็นแค่ที่มา ไม่ได้อธิบายสาเหตุ",
+            "B": "การปลูกผักเป็นรายละเอียดหนึ่งในบทความ",
+            "D": "ไม่มีโรงงานใหม่"
+          },
+          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M02",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 1, the word \"negotiate\" is closest in meaning to",
+          "options": {
+            "A": "discuss to reach an agreement on",
+            "B": "refuse to accept at all",
+            "C": "pay for before delivery",
+            "D": "write down in a list"
+          },
+          "key": "A",
+          "rationale_th": "negotiate better prices with factories = ต่อรองราคากับโรงงาน คือคุยเพื่อตกลงกัน",
+          "distractor_notes_th": {
+            "B": "ปฏิเสธ ไม่ใช่ต่อรอง",
+            "C": "จ่ายล่วงหน้า ไม่เกี่ยว",
+            "D": "จดบันทึก ไม่เกี่ยว"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M03",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What can be inferred about middlemen?",
+          "options": {
+            "A": "They work for the factories.",
+            "B": "They often paid farmers low prices.",
+            "C": "They joined the cooperative.",
+            "D": "They grow vegetables."
+          },
+          "key": "B",
+          "rationale_th": "การรวมกลุ่มทำให้ได้ราคาดีกว่า instead of accepting whatever price a middleman offers แปลว่าเดิมพ่อค้าคนกลางให้ราคาต่ำ",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าพ่อค้าคนกลางทำงานให้โรงงาน",
+            "C": "สมาชิกคือเกษตรกร ไม่ใช่พ่อค้าคนกลาง",
+            "D": "คนที่ปลูกผักคือสมาชิกสหกรณ์"
+          },
+          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ คำว่า better prices ... instead of ... middleman บอกว่าราคาเดิมแย่กว่า",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M04",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT mentioned as something the cooperative does?",
+          "options": {
+            "A": "Selling rubber together",
+            "B": "Growing vegetables",
+            "C": "Raising chickens",
+            "D": "Lending money to members"
+          },
+          "key": "D",
+          "rationale_th": "บทความพูดถึงการขายยางร่วมกัน ปลูกผัก และเลี้ยงไก่ ไม่ได้พูดถึงการให้กู้เงิน",
+          "distractor_notes_th": {
+            "A": "มีในบทความ: By selling their rubber together",
+            "B": "มีในบทความ: growing vegetables",
+            "C": "มีในบทความ: raising chickens"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G10-MG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Khun Han District Education Office: Volunteers wanted",
+          "body": "VOLUNTEERS WANTED\n\nThe Khun Han District Education Office is looking for volunteers to teach basic reading and math to children at three small schools in the mountains. Many of these schools have only two or three teachers for six grades, so extra help is greatly needed.\n\nVolunteers should be at least 20 years old and able to stay at a school for at least two weeks between June and September. Teaching experience is an advantage but is not essential. Accommodation and meals will be provided by the schools, but volunteers must pay for their own travel to the district.\n\nTo apply, send a short letter explaining why you want to volunteer to the District Education Office by 15 May. Selected volunteers will attend a one-day training session in Khun Han on 1 June."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G10-M05",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "N4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is the main purpose of the notice?",
+          "options": {
+            "A": "To find people to help teach at small schools",
+            "B": "To announce new schools in the mountains",
+            "C": "To advertise a training course for teachers",
+            "D": "To ask parents to send children to school"
+          },
+          "key": "A",
+          "rationale_th": "หัวเรื่อง VOLUNTEERS WANTED และประโยคแรก: looking for volunteers to teach",
+          "distractor_notes_th": {
+            "B": "โรงเรียนมีอยู่แล้ว ไม่ได้ประกาศเปิดใหม่",
+            "C": "การอบรม 1 วันเป็นแค่ขั้นตอนหลังได้รับคัดเลือก",
+            "D": "ไม่ได้ขอให้ผู้ปกครองทำอะไร"
+          },
+          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M06",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "Why is extra help needed at the schools?",
+          "options": {
+            "A": "The schools have only just opened.",
+            "B": "There are too few teachers for the number of grades.",
+            "C": "The children cannot read at all yet.",
+            "D": "The teachers are all away on holiday."
+          },
+          "key": "B",
+          "rationale_th": "only two or three teachers for six grades = ครูไม่พอกับจำนวนชั้นเรียน",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าโรงเรียนเพิ่งเปิด",
+            "C": "บทความบอกว่าสอนพื้นฐานการอ่าน ไม่ได้บอกว่าเด็กอ่านไม่ได้เลย",
+            "D": "ไม่ได้พูดถึงครูลาพัก"
+          },
+          "trick_th": "คำถาม Why → scan หา so / because ในบทความ เหตุผลอยู่ก่อน so: only two or three teachers for six grades",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M07",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 2, the word \"essential\" is closest in meaning to",
+          "options": {
+            "A": "useful",
+            "B": "difficult",
+            "C": "necessary",
+            "D": "paid"
+          },
+          "key": "C",
+          "rationale_th": "Teaching experience is an advantage but is not essential = มีประสบการณ์สอนจะดี แต่ไม่จำเป็น",
+          "distractor_notes_th": {
+            "A": "useful = มีประโยชน์ ใกล้กับ advantage แต่ but บอกว่าคำหลังต่างจากคำหน้า",
+            "B": "difficult = ยาก",
+            "D": "paid = ได้รับเงิน"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค but บอกว่า essential ต่างจาก advantage (ข้อดี) จึงตัด useful",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-M08",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "N1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What will volunteers have to pay for themselves?",
+          "options": {
+            "A": "Meals",
+            "B": "Accommodation",
+            "C": "The training session",
+            "D": "Travel to the district"
+          },
+          "key": "D",
+          "rationale_th": "Accommodation and meals will be provided ... but volunteers must pay for their own travel to the district",
+          "distractor_notes_th": {
+            "A": "โรงเรียนจัดอาหารให้",
+            "B": "โรงเรียนจัดที่พักให้",
+            "C": "บทความไม่ได้บอกว่าต้องจ่ายค่าอบรม"
+          },
+          "trick_th": "scan หา pay แล้วอ่านทั้งประโยค ตัวเลือกที่อยู่ก่อน but (meals, accommodation) คือสิ่งที่ได้ฟรี",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "set_id": "UNI-U02-P",
+  "lesson": "U02",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "UNI-U02-P01",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "At 7:15 every morning.",
+        "B": "At the school gate.",
+        "C": "For thirty minutes.",
+        "D": "By bus."
+      },
+      "key": "A",
+      "rationale_th": "When ถามเวลา ตอบ At 7:15",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่ (Where)",
+        "C": "ตอบระยะเวลา (How long)",
+        "D": "ตอบวิธีเดินทาง และทวนคำ bus"
+      },
+      "trick_th": "ฟังคำแรก When → เวลา ตัดสถานที่ ระยะเวลา และตัวที่ทวนคำ bus",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: When does the school bus leave?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P02",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q5",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "I'm sorry to hear that.",
+        "B": "Well done! That's great news.",
+        "C": "Never mind.",
+        "D": "Same to you."
+      },
+      "key": "B",
+      "rationale_th": "A บอกข่าวดี ตอบแสดงความยินดี",
+      "distractor_notes_th": {
+        "A": "ใช้กับข่าวร้าย",
+        "C": "ใช้ตอบคำขอโทษ",
+        "D": "ใช้ตอบคำอวยพร A ไม่ได้อวยพร"
+      },
+      "trick_th": "ข่าวดี → Well done / Congratulations · ข่าวร้าย → I'm sorry to hear that",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I passed my driving test yesterday!\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P03",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I could lend.",
+        "B": "No, thanks.",
+        "C": "Sure. Here you are.",
+        "D": "I'm calculating."
+      },
+      "key": "C",
+      "rationale_th": "ขอยืมของ ตอบรับและยื่นให้ Here you are",
+      "distractor_notes_th": {
+        "A": "ตอบ could ตรงตัวและขาดกรรม",
+        "B": "No, thanks ใช้ปฏิเสธคำเสนอ",
+        "D": "ทวนรากคำ calculate ไม่ได้ตอบ"
+      },
+      "trick_th": "Could you...? = ขอร้อง → Sure / Here you are ตัด Yes, I could และตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Could you lend me your calculator for a moment?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P04",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Twice a day.",
+        "B": "It's 200 baht.",
+        "C": "At the central station.",
+        "D": "About two hours."
+      },
+      "key": "D",
+      "rationale_th": "How long = ใช้เวลานานแค่ไหน ตอบระยะเวลา",
+      "distractor_notes_th": {
+        "A": "ตอบความถี่ (How often)",
+        "B": "ตอบราคา (How much)",
+        "C": "ตอบสถานที่ (Where)"
+      },
+      "trick_th": "How long → ระยะเวลา (about two hours) แยกให้ออกจาก How often / How much / How far",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: How long does it take to get to the university by train?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P05",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Me neither.",
+        "B": "So do I.",
+        "C": "Yes, I do.",
+        "D": "Neither do you."
+      },
+      "key": "A",
+      "rationale_th": "A พูดประโยคปฏิเสธ (don't like) B เห็นด้วยและไม่ชอบเหมือนกัน จึงใช้ Me neither",
+      "distractor_notes_th": {
+        "B": "So do I ใช้เห็นด้วยกับประโยคบอกเล่า",
+        "C": "Yes, I do = ชอบ ขัดกับ prefer something mild",
+        "D": "ผิดประธาน ต้องเป็น Neither do I"
+      },
+      "trick_th": "ประโยคของ A เป็นปฏิเสธ (don't) + เห็นด้วย → Me neither / Neither do I ถ้าบอกเล่า → So do I / Me too",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I don't really like spicy food.\nB: ______ I prefer something mild."
+    },
+    {
+      "item_id": "UNI-U02-P06",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, you shall carry it.",
+        "B": "That's very kind of you. Thanks.",
+        "C": "No, I can't carry it now.",
+        "D": "Help yourself to some more."
+      },
+      "key": "B",
+      "rationale_th": "Shall I...? เป็นการเสนอช่วย ตอบรับด้วยการขอบคุณ",
+      "distractor_notes_th": {
+        "A": "ตอบ shall ตรงตัว ไม่เป็นธรรมชาติ",
+        "C": "A เสนอจะถือให้ B ไม่ใช่ถามว่า B ถือได้ไหม",
+        "D": "ใช้เชิญหยิบอาหาร"
+      },
+      "trick_th": "Shall I...? = เสนอช่วย → That's kind of you / Yes, please ตัดตัวที่ตอบ shall ตรงตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Shall I carry that heavy bag for you?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P07",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I have finished tomorrow.",
+        "B": "No, I didn't.",
+        "C": "Almost. I just need to check it.",
+        "D": "Yes, it's history."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่าจะส่งคืนนี้ แปลว่าเกือบเสร็จ ตอบอ้อม Almost",
+      "distractor_notes_th": {
+        "A": "have finished ใช้กับ tomorrow ไม่ได้",
+        "B": "Have you...? ตอบด้วย didn't ไม่ได้ ต้องเป็น haven't",
+        "D": "ทวนคำ history ไม่ได้ตอบ"
+      },
+      "trick_th": "คำถาม Yes/No ตอบอ้อมได้ (Almost / Not yet) ดูประโยคหลังช่องว่าเสร็จหรือยัง และตอบให้ตรงกริยาช่วย (Have → have/haven't)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Have you finished your history report yet?\nB: ______ I'll send it to the teacher tonight."
+    },
+    {
+      "item_id": "UNI-U02-P08",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "You're welcome. Any time.",
+        "B": "Congratulations! Well done.",
+        "C": "Yes, you broke it yesterday.",
+        "D": "That's OK. It was an old one."
+      },
+      "key": "D",
+      "rationale_th": "A ขอโทษ ตอบรับคำขอโทษ That's OK",
+      "distractor_notes_th": {
+        "A": "ตอบคำขอบคุณ",
+        "B": "ใช้กับข่าวดี",
+        "C": "ทวนคำ broke และไม่สุภาพ"
+      },
+      "trick_th": "I'm sorry → That's OK / Never mind / Don't worry ตัดตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I'm sorry I broke your ruler.\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P09",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Good idea. See you there at four.",
+        "B": "Because I like the library.",
+        "C": "I don't know why.",
+        "D": "We studied yesterday."
+      },
+      "key": "A",
+      "rationale_th": "Why don't we...? เป็นการชวน ไม่ได้ถามเหตุผล ตอบรับ Good idea",
+      "distractor_notes_th": {
+        "B": "แปล Why ตรงตัว",
+        "C": "แปล Why ตรงตัว",
+        "D": "ทวนคำ study ไม่ได้ตอบคำชวน"
+      },
+      "trick_th": "Why don't we...? = ชวน ห้ามตอบ Because",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Why don't we study together at the library after school?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P10",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "I think about it every day.",
+        "B": "The food is better, but it's a bit expensive.",
+        "C": "It's on the second floor, near the gym.",
+        "D": "Yes, I think so, too."
+      },
+      "key": "B",
+      "rationale_th": "What do you think of...? ถามความเห็น ตอบด้วยความเห็น",
+      "distractor_notes_th": {
+        "A": "ทวนคำ think ไม่ได้บอกความเห็น",
+        "C": "ตอบสถานที่",
+        "D": "ตอบ Yes ใช้กับคำถาม What ไม่ได้"
+      },
+      "trick_th": "What do you think of...? → ความเห็น (good / bad / but...) ตัด Yes และตัวที่ทวนคำ think",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: What do you think of the new canteen?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P11",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Yes, I have a lot.",
+        "B": "Yes, at two o'clock.",
+        "C": "No, not today.",
+        "D": "I don't have a teacher."
+      },
+      "key": "C",
+      "rationale_th": "คำถามปฏิเสธ ตอบตามความจริง วิชาถูกยกเลิก = ไม่มีเรียน จึงตอบ No",
+      "distractor_notes_th": {
+        "A": "Yes = มีเรียน ขัดกับที่บอกว่ายกเลิก",
+        "B": "Yes = มีเรียน ขัดกับประโยคหลัง",
+        "D": "ทวนคำ teacher ความหมายผิด"
+      },
+      "trick_th": "Don't you...? ตอบเหมือน Do you...? (ไม่มี = No) อย่าตอบกลับตามภาษาไทย ดูประโยคหลังช่องยืนยัน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Don't you have a class this afternoon?\nB: ______ It was cancelled because the teacher is sick."
+    },
+    {
+      "item_id": "UNI-U02-P12",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "It's on the table.",
+        "B": "It's very fast.",
+        "C": "Yes, it is.",
+        "D": "I think it's Ploy's."
+      },
+      "key": "D",
+      "rationale_th": "Whose = ของใคร ตอบด้วยชื่อเจ้าของ",
+      "distractor_notes_th": {
+        "A": "ทวนคำ on the table ตอบสถานที่",
+        "B": "ตอบลักษณะ",
+        "C": "ตอบ Yes ใช้กับคำถาม Whose ไม่ได้"
+      },
+      "trick_th": "Whose → เจ้าของ (Ploy's / mine) ตัดตัวที่ทวนคำและ Yes",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Whose laptop is this on the table?\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P13",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "Oh, sorry. Of course not.",
+        "B": "Yes, I would. Sorry.",
+        "C": "I'm reading too.",
+        "D": "No, I wouldn't like to."
+      },
+      "key": "A",
+      "rationale_th": "Would you mind + V-ing ยอมทำต้องตอบ Of course not",
+      "distractor_notes_th": {
+        "B": "Yes, I would = รังเกียจ แต่ขอโทษ ขัดกัน",
+        "C": "ทวนคำ read ไม่ได้ตอบคำขอ",
+        "D": "wouldn't like to ใช้ตอบคำชวน"
+      },
+      "trick_th": "Would you mind → ยอม = Not at all / Of course not ตัด Yes",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: Would you mind keeping your voice down? I'm trying to read.\nB: ______"
+    },
+    {
+      "item_id": "UNI-U02-P14",
+      "section": "conversation",
+      "question_type": "question_response",
+      "rule": "Q6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "I don't think so.",
+        "B": "I couldn't agree more.",
+        "C": "Neither do I.",
+        "D": "That's not true."
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังสนับสนุนความเห็นของ A จึงเห็นด้วยอย่างมาก I couldn't agree more",
+      "distractor_notes_th": {
+        "A": "ไม่เห็นด้วย ขัดกับประโยคหลัง",
+        "C": "ใช้เห็นด้วยกับประโยคปฏิเสธ แต่ A พูดบอกเล่า",
+        "D": "ไม่เห็นด้วย ขัดกับประโยคหลัง"
+      },
+      "trick_th": "I couldn't agree more = เห็นด้วยที่สุด (รูปปฏิเสธแต่ความหมายบวก) ดูประโยคหลังช่องว่าสนับสนุนหรือค้าน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A: I think we should ban plastic bags at school.\nB: ______ They're really bad for the environment."
+    }
+  ]
+}

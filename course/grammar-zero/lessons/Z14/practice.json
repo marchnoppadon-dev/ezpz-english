@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z14-P",
+  "lesson": "Z14",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z14-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "______ she a teacher?",
+      "options": {
+        "A": "Do",
+        "B": "Does",
+        "C": "Are",
+        "D": "Is"
+      },
+      "key": "D",
+      "rationale_th": "ย้าย is ไปหน้าประธาน",
+      "distractor_notes_th": {
+        "A": "ไม่มีกริยาแท้ ใช้ be",
+        "B": "ไม่มีกริยาแท้ ใช้ be",
+        "C": "she ใช้ is"
+      },
+      "trick_th": "มี be → ย้าย be",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ you like spicy food?",
+      "options": {
+        "A": "Is",
+        "B": "Do",
+        "C": "Does",
+        "D": "Are"
+      },
+      "key": "B",
+      "rationale_th": "ไม่มีตัวช่วย → ยืม Do",
+      "distractor_notes_th": {
+        "A": "มีกริยาแท้ like",
+        "C": "you ใช้ do",
+        "D": "มีกริยาแท้ like ต้องยืม do"
+      },
+      "trick_th": "ไม่มีตัวช่วย → ยืม do / does / did",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Did they ______ the match last night?",
+      "options": {
+        "A": "won",
+        "B": "wins",
+        "C": "win",
+        "D": "winning"
+      },
+      "key": "C",
+      "rationale_th": "Did + V1",
+      "distractor_notes_th": {
+        "A": "หลัง Did ใช้ V1",
+        "B": "หลัง Did ใช้ V1",
+        "D": "หลัง Did ใช้ V1"
+      },
+      "trick_th": "ยืม did แล้ว → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "______ you finished your homework?",
+      "options": {
+        "A": "Have",
+        "B": "Did",
+        "C": "Are",
+        "D": "Do"
+      },
+      "key": "A",
+      "rationale_th": "have + V3 → ย้าย Have",
+      "distractor_notes_th": {
+        "B": "finished ในที่นี้คือ V3 ใช้คู่กับ have",
+        "C": "are + V3 เป็น passive ความหมายผิด",
+        "D": "do + V3 ผิด"
+      },
+      "trick_th": "เห็น V3 + ไม่มี be → Have / Has",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "He ______ coming to the party. He's sick.",
+      "options": {
+        "A": "doesn't",
+        "B": "not",
+        "C": "don't",
+        "D": "isn't"
+      },
+      "key": "D",
+      "rationale_th": "is coming → isn't coming",
+      "distractor_notes_th": {
+        "A": "coming ต้องใช้ be",
+        "B": "ขาด is",
+        "C": "coming ต้องใช้ be"
+      },
+      "trick_th": "ปฏิเสธ → not หลังตัวช่วยตัวแรก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Where ______ your brother work?",
+      "options": {
+        "A": "does",
+        "B": "is",
+        "C": "do",
+        "D": "did he"
+      },
+      "key": "A",
+      "rationale_th": "Wh- + does + ประธานเอกพจน์ + V1",
+      "distractor_notes_th": {
+        "B": "is + V1 ผิด",
+        "C": "your brother เอกพจน์",
+        "D": "ซ้ำประธาน"
+      },
+      "trick_th": "Wh- + ตัวช่วย + ประธาน + กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "______ the meeting finish by 5?",
+      "options": {
+        "A": "Will",
+        "B": "Does",
+        "C": "Is",
+        "D": "Has"
+      },
+      "key": "A",
+      "rationale_th": "อนาคต → Will + S + V1",
+      "distractor_notes_th": {
+        "B": "ความหมายเป็นอนาคต (by 5)",
+        "C": "Is + V1 ผิด",
+        "D": "Has + V1 ผิด"
+      },
+      "trick_th": "อนาคต → Will",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ seen that film yet.",
+      "options": {
+        "A": "hasn't",
+        "B": "haven't",
+        "C": "didn't",
+        "D": "don't"
+      },
+      "key": "B",
+      "rationale_th": "have + V3 → haven't",
+      "distractor_notes_th": {
+        "A": "I ใช้ haven't",
+        "C": "seen เป็น V3 ใช้คู่กับ have",
+        "D": "do + V3 ผิด"
+      },
+      "trick_th": "V3 + yet → haven't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Who ______ the window?",
+      "options": {
+        "A": "did break",
+        "B": "did broke",
+        "C": "breaked",
+        "D": "broke"
+      },
+      "key": "D",
+      "rationale_th": "Who เป็นประธาน → Who + V2",
+      "distractor_notes_th": {
+        "A": "ถามหาผู้ทำ (ประธาน) ไม่ต้องยืม did",
+        "B": "ผิดรูป",
+        "C": "ไม่มีรูปนี้"
+      },
+      "trick_th": "ถามหาผู้ทำ → ไม่ยืม do",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "What ______ you doing when I called?",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "did",
+        "D": "was"
+      },
+      "key": "B",
+      "rationale_th": "were + you + V-ing",
+      "distractor_notes_th": {
+        "A": "called เป็นอดีต",
+        "C": "doing ต้องใช้ be",
+        "D": "you ใช้ were"
+      },
+      "trick_th": "เห็น V-ing → ตัวช่วย be",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She ______ eat breakfast this morning.",
+      "options": {
+        "A": "hasn't",
+        "B": "doesn't",
+        "C": "didn't",
+        "D": "wasn't"
+      },
+      "key": "C",
+      "rationale_th": "อดีต + ปฏิเสธ + V1 → didn't",
+      "distractor_notes_th": {
+        "A": "hasn't + V1 ผิด",
+        "B": "this morning ผ่านไปแล้ว",
+        "D": "wasn't + V1 ผิด"
+      },
+      "trick_th": "ไม่มีตัวช่วย อดีต → didn't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "How long ______ she been living here?",
+      "options": {
+        "A": "did",
+        "B": "has",
+        "C": "is",
+        "D": "does"
+      },
+      "key": "B",
+      "rationale_th": "has + she + been + V-ing",
+      "distractor_notes_th": {
+        "A": "did + been ผิด",
+        "C": "is + been ผิด",
+        "D": "been ต้องใช้กับ have/has"
+      },
+      "trick_th": "เห็น been → have / has / had",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Who ______ you about the news?",
+      "options": {
+        "A": "told",
+        "B": "tell",
+        "C": "did tell",
+        "D": "did told"
+      },
+      "key": "A",
+      "rationale_th": "Who = ผู้บอก (ประธาน) → Who told you?",
+      "distractor_notes_th": {
+        "B": "ต้องเป็นอดีต",
+        "C": "ถามหาผู้ทำ ไม่ต้องยืม did",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ถามหาประธาน → Wh- + กริยาเลย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z14-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "questions_negatives",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The package ______ been delivered yet.",
+      "options": {
+        "A": "didn't",
+        "B": "haven't",
+        "C": "hasn't",
+        "D": "isn't"
+      },
+      "key": "C",
+      "rationale_th": "has been → hasn't been",
+      "distractor_notes_th": {
+        "A": "been ใช้กับ has",
+        "B": "the package เอกพจน์",
+        "D": "isn't been ผิด"
+      },
+      "trick_th": "ปฏิเสธ → not หลังตัวแรก",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

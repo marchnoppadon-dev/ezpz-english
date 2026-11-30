@@ -1,0 +1,374 @@
+{
+ "set_id": "FND-L07-P",
+ "lesson": "L07",
+ "part": 2,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+ "audio": {
+  "directions": "standard_part2",
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L07-P01",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_where",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "prompt_text": "Where can I find the stapler?",
+   "responses": {
+    "A": "Yes, I can.",
+    "B": "In the top drawer.",
+    "C": "At about two o'clock."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "wrong_q_type",
+    "C": "wrong_q_type"
+   },
+   "rationale_th": "ถาม Where ตอบสถานที่: ในลิ้นชักบนสุด",
+   "distractor_notes_th": {
+    "A": "ตอบ Yes ใช้กับคำถาม Yes/No",
+    "C": "ตอบเวลา เหมือนคำถาม When"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P02",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_when",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "prompt_text": "When does the train to Bangkok leave?",
+   "responses": {
+    "A": "At ten fifteen.",
+    "B": "From platform three.",
+    "C": "I'll train the new staff."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "wrong_q_type",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ถาม When ตอบเวลา",
+   "distractor_notes_th": {
+    "B": "ตอบสถานที่ เหมือนคำถาม Where",
+    "C": "train ซ้ำแต่เป็นกริยา (ฝึกอบรม)"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P03",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_who",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "prompt_text": "Who's interviewing the job applicants today?",
+   "responses": {
+    "A": "I applied last week.",
+    "B": "In conference room B.",
+    "C": "The HR manager is."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "ถาม Who ตอบคน",
+   "distractor_notes_th": {
+    "A": "applied ล่อจาก applicants",
+    "B": "ตอบสถานที่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P04",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_why",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "shipping_logistics",
+   "prompt_text": "Why was the delivery late?",
+   "responses": {
+    "A": "Late in the afternoon.",
+    "B": "Because of heavy traffic.",
+    "C": "To the main office."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "wrong_q_type"
+   },
+   "rationale_th": "ถาม Why ตอบเหตุผล",
+   "distractor_notes_th": {
+    "A": "late ซ้ำแต่ตอบเวลา",
+    "C": "ตอบสถานที่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P05",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_how",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "prompt_text": "How do I connect to the office Wi-Fi?",
+   "responses": {
+    "A": "Several times a day.",
+    "B": "Yes, it's connected.",
+    "C": "The password is on the board."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": true,
+   "key": "C",
+   "distractor_types": {
+    "A": "wrong_q_type",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "ถาม How (ทำอย่างไร) ตอบอ้อมว่ารหัสผ่านอยู่บนกระดาน",
+   "distractor_notes_th": {
+    "A": "ตอบความถี่ เหมือน How often",
+    "B": "ตอบ Yes และ connected ซ้ำ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P06",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_what",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "prompt_text": "What time does the cafeteria close?",
+   "responses": {
+    "A": "It closes at three.",
+    "B": "Some sandwiches and salads.",
+    "C": "Please close the door."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "association",
+    "C": "repeated_word"
+   },
+   "rationale_th": "What time = กี่โมง ตอบเวลา",
+   "distractor_notes_th": {
+    "B": "เรื่องอาหารในโรงอาหาร แต่ไม่ได้ตอบเวลา",
+    "C": "close ซ้ำแต่หมายถึงปิดประตู"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P07",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_where",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "prompt_text": "Where should I send the invoice?",
+   "responses": {
+    "A": "Next Monday at the latest.",
+    "B": "Directly to accounting.",
+    "C": "It's an invoice for printer paper."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "wrong_q_type",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ถาม Where ตอบสถานที่: ส่งตรงไปฝ่ายบัญชี",
+   "distractor_notes_th": {
+    "A": "ตอบเวลา",
+    "C": "invoice ซ้ำแต่ไม่ได้ตอบว่าส่งที่ไหน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P08",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_when",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "office_meetings",
+   "prompt_text": "When will the meeting room be available?",
+   "responses": {
+    "A": "It's booked until four.",
+    "B": "Yes, it's very large.",
+    "C": "A meeting with the clients."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": true,
+   "key": "A",
+   "distractor_types": {
+    "B": "wrong_q_type",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: ห้องถูกจองถึงสี่โมง (แปลว่าว่างหลังสี่โมง)",
+   "distractor_notes_th": {
+    "B": "ตอบ Yes ใช้กับคำถาม When ไม่ได้",
+    "C": "meeting ซ้ำแต่ไม่ตอบเวลา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P09",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_who",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "prompt_text": "Who approved this budget request?",
+   "responses": {
+    "A": "A request for new computers.",
+    "B": "About five thousand dollars.",
+    "C": "It hasn't been approved yet."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": true,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "ตอบอ้อม: ยังไม่มีใครอนุมัติ",
+   "distractor_notes_th": {
+    "A": "request ซ้ำแต่ไม่บอกคน",
+    "B": "ตอบจำนวนเงิน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P10",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_why",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "marketing_sales",
+   "prompt_text": "Why did sales drop last month?",
+   "responses": {
+    "A": "Drop it off at reception.",
+    "B": "We're still looking into that.",
+    "C": "Mostly online."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": true,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "association"
+   },
+   "rationale_th": "ตอบอ้อม: ยังตรวจสอบสาเหตุอยู่",
+   "distractor_notes_th": {
+    "A": "drop ซ้ำแต่หมายถึงเอาไปวาง",
+    "C": "เรื่องการขายแต่ไม่ใช่เหตุผล"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P11",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_how",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "prompt_text": "How long is the lease on the new office?",
+   "responses": {
+    "A": "On the fifth floor.",
+    "B": "It's about fifty meters long.",
+    "C": "Two years, with an option to renew."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "wrong_q_type",
+    "B": "repeated_word"
+   },
+   "rationale_th": "How long ถามระยะเวลาสัญญาเช่า ตอบ 2 ปี",
+   "distractor_notes_th": {
+    "A": "ตอบสถานที่",
+    "B": "long ซ้ำแต่หมายถึงความยาว"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L07-P12",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "wh_what",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "health_clinic",
+   "prompt_text": "What should I bring to my first appointment?",
+   "responses": {
+    "A": "Just your ID and insurance card.",
+    "B": "I'll point you to the waiting room.",
+    "C": "At nine thirty on Tuesday."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "sound_alike",
+    "C": "wrong_q_type"
+   },
+   "rationale_th": "ถามว่าต้องนำอะไรไป ตอบสิ่งของ",
+   "distractor_notes_th": {
+    "B": "point เสียงคล้าย appointment",
+    "C": "ตอบเวลา"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

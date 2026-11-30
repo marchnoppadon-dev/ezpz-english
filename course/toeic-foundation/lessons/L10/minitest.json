@@ -1,0 +1,314 @@
+{
+ "set_id": "FND-L10-M",
+ "lesson": "L10",
+ "part": 2,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 10 items; pass 7/10",
+ "audio": {
+  "directions": "standard_part2",
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L10-M01",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "yes_no",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "travel_hotels",
+   "prompt_text": "Is this the train to Chiang Mai?",
+   "responses": {
+    "A": "No, that's on platform two.",
+    "B": "I'll train hard.",
+    "C": "The rain stopped."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "repeated_word",
+    "C": "sound_alike"
+   },
+   "rationale_th": "ตอบ No แล้วบอกชานชาลาที่ถูก",
+   "distractor_notes_th": {
+    "B": "train ซ้ำแต่แปลว่าฝึก",
+    "C": "rain เสียงคล้าย train"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M02",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "choice",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "prompt_text": "Do you prefer a morning or afternoon meeting?",
+   "responses": {
+    "A": "Good afternoon!",
+    "B": "Yes, I do.",
+    "C": "Morning works better."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "คำถามให้เลือก ตอบเลือกช่วงเช้า",
+   "distractor_notes_th": {
+    "A": "afternoon ซ้ำแต่เป็นคำทักทาย",
+    "B": "ตอบ Yes กับคำถามให้เลือกไม่ได้"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M03",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "request_offer_suggestion",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "prompt_text": "Could you order more envelopes?",
+   "responses": {
+    "A": "In alphabetical order.",
+    "B": "How many do we need?",
+    "C": "Yes, the envelope is white."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": true,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อมด้วยคำถามกลับ: ต้องการกี่ซอง",
+   "distractor_notes_th": {
+    "A": "order ซ้ำแต่แปลว่าลำดับ",
+    "C": "envelope ซ้ำแต่คนละเรื่อง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M04",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "negative_or_tag",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "prompt_text": "You've met the new intern, haven't you?",
+   "responses": {
+    "A": "Yes, at lunch yesterday.",
+    "B": "The meat was delicious.",
+    "C": "Internet access is free."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "sound_alike",
+    "C": "sound_alike"
+   },
+   "rationale_th": "ตอบ Yes แล้วบอกว่าเจอตอนไหน",
+   "distractor_notes_th": {
+    "B": "meat เสียงเหมือน met",
+    "C": "internet เสียงคล้าย intern"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M05",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "statement",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "prompt_text": "This coat is too small for me.",
+   "responses": {
+    "A": "It's a small world.",
+    "B": "Let me get you a larger size.",
+    "C": "We only take cash."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": false,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "association"
+   },
+   "rationale_th": "ประโยคบอกเล่าแจ้งปัญหา ตอบเสนอแก้: จะหาไซซ์ใหญ่ให้",
+   "distractor_notes_th": {
+    "A": "small ซ้ำแต่เป็นสำนวน",
+    "C": "เรื่องร้านค้าแต่ไม่แก้ปัญหา"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M06",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "yes_no",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "prompt_text": "Did you back up the files?",
+   "responses": {
+    "A": "Please fill out the file.",
+    "B": "Back to the office.",
+    "C": "I'm doing it right now."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": true,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: กำลังทำอยู่ตอนนี้",
+   "distractor_notes_th": {
+    "A": "file ซ้ำแต่คนละเรื่อง",
+    "B": "back ซ้ำแต่แปลว่ากลับ"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M07",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "choice",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "prompt_text": "Will you pay by card or in cash?",
+   "responses": {
+    "A": "Do you accept mobile payments?",
+    "B": "Yes, I will.",
+    "C": "The card was beautiful."
+   },
+   "accent_prompt": "AU",
+   "accent_response": "CA",
+   "indirect_key": true,
+   "key": "A",
+   "distractor_types": {
+    "B": "wrong_q_type",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อมด้วยคำถามกลับ: รับจ่ายผ่านมือถือไหม",
+   "distractor_notes_th": {
+    "B": "ตอบ Yes กับคำถามให้เลือกไม่ได้",
+    "C": "card ซ้ำแต่แปลว่าการ์ดอวยพร"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M08",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "request_offer_suggestion",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "dining_catering",
+   "prompt_text": "Why don't we order pizza for lunch?",
+   "responses": {
+    "A": "Lunch is at twelve.",
+    "B": "Because I'm hungry.",
+    "C": "Good idea, I'll call now."
+   },
+   "accent_prompt": "CA",
+   "accent_response": "US",
+   "indirect_key": false,
+   "key": "C",
+   "distractor_types": {
+    "A": "repeated_word",
+    "B": "wrong_q_type"
+   },
+   "rationale_th": "Why don't we = ข้อเสนอ ไม่ได้ถามเหตุผล ตอบรับ: ไอเดียดี",
+   "distractor_notes_th": {
+    "A": "lunch ซ้ำแต่ตอบเวลา",
+    "B": "ตอบเหตุผล เข้าใจผิดว่าถาม Why"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M09",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "negative_or_tag",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "shipping_logistics",
+   "prompt_text": "Hasn't the shipment arrived yet?",
+   "responses": {
+    "A": "Yes, it's a big ship.",
+    "B": "It's being held at customs.",
+    "C": "Arrive early tomorrow."
+   },
+   "accent_prompt": "US",
+   "accent_response": "UK",
+   "indirect_key": true,
+   "key": "B",
+   "distractor_types": {
+    "A": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบอ้อม: ติดอยู่ที่ศุลกากร",
+   "distractor_notes_th": {
+    "A": "ship ล่อจาก shipment",
+    "C": "arrive ซ้ำแต่เป็นคำสั่ง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L10-M10",
+   "part": 2,
+   "skill": "listening",
+   "question_type": "statement",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "marketing_sales",
+   "prompt_text": "Our sales were lower than expected this quarter.",
+   "responses": {
+    "A": "The new campaign starts next month, though.",
+    "B": "The quarter is on the table.",
+    "C": "I expected you earlier."
+   },
+   "accent_prompt": "UK",
+   "accent_response": "AU",
+   "indirect_key": false,
+   "key": "A",
+   "distractor_types": {
+    "B": "repeated_word",
+    "C": "repeated_word"
+   },
+   "rationale_th": "ตอบประโยคบอกเล่าด้วยข้อมูลที่เกี่ยวข้อง: แคมเปญใหม่เริ่มเดือนหน้า",
+   "distractor_notes_th": {
+    "B": "quarter ซ้ำแต่แปลว่าเหรียญ",
+    "C": "expected ซ้ำแต่คนละเรื่อง"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K07-P",
+  "lesson": "K07",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K07-P01",
+      "section": "teaching",
+      "question_type": "method_gtm",
+      "rule": "TM1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "the Grammar-Translation Method",
+        "B": "the Direct Method",
+        "C": "Communicative Language Teaching",
+        "D": "Total Physical Response"
+      },
+      "key": "A",
+      "rationale_th": "GTM = แปล + กฎไวยากรณ์ เน้นอ่านเขียน",
+      "distractor_notes_th": {
+        "B": "Direct Method ห้ามแปล เน้นพูด",
+        "C": "CLT เน้นการสื่อสาร",
+        "D": "TPR ใช้คำสั่งและท่าทาง"
+      },
+      "trick_th": "translate + rules → GTM",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which method focuses on translating texts and memorising grammar rules, with little attention to speaking?"
+    },
+    {
+      "item_id": "KRU-K07-P02",
+      "section": "teaching",
+      "question_type": "method_direct",
+      "rule": "TM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "teachers use only the target language in class",
+        "B": "students translate every sentence into Thai",
+        "C": "grammar rules are explained before any practice",
+        "D": "students mainly read and write, not speak"
+      },
+      "key": "A",
+      "rationale_th": "Direct Method ใช้ภาษาเป้าหมายอย่างเดียว",
+      "distractor_notes_th": {
+        "B": "การแปลเป็นลักษณะของ GTM",
+        "C": "อธิบายกฎก่อนเป็นแบบนิรนัยของ GTM",
+        "D": "Direct Method เน้นพูดฟัง"
+      },
+      "trick_th": "Direct = no L1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the Direct Method, ______."
+    },
+    {
+      "item_id": "KRU-K07-P03",
+      "section": "teaching",
+      "question_type": "method_alm",
+      "rule": "TM3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "the Silent Way",
+        "B": "the Audio-Lingual Method",
+        "C": "Suggestopedia",
+        "D": "Task-Based Language Teaching"
+      },
+      "key": "B",
+      "rationale_th": "ALM ใช้ drill และมองว่าการเรียนภาษาคือการสร้างนิสัย",
+      "distractor_notes_th": {
+        "A": "Silent Way ครูพูดน้อย ใช้แท่งสี",
+        "C": "Suggestopedia ใช้ดนตรีและการผ่อนคลาย",
+        "D": "TBLT ใช้ task ที่มีความหมาย"
+      },
+      "trick_th": "drill + habit → ALM",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Repetition drills, substitution drills and the idea that language learning is habit formation are features of ______."
+    },
+    {
+      "item_id": "KRU-K07-P04",
+      "section": "teaching",
+      "question_type": "theory_alm",
+      "rule": "TM3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "constructivism",
+        "B": "cognitivism",
+        "C": "humanism",
+        "D": "behaviourism"
+      },
+      "key": "D",
+      "rationale_th": "ALM มาจากพฤติกรรมนิยม (stimulus–response–reinforcement)",
+      "distractor_notes_th": {
+        "A": "constructivism เน้นผู้เรียนสร้างความรู้เอง",
+        "B": "cognitivism เน้นกระบวนการคิด",
+        "C": "humanism เน้นอารมณ์และความรู้สึก"
+      },
+      "trick_th": "ALM ↔ behaviourism (Skinner)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The Audio-Lingual Method is based on which learning theory?"
+    },
+    {
+      "item_id": "KRU-K07-P05",
+      "section": "teaching",
+      "question_type": "method_silent_way",
+      "rule": "TM4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "relaxing background music",
+        "B": "coloured rods and charts",
+        "C": "physical commands and actions",
+        "D": "authentic newspaper articles"
+      },
+      "key": "B",
+      "rationale_th": "Silent Way (Gattegno) ใช้แท่งสี (Cuisenaire rods) และแผนภูมิ ครูพูดน้อย",
+      "distractor_notes_th": {
+        "A": "ดนตรีเป็นของ Suggestopedia",
+        "C": "คำสั่ง + ท่าทางเป็นของ TPR",
+        "D": "สื่อจริงเป็นลักษณะของ CLT"
+      },
+      "trick_th": "rods → Silent Way · music → Suggestopedia",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the Silent Way, teachers often use ______ to help learners produce language."
+    },
+    {
+      "item_id": "KRU-K07-P06",
+      "section": "teaching",
+      "question_type": "method_suggestopedia",
+      "rule": "TM4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Grammar-Translation",
+        "B": "the Audio-Lingual Method",
+        "C": "Suggestopedia",
+        "D": "the Direct Method"
+      },
+      "key": "C",
+      "rationale_th": "Suggestopedia (Lozanov) ใช้ดนตรีและบรรยากาศผ่อนคลาย",
+      "distractor_notes_th": {
+        "A": "GTM ไม่สนใจบรรยากาศ",
+        "B": "ALM เน้น drill",
+        "D": "Direct Method เน้นใช้ภาษาเป้าหมาย"
+      },
+      "trick_th": "music + relaxed → Suggestopedia",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which method uses music, comfortable chairs and a relaxed atmosphere to lower learners' anxiety?"
+    },
+    {
+      "item_id": "KRU-K07-P07",
+      "section": "teaching",
+      "question_type": "method_clt",
+      "rule": "TM5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "communicative competence",
+        "B": "perfect native-like pronunciation",
+        "C": "knowledge of grammar rules",
+        "D": "skills in literary translation"
+      },
+      "key": "A",
+      "rationale_th": "เป้าหมายของ CLT คือ communicative competence (ใช้ภาษาได้เหมาะกับสถานการณ์)",
+      "distractor_notes_th": {
+        "B": "CLT ไม่ได้มุ่งการออกเสียงเหมือนเจ้าของภาษา",
+        "C": "การรู้กฎอย่างเดียวไม่ใช่เป้าหมาย",
+        "D": "การแปลเป็นเป้าหมายของ GTM"
+      },
+      "trick_th": "CLT → communicative competence (Hymes)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The main goal of CLT is to develop learners' ______."
+    },
+    {
+      "item_id": "KRU-K07-P08",
+      "section": "teaching",
+      "question_type": "method_tblt",
+      "rule": "TM6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "before learners see the task",
+        "B": "only in the final written test",
+        "C": "as a long grammar lecture first",
+        "D": "after learners complete the task"
+      },
+      "key": "D",
+      "rationale_th": "TBLT ให้ทำ task ก่อน แล้วค่อยเน้นรูปภาษา (language focus) ตอนท้าย",
+      "distractor_notes_th": {
+        "A": "สอนรูปภาษาก่อนเป็นลักษณะของ PPP",
+        "B": "ไม่ได้รอแค่ตอนสอบ",
+        "C": "การบรรยายไวยากรณ์ก่อนไม่ใช่ TBLT"
+      },
+      "trick_th": "TBLT: task ก่อน form ทีหลัง · PPP: form ก่อน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In Task-Based Language Teaching, the focus on language forms usually comes ______."
+    },
+    {
+      "item_id": "KRU-K07-P09",
+      "section": "teaching",
+      "question_type": "task_example",
+      "rule": "TM6",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Students repeat a dialogue after the teacher.",
+        "B": "Students underline all the verbs in a text.",
+        "C": "Students plan a class trip within a fixed budget.",
+        "D": "Students copy grammar rules from the board."
+      },
+      "key": "C",
+      "rationale_th": "task มีเป้าหมายและผลลัพธ์ที่ไม่ใช่ภาษา (วางแผนทริปให้ได้ในงบ)",
+      "distractor_notes_th": {
+        "A": "การพูดตามเป็น drill",
+        "B": "การขีดเส้นใต้เป็นแบบฝึกรูปภาษา",
+        "D": "การคัดกฎไม่ใช่ task"
+      },
+      "trick_th": "task = มีเป้าหมาย/ผลลัพธ์จริง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is an example of a \"task\" in TBLT?"
+    },
+    {
+      "item_id": "KRU-K07-P10",
+      "section": "teaching",
+      "question_type": "method_clil",
+      "rule": "TM7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "ALM",
+        "B": "GTM",
+        "C": "CLIL",
+        "D": "TPR"
+      },
+      "key": "C",
+      "rationale_th": "CLIL = Content and Language Integrated Learning",
+      "distractor_notes_th": {
+        "A": "ALM เน้น drill",
+        "B": "GTM เน้นแปล",
+        "D": "TPR ใช้คำสั่งและท่าทาง"
+      },
+      "trick_th": "เนื้อหาวิชา + ภาษา → CLIL",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Teaching science through English so that students learn both the subject and the language is called ______."
+    },
+    {
+      "item_id": "KRU-K07-P11",
+      "section": "teaching",
+      "question_type": "krashen_input",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "far above their current level",
+        "B": "slightly above their current level (i+1)",
+        "C": "exactly at their current level",
+        "D": "only given in written form"
+      },
+      "key": "B",
+      "rationale_th": "Krashen: comprehensible input ระดับ i+1 คือยากกว่าระดับปัจจุบันเล็กน้อย",
+      "distractor_notes_th": {
+        "A": "ยากเกินไปจะไม่เข้าใจ",
+        "C": "ระดับเท่าเดิมไม่ช่วยให้พัฒนา",
+        "D": "ไม่ได้จำกัดเฉพาะการเขียน"
+      },
+      "trick_th": "Krashen → i+1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "According to Krashen, learners acquire language best when input is ______."
+    },
+    {
+      "item_id": "KRU-K07-P12",
+      "section": "teaching",
+      "question_type": "vygotsky_zpd",
+      "rule": "TM8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "what a learner can already do without any help",
+        "B": "what a learner will never be able to do",
+        "C": "the part of the classroom used for group work",
+        "D": "what a learner can do with help but not yet alone"
+      },
+      "key": "D",
+      "rationale_th": "ZPD = ช่วงที่ผู้เรียนทำได้เมื่อมีคนช่วย (ที่มาของ scaffolding)",
+      "distractor_notes_th": {
+        "A": "ทำได้เองแล้วอยู่นอก ZPD",
+        "B": "ZPD คือสิ่งที่ทำได้เมื่อมีคนช่วย",
+        "C": "ไม่ใช่พื้นที่ทางกายภาพ"
+      },
+      "trick_th": "ZPD = with help, not yet alone",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Vygotsky's \"Zone of Proximal Development\" refers to ______."
+    }
+  ]
+}

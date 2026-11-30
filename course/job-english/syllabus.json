@@ -1,0 +1,22 @@
+{
+  "course_id": "JOB-ENG",
+  "title_th": "Job Ready English: สัมภาษณ์งาน อีเมล และ CV ใน 4 สัปดาห์",
+  "title_en": "Job Ready English",
+  "version": 1,
+  "status": "draft",
+  "created": "2026-11-28",
+  "research": "README.md",
+  "target": {"learners": "ผู้หางาน / ย้ายงานที่ใช้ภาษาอังกฤษ", "entry": "A2+ ถึง B1", "exit_goal": "JR-001 21/30", "cefr": "B1"},
+  "length": {"weeks": 4, "lessons": 8, "per_week": 2, "minutes_per_lesson": 40},
+  "exit_test": "items/job/JR-001.json",
+  "lessons": [
+    {"id": "J01", "week": 1, "skill": "interview", "title_th": "แนะนำตัวในการสัมภาษณ์: Tell me about yourself", "focus": ["ปัจจุบัน → อดีต → อนาคต", "ศัพท์หางาน", "interested in / experience + V-ing"], "free_preview": true},
+    {"id": "J02", "week": 1, "skill": "interview", "title_th": "คำถามสัมภาษณ์ยอดฮิต + STAR", "focus": ["STAR", "จุดแข็ง จุดอ่อน", "V2 vs have V3"], "free_preview": true, "mini_test_pass": 6},
+    {"id": "J03", "week": 2, "skill": "interview", "title_th": "ถามกลับ เงินเดือน และปิดการสัมภาษณ์", "focus": ["คำถามถามกลับ", "คำถามอ้อม", "อีเมลขอบคุณ"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "J04", "week": 2, "skill": "email", "title_th": "อีเมลงาน 1: โครงสร้างและความสุภาพ", "focus": ["ขึ้นต้น ↔ ลงท้าย", "ระดับภาษา", "Please find attached"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "J05", "week": 3, "skill": "email", "title_th": "อีเมลงาน 2: ขอร้อง ติดตาม ขอโทษ และ cover letter", "focus": ["Would it be possible", "follow up", "cover letter 3 ย่อหน้า"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "J06", "week": 3, "skill": "cv", "title_th": "ภาษาใน CV: กริยาเชิงรุก ตัวเลข และ parallel", "focus": ["action verbs", "ตัวเลข", "tense ใน CV"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "J07", "week": 4, "skill": "workplace", "title_th": "โทรศัพท์ ประชุม และ small talk", "focus": ["รับสาย โอนสาย", "ประโยคประชุม", "ขอความช่วยเหลืออย่างสุภาพ"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "J08", "week": 4, "skill": "strategy", "title_th": "แบบทดสอบท้ายคอร์ส 30 ข้อ + เช็กลิสต์ก่อนสมัครงาน", "focus": ["JR-001", "เช็กลิสต์เอกสาร", "เช็กลิสต์สัมภาษณ์"], "free_preview": false}
+  ]
+}

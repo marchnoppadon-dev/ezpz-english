@@ -1,0 +1,427 @@
+{
+  "set_id": "UNI-U08-P",
+  "lesson": "U08",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U08-PN1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Helping hands at the night market",
+          "body": "Every Saturday evening, a group of university students sets up a small table at the Wua Lai Walking Street market in Chiang Mai. They are not selling anything. Instead, they offer free help to foreign tourists who need directions, translations or advice about local food.\n\nThe group was started by Kittipong, a third-year tourism student, after he saw a tourist couple arguing with a vendor because neither side could understand the other. \"It was just a misunderstanding about the price,\" he says. \"Five minutes of translation solved it.\"\n\nToday the group has 25 members who take turns working in pairs. Members practise their English, Chinese and Japanese, and they say the experience is more useful than any classroom. Some vendors have even started sending them free snacks to say thank you."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U08-PN1-1",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "They help tourists for free.",
+            "B": "They sell food at the market.",
+            "C": "They work every evening.",
+            "D": "They are all tourism students."
+          },
+          "key": "A",
+          "rationale_th": "they offer free help to foreign tourists",
+          "distractor_notes_th": {
+            "B": "They are not selling anything",
+            "C": "ทำแค่เย็นวันเสาร์ (every Saturday evening)",
+            "D": "มีแค่ผู้ก่อตั้งที่บอกว่าเรียนท่องเที่ยว"
+          },
+          "trick_th": "ข้อ TRUE: เทียบตัวเลือกกับบทความทีละตัว ตัวลวงมักเปลี่ยนคำเดียว (every / all / only) ให้ผิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE about the volunteers?"
+        },
+        {
+          "item_id": "UNI-U08-PN1-2",
+          "section": "reading",
+          "question_type": "reference",
+          "rule": "N4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "the market",
+            "B": "the misunderstanding",
+            "C": "the price list",
+            "D": "the group"
+          },
+          "key": "B",
+          "rationale_th": "สิ่งที่การแปลแก้ได้คือความเข้าใจผิด (a misunderstanding about the price)",
+          "distractor_notes_th": {
+            "A": "แก้ตลาดไม่ได้",
+            "C": "ไม่มีรายการราคาในบทความ",
+            "D": "กลุ่มยังไม่เกิดตอนนั้น"
+          },
+          "trick_th": "คำอ้างอิง: ใส่ตัวเลือกแทนคำนั้นในประโยค ตัวที่ความหมายเข้าคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 2, the word \"it\" in \"Five minutes of translation solved it\" refers to"
+        },
+        {
+          "item_id": "UNI-U08-PN1-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They lived in Chiang Mai.",
+            "B": "They spoke Thai well.",
+            "C": "They did not speak the vendor's language.",
+            "D": "They started the volunteer group."
+          },
+          "key": "C",
+          "rationale_th": "neither side could understand the other = ต่างฝ่ายไม่เข้าใจภาษากัน",
+          "distractor_notes_th": {
+            "A": "เป็นนักท่องเที่ยว",
+            "B": "ขัดกับที่คุยกันไม่เข้าใจ",
+            "D": "กิตติพงษ์เป็นผู้ก่อตั้ง"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ไม่มีหลักฐาน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about the tourist couple?"
+        },
+        {
+          "item_id": "UNI-U08-PN1-4",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Directions",
+            "B": "Translations",
+            "C": "Advice about local food",
+            "D": "Hotel bookings"
+          },
+          "key": "D",
+          "rationale_th": "บทความบอกว่าช่วยบอกทาง แปล และแนะนำอาหาร ไม่มีการจองโรงแรม",
+          "distractor_notes_th": {
+            "A": "มีในบทความ",
+            "B": "มีในบทความ",
+            "C": "มีในบทความ"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is NOT mentioned as something the volunteers offer?"
+        },
+        {
+          "item_id": "UNI-U08-PN1-5",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "work one after another",
+            "B": "walk around the market",
+            "C": "change their minds",
+            "D": "work together at the same time"
+          },
+          "key": "A",
+          "rationale_th": "take turns working in pairs = ผลัดกันทำงานทีละคู่",
+          "distractor_notes_th": {
+            "B": "เดินรอบตลาด แปลตาม turn ตรงตัว",
+            "C": "เปลี่ยนใจ",
+            "D": "ทำพร้อมกันทุกคน ตรงข้าม"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนในประโยค ระวังความหมายตรงตัวที่คุ้นที่สุด",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, the phrase \"take turns\" is closest in meaning to"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U08-PN2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Last term, Sawang Wittaya School tried a new idea called Plastic-free Thursday. On Thursdays, the canteen stopped giving out plastic bags, straws and cups. Students had to bring their own bottles and containers.\n\nThe student council surveyed 600 students at the end of the term. About 70 percent said they supported the idea, and more than half said they now bring their own bottles on other days too. However, 20 percent complained that it was inconvenient, especially when they forgot their containers.\n\nThe canteen reported that it used 4,000 fewer plastic bags during the term. Encouraged by these results, the school director has agreed to make the rule apply on Tuesdays as well from next term. The council will also sell low-cost reusable containers at the school shop."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U08-PN2-1",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Plastic was banned every day.",
+            "B": "Most students who were surveyed supported the idea.",
+            "C": "The canteen closed on Thursdays.",
+            "D": "All students now bring their own bottles every day."
+          },
+          "key": "B",
+          "rationale_th": "About 70 percent said they supported the idea = ส่วนใหญ่สนับสนุน",
+          "distractor_notes_th": {
+            "A": "ห้ามเฉพาะวันพฤหัส",
+            "C": "โรงอาหารเปิด แค่ไม่แจกพลาสติก",
+            "D": "แค่มากกว่าครึ่ง ไม่ใช่ทุกคน"
+          },
+          "trick_th": "ข้อ TRUE: เทียบตัวเลือกกับบทความทีละตัว ตัวลวงมักเปลี่ยนคำเดียว (every / all / only) ให้ผิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE according to the passage?"
+        },
+        {
+          "item_id": "UNI-U08-PN2-2",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "The canteen food became worse.",
+            "B": "They had to pay more.",
+            "C": "They sometimes forgot to bring containers.",
+            "D": "The school shop was closed."
+          },
+          "key": "C",
+          "rationale_th": "especially when they forgot their containers",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงรสชาติ",
+            "B": "ไม่ได้พูดถึงราคา",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "scan หาคำในคำถาม (inconvenient) แล้วอ่านทั้งประโยค เหตุผลอยู่หลัง especially when",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why did some students find the idea inconvenient?"
+        },
+        {
+          "item_id": "UNI-U08-PN2-3",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The survey included 600 students.",
+            "B": "The canteen used fewer plastic bags.",
+            "C": "The rule will also apply on Tuesdays.",
+            "D": "The canteen will stop selling drinks."
+          },
+          "key": "D",
+          "rationale_th": "บทความไม่ได้บอกว่าโรงอาหารจะเลิกขายเครื่องดื่ม",
+          "distractor_notes_th": {
+            "A": "มีในบทความ",
+            "B": "มีในบทความ: 4,000 fewer plastic bags",
+            "C": "มีในบทความ: apply on Tuesdays as well"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is NOT stated in the passage?"
+        },
+        {
+          "item_id": "UNI-U08-PN2-4",
+          "section": "reading",
+          "question_type": "reference",
+          "rule": "N4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "the survey answers and the smaller number of plastic bags",
+            "B": "the students' exam results this term",
+            "C": "the new rule about Tuesdays",
+            "D": "the reusable containers the canteen bought"
+          },
+          "key": "A",
+          "rationale_th": "these results = ผลที่เพิ่งบอกไป คือผลสำรวจและจำนวนถุงพลาสติกที่ลดลง",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงผลสอบ",
+            "C": "กฎใหม่เป็นผลของ these results ไม่ใช่ตัวมันเอง",
+            "D": "กล่องพูดถึงหลังจากนั้น"
+          },
+          "trick_th": "คำอ้างอิง: ใส่ตัวเลือกแทนคำนั้นในประโยค ตัวที่ความหมายเข้าคือคำตอบ (these results มักหมายถึงข้อมูลที่เพิ่งบอกก่อนหน้า)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, \"these results\" refers to"
+        },
+        {
+          "item_id": "UNI-U08-PN2-5",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Worried",
+            "B": "Made more confident",
+            "C": "Surprised",
+            "D": "Disappointed"
+          },
+          "key": "B",
+          "rationale_th": "ผลดีทำให้ผู้อำนวยการมั่นใจขึ้น จึงขยายกฎไปวันอังคาร",
+          "distractor_notes_th": {
+            "A": "กังวล ขัดกับการขยายกฎ",
+            "C": "ประหลาดใจ ไม่ได้บอกเหตุผลที่ขยายกฎ",
+            "D": "ผิดหวัง ขัดกับผลดี"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนในประโยค ระวังความหมายตรงตัวที่คุ้นที่สุด ผลดี → ขยายกฎ → ความรู้สึกบวก",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, the word \"Encouraged\" is closest in meaning to"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U08-PN3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "letter",
+          "title": "Science museum trip",
+          "body": "Dear parents,\n\nOur Grade 11 class will visit the National Science Museum on Friday, 15 November. The bus will leave the school at 7:30 a.m. and return at about 4:00 p.m. Students should wear their school uniform and bring a packed lunch, as there are no restaurants inside the museum. They may also bring a small amount of money for the gift shop.\n\nThe trip is free because it is paid for by the school's science fund. However, students must return the signed permission form by 8 November. Students without a signed form will stay at school and do a science project in the library.\n\nIf you have any questions, please contact me at the school office.\n\nMs. Ratana Boonmee\nScience Department"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U08-PN3-1",
+          "section": "reading",
+          "question_type": "true_statement",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "The trip costs 300 baht.",
+            "B": "Students can buy lunch at the museum.",
+            "C": "The bus will leave in the morning.",
+            "D": "Students can wear casual clothes."
+          },
+          "key": "C",
+          "rationale_th": "The bus will leave the school at 7:30 a.m.",
+          "distractor_notes_th": {
+            "A": "The trip is free",
+            "B": "there are no restaurants inside the museum",
+            "D": "ต้องใส่ชุดนักเรียน"
+          },
+          "trick_th": "ข้อ TRUE: เทียบตัวเลือกกับบทความทีละตัว ตัวลวงมักเปลี่ยนคำเดียว (every / all / only) ให้ผิด",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which statement is TRUE about the trip?"
+        },
+        {
+          "item_id": "UNI-U08-PN3-2",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Lunch is not allowed at school.",
+            "B": "The museum food is expensive.",
+            "C": "The bus will stop at a restaurant.",
+            "D": "They cannot buy food at the museum."
+          },
+          "key": "D",
+          "rationale_th": "as there are no restaurants inside the museum",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึง",
+            "B": "ไม่มีร้านอาหารเลย ไม่ใช่แพง",
+            "C": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "คำถาม Why → scan หา as / because ในประโยคเดียวกับ packed lunch",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why should students bring a packed lunch?"
+        },
+        {
+          "item_id": "UNI-U08-PN3-3",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Money for the gift shop",
+            "B": "A signed permission form",
+            "C": "School uniform",
+            "D": "A packed lunch"
+          },
+          "key": "A",
+          "rationale_th": "เงินสำหรับร้านของที่ระลึกใช้คำว่า may (นำมาได้) ไม่ได้บังคับ",
+          "distractor_notes_th": {
+            "B": "บังคับ: must return the signed permission form",
+            "C": "should wear their school uniform",
+            "D": "should bring a packed lunch"
+          },
+          "trick_th": "ข้อ NOT required: แยก must / should (ต้องทำ) กับ may (ทำได้ ไม่บังคับ)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which of the following is NOT required for the trip?"
+        },
+        {
+          "item_id": "UNI-U08-PN3-4",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They will pay a fine.",
+            "B": "They will stay at school and do a project.",
+            "C": "They will go on a different day.",
+            "D": "They will go to the museum by themselves."
+          },
+          "key": "B",
+          "rationale_th": "ต้องส่งแบบฟอร์มภายใน 8 พ.ย. คนที่ไม่มีแบบฟอร์มที่เซ็นแล้วจะอยู่ทำโครงงานที่โรงเรียน",
+          "distractor_notes_th": {
+            "A": "ไม่มีค่าปรับ",
+            "C": "ไม่ได้บอกว่ามีวันอื่น",
+            "D": "ไม่มีหลักฐาน"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคในบทความที่รองรับได้ ตัดตัวที่ไม่มีหลักฐาน โยงวันที่ในคำถาม (10 พ.ย.) กับเงื่อนไขในบทความ (by 8 November)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What will most likely happen to a student who returns the form on 10 November?"
+        }
+      ]
+    }
+  ]
+}

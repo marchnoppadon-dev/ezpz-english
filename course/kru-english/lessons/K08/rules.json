@@ -1,0 +1,8 @@
+{
+  "AS1": "ประเภทการประเมิน: diagnostic (หาจุดอ่อนก่อนเรียน) · placement (จัดระดับ) · formative (ระหว่างเรียน ปรับการสอน) · summative (สรุปท้ายหน่วย) · proficiency (ความสามารถทั่วไป)",
+  "AS2": "คุณภาพแบบทดสอบ: validity (วัดตรงสิ่งที่ต้องการ) · reliability (คะแนนคงที่) · practicality (ทำได้จริง) · washback (ผลต่อการสอน)",
+  "AS3": "norm-referenced (เทียบกับคนอื่น) / criterion-referenced (เทียบกับเกณฑ์) · rubric แบบ holistic (คะแนนรวม) / analytic (แยกด้าน) · portfolio · performance assessment",
+  "AS4": "การให้ feedback ต่อข้อผิด: explicit correction · recast · elicitation · clarification request · metalinguistic feedback",
+  "CU1": "หลักสูตรแกนกลาง 2551 ภาษาต่างประเทศ: 4 สาระ (สื่อสาร · วัฒนธรรม · กลุ่มสาระอื่น · ชุมชนและโลก) 8 มาตรฐาน (ต 1.1–ต 4.2)",
+  "CU2": "การวางแผนการสอน: วัตถุประสงค์วัดได้ (Students will be able to + กริยาที่สังเกตได้) · backward design (เริ่มจากผลลัพธ์และการประเมิน)"
+}

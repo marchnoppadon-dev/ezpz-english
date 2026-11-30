@@ -1,0 +1,333 @@
+{
+  "set_id": "ABR-A06-P",
+  "lesson": "A06",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "practice: each recording can be replayed, transcript after answering",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "ABR-A06-PT01",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "Good morning, everyone. Today I'm going to talk about why so many cities are building cycle lanes.",
+        "First, I'll look at the health benefits, and then I'll move on to the effects on traffic.",
+        "Studies in Copenhagen show that people who cycle to work take fewer sick days.",
+        "Moving on to traffic, the key point is that one cycle lane can carry about five times as many people as a car lane of the same width.",
+        "To sum up, cycle lanes are not just good for the environment; they are an efficient use of road space."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-PT01-1",
+          "section": "listening",
+          "question_type": "main_topic",
+          "rule": "LS2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "how to repair bicycles",
+            "B": "why cities are building cycle lanes",
+            "C": "the history of Copenhagen",
+            "D": "the cost of public transport"
+          },
+          "key": "B",
+          "rationale_th": "Today I'm going to talk about why so many cities are building cycle lanes",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "Copenhagen เป็นแค่ตัวอย่าง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "หัวข้อ = ประโยค Today I'm going to talk about",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is the lecture mainly about?"
+        },
+        {
+          "item_id": "ABR-A06-PT01-2",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "take fewer sick days",
+            "B": "live closer to the city",
+            "C": "earn higher salaries",
+            "D": "travel more slowly"
+          },
+          "key": "A",
+          "rationale_th": "people who cycle to work take fewer sick days",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "health benefits → sick days",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "According to the speaker, people who cycle to work ______."
+        },
+        {
+          "item_id": "ABR-A06-PT01-3",
+          "section": "listening",
+          "question_type": "key_point",
+          "rule": "LS3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Cycle lanes are much cheaper to build than roads.",
+            "B": "A cycle lane carries far more people than a car lane.",
+            "C": "Most people in cities still prefer driving cars.",
+            "D": "Car lanes should be made wider to reduce traffic."
+          },
+          "key": "B",
+          "rationale_th": "the key point is that one cycle lane can carry about five times as many people",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "the key point is → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What does the speaker say is the key point about traffic?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A06-PT02",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "AU"
+      },
+      "script": [
+        "In this part of the lecture, I want to focus on coral bleaching.",
+        "Coral gets its colour from tiny algae that live inside it. When the water becomes too warm, the coral pushes the algae out and turns white.",
+        "This is what we call bleaching. On the other hand, bleached coral is not dead yet; if temperatures fall quickly, it can recover.",
+        "However, if the water stays warm for more than a few weeks, the coral usually dies.",
+        "So the main message is that the length of a heatwave matters as much as its temperature."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-PT02-1",
+          "section": "listening",
+          "question_type": "cause",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "it is eaten by fish",
+            "B": "the sea becomes too cold",
+            "C": "it loses the algae that live inside it",
+            "D": "it grows too quickly"
+          },
+          "key": "C",
+          "rationale_th": "the coral pushes the algae out and turns white",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ตรงข้าม (อุ่นเกินไป)",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "turns white → ฟังประโยคก่อนหน้า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Coral turns white because ______."
+        },
+        {
+          "item_id": "ABR-A06-PT02-2",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "It can recover if temperatures fall quickly.",
+            "B": "It is always already dead.",
+            "C": "It changes colour every summer.",
+            "D": "It cannot be studied by scientists."
+          },
+          "key": "A",
+          "rationale_th": "On the other hand, bleached coral is not dead yet; ... it can recover",
+          "distractor_notes_th": {
+            "B": "ขัดกับ not dead yet",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "On the other hand → ข้อมูลที่ขัดกับความคาดหมาย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What does the speaker say about bleached coral?"
+        },
+        {
+          "item_id": "ABR-A06-PT02-3",
+          "section": "listening",
+          "question_type": "main_message",
+          "rule": "LS3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Coral reefs are growing quickly.",
+            "B": "Algae are harmful to coral.",
+            "C": "Cold water kills most coral.",
+            "D": "How long the heat lasts is very important."
+          },
+          "key": "D",
+          "rationale_th": "the length of a heatwave matters as much as its temperature",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ตรงข้าม algae ทำให้ปะการังมีสี",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "the main message is → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What is the main message of this part of the lecture?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A06-PT03",
+      "talk_type": "talk",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "US"
+      },
+      "script": [
+        "Last week we discussed attention. Today, let's look at multitasking.",
+        "Many students believe they can study while checking their phones. Research suggests otherwise.",
+        "In one study, students who texted during a lecture scored about twenty percent lower on a test afterwards.",
+        "The reason is that the brain doesn't really do two things at once; it switches between them, and each switch costs time.",
+        "My advice, then, is simple: put your phone in another room when you study."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A06-PT03-1",
+          "section": "listening",
+          "question_type": "previous_topic",
+          "rule": "LS2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "multitasking",
+            "B": "phone design",
+            "C": "exam preparation",
+            "D": "attention"
+          },
+          "key": "D",
+          "rationale_th": "Last week we discussed attention",
+          "distractor_notes_th": {
+            "A": "เป็นหัวข้อวันนี้",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Last week → หัวข้อก่อนหน้า ไม่ใช่วันนี้",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What was the topic of the previous lecture?"
+        },
+        {
+          "item_id": "ABR-A06-PT03-2",
+          "section": "listening",
+          "question_type": "detail",
+          "rule": "LS1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "scored about 20 percent lower",
+            "B": "finished the test faster",
+            "C": "remembered more details",
+            "D": "took better notes"
+          },
+          "key": "A",
+          "rationale_th": "scored about twenty percent lower on a test",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ตรงข้าม",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังตัวเลข twenty percent",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Students who texted during a lecture ______."
+        },
+        {
+          "item_id": "ABR-A06-PT03-3",
+          "section": "listening",
+          "question_type": "advice",
+          "rule": "LS3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "turning the phone to silent",
+            "B": "texting only during breaks",
+            "C": "keeping the phone in another room",
+            "D": "using a phone to take notes"
+          },
+          "key": "C",
+          "rationale_th": "My advice ... put your phone in another room",
+          "distractor_notes_th": {
+            "A": "ไม่ได้แนะนำ",
+            "B": "ไม่ได้แนะนำ",
+            "D": "ไม่ได้แนะนำ"
+          },
+          "trick_th": "My advice → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What does the speaker recommend?"
+        }
+      ]
+    }
+  ]
+}

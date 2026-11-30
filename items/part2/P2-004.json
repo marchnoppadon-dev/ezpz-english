@@ -1,0 +1,764 @@
+{
+  "set_id": "P2-004",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-28",
+  "note": "EZPZ Booster Full Mock (B16) set: Booster level (550 -> 750+), new items not used anywhere else.",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5,
+    "start_number": 7
+  },
+  "items": [
+    {
+      "item_id": "P2-004-01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_facilities",
+      "key": "A",
+      "distractor_types": {
+        "B": "wrong_q_type",
+        "C": "association"
+      },
+      "rationale_th": "Where → สถานที่",
+      "distractor_notes_th": {
+        "B": "Yes/No ตอบ Where ไม่ได้",
+        "C": "เกี่ยวกับการพิมพ์แต่ไม่ใช่สถานที่"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Where are the extra printer cartridges kept?",
+      "responses": {
+        "A": "In the supply room on the second floor.",
+        "B": "Yes, I printed them yesterday.",
+        "C": "About twenty pages."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "travel_hotels",
+      "key": "A",
+      "distractor_types": {
+        "B": "association",
+        "C": "repeated_word"
+      },
+      "rationale_th": "When → เวลา (ทุก 30 นาที)",
+      "distractor_notes_th": {
+        "B": "ระยะเวลาเดินทาง ไม่ใช่เวลาออก",
+        "C": "leave ซ้ำแต่คนละความหมาย"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "When does the shuttle to the airport leave?",
+      "responses": {
+        "A": "Every thirty minutes from the main entrance.",
+        "B": "It's about an hour's drive.",
+        "C": "I'll leave it at the front desk."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "purchasing_orders",
+      "key": "B",
+      "distractor_types": {
+        "A": "repeated_word",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: ยังไม่ได้สั่งเพราะรออนุมัติงบ",
+      "distractor_notes_th": {
+        "A": "chairs ซ้ำแต่ไม่ตอบ",
+        "C": "order ซ้ำแต่พูดถึงอาหาร"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Have you ordered the new office chairs yet?",
+      "responses": {
+        "A": "They're very comfortable chairs.",
+        "B": "I'm waiting for the manager to approve the budget.",
+        "C": "No, I didn't order any food."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "hr_recruiting",
+      "key": "C",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "Who → บุคคล",
+      "distractor_notes_th": {
+        "A": "ตอบเวลา/สถานที่",
+        "B": "Yes/No ตอบ Who ไม่ได้"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Who's interviewing the candidates this afternoon?",
+      "responses": {
+        "A": "At two o'clock in Room 5.",
+        "B": "Yes, they're very qualified.",
+        "C": "Ms. Chen from the sales team."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "AU",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "dining_catering",
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "repeated_word"
+      },
+      "rationale_th": "คำถามเลือก → เลือกหนึ่งอย่าง",
+      "distractor_notes_th": {
+        "A": "Yes ตอบคำถามเลือกไม่ได้",
+        "C": "patio ซ้ำแต่ไม่ตอบ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Would you like to sit inside or on the patio?",
+      "responses": {
+        "A": "Yes, I'd like that.",
+        "B": "Inside, please. It's a bit windy.",
+        "C": "The patio was painted last week."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "finance_budget",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "Why → เหตุผล",
+      "distractor_notes_th": {
+        "A": "moved ซ้ำแต่พูดถึงห้อง",
+        "B": "Yes/No ตอบ Why ไม่ได้"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Why was the budget meeting moved to Thursday?",
+      "responses": {
+        "A": "It was moved to Room 4.",
+        "B": "Yes, on Thursday morning.",
+        "C": "The director had a schedule conflict."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request_offer_suggestion",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "technology_it",
+      "key": "B",
+      "distractor_types": {
+        "A": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ขอความช่วยเหลือ → ตอบรับ",
+      "distractor_notes_th": {
+        "A": "project เสียงคล้าย projector",
+        "C": "set up ซ้ำแต่ผิดกาล"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Could you help me set up the new projector?",
+      "responses": {
+        "A": "The project is almost finished.",
+        "B": "Sure, I'll be free after lunch.",
+        "C": "It was set up last year."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "marketing_sales",
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อมด้วยผล (ยอดขายขึ้น)",
+      "distractor_notes_th": {
+        "B": "perform ซ้ำคนละความหมาย",
+        "C": "ตอบวิธีส่ง"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "How did the new advertisement perform last month?",
+      "responses": {
+        "A": "Sales went up by about ten percent.",
+        "B": "It was performed by a local band.",
+        "C": "By e-mail, please."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_meetings",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ตอบข้อความด้วยการแก้ปัญหา",
+      "distractor_notes_th": {
+        "A": "working ซ้ำ",
+        "B": "conference ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "The projector in the conference room isn't working again.",
+      "responses": {
+        "A": "Yes, I'm working late today.",
+        "B": "The conference was in May.",
+        "C": "I'll call the IT department."
+      },
+      "accent_prompt": "US",
+      "accent_response": "CA",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "health_clinic",
+      "key": "A",
+      "distractor_types": {
+        "B": "association",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "What time → เวลา",
+      "distractor_notes_th": {
+        "B": "เกี่ยวกับคนไข้แต่ไม่ตอบ",
+        "C": "ตอบระยะเวลา"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "What time does Dr. Patel start seeing patients?",
+      "responses": {
+        "A": "She usually arrives around nine.",
+        "B": "I'm feeling much better, thanks.",
+        "C": "For about thirty minutes."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative_or_tag",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "shipping_logistics",
+      "key": "B",
+      "distractor_types": {
+        "A": "sound_alike",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อมด้วยข้อมูลการติดตามพัสดุ",
+      "distractor_notes_th": {
+        "A": "packed เสียงคล้าย package",
+        "C": "arrive ซ้ำแต่พูดถึงตัวเอง"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Shouldn't the package have arrived by now?",
+      "responses": {
+        "A": "Yes, I packed it myself.",
+        "B": "The tracking page says it's been delayed.",
+        "C": "I'll arrive at the office by nine."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "housing_property",
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: เสนอล็อบบี้",
+      "distractor_notes_th": {
+        "A": "ตอบความถี่",
+        "C": "tenant ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Where should we hold the tenants' meeting?",
+      "responses": {
+        "A": "Every month, I think.",
+        "B": "The lobby has plenty of space.",
+        "C": "She's a new tenant."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "entertainment_community",
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ยังไม่ตัดสินใจ = ตอบอ้อม",
+      "distractor_notes_th": {
+        "B": "concert ซ้ำแต่ผิดกาล",
+        "C": "Yes แต่ไม่ได้ตอบว่าจะไป"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Are you going to the charity concert on Saturday?",
+      "responses": {
+        "A": "I haven't decided yet.",
+        "B": "It was a very good concert.",
+        "C": "Yes, it's a charity for children."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "customer_service",
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "sound_alike"
+      },
+      "rationale_th": "When → เวลา",
+      "distractor_notes_th": {
+        "A": "Yes/No ตอบ When ไม่ได้",
+        "C": "replace เสียงคล้าย replacement"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "When will my replacement phone be ready?",
+      "responses": {
+        "A": "Yes, it's ready to use.",
+        "B": "We should have it by Friday.",
+        "C": "I'll replace the battery."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-15",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request_offer_suggestion",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "office_facilities",
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "repeated_word"
+      },
+      "rationale_th": "Why don't we = ชวน → ตอบรับ",
+      "distractor_notes_th": {
+        "A": "ตอบเหมือนถาม Why จริง",
+        "C": "order ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Why don't we order lunch for the whole team?",
+      "responses": {
+        "A": "Because the team is busy.",
+        "B": "That's a good idea.",
+        "C": "I ordered the paper on Monday."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-16",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "manufacturing",
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: เป็นหน้าที่กะกลางคืน",
+      "distractor_notes_th": {
+        "A": "ตอบเวลา",
+        "C": "Yes/No ตอบ Who ไม่ได้"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Who's responsible for checking the machines each morning?",
+      "responses": {
+        "A": "Every morning at seven.",
+        "B": "That's on the night shift's list now.",
+        "C": "Yes, they're working fine."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "AU",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-17",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "choice",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "travel_hotels",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: เลือกบินเพราะเร็ว",
+      "distractor_notes_th": {
+        "A": "book ซ้ำความคิดแต่ไม่ตอบ",
+        "B": "Yes ตอบคำถามเลือกไม่ได้"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Should we take the train or fly to Chiang Mai?",
+      "responses": {
+        "A": "I've already booked a hotel.",
+        "B": "Yes, let's do that.",
+        "C": "The flight is only an hour."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-18",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "finance_budget",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "ยังไม่รู้ → จะเช็กให้ (ตอบอ้อม)",
+      "distractor_notes_th": {
+        "A": "much ซ้ำ",
+        "B": "ตอบระยะเวลา"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "How much will the new accounting software cost?",
+      "responses": {
+        "A": "It's much easier to use.",
+        "B": "Around three weeks.",
+        "C": "Let me check with the vendor."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-19",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "hr_recruiting",
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "sound_alike"
+      },
+      "rationale_th": "ยืนยันข้อมูล",
+      "distractor_notes_th": {
+        "B": "office ซ้ำ",
+        "C": "move เสียงใกล้ moving"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "I heard Maria is moving to the Singapore office.",
+      "responses": {
+        "A": "Yes, she starts there next month.",
+        "B": "The office is on Main Street.",
+        "C": "I'll move the boxes later."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-20",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "negative_or_tag",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "dining_catering",
+      "key": "C",
+      "distractor_types": {
+        "A": "association",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: กำลังโทรยืนยัน",
+      "distractor_notes_th": {
+        "A": "เกี่ยวกับอาหารแต่ผิดกาล",
+        "B": "order ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "You've confirmed the catering order, haven't you?",
+      "responses": {
+        "A": "Yes, the food was delicious.",
+        "B": "The order number is on the receipt.",
+        "C": "I'm calling them right now."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-21",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "technology_it",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "Why → เหตุผล",
+      "distractor_notes_th": {
+        "A": "load ซ้ำ",
+        "B": "Yes ตอบ Why ไม่ได้"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Why is the website loading so slowly today?",
+      "responses": {
+        "A": "It loads in the morning.",
+        "B": "Yes, very slowly.",
+        "C": "The IT team is updating the server."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-22",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 8,
+      "cefr": "B2",
+      "domain": "marketing_sales",
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: ยังไม่อนุมัติ ขอดูเพิ่ม",
+      "distractor_notes_th": {
+        "B": "logo ซ้ำ",
+        "C": "design ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Did the client approve the new logo design?",
+      "responses": {
+        "A": "She wants to see a few more options.",
+        "B": "Yes, the logo is on the sign.",
+        "C": "I designed it in an hour."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": true
+    },
+    {
+      "item_id": "P2-004-23",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "request_offer_suggestion",
+      "difficulty_level": 8,
+      "cefr": "B2",
+      "domain": "office_meetings",
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "repeated_word"
+      },
+      "rationale_th": "Would you mind → Not at all = ยินดี",
+      "distractor_notes_th": {
+        "A": "notes ซ้ำ",
+        "B": "meeting ซ้ำแต่ผิดกาล"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Would you mind taking notes at tomorrow's meeting?",
+      "responses": {
+        "A": "Yes, the notes are on my desk.",
+        "B": "It was a long meeting.",
+        "C": "Not at all. What time does it start?"
+      },
+      "accent_prompt": "US",
+      "accent_response": "CA",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-24",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 8,
+      "cefr": "B2",
+      "domain": "purchasing_orders",
+      "key": "A",
+      "distractor_types": {
+        "B": "association",
+        "C": "repeated_word"
+      },
+      "rationale_th": "What's the best way → วิธี (อีเมล)",
+      "distractor_notes_th": {
+        "B": "วิธีเดินทาง",
+        "C": "supply ซ้ำ"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "What's the best way to contact the supplier?",
+      "responses": {
+        "A": "Mr. Lopez prefers e-mail.",
+        "B": "Take the number 12 bus.",
+        "C": "Yes, they supplied the parts."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false
+    },
+    {
+      "item_id": "P2-004-25",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 8,
+      "cefr": "B2",
+      "domain": "health_clinic",
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "repeated_word"
+      },
+      "rationale_th": "เปิดเฉพาะเหตุฉุกเฉิน",
+      "distractor_notes_th": {
+        "B": "public ซ้ำ",
+        "C": "open ซ้ำคนละความหมาย"
+      },
+      "status": "draft",
+      "pool": "booster_mock",
+      "prompt_text": "Is the clinic open on public holidays?",
+      "responses": {
+        "A": "Only for emergencies.",
+        "B": "Yes, it's a public hospital.",
+        "C": "I'm open to suggestions."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false
+    }
+  ]
+}

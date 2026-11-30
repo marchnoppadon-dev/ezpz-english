@@ -1,0 +1,427 @@
+{
+  "set_id": "UNI-U14-P",
+  "lesson": "U14",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U14-DL1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Nina: You look stressed. Is everything OK?\nJoe: Not really. I have three assignments due on Friday, and I haven't started any of them.\nNina: [1] Which one is the biggest?\nJoe: The history essay. It's 2,000 words.\nNina: [2] You could ask Ajarn Somchai for a few more days.\nJoe: I don't know. He's quite strict about deadlines.\nNina: [3] The worst he can say is no.\nJoe: You're right. I'll email him tonight. Thanks, Nina. [4]\nNina: Any time. And don't forget to take a break, too.\nJoe: I will. Actually, I think I'll [5] and get some sleep. I'll start fresh tomorrow."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U14-DL1-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "Oh no, that sounds like a lot.",
+            "B": "Congratulations!",
+            "C": "Me neither.",
+            "D": "That's not my business."
+          },
+          "key": "A",
+          "rationale_th": "โจบอกว่ามีงานสามชิ้นยังไม่เริ่ม นีน่าแสดงความเห็นใจ",
+          "distractor_notes_th": {
+            "B": "ใช้กับข่าวดี",
+            "C": "ใช้เห็นด้วยกับประโยคปฏิเสธ ไม่ใช่แสดงความเห็นใจ",
+            "D": "ไม่สุภาพ และขัดกับที่ถามต่อ"
+          },
+          "trick_th": "ท่าที: อีกฝ่ายบอกปัญหา → แสดงความเห็นใจ แล้วถามต่อ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U14-DL1-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Why did you start late?",
+            "B": "Why don't you ask for an extension?",
+            "C": "You should give up.",
+            "D": "I wrote mine last week."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังขยายความว่าให้ขอเวลาเพิ่ม",
+          "distractor_notes_th": {
+            "A": "ตำหนิ ไม่เข้ากับประโยคถัดไปที่เป็นคำแนะนำ",
+            "C": "ขัดกับคำแนะนำที่ตามมา",
+            "D": "ไม่ได้ช่วย และไม่ต่อกับประโยคถัดไป"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U14-DL1-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Then don't ask him.",
+            "B": "He's always right.",
+            "C": "It's still worth asking.",
+            "D": "I'm not sure either."
+          },
+          "key": "C",
+          "rationale_th": "ประโยคหลัง The worst he can say is no = ถามดูไม่เสียหาย",
+          "distractor_notes_th": {
+            "A": "ขัดกับประโยคหลัง",
+            "B": "ไม่เกี่ยว",
+            "D": "ขัดกับที่นีน่ากำลังให้กำลังใจ"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U14-DL1-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "That's a pity.",
+            "B": "I'm all ears.",
+            "C": "It's up to you.",
+            "D": "That really helps."
+          },
+          "key": "D",
+          "rationale_th": "โจขอบคุณ นีน่าตอบ Any time แปลว่าโจบอกว่าคำแนะนำช่วยได้",
+          "distractor_notes_th": {
+            "A": "ใช้เมื่อเสียดาย",
+            "B": "ใช้เมื่อพร้อมฟัง ไม่ใช่หลังได้คำแนะนำแล้ว",
+            "C": "ใช้ให้อีกฝ่ายเลือก"
+          },
+          "trick_th": "Thanks + ___ + ตอบ Any time → คำขอบคุณ/ชม",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U14-DL1-5",
+          "section": "conversation",
+          "question_type": "idiom",
+          "rule": "I1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "call it a day",
+            "B": "call it a night out",
+            "C": "make a day",
+            "D": "take a day"
+          },
+          "key": "A",
+          "rationale_th": "call it a day = พอแค่นี้สำหรับวันนี้ แล้วไปนอน",
+          "distractor_notes_th": {
+            "B": "ไม่ใช่สำนวน (night out = ออกไปเที่ยวกลางคืน)",
+            "C": "ไม่ใช่สำนวน",
+            "D": "take a day (off) = ลางาน ไม่เข้ากับ get some sleep"
+          },
+          "trick_th": "สำนวน I1: call it a day = เลิกทำงานวันนี้",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U14-DL2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Mai: So, where should we go for our class trip? We need to decide today.\nTon: [1] What are the options?\nMai: Kanchanaburi or the beach at Hua Hin.\nTon: Honestly, the beach is [2] I get sunburnt really easily.\nMai: [3] But most of the class voted for Hua Hin.\nTon: What if we go to Hua Hin but spend one day at the waterfall park nearby?\nMai: [4] That way, everyone gets something they like.\nTon: Great. Should we book the bus, or will the teacher do it?\nMai: [5] She said the class committee has to organise everything this year."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U14-DL2-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'm not going.",
+            "B": "Good idea.",
+            "C": "We went last week.",
+            "D": "Who are you?"
+          },
+          "key": "B",
+          "rationale_th": "ต้นตอบรับว่าต้องตัดสินใจวันนี้ แล้วถามตัวเลือก",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่ถามตัวเลือกต่อ",
+            "C": "ไม่เกี่ยว",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "ประโยคหลังช่อง (What are the options?) แสดงว่าร่วมมือ → ตอบรับ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U14-DL2-2",
+          "section": "conversation",
+          "question_type": "idiom",
+          "rule": "I1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "my favourite place.",
+            "B": "too cheap.",
+            "C": "not really my cup of tea.",
+            "D": "a cup of tea."
+          },
+          "key": "C",
+          "rationale_th": "ประโยคหลังบอกว่าผิวไหม้ง่าย แปลว่าไม่ชอบทะเล",
+          "distractor_notes_th": {
+            "A": "ขัดกับประโยคหลัง",
+            "B": "ไม่เกี่ยวกับผิวไหม้",
+            "D": "แปลสำนวนตรงตัว"
+          },
+          "trick_th": "สำนวน I1: not my cup of tea = ไม่ใช่สิ่งที่ชอบ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U14-DL2-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's wonderful.",
+            "B": "I'm all ears.",
+            "C": "Same to you.",
+            "D": "I understand."
+          },
+          "key": "D",
+          "rationale_th": "ไหมเห็นใจเรื่องผิวไหม้ แล้วบอกว่าแต่คนส่วนใหญ่เลือกหัวหิน",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เป็นเรื่องดี",
+            "B": "ใช้เมื่อพร้อมฟัง ไม่ได้แสดงความเห็นใจ",
+            "C": "ใช้ตอบคำอวยพร"
+          },
+          "trick_th": "ท่าที: เห็นใจก่อน แล้ว But ... (เสนออีกมุม)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U14-DL2-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's a great compromise.",
+            "B": "That's out of the question.",
+            "C": "I'd rather not.",
+            "D": "Let's call it a day."
+          },
+          "key": "A",
+          "rationale_th": "ไหมเห็นด้วย และบอกว่าแบบนี้ทุกคนได้สิ่งที่ชอบ",
+          "distractor_notes_th": {
+            "B": "ขัดกับ everyone gets something",
+            "C": "ปฏิเสธ ขัดกับประโยคหลัง",
+            "D": "จบการคุย ขัดกับที่คุยต่อ"
+          },
+          "trick_th": "ข้อเสนอแบบกลาง ๆ (What if...) + ประโยคหลังบอกข้อดี → ตอบรับ (compromise = ประนีประนอม)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U14-DL2-5",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The teacher will do it.",
+            "B": "I'm afraid we have to.",
+            "C": "It's up to you.",
+            "D": "No wonder."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคหลังบอกว่าครูให้คณะกรรมการห้องจัดทั้งหมด",
+          "distractor_notes_th": {
+            "A": "ขัดกับประโยคหลัง",
+            "C": "ประโยคหลังบอกชัดว่าต้องทำ ไม่ใช่แล้วแต่",
+            "D": "ใช้เมื่อเข้าใจเหตุผลของสิ่งที่เกิดขึ้นแล้ว"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U14-DL3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Customer: Excuse me, I ordered this jacket online, but it's much smaller than I expected.\nStaff: [1] Could I see your order number?\nCustomer: Sure, it's 4821.\nStaff: Thank you. It says here you ordered a size S. [2]\nCustomer: Oh, no wonder! I meant to order an M.\nStaff: [3] I can exchange it for an M right now, if we have one in stock.\nCustomer: That would be great. [4]\nStaff: You're lucky – this is the last one."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U14-DL3-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "You're welcome.",
+            "B": "Congratulations.",
+            "C": "I'm sorry to hear that.",
+            "D": "It's up to you."
+          },
+          "key": "C",
+          "rationale_th": "ลูกค้าบอกปัญหา พนักงานขอโทษ/เห็นใจ แล้วขอเลขคำสั่งซื้อ",
+          "distractor_notes_th": {
+            "A": "ตอบคำขอบคุณ",
+            "B": "ใช้กับข่าวดี",
+            "D": "ไม่ตรงกับสถานการณ์"
+          },
+          "trick_th": "ลูกค้าบอกปัญหา → พนักงานแสดงความเห็นใจก่อน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U14-DL3-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "The jacket is red.",
+            "B": "We don't sell jackets.",
+            "C": "Size S is our biggest size.",
+            "D": "Is that the size you wanted?"
+          },
+          "key": "D",
+          "rationale_th": "ลูกค้าตอบว่า no wonder! ตั้งใจสั่ง M พนักงานจึงถามเรื่องไซซ์",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยวกับไซซ์",
+            "B": "ขัดกับที่ลูกค้าซื้อเสื้อแจ็กเก็ตจากร้าน",
+            "C": "ขัดกับที่มีไซซ์ M"
+          },
+          "trick_th": "ดูคำตอบถัดไป (meant to order an M) → ช่องคือคำถามเรื่องไซซ์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U14-DL3-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "I3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "No problem.",
+            "B": "That's your fault.",
+            "C": "We can't help you.",
+            "D": "Never mind the jacket."
+          },
+          "key": "A",
+          "rationale_th": "พนักงานบอกว่าเปลี่ยนให้ได้ทันที",
+          "distractor_notes_th": {
+            "B": "ไม่สุภาพ และขัดกับการช่วยเปลี่ยน",
+            "C": "ขัดกับประโยคหลัง",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "ประโยคหลังช่องตัดสินคำตอบ อ่านต่ออีก 1 บรรทัดเสมอ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U14-DL3-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Can I pay by card?",
+            "B": "Do you have one?",
+            "C": "Is it on sale?",
+            "D": "Where is the toilet?"
+          },
+          "key": "B",
+          "rationale_th": "พนักงานตอบว่านี่เป็นตัวสุดท้าย แปลว่าลูกค้าถามว่ามีของไหม",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ได้พูดถึงการจ่ายเงิน",
+            "C": "คำตอบไม่ได้พูดถึงราคา",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "ช่องอยู่ก่อนคำตอบ → ดูคำตอบแล้วหาคำถามที่ได้คำตอบนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    }
+  ]
+}

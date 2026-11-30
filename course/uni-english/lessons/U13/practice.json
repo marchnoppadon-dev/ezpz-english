@@ -1,0 +1,414 @@
+{
+  "set_id": "UNI-U13-P",
+  "lesson": "U13",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U13-LA1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Night owls and early birds",
+          "body": "[1] Most of us know someone who jumps out of bed at 6 a.m. full of energy, and someone else who cannot think clearly before ten. For a long time, people believed the difference was simply a matter of habit or discipline. Night owls, in particular, were often described as lazy. Scientists now know that the story is more complicated.\n\n[2] Every person has an internal body clock that controls when they feel sleepy and when they feel alert. This clock follows a cycle of roughly 24 hours, but its timing varies from person to person. Researchers call a person's natural timing their chronotype. Early birds have clocks that run slightly ahead, so they feel tired early in the evening and wake up easily. Night owls have clocks that run behind, which makes it hard for them to fall asleep before midnight. In other words, an early bird and a night owl may both sleep for eight hours; they simply prefer to do it at different times.\n\n[3] Chronotype is partly decided by our genes. A large study of nearly 700,000 people found more than 300 genetic differences linked to being a morning or evening person. Age also plays a role. Young children tend to be early birds, but during the teenage years most people's clocks shift later. This change usually reaches its peak at around the age of 20, after which people slowly become earlier again.\n\n[4] This explains a problem that many parents and teachers notice: teenagers who stay awake late and struggle to get up for school. According to sleep researchers, these students are not simply being difficult. Their bodies are telling them to sleep later. When school starts early, they may lose one or two hours of sleep every night, which can affect their mood, memory and ability to concentrate. When some secondary schools in other countries tried starting the school day an hour later, the number of students who were absent because of illness fell noticeably.\n\n[5] Being a night owl in a world designed for early birds can have other costs. Some studies have found that people whose daily schedules do not match their body clocks are more likely to feel tired and stressed. Scientists sometimes call this \"social jet lag,\" because the effect is similar to flying across time zones every week. Night owls who work early shifts, such as nurses and bus drivers, often report the highest levels of tiredness.\n\n[6] So what can night owls do? Experts suggest getting plenty of daylight in the morning, which helps move the body clock earlier, and avoiding bright screens late at night. Keeping the same sleep and wake times every day, even at weekends, also helps, and so does avoiding coffee and tea late in the afternoon.These steps will not turn a night owl into an early bird, but they can make the difference between the two much smaller.\n\n[7] Perhaps the most important change, however, is in how we think about sleep. Being a night owl is not a sign of laziness; it is simply one of the many ways human bodies differ."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U13-LA1-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "L2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Differences in sleep timing are natural, not a sign of laziness.",
+            "B": "Teenagers should go to bed before ten.",
+            "C": "Early birds are healthier than night owls.",
+            "D": "Social jet lag is caused by flying abroad."
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้าแรกตั้งคำถามว่าคนนอนดึกขี้เกียจจริงไหม และย่อหน้าสุดท้ายสรุปว่าไม่ใช่ เป็นความต่างตามธรรมชาติ",
+          "distractor_notes_th": {
+            "B": "ไม่ได้เป็นข้อเสนอหลัก",
+            "C": "ไม่ได้สรุปแบบนั้น",
+            "D": "social jet lag เป็นแค่การเปรียบเทียบ"
+          },
+          "trick_th": "บทความยาว: ใจความหลักอยู่ย่อหน้าแรก + ย่อหน้าสุดท้าย ตัวลวงคือรายละเอียดของย่อหน้าเดียว",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main idea of the passage?"
+        },
+        {
+          "item_id": "UNI-U13-LA1-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "A type of sleeping pill",
+            "B": "A person's natural timing for sleep and alertness",
+            "C": "A habit people can easily change",
+            "D": "A 24-hour work schedule"
+          },
+          "key": "B",
+          "rationale_th": "Researchers call a person's natural timing their chronotype",
+          "distractor_notes_th": {
+            "A": "ไม่ได้พูดถึงยา",
+            "C": "บทความบอกว่าไม่ใช่แค่นิสัย",
+            "D": "ไม่ใช่ตารางงาน"
+          },
+          "trick_th": "คำถามบอกย่อหน้า → ไปที่ย่อหน้า 2 หาคำว่า chronotype",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to paragraph 2, what is a chronotype?"
+        },
+        {
+          "item_id": "UNI-U13-LA1-3",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Around 10",
+            "B": "Around 40",
+            "C": "Around 20",
+            "D": "Around 68"
+          },
+          "key": "C",
+          "rationale_th": "This change usually reaches its peak at around the age of 20",
+          "distractor_notes_th": {
+            "A": "เด็กเล็กมักตื่นเช้า",
+            "B": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึงในบทความนี้"
+          },
+          "trick_th": "scan หา age ในย่อหน้า 3",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, at about what age are people's body clocks latest?"
+        },
+        {
+          "item_id": "UNI-U13-LA1-4",
+          "section": "reading",
+          "question_type": "paragraph_function",
+          "rule": "L3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Paragraph 2",
+            "B": "Paragraph 5",
+            "C": "Paragraph 6",
+            "D": "Paragraph 4"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า 4 พูดถึงวัยรุ่นที่ตื่นไปโรงเรียนยาก",
+          "distractor_notes_th": {
+            "A": "อธิบายนาฬิกาชีวิตทั่วไป",
+            "B": "พูดถึง social jet lag",
+            "C": "พูดถึงวิธีแก้"
+          },
+          "trick_th": "ใช้โน้ตใจความรายย่อหน้าตอบ ไม่ต้องอ่านใหม่ทั้งหมด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which paragraph explains why teenagers find it hard to wake up for school?"
+        },
+        {
+          "item_id": "UNI-U13-LA1-5",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "L6",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "tiredness caused by a schedule that does not match one's body clock",
+            "B": "a health problem that only airline pilots have",
+            "C": "a type of social media used at night",
+            "D": "the time difference between two countries"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า 5 อธิบายว่าคนที่ตารางชีวิตไม่ตรงกับนาฬิกาชีวิตจะเหนื่อยเหมือนบินข้ามเขตเวลา",
+          "distractor_notes_th": {
+            "B": "เป็นแค่การเปรียบเทียบ",
+            "C": "ไม่เกี่ยว",
+            "D": "เป็นสิ่งที่ถูกนำมาเปรียบ ไม่ใช่ความหมาย"
+          },
+          "trick_th": "ความหมายอยู่ในประโยคก่อนหน้า (because the effect is similar to...)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 5, \"social jet lag\" refers to"
+        },
+        {
+          "item_id": "UNI-U13-LA1-6",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "It turns night owls into early birds.",
+            "B": "It can help night owls feel sleepy earlier at night.",
+            "C": "It is bad for teenagers.",
+            "D": "It makes social jet lag worse."
+          },
+          "key": "B",
+          "rationale_th": "daylight in the morning helps move the body clock earlier แต่ These steps will not turn a night owl into an early bird",
+          "distractor_notes_th": {
+            "A": "บทความบอกว่าทำไม่ได้",
+            "C": "ไม่มีหลักฐาน",
+            "D": "ขัดกับคำแนะนำ"
+          },
+          "trick_th": "อนุมาน: ระวังตัวเลือกที่เกินจริง (turns ... into) ซึ่งบทความปฏิเสธไว้",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about getting daylight in the morning?"
+        },
+        {
+          "item_id": "UNI-U13-LA1-7",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "L4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Critical",
+            "B": "Amused",
+            "C": "Understanding",
+            "D": "Uninterested"
+          },
+          "key": "C",
+          "rationale_th": "ผู้เขียนอธิบายว่าคนนอนดึกไม่ได้ขี้เกียจ และจบว่าเป็นความต่างตามธรรมชาติ",
+          "distractor_notes_th": {
+            "A": "ผู้เขียนแย้งมุมมองที่ตำหนิ",
+            "B": "ไม่มีน้ำเสียงขบขัน",
+            "D": "เขียนอธิบายละเอียด"
+          },
+          "trick_th": "ทัศนคติ: ดูประโยคสุดท้าย (not a sign of laziness) และคำที่ผู้เขียนเลือก",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's attitude toward night owls?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U13-LA2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Old crafts, new buyers",
+          "body": "[1] In a small village in Nan province, 68-year-old Bua Kham sits at a wooden loom, weaving a pattern her grandmother taught her more than fifty years ago. Each piece of cloth takes her about two weeks to finish, and its deep blue colour and tiny diamond-shaped patterns are very difficult to copy by machine. Until recently, she sold only a few pieces a year to visitors who happened to pass through the village. Today, her work is bought by customers as far away as Bangkok and Tokyo.\n\n[2] The change came when her granddaughter, Ploy, a university student studying design, started posting short videos of Bua Kham at work on social media. The videos showed every step of the process, from dyeing the cotton with plants to weaving the final pattern. Within three months, the account had more than 50,000 followers, and orders began arriving faster than Bua Kham could weave. Many viewers wrote that they had never realised how much work went into a single piece of cloth.\n\n[3] Their story is not unusual. Across Thailand, young people are using online platforms to give traditional crafts a new life. Silverwork from Chiang Mai, pottery from Ratchaburi and basketry from the northeast are all finding new buyers online. For many craftspeople, who once depended on middlemen and tourist shops, selling directly to customers means they can keep a much larger share of the price. Some young sellers also run online workshops, teaching viewers to make simple baskets or bowls at home.\n\n[4] However, success online brings its own problems. Handmade products cannot be produced quickly, and some sellers have felt pressure to speed up their work or use cheaper materials. Ploy admits that her grandmother once worked late into the night for several weeks to finish orders, which left her exhausted. \"We had to learn to say no,\" Ploy says. \"Now we take only a limited number of orders each month, and customers know they have to wait.\" Several other craft groups now share their production times openly, so that buyers understand why a handmade item cannot arrive the next day.\n\n[5] Another challenge is copying. Once a pattern becomes popular online, factory-made copies can appear within weeks, often at a fraction of the price. Some groups of weavers have responded by telling the story behind each design, so that buyers understand what makes the original special. Others have tried to register their designs officially, although the process can be slow and expensive for small village groups.\n\n[6] Despite these difficulties, Ploy believes the internet has done more good than harm. Three teenagers in the village have started learning to weave from Bua Kham, something that seemed unlikely only a few years ago. Bua Kham now spends two afternoons a week teaching them, and she says it is the part of her new life that makes her happiest. \"Young people left because there was no future in weaving,\" Ploy says. \"Now they can see that there is.\""
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U13-LA2-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "L2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "How to weave cotton cloth by hand at home, step by step",
+            "B": "Why young people are leaving their villages for city jobs",
+            "C": "The history of silverwork in Chiang Mai over three centuries",
+            "D": "How social media is helping traditional crafts, along with the problems it brings"
+          },
+          "key": "D",
+          "rationale_th": "บทความเล่าเรื่องการขายงานหัตถกรรมทางออนไลน์ ทั้งข้อดี (ย่อหน้า 2–3) และปัญหา (ย่อหน้า 4–5)",
+          "distractor_notes_th": {
+            "A": "เป็นแค่รายละเอียด",
+            "B": "เป็นแค่เรื่องในย่อหน้าสุดท้าย",
+            "C": "เป็นแค่ตัวอย่างหนึ่ง"
+          },
+          "trick_th": "ใจความหลักต้องครอบคลุมทั้งข้อดีและข้อเสียที่บทความพูด",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the passage mainly about?"
+        },
+        {
+          "item_id": "UNI-U13-LA2-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "She now sells to buyers in other cities and countries.",
+            "B": "She stopped selling her cloth.",
+            "C": "She sells only to tourists in the village.",
+            "D": "She sells only to factories."
+          },
+          "key": "A",
+          "rationale_th": "Today, her work is bought by customers as far away as Bangkok and Tokyo",
+          "distractor_notes_th": {
+            "B": "ขัดกับบทความ",
+            "C": "เป็นแบบเดิมก่อนมีวิดีโอ",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "เทียบ Until recently (เดิม) กับ Today (ตอนนี้) ในย่อหน้าแรก",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "How did Bua Kham's customers change?"
+        },
+        {
+          "item_id": "UNI-U13-LA2-3",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To compare their prices",
+            "B": "To show that the same change is happening in other crafts",
+            "C": "To explain how they are made",
+            "D": "To show that they are more popular than weaving"
+          },
+          "key": "B",
+          "rationale_th": "ประโยคแรกของย่อหน้า: Their story is not unusual แล้วยกตัวอย่างงานอื่น",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เทียบราคา",
+            "C": "ไม่ได้อธิบายวิธีทำ",
+            "D": "ไม่ได้เทียบความนิยม"
+          },
+          "trick_th": "Why mention X? → ดูประโยคแรกของย่อหน้า (not unusual = เกิดที่อื่นด้วย)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention silverwork, pottery and basketry in paragraph 3?"
+        },
+        {
+          "item_id": "UNI-U13-LA2-4",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "L6",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "customers who buy crafts online",
+            "B": "craftspeople who teach weaving classes",
+            "C": "people who buy from craftspeople and sell to customers",
+            "D": "workers in large clothing factories"
+          },
+          "key": "C",
+          "rationale_th": "selling directly ... keep a much larger share แปลว่าเดิมมีคนกลางรับซื้อไปขายต่อ",
+          "distractor_notes_th": {
+            "A": "ลูกค้าเป็นปลายทาง",
+            "B": "ไม่เกี่ยว",
+            "D": "ไม่เกี่ยว"
+          },
+          "trick_th": "เดาจากคำตรงข้ามในประโยค: depended on middlemen ↔ selling directly",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 3, the word \"middlemen\" refers to"
+        },
+        {
+          "item_id": "UNI-U13-LA2-5",
+          "section": "reading",
+          "question_type": "paragraph_function",
+          "rule": "L3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Paragraph 3",
+            "B": "Paragraph 4",
+            "C": "Paragraph 6",
+            "D": "Paragraph 5"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้า 5 ขึ้นต้น Another challenge is copying",
+          "distractor_notes_th": {
+            "A": "พูดถึงการขายออนไลน์",
+            "B": "พูดถึงแรงกดดันให้ผลิตเร็ว",
+            "C": "พูดถึงคนรุ่นใหม่"
+          },
+          "trick_th": "ใช้โน้ตรายย่อหน้า: คำแรกของย่อหน้า (Another challenge) บอกเรื่อง",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which paragraph describes the problem of fake copies?"
+        },
+        {
+          "item_id": "UNI-U13-LA2-6",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To limit the number of orders they accept",
+            "B": "To use cheaper materials for each product",
+            "C": "To hire workers from a nearby factory",
+            "D": "To stop posting videos on social media"
+          },
+          "key": "A",
+          "rationale_th": "We had to learn to say no ... we take only a limited number of orders each month",
+          "distractor_notes_th": {
+            "B": "บทความบอกว่าบางคนทำแบบนี้ แต่ไม่ใช่พวกเธอ",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "scan หาคำพูดของพลอยในย่อหน้า 4",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What did Ploy and her grandmother learn from working too hard?"
+        },
+        {
+          "item_id": "UNI-U13-LA2-7",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "L4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Completely negative about it",
+            "B": "Positive, although she sees some problems",
+            "C": "Worried and regretful about it",
+            "D": "Uninterested in selling online"
+          },
+          "key": "B",
+          "rationale_th": "Despite these difficulties, Ploy believes the internet has done more good than harm",
+          "distractor_notes_th": {
+            "A": "ขัดกับ more good than harm",
+            "C": "ไม่ได้เสียใจ",
+            "D": "เธอทำเองและพูดถึงอย่างกระตือรือร้น"
+          },
+          "trick_th": "Despite + ปัญหา + ประโยคหลักบวก → ทัศนคติบวกแบบมีข้อสังเกต",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is Ploy's overall attitude toward selling crafts online?"
+        }
+      ]
+    }
+  ]
+}

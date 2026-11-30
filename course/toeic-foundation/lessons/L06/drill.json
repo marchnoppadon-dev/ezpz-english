@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L06-D",
+  "lesson": "L06",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังแล้วเลือกความหมาย",
+      "prompt_th": "คำที่ได้ยินในประโยคแปลว่าอะไร",
+      "instructions_th": "ฟังประโยคเรื่องงานในออฟฟิศ แล้วเลือกความหมายของคำหลัก ตัวเลือกอีกตัวคือความหมายของคำที่หน้าตาหรือเสียงคล้ายกัน",
+      "items": [
+        {"id": "FND-L06-D01", "accent": "US", "text": "The meeting has been postponed until Friday.", "answer": "เลื่อนออกไป", "other": "ยกเลิก"},
+        {"id": "FND-L06-D02", "accent": "UK", "text": "Please keep your receipt for the refund.", "answer": "ใบเสร็จ", "other": "สูตรอาหาร"},
+        {"id": "FND-L06-D03", "accent": "AU", "text": "Could you forward this email to the sales team?", "answer": "ส่งต่อ", "other": "ตอบกลับ"},
+        {"id": "FND-L06-D04", "accent": "CA", "text": "The manager approved my travel request.", "answer": "อนุมัติ", "other": "สมัคร"},
+        {"id": "FND-L06-D05", "accent": "US", "text": "Here is the agenda for tomorrow's meeting.", "answer": "วาระการประชุม", "other": "บันทึกการประชุม"},
+        {"id": "FND-L06-D06", "accent": "UK", "text": "The copier on this floor is out of order.", "answer": "เสีย ใช้ไม่ได้", "other": "เรียงตามลำดับ"},
+        {"id": "FND-L06-D07", "accent": "AU", "text": "Ms. Ito will chair the budget meeting.", "answer": "เป็นประธาน", "other": "จัดเก้าอี้"},
+        {"id": "FND-L06-D08", "accent": "CA", "text": "Please confirm your appointment by phone.", "answer": "ยืนยัน", "other": "ทำตามกฎ"},
+        {"id": "FND-L06-D09", "accent": "US", "text": "Your travel costs will be reimbursed next month.", "answer": "ได้เงินคืน", "other": "ถูกปรับ"},
+        {"id": "FND-L06-D10", "accent": "UK", "text": "Mr. Chan took the minutes during the meeting.", "answer": "บันทึกการประชุม", "other": "นาทีเวลา"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: วลีในออฟฟิศ",
+      "instructions_th": "ฟังประโยคแล้วพิมพ์คำที่หายไป (1-3 คำ) จำเป็นวลีจะใช้ได้ทั้ง Part 2-7",
+      "items": [
+        {"id": "FND-L06-D11", "accent": "CA", "text": "Please fill in this form before your interview.", "gap": "Please ______ this form before your interview.", "answer": "fill in", "note_th": "fill in a form = กรอกแบบฟอร์ม"},
+        {"id": "FND-L06-D12", "accent": "US", "text": "I'd like to book a meeting room for Monday.", "gap": "I'd like to ______ a meeting room for Monday.", "answer": "book", "note_th": "book a room = จองห้อง"},
+        {"id": "FND-L06-D13", "accent": "UK", "text": "We need to meet the deadline this week.", "gap": "We need to ______ this week.", "answer": "meet the deadline", "note_th": "meet a deadline = ทำทันกำหนดส่ง"},
+        {"id": "FND-L06-D14", "accent": "AU", "text": "Please sign in at the front desk.", "gap": "Please ______ at the front desk.", "answer": "sign in", "note_th": "sign in = ลงชื่อเข้า"},
+        {"id": "FND-L06-D15", "accent": "CA", "text": "Visitors must show their ID badges.", "gap": "Visitors must show their ______.", "answer": "id badges", "note_th": "ID badge = บัตรประจำตัว"},
+        {"id": "FND-L06-D16", "accent": "US", "text": "Please submit the report by Friday.", "gap": "Please ______ the report by Friday.", "answer": "submit", "note_th": "submit = ส่งงาน (ใช้กับ by + เส้นตาย)"},
+        {"id": "FND-L06-D17", "accent": "UK", "text": "The elevator is closed for maintenance.", "gap": "The elevator is closed for ______.", "answer": "maintenance", "note_th": "maintenance = การซ่อมบำรุง"},
+        {"id": "FND-L06-D18", "accent": "AU", "text": "Could you refill the paper tray?", "gap": "Could you ______ the paper tray?", "answer": "refill", "note_th": "refill = เติม"},
+        {"id": "FND-L06-D19", "accent": "CA", "text": "Please turn off your phones during the presentation.", "gap": "Please ______ your phones during the presentation.", "answer": "turn off", "note_th": "turn off = ปิด"},
+        {"id": "FND-L06-D20", "accent": "US", "text": "The new employee orientation starts at nine.", "gap": "The new employee ______ starts at nine.", "answer": "orientation", "note_th": "orientation = การปฐมนิเทศ"}
+      ]
+    }
+  ]
+}

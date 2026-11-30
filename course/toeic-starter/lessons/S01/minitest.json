@@ -1,0 +1,234 @@
+{
+  "set_id": "STR-S01-M",
+  "lesson": "S01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "STR-S01-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B1",
+      "stem": "It ______ 9 o'clock now.",
+      "options": {
+        "A": "are",
+        "B": "am",
+        "C": "is",
+        "D": "be"
+      },
+      "key": "C",
+      "rationale_th": "it ใช้ is",
+      "distractor_notes_th": {
+        "A": "are ใช้กับพหูพจน์",
+        "B": "am ใช้กับ I",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "it → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B1",
+      "stem": "They ______ my new co-workers.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "they ใช้ are",
+      "distractor_notes_th": {
+        "B": "is ใช้กับเอกพจน์",
+        "C": "am ใช้กับ I",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "they → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B2",
+      "stem": "I ______ late today. I'm on time.",
+      "options": {
+        "A": "am",
+        "B": "isn't",
+        "C": "aren't",
+        "D": "am not"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังบอกว่ามาตรงเวลา จึงเป็นปฏิเสธ ประธาน I ใช้ am not",
+      "distractor_notes_th": {
+        "A": "am = มาสาย ขัดกับ on time",
+        "B": "isn't ใช้กับ he / she / it",
+        "C": "aren't ใช้กับพหูพจน์"
+      },
+      "trick_th": "ดูประโยคถัดไปก่อนว่าบอกเล่าหรือปฏิเสธ I → am not",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B3",
+      "stem": "______ the bank open on Saturday?",
+      "options": {
+        "A": "Are",
+        "B": "Is",
+        "C": "Am",
+        "D": "Do"
+      },
+      "key": "B",
+      "rationale_th": "the bank เป็นเอกพจน์ คำถามใช้ Is",
+      "distractor_notes_th": {
+        "A": "Are ใช้กับพหูพจน์",
+        "C": "Am ใช้กับ I",
+        "D": "Do ใช้กับกริยาแท้ แต่ open ในที่นี้เป็นคำคุณศัพท์"
+      },
+      "trick_th": "หลังประธานเป็นคำคุณศัพท์ (open) → ใช้ to be ไม่ใช่ Do",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "My boss and I ______ at the airport now.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "My boss and I = 2 คน ใช้ are",
+      "distractor_notes_th": {
+        "B": "is ใช้กับคนเดียว",
+        "C": "am ใช้กับ I คนเดียว",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "... and I = หลายคน → are อย่าดูแค่คำว่า I",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_people",
+      "rule": "B5",
+      "stem": "Hello, I ______ Ken. Nice to meet you.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "C",
+      "rationale_th": "I ใช้ am",
+      "distractor_notes_th": {
+        "A": "is ใช้กับ he / she / it",
+        "B": "are ใช้กับ you / we / they",
+        "D": "be ไม่ผัน"
+      },
+      "trick_th": "I → am",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B3",
+      "stem": "A: Are you a student?\nB: No, ______. I'm a nurse.",
+      "options": {
+        "A": "I amn't",
+        "B": "I'm not",
+        "C": "I isn't",
+        "D": "I don't"
+      },
+      "key": "B",
+      "rationale_th": "ตอบปฏิเสธกับ Are you ใช้ No, I'm not",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูป amn't",
+        "C": "isn't ใช้กับ he / she / it",
+        "D": "don't ใช้ตอบคำถาม Do you"
+      },
+      "trick_th": "I + am not → I'm not (ไม่มี amn't)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S01-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_people",
+      "rule": "B4",
+      "stem": "The new printers ______ very fast.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "isn't",
+        "D": "are"
+      },
+      "key": "D",
+      "rationale_th": "printers เป็นพหูพจน์ ใช้ are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "B": "am ใช้กับ I",
+        "C": "isn't เป็นเอกพจน์"
+      },
+      "trick_th": "คำนามลงท้าย -s → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

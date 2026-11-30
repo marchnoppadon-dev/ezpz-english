@@ -1,0 +1,332 @@
+{
+  "set_id": "KRU-K09-P",
+  "lesson": "K09",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice: 2 passages, 10 items, explanation after each item",
+  "part": 7,
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "sets": [
+    {
+      "group_id": "KRU-K09-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Using the First Language in English Classes",
+          "body": "For many years, teachers of English were told to avoid the students' first language (L1) completely. The idea was that every minute of L1 use took time away from English. More recent research, however, has challenged this \"English-only\" rule. Studies of EFL classrooms show that careful use of the L1 can help learners understand difficult grammar points, reduce anxiety and save time when giving complex instructions.\n\nThis does not mean that the L1 should replace English. Researchers such as Cook argue that the key question is not whether to use the L1, but when and why. Using Thai to explain an abstract grammar rule may be efficient; using Thai to chat about the weekend wastes a valuable chance to practise English. Teachers are therefore encouraged to plan their L1 use, keeping it short and purposeful.\n\nCritics warn that once teachers start using the L1, it is easy to rely on it too much, especially with low-level classes. For this reason, some schools set a simple target, such as keeping at least 80 percent of classroom talk in English."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KRU-K09-P01",
+          "section": "reading",
+          "question_type": "main_idea",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Teachers should never use Thai in English lessons.",
+            "B": "Grammar should always be explained in Thai.",
+            "C": "Planned, limited use of the L1 can support English learning.",
+            "D": "Low-level classes learn best when taught in Thai only."
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า 1–2 บอกว่าใช้ภาษาแม่อย่างมีแผนช่วยได้ ย่อหน้า 3 เตือนไม่ให้ใช้มากเกินไป",
+          "distractor_notes_th": {
+            "A": "ขัดกับข้อมูลวิจัยในย่อหน้าแรก",
+            "B": "บอกแค่ว่าอาจมีประสิทธิภาพ ไม่ใช่ always",
+            "D": "ขัดกับคำเตือนในย่อหน้าสุดท้าย"
+          },
+          "trick_th": "main idea = ประโยคที่ครอบคลุมทุกย่อหน้า ตัดตัวเลือกที่มี never / always",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main idea of the passage?"
+        },
+        {
+          "item_id": "KRU-K09-P02",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "It gives students more time to chat with friends.",
+            "B": "It can reduce anxiety and clarify difficult grammar.",
+            "C": "It improves their pronunciation of English.",
+            "D": "It removes the need for English practice."
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้าแรก: help learners understand difficult grammar points, reduce anxiety",
+          "distractor_notes_th": {
+            "A": "บทความบอกว่าการคุยเล่นเป็นการเสียโอกาส",
+            "C": "ไม่ได้พูดถึงการออกเสียง",
+            "D": "ขัดกับ should not replace English"
+          },
+          "trick_th": "หา paraphrase: understand difficult grammar → clarify",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, how can the L1 help learners?"
+        },
+        {
+          "item_id": "KRU-K09-P03",
+          "section": "reading",
+          "question_type": "vocab_in_context",
+          "rule": "RD4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "supported",
+            "B": "explained",
+            "C": "questioned",
+            "D": "ignored"
+          },
+          "key": "C",
+          "rationale_th": "research has challenged this rule = งานวิจัยตั้งคำถาม/โต้แย้งกฎนี้",
+          "distractor_notes_th": {
+            "A": "ความหมายตรงข้าม",
+            "B": "ไม่เข้ากับบริบท",
+            "D": "ไม่เข้ากับบริบท"
+          },
+          "trick_th": "however + challenged → โต้แย้ง",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The word \"challenged\" in the first paragraph is closest in meaning to ______."
+        },
+        {
+          "item_id": "KRU-K09-P04",
+          "section": "reading",
+          "question_type": "writer_purpose",
+          "rule": "RD3",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "To suggest a good topic for speaking lessons",
+            "B": "To show a use of the L1 that wastes practice time",
+            "C": "To prove that students prefer Thai to English",
+            "D": "To explain why English-only rules are popular"
+          },
+          "key": "B",
+          "rationale_th": "ยกมาเป็นตัวอย่างการใช้ภาษาแม่ที่ wastes a valuable chance to practise English",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เสนอหัวข้อการพูด",
+            "C": "ไม่ได้พูดถึงความชอบของนักเรียน",
+            "D": "ไม่ได้อธิบายความนิยมของกฎ"
+          },
+          "trick_th": "Why does the writer mention X → ดูประโยคที่ X อยู่ว่าใช้เป็นตัวอย่างของอะไร",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention chatting about the weekend?"
+        },
+        {
+          "item_id": "KRU-K09-P05",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "To stop teachers relying too much on the L1",
+            "B": "To limit the amount of homework given",
+            "C": "To measure students' test scores",
+            "D": "To increase the use of Thai in class"
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้าสุดท้าย: easy to rely on it too much ... For this reason ... 80 percent",
+          "distractor_notes_th": {
+            "B": "ไม่เกี่ยวกับการบ้าน",
+            "C": "ไม่เกี่ยวกับคะแนนสอบ",
+            "D": "ตรงข้าม เป้าหมายคือใช้อังกฤษ 80%"
+          },
+          "trick_th": "For this reason → ย้อนดูประโยคก่อนหน้า",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the purpose of the \"80 percent\" target?"
+        }
+      ]
+    },
+    {
+      "group_id": "KRU-K09-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Peer Feedback in Writing Classes",
+          "body": "In many writing classes, the teacher is the only person who reads and comments on students' drafts. Peer feedback, in which students read and respond to each other's writing, offers an alternative. Supporters point out that it gives writers a real audience and helps reviewers notice problems in their own work.\n\nHowever, peer feedback does not work automatically. Students often feel unsure about commenting on a classmate's work, and many give only general praise such as \"Good job.\" Research suggests that training makes a significant difference. When students practise with a simple checklist (for example, \"Is the main idea clear?\" and \"Does each paragraph have one topic?\"), their comments become more specific and useful.\n\nTeachers should also remember that peer feedback is a complement to, not a substitute for, teacher feedback. Learners still need an expert to point out errors that their peers cannot see."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KRU-K09-P06",
+          "section": "reading",
+          "question_type": "main_idea",
+          "rule": "RD1",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Peer feedback should replace teacher feedback in writing classes.",
+            "B": "Peer feedback is useful when students are trained and teachers stay involved.",
+            "C": "Students dislike reading their classmates' writing in class.",
+            "D": "Checklists make writing classes far too difficult for students."
+          },
+          "key": "B",
+          "rationale_th": "ข้อดี (ย่อหน้า 1) + ต้องฝึก (ย่อหน้า 2) + ยังต้องมีครู (ย่อหน้า 3)",
+          "distractor_notes_th": {
+            "A": "ขัดกับ not a substitute for",
+            "C": "บอกว่าไม่มั่นใจ ไม่ใช่ไม่ชอบ",
+            "D": "ขัดกับที่ checklist ช่วยให้ดีขึ้น"
+          },
+          "trick_th": "รวมใจความทั้ง 3 ย่อหน้า",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the main idea of the passage?"
+        },
+        {
+          "item_id": "KRU-K09-P07",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "Students often give only general praise.",
+            "B": "Students' drafts are usually far too long.",
+            "C": "Teachers have no time to train students.",
+            "D": "Checklists are too expensive to produce."
+          },
+          "key": "A",
+          "rationale_th": "ย่อหน้า 2: many give only general praise such as \"Good job.\"",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "problem → ไปที่ย่อหน้า However",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What problem with peer feedback is mentioned?"
+        },
+        {
+          "item_id": "KRU-K09-P08",
+          "section": "reading",
+          "question_type": "vocab_in_context",
+          "rule": "RD4",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "something that replaces another thing",
+            "B": "a polite comment that praises someone",
+            "C": "a complete piece of student writing",
+            "D": "something that adds to another thing"
+          },
+          "key": "D",
+          "rationale_th": "complement to, not a substitute for = สิ่งที่เสริม ไม่ใช่สิ่งที่แทน",
+          "distractor_notes_th": {
+            "A": "ตรงข้ามกับ complement (คือ substitute)",
+            "B": "เป็นความหมายของ compliment (สะกดต่าง)",
+            "C": "ไม่ใช่ความหมายของคำนี้"
+          },
+          "trick_th": "complement (เสริม) ≠ compliment (คำชม)",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "The word \"complement\" in the last paragraph means ______."
+        },
+        {
+          "item_id": "KRU-K09-P09",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "RD3",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "completely negative",
+            "B": "angry and critical",
+            "C": "uninterested",
+            "D": "cautiously positive"
+          },
+          "key": "D",
+          "rationale_th": "เห็นข้อดีแต่บอกเงื่อนไข (ต้องฝึก ต้องมีครู) = บวกอย่างระมัดระวัง",
+          "distractor_notes_th": {
+            "A": "ผู้เขียนเห็นข้อดี",
+            "B": "ไม่มีน้ำเสียงโกรธ",
+            "C": "ผู้เขียนให้รายละเอียดและข้อแนะนำ"
+          },
+          "trick_th": "เห็นด้วย + However + ข้อควรระวัง → cautiously positive",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's attitude towards peer feedback?"
+        },
+        {
+          "item_id": "KRU-K09-P10",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "education",
+          "options": {
+            "A": "give more specific comments",
+            "B": "finish their essays faster",
+            "C": "avoid reading others' work",
+            "D": "get higher grades automatically"
+          },
+          "key": "A",
+          "rationale_th": "their comments become more specific and useful",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึงความเร็ว",
+            "C": "ตรงข้าม checklist ใช้ตอนอ่านงานเพื่อน",
+            "D": "ไม่ได้กล่าวถึงเกรด"
+          },
+          "trick_th": "checklist → ดูประโยคถัดจากคำนี้",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, a checklist helps students ______."
+        }
+      ]
+    }
+  ]
+}

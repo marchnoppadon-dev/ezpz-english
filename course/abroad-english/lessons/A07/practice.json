@@ -1,0 +1,330 @@
+{
+  "set_id": "ABR-A07-P",
+  "lesson": "A07",
+  "part": 4,
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "practice: each recording can be replayed, transcript after answering",
+  "audio": {
+    "start_number": 1,
+    "gap_after_question_sec": 8,
+    "gap_after_graphic_question_sec": 12
+  },
+  "talks": [
+    {
+      "talk_id": "ABR-A07-PT01",
+      "talk_type": "announcement",
+      "domain": "education",
+      "speaker": {
+        "gender": "F",
+        "accent": "UK"
+      },
+      "script": [
+        "Welcome to the university library. The main building is open from eight a.m. to ten p.m. on weekdays, and from ten a.m. to six p.m. at weekends.",
+        "You can borrow up to twelve books at a time. Most books can be kept for three weeks, but short-loan books must be returned within two days.",
+        "If you return a book late, the fine is fifty pence per day. Sorry, I mean per book, per day.",
+        "Group study rooms can be booked online, up to a week in advance."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-PT01-1",
+          "section": "listening",
+          "question_type": "time",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "10 p.m.",
+            "B": "8 p.m.",
+            "C": "6 p.m.",
+            "D": "midnight"
+          },
+          "key": "A",
+          "rationale_th": "open from eight a.m. to ten p.m. on weekdays",
+          "distractor_notes_th": {
+            "B": "เวลาเปิด",
+            "C": "เวลาปิดวันหยุด",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "weekdays vs weekends → ฟังให้ตรงวัน",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What time does the library close on weekdays?"
+        },
+        {
+          "item_id": "ABR-A07-PT01-2",
+          "section": "listening",
+          "question_type": "duration",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "two days",
+            "B": "one week",
+            "C": "three weeks",
+            "D": "twelve days"
+          },
+          "key": "A",
+          "rationale_th": "short-loan books must be returned within two days",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "หนังสือทั่วไป",
+            "D": "12 คือจำนวนเล่ม"
+          },
+          "trick_th": "short-loan → ฟังหลัง but",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How long can short-loan books be kept?"
+        },
+        {
+          "item_id": "ABR-A07-PT01-3",
+          "section": "listening",
+          "question_type": "method",
+          "rule": "LN3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "at the front desk, on the day",
+            "B": "by phoning the library office",
+            "C": "online, up to a week ahead",
+            "D": "by emailing their own tutor"
+          },
+          "key": "C",
+          "rationale_th": "booked online, up to a week in advance",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "How → ฟังวิธี (online)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How can students book a group study room?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A07-PT02",
+      "talk_type": "announcement",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "AU"
+      },
+      "script": [
+        "Hi, I'm Sam from the accommodation office. First-year students are guaranteed a room in a hall of residence.",
+        "Single rooms cost two hundred and fifteen dollars a week, and that includes electricity and internet. Shared rooms are a hundred and sixty dollars.",
+        "Applications open on the first of March and close on the thirtieth of April.",
+        "If you have a disability or medical condition, please contact us before you apply, so we can find a suitable room."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-PT02-1",
+          "section": "listening",
+          "question_type": "price",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "$250",
+            "B": "$215",
+            "C": "$160",
+            "D": "$115"
+          },
+          "key": "B",
+          "rationale_th": "Single rooms cost two hundred and fifteen dollars a week",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ห้องรวม",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "single vs shared → ฟังให้ตรงประเภท",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How much does a single room cost per week?"
+        },
+        {
+          "item_id": "ABR-A07-PT02-2",
+          "section": "listening",
+          "question_type": "date",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "1 March",
+            "B": "13 April",
+            "C": "30 April",
+            "D": "30 March"
+          },
+          "key": "C",
+          "rationale_th": "close on the thirtieth of April",
+          "distractor_notes_th": {
+            "A": "วันเปิดรับ",
+            "B": "thirteenth ≠ thirtieth",
+            "D": "เดือนผิด"
+          },
+          "trick_th": "open vs close → ฟังคำว่า close",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "When do applications close?"
+        },
+        {
+          "item_id": "ABR-A07-PT02-3",
+          "section": "listening",
+          "question_type": "who",
+          "rule": "LN3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "students who want a shared room",
+            "B": "international students only",
+            "C": "students arriving after April",
+            "D": "students with a disability or medical condition"
+          },
+          "key": "D",
+          "rationale_th": "If you have a disability or medical condition, please contact us before you apply",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "before you apply → ฟังเงื่อนไข If",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Who should contact the office before applying?"
+        }
+      ]
+    },
+    {
+      "talk_id": "ABR-A07-PT03",
+      "talk_type": "tour_guide",
+      "domain": "education",
+      "speaker": {
+        "gender": "M",
+        "accent": "UK"
+      },
+      "script": [
+        "OK, everyone, we're now standing in front of the Student Union building. On the ground floor you'll find the café and the bank.",
+        "The careers centre is on the first floor, next to the computer lab, not on the second floor as it says on your old map.",
+        "The sports centre is across the road, behind the car park. Membership costs forty pounds a year for students.",
+        "Our next stop is the science building, which is about a five-minute walk from here."
+      ],
+      "graphic": null,
+      "items": [
+        {
+          "item_id": "ABR-A07-PT03-1",
+          "section": "listening",
+          "question_type": "location",
+          "rule": "LN2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "on the ground floor",
+            "B": "on the second floor",
+            "C": "across the road",
+            "D": "on the first floor"
+          },
+          "key": "D",
+          "rationale_th": "on the first floor ... not on the second floor as it says on your old map",
+          "distractor_notes_th": {
+            "A": "คาเฟ่และธนาคาร",
+            "B": "ข้อมูลเก่าที่ถูกแก้",
+            "C": "ศูนย์กีฬา"
+          },
+          "trick_th": "not ... as it says → ข้อมูลเก่าเป็นตัวลวง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "Where is the careers centre?"
+        },
+        {
+          "item_id": "ABR-A07-PT03-2",
+          "section": "listening",
+          "question_type": "price",
+          "rule": "LN1",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "£40 a year",
+            "B": "£14 a year",
+            "C": "£40 a month",
+            "D": "£4 a week"
+          },
+          "key": "A",
+          "rationale_th": "forty pounds a year",
+          "distractor_notes_th": {
+            "B": "fourteen ≠ forty",
+            "C": "หน่วยผิด",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ฟังทั้งตัวเลขและหน่วย",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "How much is student membership of the sports centre?"
+        },
+        {
+          "item_id": "ABR-A07-PT03-3",
+          "section": "listening",
+          "question_type": "next",
+          "rule": "LN3",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "the car park",
+            "B": "the science building",
+            "C": "the computer lab",
+            "D": "the café"
+          },
+          "key": "B",
+          "rationale_th": "Our next stop is the science building",
+          "distractor_notes_th": {
+            "A": "บอกตำแหน่งเท่านั้น",
+            "C": "บอกตำแหน่งเท่านั้น",
+            "D": "บอกตำแหน่งเท่านั้น"
+          },
+          "trick_th": "next stop → คำตอบ",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "part": 4,
+          "skill": "listening",
+          "question": "What will the group visit next?"
+        }
+      ]
+    }
+  ]
+}

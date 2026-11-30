@@ -1,0 +1,427 @@
+{
+  "set_id": "GOV-G10-P",
+  "lesson": "G10",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the passage, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "GOV-G10-PG01",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Village waste bank helps families save",
+          "body": "Ban Nong Bua has become the first village in the district to run a \"waste bank\". Every Sunday morning, residents bring plastic bottles, cans and paper to the village hall, where volunteers weigh them and record their value in a small savings book. The money is paid out twice a year, just before the start of the school year and before New Year.\n\nThe village head, Mr. Somkid Jaidee, said the idea came from a group of high school students who had visited a waste bank in another province. \"At first, many people did not believe it would work,\" he said. \"Now more than 200 families take part, and the streets are much cleaner.\"\n\nThe district office plans to use Ban Nong Bua as a model and will help five more villages start similar projects next year."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G10-P01",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "N4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is the article mainly about?",
+          "options": {
+            "A": "A village project that turns waste into savings",
+            "B": "A school trip to another province",
+            "C": "A new law about recycling",
+            "D": "The election of a new village head"
+          },
+          "key": "A",
+          "rationale_th": "ทั้งบทความเล่าเรื่องธนาคารขยะของหมู่บ้านที่เปลี่ยนขยะเป็นเงินออม",
+          "distractor_notes_th": {
+            "B": "นักเรียนไปดูงานเป็นแค่ที่มาของไอเดีย",
+            "C": "ไม่ได้พูดถึงกฎหมาย",
+            "D": "ผู้ใหญ่บ้านถูกสัมภาษณ์ ไม่ได้พูดถึงการเลือกตั้ง"
+          },
+          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P02",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is NOT collected by the waste bank?",
+          "options": {
+            "A": "Plastic bottles",
+            "B": "Cans",
+            "C": "Paper",
+            "D": "Food waste"
+          },
+          "key": "D",
+          "rationale_th": "ประโยคที่ 2 บอกว่ารับขวดพลาสติก กระป๋อง และกระดาษ ไม่มีเศษอาหาร",
+          "distractor_notes_th": {
+            "A": "มีในบทความ: plastic bottles",
+            "B": "มีในบทความ: cans",
+            "C": "มีในบทความ: paper"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P03",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "Why is the money most likely paid out just before the school year starts?",
+          "options": {
+            "A": "The volunteers are students.",
+            "B": "The bank is closed during the holidays.",
+            "C": "Families need money for school expenses at that time.",
+            "D": "The district office requires it."
+          },
+          "key": "C",
+          "rationale_th": "ช่วงเปิดเทอมครอบครัวต้องใช้เงินค่าเล่าเรียนและอุปกรณ์ การจ่ายเงินช่วงนั้นจึงช่วยครอบครัว ส่วนอีกรอบคือก่อนปีใหม่ซึ่งเป็นช่วงใช้เงินเช่นกัน",
+          "distractor_notes_th": {
+            "A": "อาสาสมัครไม่ได้ถูกบอกว่าเป็นนักเรียน",
+            "B": "ไม่ได้พูดถึงการปิดช่วงวันหยุด",
+            "D": "อำเภอไม่ได้กำหนดเวลาจ่ายเงิน"
+          },
+          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ ช่วงเวลาที่จ่ายเงิน (เปิดเทอม ปีใหม่) บอกว่าเงินใช้ทำอะไร",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P04",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What does Mr. Somkid mean by \"At first, many people did not believe it would work\"?",
+          "options": {
+            "A": "The project was cancelled at first.",
+            "B": "Some residents doubted the project in the beginning.",
+            "C": "The students did not want to help.",
+            "D": "The bank lost money in the first year."
+          },
+          "key": "B",
+          "rationale_th": "did not believe it would work = ไม่เชื่อว่าจะได้ผล คือมีคนสงสัยในตอนแรก",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าโครงการถูกยกเลิก",
+            "C": "นักเรียนเป็นคนเสนอไอเดีย ไม่ใช่คนที่ไม่อยากช่วย",
+            "D": "ไม่ได้พูดถึงการขาดทุน"
+          },
+          "trick_th": "ข้อ 'หมายความว่าอะไร': แปลประโยคที่ยกมาให้ตรงตัวที่สุด แล้วหาตัวเลือกที่ใช้คำต่างแต่ความหมายเดียวกัน (did not believe = doubted)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P05",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 3, the word \"model\" is closest in meaning to",
+          "options": {
+            "A": "an example to follow",
+            "B": "a small copy of a building",
+            "C": "a person who wears clothes for photos",
+            "D": "a type of car"
+          },
+          "key": "A",
+          "rationale_th": "use Ban Nong Bua as a model and will help five more villages start similar projects = ใช้เป็นแบบอย่างให้หมู่บ้านอื่นทำตาม",
+          "distractor_notes_th": {
+            "B": "หุ่นจำลอง เป็นความหมายหนึ่งของ model แต่ไม่เข้าบริบท",
+            "C": "นายแบบ/นางแบบ ไม่เข้าบริบท",
+            "D": "รุ่นรถ ไม่เข้าบริบท"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G10-PG02",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Mueang Municipality | From: Pranee Wongsa | Subject: Broken street lights on Soi 5",
+          "body": "Dear Sir or Madam,\n\nI am writing about the street lights on Soi 5, near Wat Klang School. Three of the five lights have not worked for more than a month. I reported the problem by phone on 2 May and again on 16 May, but nothing has been done.\n\nThe street is very dark at night, and many students walk along it after their evening classes. Last week, an elderly neighbor fell and hurt her arm because she could not see a hole in the road. I am worried that someone will be seriously injured.\n\nI would be grateful if the lights could be repaired as soon as possible. I would also like to know when the hole in the road will be fixed.\n\nYours faithfully,\nPranee Wongsa"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G10-P06",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "N4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why did Ms. Pranee write the email?",
+          "options": {
+            "A": "To thank the municipality for its help",
+            "B": "To ask the municipality to repair the street lights",
+            "C": "To report a student who was hurt",
+            "D": "To ask for a job at the municipality"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้าแรกและย่อหน้าสุดท้าย: ไฟถนนเสียและขอให้ซ่อมโดยเร็ว",
+          "distractor_notes_th": {
+            "A": "เธอไม่ได้ขอบคุณ เพราะยังไม่มีใครมาซ่อม",
+            "C": "คนที่บาดเจ็บคือเพื่อนบ้านสูงอายุ ไม่ใช่นักเรียน",
+            "D": "ไม่ได้พูดถึงการสมัครงาน"
+          },
+          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P07",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "How does Ms. Pranee most likely feel?",
+          "options": {
+            "A": "Happy and grateful",
+            "B": "Bored and tired",
+            "C": "Angry with the students",
+            "D": "Worried and disappointed"
+          },
+          "key": "D",
+          "rationale_th": "เธอเขียนว่า I am worried และแจ้งปัญหาไป 2 ครั้งแต่ไม่มีใครแก้ จึงทั้งกังวลและผิดหวัง",
+          "distractor_notes_th": {
+            "A": "grateful อยู่ในประโยคขอร้องสุภาพ ไม่ได้แปลว่าเธอพอใจ",
+            "B": "ไม่มีหลักฐานว่าเบื่อ",
+            "C": "นักเรียนถูกพูดถึงในฐานะคนที่อาจได้รับอันตราย"
+          },
+          "trick_th": "ข้อความรู้สึก: หาคำแสดงอารมณ์ในบทความ (worried) และดูว่าเกิดอะไรขึ้นกับผู้เขียน (แจ้ง 2 ครั้งไม่มีใครแก้) ระวังคำสุภาพอย่าง grateful",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P08",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT stated in the email?",
+          "options": {
+            "A": "Some street lights do not work.",
+            "B": "The municipality promised to repair the lights.",
+            "C": "Ms. Pranee has called the municipality before.",
+            "D": "A neighbor was injured."
+          },
+          "key": "B",
+          "rationale_th": "อีเมลบอกว่าแจ้งไปแล้วแต่ nothing has been done ไม่มีตรงไหนบอกว่าเทศบาลสัญญาว่าจะซ่อม",
+          "distractor_notes_th": {
+            "A": "มีในบทความ: Three of the five lights have not worked",
+            "C": "มีในบทความ: reported the problem by phone on 2 May and again on 16 May",
+            "D": "มีในบทความ: an elderly neighbor fell and hurt her arm"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P09",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 3, the word \"grateful\" is closest in meaning to",
+          "options": {
+            "A": "thankful",
+            "B": "surprised",
+            "C": "sorry",
+            "D": "careful"
+          },
+          "key": "A",
+          "rationale_th": "I would be grateful if... = จะขอบคุณมากถ้า... เป็นสำนวนขอร้องสุภาพในจดหมาย",
+          "distractor_notes_th": {
+            "B": "surprised = ประหลาดใจ",
+            "C": "sorry = เสียใจ",
+            "D": "careful = ระมัดระวัง สะกดคล้าย (-ful) แต่ความหมายต่าง"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P10",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What can be inferred about the hole in the road?",
+          "options": {
+            "A": "It was made by students.",
+            "B": "It is next to the municipal office.",
+            "C": "It still needs to be repaired.",
+            "D": "It was fixed on 16 May."
+          },
+          "key": "C",
+          "rationale_th": "ประโยคสุดท้าย: I would also like to know when the hole in the road will be fixed = ยังไม่ได้ซ่อม",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าใครทำให้เกิดหลุม",
+            "B": "หลุมอยู่ในซอย 5 ไม่ใช่ข้างสำนักงานเทศบาล",
+            "D": "16 พ.ค. คือวันที่แจ้งปัญหาครั้งที่ 2"
+          },
+          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "GOV-G10-PG03",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "City Bus Route 7: Temporary change",
+          "body": "NOTICE TO PASSENGERS\n\nFrom 1 August, City Bus Route 7 will no longer stop at the old railway station, which is closing for repairs. Instead, buses will stop at a new temporary stop on Charoen Road, about 300 metres away. All other stops will remain the same.\n\nBecause of road works on Charoen Road, journeys may take up to 10 minutes longer than usual during the morning rush hour. Passengers who need to reach the provincial hall before 8:30 a.m. are advised to take an earlier bus.\n\nThe railway station is expected to reopen in February next year, and Route 7 will return to its normal route at that time."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "GOV-G10-P11",
+          "section": "reading",
+          "question_type": "audience",
+          "rule": "N4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Who is the notice mainly for?",
+          "options": {
+            "A": "People who use Bus Route 7",
+            "B": "Workers at the railway station",
+            "C": "Drivers on Charoen Road",
+            "D": "Staff at the provincial hall"
+          },
+          "key": "A",
+          "rationale_th": "หัวเรื่อง NOTICE TO PASSENGERS และทั้งประกาศพูดถึงรถเมล์สาย 7",
+          "distractor_notes_th": {
+            "B": "สถานีรถไฟเป็นแค่จุดที่ปิดซ่อม",
+            "C": "ถนนเจริญเป็นที่ตั้งป้ายชั่วคราว ไม่ได้เขียนถึงคนขับรถทั่วไป",
+            "D": "ศาลากลางถูกพูดถึงเป็นจุดหมายของผู้โดยสาร"
+          },
+          "trick_th": "ข้อ 'สำหรับใคร': ดูหัวเรื่อง (TO PASSENGERS) และเรื่องหลักของประกาศ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P12",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What can be inferred about the temporary stop?",
+          "options": {
+            "A": "It is inside the railway station.",
+            "B": "It will probably be used until February.",
+            "C": "It is far from Charoen Road.",
+            "D": "It is only for morning buses."
+          },
+          "key": "B",
+          "rationale_th": "ป้ายชั่วคราวใช้แทนสถานีที่ปิดซ่อม และสถานีจะเปิดอีกครั้งในเดือนกุมภาพันธ์ ป้ายชั่วคราวจึงน่าจะใช้ถึงตอนนั้น",
+          "distractor_notes_th": {
+            "A": "ป้ายอยู่บนถนนเจริญ ห่างจากสถานี 300 เมตร",
+            "C": "ป้ายอยู่บนถนนเจริญเลย",
+            "D": "ช่วงเช้าเป็นแค่ช่วงที่อาจช้า ไม่ได้บอกว่าใช้เฉพาะตอนเช้า"
+          },
+          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ โยง 2 ประโยค: ป้ายชั่วคราวแทนสถานี + สถานีเปิดเดือนกุมภาพันธ์",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P13",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT mentioned in the notice?",
+          "options": {
+            "A": "The reason the station is closing",
+            "B": "The location of the new stop",
+            "C": "The bus fare",
+            "D": "When the station will reopen"
+          },
+          "key": "C",
+          "rationale_th": "ประกาศบอกเหตุผล (closing for repairs), ที่ตั้ง (Charoen Road) และเวลาเปิด (February) แต่ไม่ได้พูดถึงค่าโดยสาร",
+          "distractor_notes_th": {
+            "A": "มีในบทความ: closing for repairs",
+            "B": "มีในบทความ: a new temporary stop on Charoen Road",
+            "D": "มีในบทความ: expected to reopen in February"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "GOV-G10-P14",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "N3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 1, the word \"remain\" is closest in meaning to",
+          "options": {
+            "A": "move",
+            "B": "close",
+            "C": "change",
+            "D": "stay"
+          },
+          "key": "D",
+          "rationale_th": "All other stops will remain the same = ป้ายอื่นยังเหมือนเดิม remain = คงอยู่",
+          "distractor_notes_th": {
+            "A": "move = ย้าย ตรงข้ามกับ remain the same",
+            "B": "close = ปิด",
+            "C": "change = เปลี่ยน ตรงข้ามกับ remain the same"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

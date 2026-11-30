@@ -1,0 +1,414 @@
+{
+  "set_id": "UNI-U09-P",
+  "lesson": "U09",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U09-PW1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "The Mekong River, [1] flows through six countries, is one of the longest rivers in Asia. Millions of people [2] along its banks depend on it for food and transport. In recent years, the river [3] by dams and climate change. Water levels have become [4] to predict than before, and some fish species [5] in large numbers. Fishermen [6] families have fished the river for generations say their catches are smaller than ever. Scientists believe that [7] the river will require cooperation between all six countries."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U09-PW1-1",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "which",
+            "B": "who",
+            "C": "where",
+            "D": "whose"
+          },
+          "key": "A",
+          "rationale_th": "The Mekong River เป็นสิ่งของ อยู่หลังจุลภาค และหลังช่องเป็นกริยา flows จึงใช้ which",
+          "distractor_notes_th": {
+            "B": "ใช้กับคน",
+            "C": "ต้องตามด้วยประโยคครบ",
+            "D": "ต้องตามด้วยคำนาม"
+          },
+          "trick_th": "สิ่งของ + , ___ + กริยา → which",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U09-PW1-2",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "lived",
+            "B": "living",
+            "C": "live",
+            "D": "are living"
+          },
+          "key": "B",
+          "rationale_th": "people living along its banks = ผู้คนที่อาศัยอยู่ (ย่อมาจาก who live) กริยาแท้คือ depend",
+          "distractor_notes_th": {
+            "A": "V3 แปลว่าถูกกระทำ ความหมายผิด",
+            "C": "จะมีกริยาแท้ 2 ตัวในประโยค",
+            "D": "จะมีกริยาแท้ 2 ตัวในประโยค"
+          },
+          "trick_th": "ประโยคมีกริยาแท้แล้ว (depend) → ช่องขยายคำนามด้วย V-ing (ทำเอง) หรือ V3 (ถูกทำ)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U09-PW1-3",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "has affected",
+            "B": "affects",
+            "C": "has been affected",
+            "D": "affecting"
+          },
+          "key": "C",
+          "rationale_th": "in recent years + แม่น้ำถูกกระทบ (by dams) → has been + V3",
+          "distractor_notes_th": {
+            "A": "active ความหมายผิด",
+            "B": "active และไม่เข้ากับ in recent years",
+            "D": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "in recent years + by → has been + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U09-PW1-4",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "difficult",
+            "B": "most difficult",
+            "C": "difficulty",
+            "D": "more difficult"
+          },
+          "key": "D",
+          "rationale_th": "มี than จึงใช้ขั้นกว่า more difficult",
+          "distractor_notes_th": {
+            "A": "ไม่ใช่ขั้นกว่า ใช้กับ than ไม่ได้",
+            "B": "ขั้นสุด ใช้กับ than ไม่ได้",
+            "C": "คำนาม"
+          },
+          "trick_th": "เห็น than → ขั้นกว่า",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U09-PW1-5",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "are no longer seen",
+            "B": "no longer see",
+            "C": "are no longer seeing",
+            "D": "has no longer seen"
+          },
+          "key": "A",
+          "rationale_th": "ปลาไม่ถูกพบเห็นแล้ว (ปลาเป็นผู้ถูกเห็น) → are no longer seen",
+          "distractor_notes_th": {
+            "B": "active ปลาเป็นผู้เห็น ความหมายผิด",
+            "C": "active ความหมายผิด",
+            "D": "ผิดรูป (species พหูพจน์ใช้ has ไม่ได้)"
+          },
+          "trick_th": "หลังช่องไม่มีกรรม + ประธานถูกกระทำ → be + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U09-PW1-6",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "which",
+            "D": "whom"
+          },
+          "key": "B",
+          "rationale_th": "หลังช่องเป็นคำนาม families (ครอบครัวของชาวประมง)",
+          "distractor_notes_th": {
+            "A": "ต้องตามด้วยกริยา",
+            "C": "ใช้กับสิ่งของ",
+            "D": "ต้องตามด้วยประธาน + กริยา"
+          },
+          "trick_th": "หลังช่องเป็นคำนามทันที → whose",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U09-PW1-7",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R3",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "protect",
+            "B": "protected",
+            "C": "protecting",
+            "D": "to protecting"
+          },
+          "key": "C",
+          "rationale_th": "ช่องเป็นประธานของ will require ใช้ V-ing เป็นคำนาม",
+          "distractor_notes_th": {
+            "A": "V1 เป็นประธานไม่ได้",
+            "B": "V3 ไม่ใช่ประธาน",
+            "D": "ผิดไวยากรณ์"
+          },
+          "trick_th": "ช่องเป็นประธานของประโยค (that ___ the river will require) → V-ing",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U09-PW2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Last month, a new science museum [8] by the governor in Chiang Rai. The building, [9] was designed by a local architect, uses solar panels to produce most of its electricity. Visitors are [10] by its interactive exhibits, which let them build simple robots and test their own experiments. The most popular room is the Space Zone, [11] children can see a model of a space station. The museum is [12] than the old one, so it can welcome up to 2,000 visitors a day. Schools in the province [13] free entry on weekdays. The director hopes the museum will help young people see [14] as future scientists."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U09-PW2-1",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "opens",
+            "B": "has opened",
+            "C": "opening",
+            "D": "was opened"
+          },
+          "key": "D",
+          "rationale_th": "พิพิธภัณฑ์ถูกเปิด (by the governor) และ Last month เป็นอดีต",
+          "distractor_notes_th": {
+            "A": "active และปัจจุบัน",
+            "B": "active และใช้กับ last month ไม่ได้",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "by + ผู้ทำ + Last month → was + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 8
+        },
+        {
+          "item_id": "UNI-U09-PW2-2",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "which",
+            "B": "who",
+            "C": "where",
+            "D": "what"
+          },
+          "key": "A",
+          "rationale_th": "The building เป็นสิ่งของ อยู่หลังจุลภาค ตามด้วยกริยา was",
+          "distractor_notes_th": {
+            "B": "ใช้กับคน",
+            "C": "ต้องตามด้วยประโยคครบ",
+            "D": "ไม่ใช้ขยายคำนามข้างหน้า"
+          },
+          "trick_th": "สิ่งของ + , ___ + กริยา → which",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 9
+        },
+        {
+          "item_id": "UNI-U09-PW2-3",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "impressing",
+            "B": "impressed",
+            "C": "impress",
+            "D": "impression"
+          },
+          "key": "B",
+          "rationale_th": "คนรู้สึกประทับใจ ใช้ -ed (Visitors are impressed by...)",
+          "distractor_notes_th": {
+            "A": "-ing ใช้กับสิ่งที่ทำให้รู้สึก",
+            "C": "หลัง are ต้องเป็น V3 หรือคำคุณศัพท์",
+            "D": "คำนาม"
+          },
+          "trick_th": "คนรู้สึก → -ed · สิ่งที่ทำให้รู้สึก → -ing",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 10
+        },
+        {
+          "item_id": "UNI-U09-PW2-4",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "which",
+            "B": "whose",
+            "C": "where",
+            "D": "when"
+          },
+          "key": "C",
+          "rationale_th": "the Space Zone เป็นสถานที่ และหลังช่องเป็นประโยคครบ (children can see a model)",
+          "distractor_notes_th": {
+            "A": "ประโยคหลังครบแล้ว ใช้ which ไม่ได้",
+            "B": "ต้องตามด้วยคำนามที่เป็นของคำหน้า",
+            "D": "ใช้กับเวลา"
+          },
+          "trick_th": "สถานที่ + ประโยคครบ → where",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 11
+        },
+        {
+          "item_id": "UNI-U09-PW2-5",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "largest",
+            "B": "much large",
+            "C": "the largest",
+            "D": "much larger"
+          },
+          "key": "D",
+          "rationale_th": "มี than จึงใช้ขั้นกว่า และ much ขยายขั้นกว่าได้",
+          "distractor_notes_th": {
+            "A": "ขั้นสุด",
+            "B": "much ต้องตามด้วยขั้นกว่า",
+            "C": "ขั้นสุด ใช้กับ than ไม่ได้"
+          },
+          "trick_th": "than → ขั้นกว่า (much + -er)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 12
+        },
+        {
+          "item_id": "UNI-U09-PW2-6",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "are offered",
+            "B": "offer",
+            "C": "are offering",
+            "D": "offers"
+          },
+          "key": "A",
+          "rationale_th": "โรงเรียนได้รับ (ถูกเสนอ) การเข้าชมฟรี ใช้ passive",
+          "distractor_notes_th": {
+            "B": "active โรงเรียนเป็นผู้เสนอ ความหมายผิด",
+            "C": "active ความหมายผิด",
+            "D": "active และเอกพจน์"
+          },
+          "trick_th": "ประธานเป็นผู้ได้รับ → be + V3 (are offered free entry)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 13
+        },
+        {
+          "item_id": "UNI-U09-PW2-7",
+          "section": "writing",
+          "question_type": "text_completion",
+          "rule": "R5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "them",
+            "B": "themselves",
+            "C": "their",
+            "D": "theirs"
+          },
+          "key": "B",
+          "rationale_th": "young people see ___ = มองตัวเอง ประธานกับกรรมเป็นคนเดียวกัน",
+          "distractor_notes_th": {
+            "A": "หมายถึงคนอื่น",
+            "C": "ต้องตามด้วยคำนาม",
+            "D": "ของพวกเขา ไม่ใช่กรรม"
+          },
+          "trick_th": "ประธานกับกรรมเป็นคนเดียวกัน → -self / -selves",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 14
+        }
+      ]
+    }
+  ]
+}

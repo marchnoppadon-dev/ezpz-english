@@ -1,0 +1,239 @@
+{
+  "set_id": "UNI-U13-M",
+  "lesson": "U13",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 1 long article, 8 items, 12 min 0 s total; pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U13-LM1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Cooling the city",
+          "body": "[1] On a hot afternoon in April, the temperature on a busy road in central Bangkok can be several degrees higher than in a park only a few kilometres away. This difference is known as the urban heat island effect, and it is becoming one of the most serious environmental problems facing large cities around the world. Some studies have found that parts of large cities can be up to seven degrees warmer than nearby farmland at night.\n\n[2] The main cause is the materials that cities are built from. Concrete, asphalt and glass absorb heat from the sun during the day and release it slowly at night. In the countryside, trees and soil cool the air by releasing water, but in cities there is far less green space. Heat from cars, air conditioners and factories adds to the problem, so city centres may stay warm even after the sun has gone down. Tall buildings also block the wind, which would otherwise carry some of the heat away.\n\n[3] Higher temperatures are not just uncomfortable. They increase the use of air conditioning, which raises electricity bills and produces more greenhouse gases. They can also be dangerous to health, especially for elderly people, young children and outdoor workers. During heat waves, hospitals in many cities report a rise in patients suffering from heatstroke and dehydration. Heat can even affect learning: research in several countries has found that students tend to do worse on tests taken on very hot days.\n\n[4] Several cities have found ways to fight back. Singapore requires new buildings to include gardens on their roofs or walls, and Paris has turned some school playgrounds into shady green spaces that are open to the public at weekends. Some cities have also started painting roofs and roads in light colours, which reflect sunlight instead of absorbing it. Studies suggest that such measures can lower local temperatures by one or two degrees. In Medellín, Colombia, lines of trees planted along busy roads have created shady \"green corridors\" that are noticeably cooler than the streets around them.\n\n[5] Bangkok has begun to take similar steps. The city has opened new parks, including one built on an old railway line, and has set a target of increasing green space for each resident over the next ten years. Critics, however, say progress is too slow. Land in the city centre is extremely expensive, and many of the newest green spaces are far from the crowded neighbourhoods that need them most. Some residents have started small community gardens on unused land, showing that change does not always have to come from the government.\n\n[6] Experts agree that there is no single solution. Planting trees, designing cooler buildings and improving public transport all have a part to play. As cities continue to grow, finding ways to keep them cool will matter not only for comfort, but for the health and safety of millions of people. During the hottest weeks of the year, every degree of cooling counts."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U13-LM1-1",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "L2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Why cities are hotter than the countryside and how they can be cooled",
+            "B": "How doctors treat heatstroke in hospitals during the hot season",
+            "C": "The history of Bangkok's railway system and its first stations",
+            "D": "Why electricity is so expensive in big cities like Bangkok"
+          },
+          "key": "A",
+          "rationale_th": "บทความอธิบายสาเหตุ (ย่อหน้า 2) ผลเสีย (3) และวิธีแก้ (4–6)",
+          "distractor_notes_th": {
+            "B": "เป็นแค่รายละเอียด",
+            "C": "เป็นแค่รายละเอียดในย่อหน้า 5",
+            "D": "เป็นแค่ผลกระทบหนึ่ง"
+          },
+          "trick_th": "ใจความหลักต้องครอบคลุมสาเหตุ ผล และทางแก้",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the passage mainly about?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-2",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "There are too many trees in the city centre.",
+            "B": "Building materials release heat slowly after absorbing it during the day.",
+            "C": "The soil releases water slowly during the night.",
+            "D": "Cars and trucks are not allowed in the city at night."
+          },
+          "key": "B",
+          "rationale_th": "Concrete, asphalt and glass absorb heat ... and release it slowly at night",
+          "distractor_notes_th": {
+            "A": "ต้นไม้ช่วยให้เย็น",
+            "C": "ดินช่วยให้เย็น",
+            "D": "ไม่ได้พูดถึง"
+          },
+          "trick_th": "คำถามระบุย่อหน้า → อ่านเฉพาะย่อหน้า 2",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to paragraph 2, why do city centres stay warm at night?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-3",
+          "section": "reading",
+          "question_type": "paragraph_function",
+          "rule": "L3",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Paragraph 3",
+            "B": "Paragraph 5",
+            "C": "Paragraph 4",
+            "D": "Paragraph 6"
+          },
+          "key": "C",
+          "rationale_th": "ย่อหน้า 4 ยกตัวอย่างสิงคโปร์และปารีส",
+          "distractor_notes_th": {
+            "A": "พูดถึงผลกระทบ",
+            "B": "พูดถึงกรุงเทพฯ",
+            "D": "สรุป"
+          },
+          "trick_th": "ใช้โน้ตรายย่อหน้า: ย่อหน้าไหนมีชื่อเมืองต่างประเทศ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which paragraph gives examples from cities outside Thailand?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-4",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "L6",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "think about",
+            "B": "take in",
+            "C": "hide",
+            "D": "send back"
+          },
+          "key": "D",
+          "rationale_th": "reflect sunlight instead of absorbing it = สะท้อนแสงกลับ ตรงข้ามกับดูดซับ",
+          "distractor_notes_th": {
+            "A": "ความหมายหนึ่งของ reflect แต่ไม่เข้าบริบท",
+            "B": "ความหมายตรงข้าม (absorb)",
+            "C": "ไม่เข้าบริบท"
+          },
+          "trick_th": "ใช้คำตรงข้ามในประโยค (instead of absorbing) ช่วยเดาความหมาย",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "question": "In paragraph 4, the word \"reflect\" is closest in meaning to"
+        },
+        {
+          "item_id": "UNI-U13-LM1-5",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "To explain why Bangkok's progress has been slow",
+            "B": "To suggest people should move to the countryside",
+            "C": "To show that parks make money",
+            "D": "To compare Bangkok with Paris"
+          },
+          "key": "A",
+          "rationale_th": "ประโยคนี้อยู่หลัง Critics, however, say progress is too slow เป็นเหตุผลของความล่าช้า",
+          "distractor_notes_th": {
+            "B": "ไม่ได้แนะนำ",
+            "C": "ไม่ได้พูดถึง",
+            "D": "ไม่ได้เปรียบเทียบตรงนี้"
+          },
+          "trick_th": "Why mention X? → ดูประโยคก่อนหน้า X (ข้อกล่าวหา) X คือเหตุผลสนับสนุน",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "Why does the writer mention that land in the city centre is expensive?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-6",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "L5",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "They are larger than Singapore's.",
+            "B": "They may not help the people who need them most.",
+            "C": "They have solved the heat problem.",
+            "D": "They are built on old roads."
+          },
+          "key": "B",
+          "rationale_th": "many of the newest green spaces are far from the crowded neighbourhoods that need them most",
+          "distractor_notes_th": {
+            "A": "ไม่ได้เปรียบเทียบ",
+            "C": "ขัดกับ progress is too slow",
+            "D": "สวนหนึ่งสร้างบนทางรถไฟเก่า ไม่ใช่ถนน"
+          },
+          "trick_th": "อนุมาน: ต้องชี้ประโยคได้ ระวังตัวที่เปลี่ยนคำ (railway → roads)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What can be inferred about the newest parks in Bangkok?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-7",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "L1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "By several degrees",
+            "B": "By ten degrees",
+            "C": "By one or two degrees",
+            "D": "They cannot lower temperatures."
+          },
+          "key": "C",
+          "rationale_th": "Studies suggest that such measures can lower local temperatures by one or two degrees",
+          "distractor_notes_th": {
+            "A": "several degrees คือความต่างระหว่างถนนกับสวนในย่อหน้า 1",
+            "B": "ไม่มีในบทความ",
+            "D": "ขัดกับบทความ"
+          },
+          "trick_th": "scan หาตัวเลขในย่อหน้าที่พูดถึงวิธีนั้น ระวังตัวเลขจากย่อหน้าอื่น",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "According to the passage, how much can light-coloured roofs and roads lower local temperatures?"
+        },
+        {
+          "item_id": "UNI-U13-LM1-8",
+          "section": "reading",
+          "question_type": "attitude",
+          "rule": "L4",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Hopeless: nothing can be done.",
+            "B": "Angry at the city government.",
+            "C": "Certain that one solution is enough.",
+            "D": "Realistic: the problem needs several solutions."
+          },
+          "key": "D",
+          "rationale_th": "Experts agree that there is no single solution ... all have a part to play",
+          "distractor_notes_th": {
+            "A": "บทความเสนอทางแก้หลายทาง",
+            "B": "ไม่ได้แสดงความโกรธ",
+            "C": "ขัดกับ no single solution"
+          },
+          "trick_th": "ทัศนคติ: อ่านประโยคแรกและสุดท้ายของย่อหน้าสุดท้าย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "question": "What is the writer's attitude in the last paragraph?"
+        }
+      ]
+    }
+  ]
+}

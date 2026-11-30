@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z05-M",
+  "lesson": "Z05",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z05-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Listen! Someone ______ at the door.",
+      "options": {
+        "A": "knocks",
+        "B": "is knocking",
+        "C": "knock",
+        "D": "knocked"
+      },
+      "key": "B",
+      "rationale_th": "Listen! → is + V-ing",
+      "distractor_notes_th": {
+        "A": "Listen! = ตอนนี้",
+        "C": "someone ใช้เอกพจน์",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "Listen! → กำลัง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "We ______ English on Mondays and Fridays.",
+      "options": {
+        "A": "are studying",
+        "B": "study",
+        "C": "studies",
+        "D": "studied"
+      },
+      "key": "B",
+      "rationale_th": "on Mondays → Simple",
+      "distractor_notes_th": {
+        "A": "on Mondays = ทำเป็นประจำ",
+        "C": "we ไม่เติม s",
+        "D": "เป็นอดีต"
+      },
+      "trick_th": "on + วัน-s → ประจำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "She ______ chocolate.",
+      "options": {
+        "A": "love",
+        "B": "loving",
+        "C": "loves",
+        "D": "is loving"
+      },
+      "key": "C",
+      "rationale_th": "love ไม่ใช้ ing",
+      "distractor_notes_th": {
+        "A": "she ต้องเติม s",
+        "B": "ขาดกริยาแท้",
+        "D": "love เป็นกริยาความรู้สึก"
+      },
+      "trick_th": "ความรู้สึก → ไม่ใช้ ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Does he ______ in Bangkok?",
+      "options": {
+        "A": "live",
+        "B": "lives",
+        "C": "living",
+        "D": "lived"
+      },
+      "key": "A",
+      "rationale_th": "Does + V1",
+      "distractor_notes_th": {
+        "B": "หลัง Does ใช้ V1",
+        "C": "หลัง Does ใช้ V1",
+        "D": "หลัง Does ใช้ V1"
+      },
+      "trick_th": "Does แบกตัว s ไปแล้ว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He is ______ a cake for the party.",
+      "options": {
+        "A": "making",
+        "B": "maked",
+        "C": "makeing",
+        "D": "make"
+      },
+      "key": "A",
+      "rationale_th": "make → making",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ลงท้าย e ต้องตัด e",
+        "D": "หลัง is ต้อง V-ing"
+      },
+      "trick_th": "ลงท้าย e → ตัด e เติม ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I can't talk now. I ______.",
+      "options": {
+        "A": "drive",
+        "B": "am drive",
+        "C": "am driving",
+        "D": "drives"
+      },
+      "key": "C",
+      "rationale_th": "ตอนนี้กำลังขับรถ",
+      "distractor_notes_th": {
+        "A": "now = กำลังทำ",
+        "B": "am + V1 ผิด",
+        "D": "I ไม่เติม s"
+      },
+      "trick_th": "now → be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Do you ______ what I mean?",
+      "options": {
+        "A": "understood",
+        "B": "understands",
+        "C": "understanding",
+        "D": "understand"
+      },
+      "key": "D",
+      "rationale_th": "Do + V1 และ understand ไม่ใช้ ing",
+      "distractor_notes_th": {
+        "A": "หลัง Do ใช้ V1",
+        "B": "หลัง Do ใช้ V1",
+        "C": "หลัง Do ใช้ V1"
+      },
+      "trick_th": "understand / know → Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z05-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "present_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My father never ______ coffee after 3 p.m.",
+      "options": {
+        "A": "is drinking",
+        "B": "drink",
+        "C": "drinking",
+        "D": "drinks"
+      },
+      "key": "D",
+      "rationale_th": "never บอกความถี่ → Simple",
+      "distractor_notes_th": {
+        "A": "never = ความถี่ ใช้ Simple",
+        "B": "my father ต้องเติม s",
+        "C": "ขาดกริยาแท้"
+      },
+      "trick_th": "คำบอกความถี่ → Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

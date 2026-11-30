@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L18-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L18-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "Some of you think the report will take all week. I finished mine in an hour.",
+      "file": "FND-L18-D01.mp3",
+      "slow_file": "FND-L18-D01_slow.mp3",
+      "sec": 4.87,
+      "slow_sec": 6.06
+    },
+    {
+      "id": "FND-L18-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "You ordered two hundred chairs. The hall only holds fifty people.",
+      "file": "FND-L18-D02.mp3",
+      "slow_file": "FND-L18-D02_slow.mp3",
+      "sec": 5.88,
+      "slow_sec": 7.32
+    },
+    {
+      "id": "FND-L18-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Can we finish the design by Friday? Well, the client wants it on Wednesday.",
+      "file": "FND-L18-D03.mp3",
+      "slow_file": "FND-L18-D03_slow.mp3",
+      "sec": 6.53,
+      "slow_sec": 8.13
+    },
+    {
+      "id": "FND-L18-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "Should I bring my laptop? The room already has a computer.",
+      "file": "FND-L18-D04.mp3",
+      "slow_file": "FND-L18-D04_slow.mp3",
+      "sec": 4.97,
+      "slow_sec": 6.18
+    },
+    {
+      "id": "FND-L18-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Is the new cafe busy? I waited forty minutes for a coffee.",
+      "file": "FND-L18-D05.mp3",
+      "slow_file": "FND-L18-D05_slow.mp3",
+      "sec": 4.34,
+      "slow_sec": 5.4
+    },
+    {
+      "id": "FND-L18-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "Many people said the price was too high. We sold out in two days.",
+      "file": "FND-L18-D06.mp3",
+      "slow_file": "FND-L18-D06_slow.mp3",
+      "sec": 5.98,
+      "slow_sec": 7.44
+    },
+    {
+      "id": "FND-L18-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Can I park on the street? The police give tickets every hour.",
+      "file": "FND-L18-D07.mp3",
+      "slow_file": "FND-L18-D07_slow.mp3",
+      "sec": 5.57,
+      "slow_sec": 6.93
+    },
+    {
+      "id": "FND-L18-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "Do we need more paper? I just saw ten boxes in the storeroom.",
+      "file": "FND-L18-D08.mp3",
+      "slow_file": "FND-L18-D08_slow.mp3",
+      "sec": 5.23,
+      "slow_sec": 6.51
+    },
+    {
+      "id": "FND-L18-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "The new printer is very fast. It printed the whole manual before I sat down.",
+      "file": "FND-L18-D09.mp3",
+      "slow_file": "FND-L18-D09_slow.mp3",
+      "sec": 5.23,
+      "slow_sec": 6.51
+    },
+    {
+      "id": "FND-L18-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Is Ms. Lee coming to the meeting? Her flight lands at noon.",
+      "file": "FND-L18-D10.mp3",
+      "slow_file": "FND-L18-D10_slow.mp3",
+      "sec": 5.21,
+      "slow_sec": 6.48
+    },
+    {
+      "id": "FND-L18-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "It will depart from the same platform as the train to Cardiff.",
+      "file": "FND-L18-D11.mp3",
+      "slow_file": "FND-L18-D11_slow.mp3",
+      "sec": 4.34,
+      "slow_sec": 5.4
+    },
+    {
+      "id": "FND-L18-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "The next option up won't arrive in time.",
+      "file": "FND-L18-D12.mp3",
+      "slow_file": "FND-L18-D12_slow.mp3",
+      "sec": 2.57,
+      "slow_sec": 3.18
+    },
+    {
+      "id": "FND-L18-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Our cheapest option takes about ten days.",
+      "file": "FND-L18-D13.mp3",
+      "slow_file": "FND-L18-D13_slow.mp3",
+      "sec": 3.29,
+      "slow_sec": 4.08
+    },
+    {
+      "id": "FND-L18-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "The two o'clock activity has been canceled.",
+      "file": "FND-L18-D14.mp3",
+      "slow_file": "FND-L18-D14_slow.mp3",
+      "sec": 2.76,
+      "slow_sec": 3.42
+    },
+    {
+      "id": "FND-L18-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Our office is on the floor right above the cafe.",
+      "file": "FND-L18-D15.mp3",
+      "slow_file": "FND-L18-D15_slow.mp3",
+      "sec": 3.79,
+      "slow_sec": 4.71
+    },
+    {
+      "id": "FND-L18-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "The second most popular item is on sale.",
+      "file": "FND-L18-D16.mp3",
+      "slow_file": "FND-L18-D16_slow.mp3",
+      "sec": 3.1,
+      "slow_sec": 3.84
+    },
+    {
+      "id": "FND-L18-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "Let's choose the one that costs less than fifteen dollars.",
+      "file": "FND-L18-D17.mp3",
+      "slow_file": "FND-L18-D17_slow.mp3",
+      "sec": 3.79,
+      "slow_sec": 4.71
+    },
+    {
+      "id": "FND-L18-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "The meeting room at the end of the hall is free.",
+      "file": "FND-L18-D18.mp3",
+      "slow_file": "FND-L18-D18_slow.mp3",
+      "sec": 3.0,
+      "slow_sec": 3.72
+    },
+    {
+      "id": "FND-L18-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Sales doubled in the last quarter.",
+      "file": "FND-L18-D19.mp3",
+      "slow_file": "FND-L18-D19_slow.mp3",
+      "sec": 2.95,
+      "slow_sec": 3.66
+    },
+    {
+      "id": "FND-L18-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "We'll take the earliest flight on Tuesday.",
+      "file": "FND-L18-D20.mp3",
+      "slow_file": "FND-L18-D20_slow.mp3",
+      "sec": 2.45,
+      "slow_sec": 3.03
+    }
+  ]
+}

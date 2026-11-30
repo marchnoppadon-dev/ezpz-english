@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z17-P",
+  "lesson": "Z17",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z17-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My brother is ______ than me.",
+      "options": {
+        "A": "tallest",
+        "B": "the tallest",
+        "C": "taller",
+        "D": "more tall"
+      },
+      "key": "C",
+      "rationale_th": "คำสั้น + than → -er",
+      "distractor_notes_th": {
+        "A": "มี than ใช้ขั้นกว่า",
+        "B": "มี than ใช้ขั้นกว่า",
+        "D": "คำสั้นใช้ -er"
+      },
+      "trick_th": "than → ขั้นกว่า -er / more",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This bag is ______ than that one.",
+      "options": {
+        "A": "expensiver",
+        "B": "the expensive",
+        "C": "most expensive",
+        "D": "more expensive"
+      },
+      "key": "D",
+      "rationale_th": "คำยาว + than → more",
+      "distractor_notes_th": {
+        "A": "คำยาวใช้ more",
+        "B": "ผิดรูป",
+        "C": "มี than ใช้ขั้นกว่า"
+      },
+      "trick_th": "คำยาว → more",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Today's weather is ______ than yesterday's.",
+      "options": {
+        "A": "more good",
+        "B": "best",
+        "C": "better",
+        "D": "gooder"
+      },
+      "key": "C",
+      "rationale_th": "good → better",
+      "distractor_notes_th": {
+        "A": "good เป็นคำพิเศษ",
+        "B": "มี than ใช้ขั้นกว่า",
+        "D": "good เป็นคำพิเศษ"
+      },
+      "trick_th": "good-better-best",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Mount Everest is ______ mountain in the world.",
+      "options": {
+        "A": "the most high",
+        "B": "higher",
+        "C": "highest than",
+        "D": "the highest"
+      },
+      "key": "D",
+      "rationale_th": "in the world → the + -est",
+      "distractor_notes_th": {
+        "A": "คำสั้นใช้ -est",
+        "B": "in the world → ขั้นสูงสุด",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "in the world / of all → the -est",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My phone is as ______ as yours.",
+      "options": {
+        "A": "good",
+        "B": "better",
+        "C": "well than",
+        "D": "best"
+      },
+      "key": "A",
+      "rationale_th": "as + adj ปกติ + as",
+      "distractor_notes_th": {
+        "B": "as ... as ใช้คำปกติ",
+        "C": "ผิดรูป",
+        "D": "as ... as ใช้คำปกติ"
+      },
+      "trick_th": "as ... as → คำปกติ ไม่เติมอะไร",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Chiang Rai is ______ than Bangkok in December.",
+      "options": {
+        "A": "more cold",
+        "B": "colder",
+        "C": "cold",
+        "D": "coldest"
+      },
+      "key": "B",
+      "rationale_th": "cold → colder",
+      "distractor_notes_th": {
+        "A": "คำสั้นใช้ -er",
+        "C": "ต้องเป็นขั้นกว่า",
+        "D": "มี than ใช้ขั้นกว่า"
+      },
+      "trick_th": "คำสั้น → -er",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This is ______ book I have ever read.",
+      "options": {
+        "A": "more interesting",
+        "B": "the most interesting",
+        "C": "the interestingest",
+        "D": "most interesting than"
+      },
+      "key": "B",
+      "rationale_th": "the + most + คำยาว",
+      "distractor_notes_th": {
+        "A": "ever read → ขั้นสูงสุด",
+        "C": "คำยาวใช้ the most",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "I have ever ... → ขั้นสูงสุด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "His English is ______ than mine. He makes many mistakes.",
+      "options": {
+        "A": "badder",
+        "B": "worse",
+        "C": "more bad",
+        "D": "better"
+      },
+      "key": "B",
+      "rationale_th": "bad → worse",
+      "distractor_notes_th": {
+        "A": "bad เป็นคำพิเศษ",
+        "C": "bad เป็นคำพิเศษ",
+        "D": "ผิดเยอะ = แย่กว่า"
+      },
+      "trick_th": "bad-worse-worst",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Your room is ______ than mine.",
+      "options": {
+        "A": "biggest",
+        "B": "more big",
+        "C": "biger",
+        "D": "bigger"
+      },
+      "key": "D",
+      "rationale_th": "big → bigger",
+      "distractor_notes_th": {
+        "A": "มี than ใช้ขั้นกว่า",
+        "B": "คำสั้นใช้ -er",
+        "C": "สระสั้น + พยัญชนะ ต้องเบิ้ล g"
+      },
+      "trick_th": "สระสั้น + พยัญชนะ → เบิ้ล",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She is ______ person in our office.",
+      "options": {
+        "A": "the happiest",
+        "B": "the most happy",
+        "C": "happier",
+        "D": "the happyest"
+      },
+      "key": "A",
+      "rationale_th": "happy → the happiest",
+      "distractor_notes_th": {
+        "B": "happy ใช้ -iest",
+        "C": "in our office → ขั้นสูงสุด",
+        "D": "y → iest"
+      },
+      "trick_th": "y → ier / iest",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "This test is not as difficult ______ the last one.",
+      "options": {
+        "A": "so",
+        "B": "as",
+        "C": "like",
+        "D": "than"
+      },
+      "key": "B",
+      "rationale_th": "not as ... as",
+      "distractor_notes_th": {
+        "A": "ผิดตำแหน่ง",
+        "C": "ผิดรูป",
+        "D": "not as ... as คู่กับ as"
+      },
+      "trick_th": "as ... as คู่กันเสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Trains are ______ than buses.",
+      "options": {
+        "A": "more comfortable",
+        "B": "comfortabler",
+        "C": "more comfortabler",
+        "D": "most comfortable"
+      },
+      "key": "A",
+      "rationale_th": "คำยาว → more",
+      "distractor_notes_th": {
+        "B": "คำยาวใช้ more",
+        "C": "ห้ามซ้อน more กับ -er",
+        "D": "มี than ใช้ขั้นกว่า"
+      },
+      "trick_th": "ห้าม more + -er ซ้อน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I have ______ free time this year than last year.",
+      "options": {
+        "A": "littler",
+        "B": "fewer",
+        "C": "less",
+        "D": "least"
+      },
+      "key": "C",
+      "rationale_th": "little → less (นับไม่ได้)",
+      "distractor_notes_th": {
+        "A": "little เป็นคำพิเศษ",
+        "B": "time นับไม่ได้ ใช้ less",
+        "D": "มี than ใช้ขั้นกว่า"
+      },
+      "trick_th": "นับไม่ได้ → less · นับได้ → fewer",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "This is the cheapest restaurant ______ the city.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "than",
+        "D": "of"
+      },
+      "key": "A",
+      "rationale_th": "the -est + in + สถานที่",
+      "distractor_notes_th": {
+        "B": "ขอบเขตเมืองใช้ in",
+        "C": "ขั้นสูงสุดไม่ใช้ than",
+        "D": "สถานที่ใช้ in"
+      },
+      "trick_th": "สถานที่ → in · กลุ่ม → of",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

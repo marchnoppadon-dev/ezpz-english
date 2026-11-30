@@ -1,0 +1,252 @@
+{
+  "set_id": "UNI-U03-M",
+  "lesson": "U03",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 2 dialogues, 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U03-MD1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Student: Excuse me, Ajarn. [1]\nTeacher: Of course. What is it?\nStudent: I'm thinking of applying for the exchange program in Japan, but I'm worried about my grades.\nTeacher: [2] Your grades are good enough.\nStudent: Really? [3]\nTeacher: You need a recommendation letter and an essay of about 500 words.\nStudent: [4]\nTeacher: Sure. Send me your essay by Friday, and I'll give you some comments."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U03-MD1-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'm busy now.",
+            "B": "See you later.",
+            "C": "Could I ask you something?",
+            "D": "Thank you for your help."
+          },
+          "key": "C",
+          "rationale_th": "อาจารย์ตอบ Of course. What is it? แปลว่านักเรียนขอถามอะไรบางอย่าง",
+          "distractor_notes_th": {
+            "A": "เป็นประโยคที่อาจารย์ควรพูด",
+            "B": "ใช้ตอนลา",
+            "D": "ยังไม่ได้รับความช่วยเหลือ"
+          },
+          "trick_th": "คำตอบ Of course. What is it? → ช่องคือคำขอ (Could I ask...?)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U03-MD1-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Don't worry too much.",
+            "B": "I'm sorry to hear that.",
+            "C": "Congratulations.",
+            "D": "You should give up."
+          },
+          "key": "A",
+          "rationale_th": "อาจารย์บอกต่อว่าเกรดดีพอ จึงปลอบไม่ให้กังวล",
+          "distractor_notes_th": {
+            "B": "แสดงความเสียใจ ขัดกับที่บอกว่าเกรดดีพอ",
+            "C": "ยังไม่มีข่าวดี",
+            "D": "ขัดกับ Your grades are good enough"
+          },
+          "trick_th": "ประโยคหลังช่องบอกว่าเกรดดีพอ → ปลอบ (Don't worry)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U03-MD1-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Where is Japan?",
+            "B": "My grades are bad.",
+            "C": "I don't want to go.",
+            "D": "What else do I need to apply?"
+          },
+          "key": "D",
+          "rationale_th": "อาจารย์ตอบว่าต้องมีจดหมายแนะนำและเรียงความ คำถามจึงถามว่าต้องใช้อะไรอีก",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ได้บอกสถานที่",
+            "B": "ขัดกับ Really? ที่แสดงความดีใจ",
+            "C": "ขัดกับที่กำลังถามเรื่องสมัคร"
+          },
+          "trick_th": "คำตอบเป็นรายการเอกสาร → What else do I need?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U03-MD1-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "I don't really like writing essays.",
+            "B": "Could you check my essay before I send it?",
+            "C": "500 words is too short for me.",
+            "D": "Thank you. Goodbye for now."
+          },
+          "key": "B",
+          "rationale_th": "อาจารย์ตอบ Sure และให้ส่งเรียงความมาให้ดู แปลว่านักเรียนขอให้ช่วยตรวจ",
+          "distractor_notes_th": {
+            "A": "อาจารย์จะไม่ตอบ Sure",
+            "C": "อาจารย์จะไม่ตอบ Sure และให้ส่งมา",
+            "D": "ถ้าลาแล้ว อาจารย์จะไม่ให้ส่งงาน"
+          },
+          "trick_th": "คำตอบ Sure + Send me your essay → ช่องคือคำขอ (Could you check...?)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U03-MD2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "dialogue",
+          "title": "",
+          "body": "Receptionist: Good afternoon, Green Leaf Hostel.\nGuest: Hi. [1]\nReceptionist: For which dates?\nGuest: The 20th and 21st of this month, for two people.\nReceptionist: [2] We have a room with two beds for 900 baht a night.\nGuest: [3]\nReceptionist: Yes, breakfast is included.\nGuest: Great. I'll take it. [4]\nReceptionist: No, you can pay when you arrive."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U03-MD2-1",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D4",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "I'd like to book a room.",
+            "B": "I'd like to check out.",
+            "C": "How are you?",
+            "D": "I'm a receptionist."
+          },
+          "key": "A",
+          "rationale_th": "พนักงานถาม For which dates? แปลว่าแขกต้องการจองห้อง",
+          "distractor_notes_th": {
+            "B": "check out ทำตอนพักอยู่แล้ว และไม่ถามวันที่",
+            "C": "พนักงานไม่ได้ตอบ Fine",
+            "D": "ผู้พูดเป็นแขก ไม่ใช่พนักงาน"
+          },
+          "trick_th": "คำถามถัดไป For which dates? → จองห้อง (book a room)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U03-MD2-2",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Sorry, we're full.",
+            "B": "Two people is too many.",
+            "C": "Let me check.",
+            "D": "Goodbye."
+          },
+          "key": "C",
+          "rationale_th": "พนักงานตรวจห้องว่างก่อนบอกว่ามีห้องสองเตียง",
+          "distractor_notes_th": {
+            "A": "ขัดกับที่บอกว่ามีห้องให้",
+            "B": "ขัดกับที่มีห้องสองเตียง",
+            "D": "บทสนทนายังไม่จบ"
+          },
+          "trick_th": "ประโยคหลังช่องบอกว่ามีห้อง → ช่องคือขั้นตอนก่อนหน้า (Let me check)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U03-MD2-3",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "That's too cheap.",
+            "B": "I don't eat breakfast.",
+            "C": "Two beds, please.",
+            "D": "Does that include breakfast?"
+          },
+          "key": "D",
+          "rationale_th": "พนักงานตอบ Yes, breakfast is included คำถามจึงถามเรื่องอาหารเช้า",
+          "distractor_notes_th": {
+            "A": "พนักงานจะไม่ตอบเรื่องอาหารเช้า",
+            "B": "ไม่ใช่คำถาม",
+            "C": "พนักงานบอกไปแล้วว่ามีห้องสองเตียง"
+          },
+          "trick_th": "คำตอบ Yes, breakfast is included → คำถาม Does it include breakfast?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U03-MD2-4",
+          "section": "conversation",
+          "question_type": "conversation_fill",
+          "rule": "D2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "Can I cancel it?",
+            "B": "Do I need to pay now?",
+            "C": "Where is the hostel?",
+            "D": "Is it free?"
+          },
+          "key": "B",
+          "rationale_th": "พนักงานตอบว่าจ่ายตอนมาถึงได้ คำถามจึงถามว่าต้องจ่ายตอนนี้ไหม",
+          "distractor_notes_th": {
+            "A": "คำตอบไม่ได้พูดถึงการยกเลิก",
+            "C": "คำตอบไม่ใช่สถานที่",
+            "D": "บอกราคาไปแล้ว"
+          },
+          "trick_th": "คำตอบ No, you can pay when you arrive → Do I need to pay now?",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        }
+      ]
+    }
+  ]
+}

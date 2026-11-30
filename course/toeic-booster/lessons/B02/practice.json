@@ -1,0 +1,420 @@
+{
+  "set_id": "BST-B02-P",
+  "lesson": "B02",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, play up to 3 times, transcript shown after answering",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "BST-B02-P01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "I1",
+      "prompt_text": "When will the new manager start?",
+      "responses": {
+        "A": "It hasn't been announced yet.",
+        "B": "In the main office.",
+        "C": "She managed it well."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": true,
+      "key": "A",
+      "rationale_th": "ยังไม่ประกาศ = ตอบอ้อมว่ายังไม่รู้",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่",
+        "C": "ซ้ำรากคำ manage"
+      },
+      "trick_th": "คำตอบ 'ยังไม่รู้ / ยังไม่ประกาศ' ถูกเกือบทุกครั้งถ้าตัวอื่นผิดชัด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "The copier on the third floor is jammed again.",
+      "responses": {
+        "A": "I copied the file yesterday afternoon.",
+        "B": "I'll call the repair company.",
+        "C": "It's on the third floor, by the stairs."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ประโยคบอกปัญหา ตอบด้วยการแก้ปัญหา",
+      "distractor_notes_th": {
+        "A": "ซ้ำรากคำ copy",
+        "C": "ซ้ำคำ third floor"
+      },
+      "trick_th": "ประโยคบอกเล่าที่เป็นปัญหา → I'll... (แก้ปัญหา)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I3",
+      "prompt_text": "Could you send me the sales report?",
+      "responses": {
+        "A": "Sales went up last month.",
+        "B": "By courier service.",
+        "C": "Which one, the weekly or the monthly?"
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "C",
+      "rationale_th": "ถามกลับว่ารายงานฉบับไหน",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ sales",
+        "B": "ตอบวิธีส่ง แต่รายงานส่งทางอีเมลได้ ไม่ตอบคำขอ"
+      },
+      "trick_th": "คำตอบที่เป็นคำถามกลับ (Which one?) ถูกได้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_daily",
+      "rule": "I1",
+      "prompt_text": "Who's in charge of the new project?",
+      "responses": {
+        "A": "Let me check the team list.",
+        "B": "A projector is in the room.",
+        "C": "It's free of charge."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "A",
+      "rationale_th": "จะไปดูรายชื่อทีม = ตอบอ้อม",
+      "distractor_notes_th": {
+        "B": "เสียงคล้าย project / projector",
+        "C": "ซ้ำคำ charge ความหมายอื่น"
+      },
+      "trick_th": "Let me check... = ตอบได้ทุกคำถาม ถ้าตัวอื่นเป็นตัวลวงเสียง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I5",
+      "prompt_text": "Is the conference room available this afternoon?",
+      "responses": {
+        "A": "The conference was great.",
+        "B": "There's a meeting there until three.",
+        "C": "It's available in blue."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": true,
+      "key": "B",
+      "rationale_th": "บอกว่ามีประชุมถึงบ่ายสาม = ว่างหลังจากนั้น ไม่ต้องตอบ Yes / No",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ conference",
+        "C": "ซ้ำคำ available ความหมายสินค้า"
+      },
+      "trick_th": "Yes / No question → คำตอบที่ให้ข้อมูลแทน Yes / No ก็ถูก",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "I can't find the contract for the Harper account.",
+      "responses": {
+        "A": "Contact me any time.",
+        "B": "He accounted for it.",
+        "C": "It's in the shared folder."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "บอกว่าหาไม่เจอ ตอบว่าอยู่ในโฟลเดอร์กลาง",
+      "distractor_notes_th": {
+        "A": "เสียงคล้าย contract / contact",
+        "B": "ซ้ำรากคำ account"
+      },
+      "trick_th": "เสียงคล้าย contract / contact เป็นกับดักคลาสสิก",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I3",
+      "prompt_text": "Should we order lunch for the workshop?",
+      "responses": {
+        "A": "How many people are coming?",
+        "B": "We worked in a shop.",
+        "C": "The lunch was delicious."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": true,
+      "key": "A",
+      "rationale_th": "ถามกลับจำนวนคนก่อนสั่ง",
+      "distractor_notes_th": {
+        "B": "เสียงคล้าย workshop / worked in a shop",
+        "C": "ซ้ำคำ lunch และ tense อดีต"
+      },
+      "trick_th": "ถามกลับเพื่อขอข้อมูลที่ต้องใช้ = คำตอบที่เป็นธรรมชาติ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I4",
+      "prompt_text": "Where can I get a copy of the schedule?",
+      "responses": {
+        "A": "I'll have a coffee, thanks.",
+        "B": "It's posted on the bulletin board.",
+        "C": "Yes, he's on schedule."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "ตอบสถานที่ (บอร์ดประกาศ)",
+      "distractor_notes_th": {
+        "A": "เสียงคล้าย copy / coffee",
+        "C": "ตอบ Yes ใช้กับคำถาม Where ไม่ได้ และซ้ำคำ schedule"
+      },
+      "trick_th": "Where → สถานที่ ตัดเสียงคล้ายและคำซ้ำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "indirect",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I1",
+      "prompt_text": "How much will the renovation cost?",
+      "responses": {
+        "A": "About three weeks.",
+        "B": "We renovated the lobby.",
+        "C": "We're still waiting for quotes."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "C",
+      "rationale_th": "ยังรอใบเสนอราคา = ยังไม่รู้ราคา",
+      "distractor_notes_th": {
+        "A": "ตอบระยะเวลา",
+        "B": "ซ้ำรากคำ renovate"
+      },
+      "trick_th": "How much → ราคา หรือคำตอบอ้อมว่ายังไม่รู้",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "The client wants to move the meeting to Friday.",
+      "responses": {
+        "A": "That works for me.",
+        "B": "The client moved here last year.",
+        "C": "We met last Friday."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ตอบรับการเลื่อน",
+      "distractor_notes_th": {
+        "B": "ซ้ำคำ client / move",
+        "C": "ซ้ำคำ Friday / meet ในอดีต"
+      },
+      "trick_th": "ประโยคบอกการเปลี่ยนแผน → ตอบรับ / ปฏิเสธ (That works for me)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P11",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "yes_no",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I5",
+      "prompt_text": "Did you finish the budget proposal?",
+      "responses": {
+        "A": "The budget is tight.",
+        "B": "I'm going over it one last time.",
+        "C": "Yes, it's a proposal."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": true,
+      "key": "B",
+      "rationale_th": "กำลังตรวจรอบสุดท้าย = เกือบเสร็จ",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ budget",
+        "C": "Yes แต่ประโยคหลังไม่ได้ตอบ"
+      },
+      "trick_th": "ตัวที่ขึ้นต้นด้วย Yes แต่ท้ายไม่เกี่ยว = ตัวลวง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P12",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "suggestion",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I3",
+      "prompt_text": "Why don't we ask Mark to lead the training?",
+      "responses": {
+        "A": "Because he trained hard.",
+        "B": "The train leaves at noon.",
+        "C": "Isn't he on vacation next week?"
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "C",
+      "rationale_th": "ถามกลับเพื่อชี้ว่า Mark อาจไม่ว่าง",
+      "distractor_notes_th": {
+        "A": "ตอบ Because กับคำชวน",
+        "B": "เสียงคล้าย training / train"
+      },
+      "trick_th": "Why don't we = ชวน → ตอบรับ / ปฏิเสธ / ถามกลับ ไม่ใช่ Because",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P13",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I4",
+      "prompt_text": "When is the deadline for the travel expense forms?",
+      "responses": {
+        "A": "The finance office said the end of the month.",
+        "B": "It was a dead end, unfortunately.",
+        "C": "I traveled to Osaka last week."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "ตอบเวลาโดยอ้างแผนกการเงิน",
+      "distractor_notes_th": {
+        "B": "เสียงคล้าย deadline / dead end",
+        "C": "ซ้ำรากคำ travel"
+      },
+      "trick_th": "When → เวลา (แม้ประโยคจะยาว)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B02-P14",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "statement",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "office_daily",
+      "rule": "I2",
+      "prompt_text": "Our flight has been delayed by two hours.",
+      "responses": {
+        "A": "It's a direct flight.",
+        "B": "Let's get something to eat, then.",
+        "C": "I'll be there in an hour."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "เครื่องบินเลื่อน ตอบด้วยข้อเสนอใช้เวลารอ",
+      "distractor_notes_th": {
+        "A": "ซ้ำคำ flight",
+        "C": "ตัวเลขเวลาให้สับสน ไม่เกี่ยว"
+      },
+      "trick_th": "ประโยคบอกเหตุการณ์ → ตอบด้วยปฏิกิริยาที่สมเหตุผล",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

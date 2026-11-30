@@ -1,0 +1,207 @@
+{
+ "set_id": "FND-L02-M",
+ "lesson": "L02",
+ "part": 1,
+ "version": 1,
+ "created": "2026-11-25",
+ "mode": "timed like the real Part 1: each item plays once, 5 s to answer; 6 items; pass 5/6",
+ "on_fail": "ส่งข้อซ่อมตามกับดักที่ผิด (being / putting on vs wearing / คำนามในภาพแต่กริยาผิด) จาก practice.json + drill.json แล้วสอบใหม่ได้",
+ "audio": {
+  "start_number": 1,
+  "gap_after_item_sec": 5
+ },
+ "items": [
+  {
+   "item_id": "FND-L02-M01",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "accent": "CA",
+   "photo_brief": "A man stands in front of a white wall in a store and presses a large blank poster onto the wall with both hands, smoothing its top corners. A roll of tape lies on a small table beside him. Shelves of products are behind him.",
+   "photo": "photos/FND-L02-M01.jpg",
+   "statements": {
+    "A": "He's taking down a sign.",
+    "B": "He's writing on a board.",
+    "C": "He's putting up a poster.",
+    "D": "He's arranging products on a shelf."
+   },
+   "key": "C",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "เขากำลังติดโปสเตอร์ (put up = ติด/แขวนขึ้น)",
+   "distractor_notes_th": {
+    "A": "take down คือเอาลง ตรงข้ามกับสิ่งที่ทำ",
+    "B": "ไม่มีการเขียน",
+    "D": "มีชั้นสินค้า แต่เขาไม่ได้จัด"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-M02",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "finance_budget",
+   "accent": "US",
+   "photo_brief": "Two office workers, a man and a woman, sit side by side at a desk and look together at a printed spreadsheet that the woman holds. The man points at a number on the page with a pen. A calculator and a closed laptop are on the desk.",
+   "photo": "photos/FND-L02-M02.jpg",
+   "statements": {
+    "A": "They're reviewing a document together.",
+    "B": "They're typing on a laptop.",
+    "C": "The man is signing a form.",
+    "D": "The woman is printing a report."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ทั้งสองคนกำลังดูเอกสารด้วยกัน (look at a spreadsheet = review a document)",
+   "distractor_notes_th": {
+    "B": "แล็ปท็อปปิดอยู่",
+    "C": "เขาถือปากกาชี้ ไม่ได้เซ็น",
+    "D": "เอกสารพิมพ์ออกมาแล้ว เธอไม่ได้กำลังพิมพ์"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-M03",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "purchasing_orders",
+   "accent": "AU",
+   "photo_brief": "In an office supply room, a woman stands on her toes and reaches up toward a box of printer paper on the top shelf of a metal shelving unit. Her right arm is fully extended. The lower shelves hold neatly stacked supplies.",
+   "photo": "photos/FND-L02-M03.jpg",
+   "statements": {
+    "A": "She's climbing a ladder.",
+    "B": "She's stacking paper on a desk.",
+    "C": "She's placing a box on the floor.",
+    "D": "She's reaching for an item on a shelf."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "B": "meaning",
+    "C": "meaning"
+   },
+   "rationale_th": "เธอกำลังเอื้อมหยิบของบนชั้น (reaching for)",
+   "distractor_notes_th": {
+    "A": "ไม่มีบันไดในภาพ",
+    "B": "ไม่มีโต๊ะ และเธอไม่ได้เรียงกระดาษ",
+    "C": "มีกล่องวางบนพื้น แต่เธอกำลังเอื้อมขึ้นข้างบน ไม่ได้วางกล่องลง"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-M04",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "accent": "UK",
+   "photo_brief": "At a customer service counter, a male staff member wearing a name badge leans forward and points at a tablet screen while a female customer on the other side of the counter looks at it. A queue barrier stands beside the counter, with nobody waiting.",
+   "photo": "photos/FND-L02-M04.jpg",
+   "statements": {
+    "A": "Some customers are standing in line.",
+    "B": "A staff member is assisting a customer.",
+    "C": "The woman is taking off her badge.",
+    "D": "They're exchanging business cards."
+   },
+   "key": "B",
+   "distractor_types": {
+    "A": "not_in_stimulus",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "พนักงานกำลังช่วยลูกค้า (points at a screen for a customer = assisting)",
+   "distractor_notes_th": {
+    "A": "มีที่กั้นคิว แต่ไม่มีคนรอ",
+    "C": "ป้ายชื่ออยู่ที่พนักงานชาย และไม่มีใครถอด",
+    "D": "มีที่ใส่นามบัตรบนเคาน์เตอร์ แต่ไม่มีใครยื่นนามบัตรให้กัน"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-M05",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "person_action",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "dining_catering",
+   "accent": "CA",
+   "photo_brief": "In a quiet restaurant, a waiter in a black apron pours coffee from a glass pot into a white cup on a table that is already set with plates and cutlery. The chairs at the table are empty. Large windows are in the background.",
+   "photo": "photos/FND-L02-M05.jpg",
+   "statements": {
+    "A": "He's clearing the table.",
+    "B": "He's tying his apron.",
+    "C": "Some customers are ordering drinks.",
+    "D": "He's filling a cup with a beverage."
+   },
+   "key": "D",
+   "distractor_types": {
+    "A": "meaning",
+    "B": "meaning",
+    "C": "not_in_stimulus"
+   },
+   "rationale_th": "เขากำลังรินกาแฟใส่แก้ว (pour coffee into a cup = fill a cup with a beverage)",
+   "distractor_notes_th": {
+    "A": "โต๊ะจัดไว้ ไม่ได้กำลังเก็บ",
+    "B": "ผ้ากันเปื้อนผูกอยู่แล้ว (wearing ไม่ใช่ tying)",
+    "C": "ไม่มีลูกค้านั่งอยู่"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L02-M06",
+   "part": 1,
+   "skill": "listening",
+   "question_type": "people_action",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "hr_recruiting",
+   "accent": "US",
+   "photo_brief": "In a small office, two interviewers, a man and a woman, sit behind a desk facing a young female job candidate seated across from them. The candidate is speaking and gesturing with one hand, while the male interviewer writes notes on a clipboard. A full glass of water stands in front of each person.",
+   "photo": "photos/FND-L02-M06.jpg",
+   "statements": {
+    "A": "An applicant is being interviewed.",
+    "B": "The interviewers are standing by the door.",
+    "C": "Glasses are being filled with water.",
+    "D": "The woman is handing out some files."
+   },
+   "key": "A",
+   "distractor_types": {
+    "B": "meaning",
+    "C": "meaning",
+    "D": "meaning"
+   },
+   "rationale_th": "ผู้สมัครกำลังถูกสัมภาษณ์ (being + V3 ถูก เพราะการสัมภาษณ์กำลังเกิดขึ้นจริง)",
+   "distractor_notes_th": {
+    "B": "ผู้สัมภาษณ์นั่งอยู่หลังโต๊ะ",
+    "C": "กับดัก being: แก้วเต็มอยู่แล้ว และไม่มีใครกำลังริน",
+    "D": "ไม่มีการแจกเอกสาร"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "set_id": "FND-L03-M",
+ "lesson": "L03",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-25",
+ "mode": "timed: 10 items, 3 min 30 s total (21 s per item, real Part 5 pace); pass 7/10",
+ "on_fail": "ส่งข้อฝึกซ่อมตาม rule ที่ผิด (practice.json ข้อที่มี rule เดียวกัน + ข้อ P5 bank ประเภท word_form) แล้วสอบใหม่ได้",
+ "items": [
+  {
+   "item_id": "FND-L03-M01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "office_meetings",
+   "stem": "All department heads are expected to attend the ______ meeting on Thursday.",
+   "options": {
+    "A": "month",
+    "B": "monthly",
+    "C": "months",
+    "D": "monthlies"
+   },
+   "key": "B",
+   "rationale_th": "ระหว่าง the กับคำนาม meeting ต้องเป็นคุณศัพท์ monthly = ประจำเดือน",
+   "distractor_notes_th": {
+    "A": "month เป็นคำนาม",
+    "C": "months เป็นคำนามพหูพจน์",
+    "D": "monthlies เป็นคำนาม (นิตยสารรายเดือน)"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "purchasing_orders",
+   "stem": "Please ______ the order number before you call our sales office.",
+   "options": {
+    "A": "confirm",
+    "B": "confirmation",
+    "C": "confirming",
+    "D": "confirmed"
+   },
+   "key": "A",
+   "rationale_th": "Please + กริยาช่อง 1 (ประโยคขอร้อง) confirm = ยืนยัน",
+   "distractor_notes_th": {
+    "B": "confirmation เป็นคำนาม",
+    "C": "confirming เป็น V-ing",
+    "D": "confirmed เป็น V2/V3"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R6",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "hr_recruiting",
+   "stem": "The new benefits package is ______ to attract more qualified applicants.",
+   "options": {
+    "A": "expect",
+    "B": "expectation",
+    "C": "expected",
+    "D": "expectedly"
+   },
+   "key": "C",
+   "rationale_th": "be expected to + V = คาดว่าจะ... (passive) แพ็กเกจเป็นสิ่งที่ถูกคาดหวัง",
+   "distractor_notes_th": {
+    "A": "expect เป็นกริยาช่อง 1 ใช้หลัง is ไม่ได้",
+    "B": "expectation เป็นคำนาม",
+    "D": "expectedly เป็นกริยาวิเศษณ์"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "stem": "The hotel shuttle runs ______ between the airport and downtown.",
+   "options": {
+    "A": "frequently",
+    "B": "frequent",
+    "C": "frequency",
+    "D": "frequents"
+   },
+   "key": "A",
+   "rationale_th": "ขยายกริยา runs ต้องเป็นกริยาวิเศษณ์ frequently = บ่อย",
+   "distractor_notes_th": {
+    "B": "frequent เป็นคุณศัพท์",
+    "C": "frequency เป็นคำนาม",
+    "D": "frequents เป็นกริยา (ไปบ่อยๆ) ประโยคมีกริยาแล้ว"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R1",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Thank you for your ______ while we update our online ordering system.",
+   "options": {
+    "A": "patient",
+    "B": "patience",
+    "C": "patiently",
+    "D": "impatiently"
+   },
+   "key": "B",
+   "rationale_th": "หลังคำแสดงเจ้าของ your ต้องเป็นคำนาม patience = ความอดทน",
+   "distractor_notes_th": {
+    "A": "patient ในที่นี้ต้องเป็นคำนาม (ผู้ป่วย) ไม่เข้ากับความหมาย",
+    "C": "patiently เป็นกริยาวิเศษณ์",
+    "D": "impatiently เป็นกริยาวิเศษณ์"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The accounting team completed the budget review ______ ahead of schedule.",
+   "options": {
+    "A": "considerable",
+    "B": "considerably",
+    "C": "consider",
+    "D": "consideration"
+   },
+   "key": "B",
+   "rationale_th": "ขยายวลี ahead of schedule ต้องเป็นกริยาวิเศษณ์ considerably = อย่างมาก",
+   "distractor_notes_th": {
+    "A": "considerable เป็นคุณศัพท์ ต้องมีคำนามตามหลัง",
+    "C": "consider เป็นกริยา",
+    "D": "consideration เป็นคำนาม"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "marketing_sales",
+   "stem": "The ______ of our latest advertising campaign exceeded everyone's expectations.",
+   "options": {
+    "A": "succeed",
+    "B": "successful",
+    "C": "successfully",
+    "D": "success"
+   },
+   "key": "D",
+   "rationale_th": "หลัง The และก่อน of เป็นประธานของประโยค ต้องเป็นคำนาม success = ความสำเร็จ",
+   "distractor_notes_th": {
+    "A": "succeed เป็นกริยา",
+    "B": "successful เป็นคุณศัพท์",
+    "C": "successfully เป็นกริยาวิเศษณ์"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "The updated software makes it ______ for staff to share files securely.",
+   "options": {
+    "A": "easy",
+    "B": "easily",
+    "C": "ease",
+    "D": "eased"
+   },
+   "key": "A",
+   "rationale_th": "make it + คุณศัพท์ + for ... to V = ทำให้...เป็นเรื่องง่าย จึงใช้ easy",
+   "distractor_notes_th": {
+    "B": "easily เป็นกริยาวิเศษณ์ ใช้หลัง make it ไม่ได้",
+    "C": "ease เป็นคำนาม/กริยา",
+    "D": "eased เป็น V2/V3"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "manufacturing",
+   "stem": "Safety inspections are conducted ______ to make sure all equipment meets current standards.",
+   "options": {
+    "A": "period",
+    "B": "periodic",
+    "C": "periodically",
+    "D": "periodical"
+   },
+   "key": "C",
+   "rationale_th": "ขยายกริยา are conducted ต้องเป็นกริยาวิเศษณ์ periodically = เป็นระยะ",
+   "distractor_notes_th": {
+    "A": "period เป็นคำนาม",
+    "B": "periodic เป็นคุณศัพท์",
+    "D": "periodical เป็นคุณศัพท์/คำนาม (วารสาร)"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-M10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "customer_service",
+   "stem": "Ms. Diaz is known for being highly ______ to the needs of every client.",
+   "options": {
+    "A": "respond",
+    "B": "response",
+    "C": "responsively",
+    "D": "responsive"
+   },
+   "key": "D",
+   "rationale_th": "being + (highly) + คุณศัพท์ responsive to = ตอบสนองต่อ... ได้ดี",
+   "distractor_notes_th": {
+    "A": "respond เป็นกริยา",
+    "B": "response เป็นคำนาม",
+    "C": "responsively เป็นกริยาวิเศษณ์ ใช้หลัง being ไม่ได้"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

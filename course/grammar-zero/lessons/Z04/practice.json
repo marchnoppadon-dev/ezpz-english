@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z04-P",
+  "lesson": "Z04",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z04-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Look! The baby ______.",
+      "options": {
+        "A": "slept",
+        "B": "has slept",
+        "C": "is sleeping",
+        "D": "sleeps"
+      },
+      "key": "C",
+      "rationale_th": "Look! = กำลังเกิด → am/is/are + V-ing",
+      "distractor_notes_th": {
+        "A": "เป็นอดีต",
+        "B": "Perfect = ทำเสร็จแล้ว ไม่ใช่กำลังทำ",
+        "D": "Look! บอกว่ากำลังเกิดตอนนี้"
+      },
+      "trick_th": "กำลัง = be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I ______ to work by bus every day.",
+      "options": {
+        "A": "am going",
+        "B": "have gone",
+        "C": "went",
+        "D": "go"
+      },
+      "key": "D",
+      "rationale_th": "every day = Present Simple ใช้ V1",
+      "distractor_notes_th": {
+        "A": "every day = ทำประจำ ไม่ใช่กำลังทำ",
+        "B": "ไม่ได้บอกว่าทำเสร็จ",
+        "C": "every day ไม่ใช่อดีต"
+      },
+      "trick_th": "ไม่มีตัวช่วย + V1 = Present Simple",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "We ______ dinner when you called.",
+      "options": {
+        "A": "were having",
+        "B": "are having",
+        "C": "will have",
+        "D": "have"
+      },
+      "key": "A",
+      "rationale_th": "ตอนที่คุณโทรมา (อดีต) เรากำลังกินข้าว → was/were + V-ing",
+      "distractor_notes_th": {
+        "B": "when you called เป็นอดีต",
+        "C": "เป็นอนาคต",
+        "D": "ไม่ใช่ทำประจำ"
+      },
+      "trick_th": "ตัวช่วยอดีต (were) + ing = Past Continuous",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She ______ in Bangkok since 2020.",
+      "options": {
+        "A": "has lived",
+        "B": "lived",
+        "C": "lives",
+        "D": "is living since"
+      },
+      "key": "A",
+      "rationale_th": "since + จุดเวลา → have/has + V3",
+      "distractor_notes_th": {
+        "B": "since ใช้กับ Perfect",
+        "C": "since บอกว่าเริ่มในอดีตต่อเนื่องถึงตอนนี้",
+        "D": "ผิดรูปและ since ต่อจากช่องว่างแล้ว"
+      },
+      "trick_th": "since / for → บล็อก Perfect (have + V3)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "I ______ my grandparents tomorrow.",
+      "options": {
+        "A": "will visit",
+        "B": "have visited",
+        "C": "visited",
+        "D": "visit"
+      },
+      "key": "A",
+      "rationale_th": "tomorrow → will + V1",
+      "distractor_notes_th": {
+        "B": "Perfect ไม่ใช้กับ tomorrow",
+        "C": "tomorrow เป็นอนาคต",
+        "D": "ต้องมี will"
+      },
+      "trick_th": "อนาคต → will + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "They ______ the movie last night.",
+      "options": {
+        "A": "watch",
+        "B": "have watched",
+        "C": "will watch",
+        "D": "watched"
+      },
+      "key": "D",
+      "rationale_th": "last night → V2",
+      "distractor_notes_th": {
+        "A": "last night เป็นอดีต",
+        "B": "Present Perfect ไม่ใช้กับเวลาที่จบแล้ว (last night)",
+        "C": "เป็นอนาคต"
+      },
+      "trick_th": "เวลาในอดีตที่จบแล้ว → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By next year, I ______ here for ten years.",
+      "options": {
+        "A": "have worked",
+        "B": "worked",
+        "C": "will work",
+        "D": "will have worked"
+      },
+      "key": "D",
+      "rationale_th": "By + อนาคต = เสร็จแล้วก่อนจุดนั้น → will have + V3",
+      "distractor_notes_th": {
+        "A": "next year เป็นอนาคต ตัวช่วยต้องเป็น will",
+        "B": "เป็นอดีต",
+        "C": "by + เวลาในอนาคต ต้องเป็น Perfect"
+      },
+      "trick_th": "ตัวช่วย will (อนาคต) + have V3 (แล้ว)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "When I arrived, the train ______.",
+      "options": {
+        "A": "has left",
+        "B": "leaves",
+        "C": "had left",
+        "D": "will leave"
+      },
+      "key": "C",
+      "rationale_th": "รถไฟออกไปก่อนที่ฉันมาถึง (อดีตซ้อนอดีต) → had + V3",
+      "distractor_notes_th": {
+        "A": "arrived เป็นอดีต ตัวช่วยต้องเป็น had",
+        "B": "เป็นปัจจุบัน",
+        "D": "เป็นอนาคต"
+      },
+      "trick_th": "had + V3 = เกิดก่อนอีกเหตุการณ์ในอดีต",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I ______ for you for two hours! Where were you?",
+      "options": {
+        "A": "am waiting",
+        "B": "will wait",
+        "C": "have been waiting",
+        "D": "waited"
+      },
+      "key": "C",
+      "rationale_th": "รอมาตลอด 2 ชั่วโมงจนถึงตอนนี้ → have been + V-ing",
+      "distractor_notes_th": {
+        "A": "for two hours บอกระยะเวลาที่ทำมาจนถึงตอนนี้",
+        "B": "เป็นอนาคต",
+        "D": "ยังรออยู่จนถึงตอนนี้ ไม่ใช่จบในอดีต"
+      },
+      "trick_th": "for + ช่วงเวลา + ทำมาต่อเนื่อง → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This time tomorrow, I ______ on a beach in Phuket.",
+      "options": {
+        "A": "will be lying",
+        "B": "have lain",
+        "C": "lay",
+        "D": "am lying"
+      },
+      "key": "A",
+      "rationale_th": "พรุ่งนี้เวลานี้ = จะกำลังทำ → will be + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ได้บอกว่าเสร็จแล้ว",
+        "C": "เป็นอดีต",
+        "D": "tomorrow เป็นอนาคต"
+      },
+      "trick_th": "will (อนาคต) + be ing (กำลัง)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She ______ her homework yet.",
+      "options": {
+        "A": "doesn't finish",
+        "B": "hasn't finished",
+        "C": "didn't finish yet",
+        "D": "isn't finishing"
+      },
+      "key": "B",
+      "rationale_th": "yet → Present Perfect ปฏิเสธ hasn't + V3",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ทำเป็นประจำ",
+        "C": "yet ใช้กับ Present Perfect",
+        "D": "ความหมายไม่ใช่กำลังทำ"
+      },
+      "trick_th": "yet / already / ever → have + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He was tired because he ______ all day.",
+      "options": {
+        "A": "will work",
+        "B": "had been working",
+        "C": "is working",
+        "D": "has been working"
+      },
+      "key": "B",
+      "rationale_th": "ทำงานมาตลอดวันก่อนจุดในอดีต → had been + V-ing",
+      "distractor_notes_th": {
+        "A": "เป็นอนาคต",
+        "C": "เป็นปัจจุบัน",
+        "D": "was เป็นอดีต ตัวช่วยต้องเป็น had"
+      },
+      "trick_th": "had (อดีต) + been ing (ทำมาตลอด)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "______ you see the news this morning?",
+      "options": {
+        "A": "Are",
+        "B": "Did",
+        "C": "Have",
+        "D": "Do"
+      },
+      "key": "B",
+      "rationale_th": "see เป็น V1 + เหตุการณ์ในอดีต → Did",
+      "distractor_notes_th": {
+        "A": "Are + V1 ผิด",
+        "C": "หลังช่องว่างคือ see (V1) ไม่ใช่ V3",
+        "D": "this morning ผ่านไปแล้ว เป็นอดีต"
+      },
+      "trick_th": "ตัวช่วยอดีต + V1 = Did",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The children ______ TV when the lights went out.",
+      "options": {
+        "A": "are watching",
+        "B": "were watching",
+        "C": "watched",
+        "D": "have watched"
+      },
+      "key": "B",
+      "rationale_th": "กำลังดูทีวีอยู่ แล้วไฟดับ → were + V-ing",
+      "distractor_notes_th": {
+        "A": "went out เป็นอดีต",
+        "C": "ไฟดับระหว่างที่กำลังดู ต้องใช้รูปกำลัง",
+        "D": "Perfect ไม่ใช่เหตุการณ์ที่กำลังเกิด"
+      },
+      "trick_th": "เหตุการณ์ยาวที่ถูกขัดจังหวะ → Past Continuous",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

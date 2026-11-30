@@ -1,0 +1,247 @@
+{
+  "set_id": "ABR-A11-M",
+  "lesson": "A11",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A11-M01",
+      "section": "speaking",
+      "question_type": "part1",
+      "rule": "SP1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Khon Kaen. That's it. Next question?",
+        "B": "Thailand, of course. Where else would I live?",
+        "C": "I live in Khon Kaen, a city in the northeast known for its university.",
+        "D": "I live in a house with a door and some windows."
+      },
+      "key": "C",
+      "rationale_th": "ตอบ + ขยาย",
+      "distractor_notes_th": {
+        "A": "ไม่ขยาย",
+        "B": "ไม่สุภาพ",
+        "D": "ไม่ได้ข้อมูล"
+      },
+      "trick_th": "Part 1 = ตอบ + ขยาย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Examiner: \"Where do you live?\" Which answer is best?"
+    },
+    {
+      "item_id": "ABR-A11-M02",
+      "section": "speaking",
+      "question_type": "example",
+      "rule": "SP1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "To conclude everything...",
+        "B": "For example, in my case...",
+        "C": "Next question, please...",
+        "D": "As the examiner said..."
+      },
+      "key": "B",
+      "rationale_th": "ยกตัวอย่างจากประสบการณ์ตัวเอง",
+      "distractor_notes_th": {
+        "A": "ใช้สรุป",
+        "C": "ไม่ตอบ",
+        "D": "ไม่ใช่ตัวอย่าง"
+      },
+      "trick_th": "example → in my case",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which phrase introduces a personal example?"
+    },
+    {
+      "item_id": "ABR-A11-M03",
+      "section": "speaking",
+      "question_type": "repeat",
+      "rule": "SP4",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "What did you say just now?",
+        "B": "Speak louder, please!",
+        "C": "Could you repeat the question, please?",
+        "D": "I don't care about that."
+      },
+      "key": "C",
+      "rationale_th": "ขอให้พูดซ้ำอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ห้วน",
+        "B": "คำสั่ง",
+        "D": "ไม่สุภาพ"
+      },
+      "trick_th": "Could you repeat...?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If you didn't hear what the examiner asked, you should say ______."
+    },
+    {
+      "item_id": "ABR-A11-M04",
+      "section": "speaking",
+      "question_type": "prep_time",
+      "rule": "SP2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "one minute",
+        "B": "five minutes",
+        "C": "ten seconds",
+        "D": "no time"
+      },
+      "key": "A",
+      "rationale_th": "Part 2 เตรียม 1 นาที พูด 1–2 นาที",
+      "distractor_notes_th": {
+        "B": "นานเกินไป",
+        "C": "สั้นเกินไป",
+        "D": "มีเวลาเตรียม"
+      },
+      "trick_th": "Part 2 = 1 นาทีเตรียม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In IELTS Speaking Part 2, you have ______ to prepare before speaking."
+    },
+    {
+      "item_id": "ABR-A11-M05",
+      "section": "speaking",
+      "question_type": "would_rather",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "prefer",
+        "B": "like",
+        "C": "better",
+        "D": "rather"
+      },
+      "key": "D",
+      "rationale_th": "would rather + V1 + than",
+      "distractor_notes_th": {
+        "A": "prefer ต้องมี to",
+        "B": "ไม่ใช้กับ than",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "would rather ... than",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I would ______ live in a big city than in a small town."
+    },
+    {
+      "item_id": "ABR-A11-M06",
+      "section": "speaking",
+      "question_type": "balanced",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "It helps learning, but too much screen time can harm their health.",
+        "B": "Yes, technology is always good for everyone.",
+        "C": "No, children should never use technology at all.",
+        "D": "I don't know anything about children."
+      },
+      "key": "A",
+      "rationale_th": "ข้อดี + but + ข้อเสีย",
+      "distractor_notes_th": {
+        "B": "ฟันธงด้านเดียว",
+        "C": "ฟันธงด้านเดียว",
+        "D": "ไม่ตอบ"
+      },
+      "trick_th": "balanced = A, but B",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Is technology good for children?\" Which answer is the most balanced?"
+    },
+    {
+      "item_id": "ABR-A11-M07",
+      "section": "speaking",
+      "question_type": "hard_to_say",
+      "rule": "SP3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "hardly",
+        "B": "hardness",
+        "C": "harder than",
+        "D": "hard"
+      },
+      "key": "D",
+      "rationale_th": "It's + adj + to V",
+      "distractor_notes_th": {
+        "A": "adverb (แทบไม่)",
+        "B": "คำนาม",
+        "C": "ไม่ใช่ขั้นกว่า"
+      },
+      "trick_th": "It's ___ to say → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "It's ______ to say whether cities will be cleaner in the future."
+    },
+    {
+      "item_id": "ABR-A11-M08",
+      "section": "speaking",
+      "question_type": "vocabulary_range",
+      "rule": "SP1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "The festival was good, very good, and nice.",
+        "B": "The festival was breathtaking, with colourful lanterns everywhere.",
+        "C": "The festival was nice and the lights were nice too.",
+        "D": "Festival good, lights many, I very happy."
+      },
+      "key": "B",
+      "rationale_th": "คำศัพท์หลากหลายและแม่นยำ",
+      "distractor_notes_th": {
+        "A": "ซ้ำ good / nice",
+        "C": "ซ้ำ nice",
+        "D": "ไวยากรณ์ผิด"
+      },
+      "trick_th": "Lexical resource = คำหลากหลาย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence shows the widest range of vocabulary?"
+    }
+  ]
+}

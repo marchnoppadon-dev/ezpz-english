@@ -1,0 +1,314 @@
+{
+  "set_id": "FND-L07-M",
+  "lesson": "L07",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 10 items; pass 7/10",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "FND-L07-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_meetings",
+      "prompt_text": "Where's the training session being held?",
+      "responses": {
+        "A": "Yes, it was very helpful.",
+        "B": "Every Thursday morning.",
+        "C": "In the large conference room."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "ถาม Where ตอบสถานที่",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes",
+        "B": "ตอบเวลา"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "shipping_logistics",
+      "prompt_text": "When will my package arrive?",
+      "responses": {
+        "A": "By Friday at the latest.",
+        "B": "At the front gate.",
+        "C": "I packed it myself."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "wrong_q_type",
+        "C": "repeated_word"
+      },
+      "rationale_th": "ถาม When ตอบเวลา",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่",
+        "C": "packed ล่อจาก package"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "customer_service",
+      "prompt_text": "Who should I talk to about a refund?",
+      "responses": {
+        "A": "About twenty dollars, including tax.",
+        "B": "The customer service desk can help you.",
+        "C": "I'll fund the project myself next year."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "sound_alike"
+      },
+      "rationale_th": "ถาม Who ตอบว่าใคร/ฝ่ายไหน",
+      "distractor_notes_th": {
+        "A": "ตอบจำนวนเงิน",
+        "C": "fund เสียงคล้าย refund"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "office_facilities",
+      "prompt_text": "Why is the elevator closed today?",
+      "responses": {
+        "A": "It's being repaired.",
+        "B": "Close to the stairs.",
+        "C": "Until tomorrow evening."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ถาม Why ตอบเหตุผล: กำลังซ่อม",
+      "distractor_notes_th": {
+        "B": "close ซ้ำแต่แปลว่าใกล้",
+        "C": "ตอบเวลา"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "travel_hotels",
+      "prompt_text": "How are you getting to the airport?",
+      "responses": {
+        "A": "It's a big airport.",
+        "B": "At six in the morning.",
+        "C": "I'm taking a taxi."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "distractor_types": {
+        "A": "repeated_word",
+        "B": "wrong_q_type"
+      },
+      "rationale_th": "ถาม How (ไปอย่างไร) ตอบวิธีเดินทาง",
+      "distractor_notes_th": {
+        "A": "airport ซ้ำแต่ไม่ตอบ",
+        "B": "ตอบเวลา"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "marketing_sales",
+      "prompt_text": "What did the clients think of our proposal?",
+      "responses": {
+        "A": "I think so, too. It's a good idea.",
+        "B": "They want to discuss the price first.",
+        "C": "By express mail, early this morning."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": true,
+      "key": "B",
+      "distractor_types": {
+        "A": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: ลูกค้าอยากคุยเรื่องราคาก่อน",
+      "distractor_notes_th": {
+        "A": "think ซ้ำแต่เป็นการเห็นด้วย",
+        "C": "ตอบวิธีส่ง"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "hr_recruiting",
+      "prompt_text": "Where did you put the new employee handbooks?",
+      "responses": {
+        "A": "Last Wednesday.",
+        "B": "Put it on my calendar.",
+        "C": "Ms. Lee took them to orientation."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "CA",
+      "indirect_key": true,
+      "key": "C",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "B": "repeated_word"
+      },
+      "rationale_th": "ตอบอ้อม: คุณลีเอาไปที่งานปฐมนิเทศ",
+      "distractor_notes_th": {
+        "A": "ตอบเวลา",
+        "B": "put ซ้ำแต่หมายถึงลงปฏิทิน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "finance_budget",
+      "prompt_text": "When is the tax report due?",
+      "responses": {
+        "A": "Let me check with the accountant.",
+        "B": "Due to the weather.",
+        "C": "In the finance office."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "US",
+      "indirect_key": true,
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: ขอเช็กกับนักบัญชีก่อน",
+      "distractor_notes_th": {
+        "B": "due ซ้ำแต่ due to = เนื่องจาก",
+        "C": "ตอบสถานที่"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M09",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "technology_it",
+      "prompt_text": "Who's responsible for updating the website?",
+      "responses": {
+        "A": "Yes, it's completely up to date now.",
+        "B": "That's handled by an outside company.",
+        "C": "Every two weeks, on a Monday morning."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": true,
+      "key": "B",
+      "distractor_types": {
+        "A": "wrong_q_type",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "ตอบอ้อม: บริษัทภายนอกดูแล",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes และล่อด้วย up to date",
+        "C": "ตอบความถี่"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L07-M10",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "manufacturing",
+      "prompt_text": "How many units can the new machine produce per hour?",
+      "responses": {
+        "A": "About three hundred.",
+        "B": "It's a new production line.",
+        "C": "Yes, it can."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "distractor_types": {
+        "B": "repeated_word",
+        "C": "wrong_q_type"
+      },
+      "rationale_th": "How many ตอบจำนวน",
+      "distractor_notes_th": {
+        "B": "production ล่อจาก produce",
+        "C": "ตอบ Yes"
+      },
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

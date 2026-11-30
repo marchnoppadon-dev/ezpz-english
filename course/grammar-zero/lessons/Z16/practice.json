@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z16-P",
+  "lesson": "Z16",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z16-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I enjoy ______ to music.",
+      "options": {
+        "A": "to listen",
+        "B": "listen",
+        "C": "listened",
+        "D": "listening"
+      },
+      "key": "D",
+      "rationale_th": "enjoy + V-ing",
+      "distractor_notes_th": {
+        "A": "enjoy ตามด้วย V-ing",
+        "B": "enjoy ตามด้วย V-ing",
+        "C": "enjoy ตามด้วย V-ing"
+      },
+      "trick_th": "enjoy → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She wants ______ a doctor.",
+      "options": {
+        "A": "become",
+        "B": "became",
+        "C": "to become",
+        "D": "becoming"
+      },
+      "key": "C",
+      "rationale_th": "want + to V1",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "B": "ต้องเป็น to + V1",
+        "D": "want ตามด้วย to + V1"
+      },
+      "trick_th": "want → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "He is good at ______ Thai food.",
+      "options": {
+        "A": "to cook",
+        "B": "cooking",
+        "C": "cook",
+        "D": "cooks"
+      },
+      "key": "B",
+      "rationale_th": "หลัง at → V-ing",
+      "distractor_notes_th": {
+        "A": "หลังบุพบท at ใช้ V-ing",
+        "C": "หลังบุพบท at ใช้ V-ing",
+        "D": "หลังบุพบท at ใช้ V-ing"
+      },
+      "trick_th": "หลังบุพบท → V-ing เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "We decided ______ a new car.",
+      "options": {
+        "A": "to buy",
+        "B": "buy",
+        "C": "buying",
+        "D": "bought"
+      },
+      "key": "A",
+      "rationale_th": "decide + to V1",
+      "distractor_notes_th": {
+        "B": "ขาด to",
+        "C": "decide ตามด้วย to V1",
+        "D": "ต้องเป็น to + V1"
+      },
+      "trick_th": "ตัดสินใจ / วางแผน → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Have you finished ______ the report?",
+      "options": {
+        "A": "to write",
+        "B": "writing",
+        "C": "written",
+        "D": "write"
+      },
+      "key": "B",
+      "rationale_th": "finish + V-ing",
+      "distractor_notes_th": {
+        "A": "finish ตามด้วย V-ing",
+        "C": "finish ตามด้วย V-ing",
+        "D": "finish ตามด้วย V-ing"
+      },
+      "trick_th": "finish → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "______ is my favourite hobby.",
+      "options": {
+        "A": "Reading",
+        "B": "To reading",
+        "C": "Reads",
+        "D": "Read"
+      },
+      "key": "A",
+      "rationale_th": "กิจกรรมเป็นประธาน → V-ing",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ผิดรูป",
+        "D": "ประธานที่เป็นกิจกรรมใช้ V-ing"
+      },
+      "trick_th": "V-ing เป็นประธานได้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I went to the market ______ some fruit.",
+      "options": {
+        "A": "to buy",
+        "B": "for buy",
+        "C": "for buying",
+        "D": "buying"
+      },
+      "key": "A",
+      "rationale_th": "ไปเพื่อซื้อ → to + V1",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "บอกจุดประสงค์ของคนใช้ to V1",
+        "D": "บอกจุดประสงค์ใช้ to V1"
+      },
+      "trick_th": "เพื่อ... → to V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Would you mind ______ the window?",
+      "options": {
+        "A": "to open",
+        "B": "opened",
+        "C": "open",
+        "D": "opening"
+      },
+      "key": "D",
+      "rationale_th": "mind + V-ing",
+      "distractor_notes_th": {
+        "A": "mind ตามด้วย V-ing",
+        "B": "mind ตามด้วย V-ing",
+        "C": "mind ตามด้วย V-ing"
+      },
+      "trick_th": "Would you mind + V-ing?",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I'm interested in ______ Japanese.",
+      "options": {
+        "A": "learn",
+        "B": "learning",
+        "C": "to learn",
+        "D": "learned"
+      },
+      "key": "B",
+      "rationale_th": "หลังบุพบท in → V-ing",
+      "distractor_notes_th": {
+        "A": "หลัง in ใช้ V-ing",
+        "C": "หลัง in ใช้ V-ing",
+        "D": "หลัง in ใช้ V-ing"
+      },
+      "trick_th": "หลังบุพบท → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "They promised ______ us next week.",
+      "options": {
+        "A": "to visit",
+        "B": "visit",
+        "C": "visiting",
+        "D": "visited"
+      },
+      "key": "A",
+      "rationale_th": "promise + to V1",
+      "distractor_notes_th": {
+        "B": "ขาด to",
+        "C": "promise ตามด้วย to V1",
+        "D": "ต้องเป็น to + V1"
+      },
+      "trick_th": "สัญญา → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "You should avoid ______ too much sugar.",
+      "options": {
+        "A": "to eat",
+        "B": "eating",
+        "C": "ate",
+        "D": "eat"
+      },
+      "key": "B",
+      "rationale_th": "avoid + V-ing",
+      "distractor_notes_th": {
+        "A": "avoid ตามด้วย V-ing",
+        "C": "avoid ตามด้วย V-ing",
+        "D": "avoid ตามด้วย V-ing"
+      },
+      "trick_th": "avoid → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "My father stopped ______ ten years ago. He is healthier now.",
+      "options": {
+        "A": "smoke",
+        "B": "to smoke",
+        "C": "smoking",
+        "D": "smoked"
+      },
+      "key": "C",
+      "rationale_th": "เลิกสูบ → stop + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "= หยุดเพื่อไปสูบ ขัดกับ healthier",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "stop V-ing = เลิก · stop to V1 = หยุดเพื่อไปทำ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I'm looking forward to ______ you.",
+      "options": {
+        "A": "see",
+        "B": "be seen",
+        "C": "seeing",
+        "D": "saw"
+      },
+      "key": "C",
+      "rationale_th": "look forward to + V-ing",
+      "distractor_notes_th": {
+        "A": "to ในวลีนี้เป็นบุพบท ต้องตามด้วย V-ing",
+        "B": "ผิดความหมาย",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "look forward to → V-ing (to เป็นบุพบท)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z16-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "gerund_infinitive",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Remember ______ the door when you go out.",
+      "options": {
+        "A": "lock",
+        "B": "locked",
+        "C": "locking",
+        "D": "to lock"
+      },
+      "key": "D",
+      "rationale_th": "อย่าลืมทำ (ยังไม่ทำ) → remember + to V1",
+      "distractor_notes_th": {
+        "A": "ขาด to",
+        "B": "ผิดรูป",
+        "C": "remember V-ing = จำได้ว่าทำแล้ว ที่นี่ยังไม่ได้ทำ"
+      },
+      "trick_th": "remember to = อย่าลืมทำ · remember V-ing = จำได้ว่าทำแล้ว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

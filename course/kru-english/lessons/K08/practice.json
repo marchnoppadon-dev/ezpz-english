@@ -1,0 +1,359 @@
+{
+  "set_id": "KRU-K08-P",
+  "lesson": "K08",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์ขั้นสูง"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์และ collocation"
+    ],
+    [
+      "conversation",
+      "บทสนทนาและการใช้ภาษา"
+    ],
+    [
+      "linguistics",
+      "สัทศาสตร์และภาษาศาสตร์"
+    ],
+    [
+      "teaching",
+      "วิธีสอนและการวัดผล"
+    ],
+    [
+      "reading",
+      "การอ่านเชิงวิชาการ"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "KRU-K08-P01",
+      "section": "teaching",
+      "question_type": "assessment_type",
+      "rule": "AS1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "summative",
+        "B": "achievement",
+        "C": "proficiency",
+        "D": "diagnostic"
+      },
+      "key": "D",
+      "rationale_th": "diagnostic = วินิจฉัยจุดแข็งจุดอ่อนก่อนเรียน",
+      "distractor_notes_th": {
+        "A": "summative วัดตอนจบ",
+        "B": "achievement วัดสิ่งที่เรียนไปแล้ว",
+        "C": "proficiency วัดความสามารถทั่วไป ไม่ผูกกับรายวิชา"
+      },
+      "trick_th": "beginning + strengths/weaknesses → diagnostic",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A test given at the beginning of a course to find students' strengths and weaknesses is a ______ test."
+    },
+    {
+      "item_id": "KRU-K08-P02",
+      "section": "teaching",
+      "question_type": "assessment_type",
+      "rule": "AS1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "formative",
+        "B": "summative",
+        "C": "placement",
+        "D": "proficiency"
+      },
+      "key": "A",
+      "rationale_th": "formative = ประเมินระหว่างเรียนเพื่อปรับการสอน",
+      "distractor_notes_th": {
+        "B": "summative ประเมินตอนจบ",
+        "C": "placement ใช้จัดระดับ",
+        "D": "proficiency วัดความสามารถทั่วไป"
+      },
+      "trick_th": "during + adjust teaching → formative",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Quick quizzes and exit tickets used during a unit to adjust teaching are examples of ______ assessment."
+    },
+    {
+      "item_id": "KRU-K08-P03",
+      "section": "teaching",
+      "question_type": "validity",
+      "rule": "AS2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "reliable",
+        "B": "valid",
+        "C": "practical",
+        "D": "authentic"
+      },
+      "key": "B",
+      "rationale_th": "validity = วัดตรงกับสิ่งที่ต้องการวัด",
+      "distractor_notes_th": {
+        "A": "reliable = คะแนนคงเส้นคงวา",
+        "C": "practical = ใช้งานได้จริง",
+        "D": "authentic = เหมือนสถานการณ์จริง"
+      },
+      "trick_th": "measures what it should → valid · consistent → reliable",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A test is ______ if it measures what it claims to measure."
+    },
+    {
+      "item_id": "KRU-K08-P04",
+      "section": "teaching",
+      "question_type": "reliability",
+      "rule": "AS2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "valid",
+        "B": "authentic",
+        "C": "communicative",
+        "D": "reliable"
+      },
+      "key": "D",
+      "rationale_th": "ผลคงที่เมื่อสอบซ้ำ = reliability",
+      "distractor_notes_th": {
+        "A": "valid คือวัดตรงสิ่งที่ต้องการ ไม่ใช่ความคงที่",
+        "B": "authentic คือความเหมือนจริง",
+        "C": "communicative ไม่ใช่คุณภาพของแบบทดสอบ"
+      },
+      "trick_th": "same result again → reliable",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "If the same students take the same test twice and get very similar scores, the test is ______."
+    },
+    {
+      "item_id": "KRU-K08-P05",
+      "section": "teaching",
+      "question_type": "washback",
+      "rule": "AS2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "feedback",
+        "B": "validity",
+        "C": "scaffolding",
+        "D": "washback"
+      },
+      "key": "D",
+      "rationale_th": "washback = ผลกระทบของการสอบต่อการสอนและการเรียน",
+      "distractor_notes_th": {
+        "A": "feedback คือข้อมูลย้อนกลับถึงผู้เรียน",
+        "B": "validity คือความตรง",
+        "C": "scaffolding คือการช่วยเหลือเป็นขั้น"
+      },
+      "trick_th": "test → effect on teaching → washback",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The effect that a test has on teaching and learning is called ______."
+    },
+    {
+      "item_id": "KRU-K08-P06",
+      "section": "teaching",
+      "question_type": "norm_criterion",
+      "rule": "AS3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "norm-referenced",
+        "B": "criterion-referenced",
+        "C": "self-assessment",
+        "D": "portfolio-based"
+      },
+      "key": "A",
+      "rationale_th": "norm-referenced = เทียบกับกลุ่ม (เช่น เปอร์เซ็นไทล์)",
+      "distractor_notes_th": {
+        "B": "criterion-referenced เทียบกับเกณฑ์ที่ตั้งไว้",
+        "C": "self-assessment ผู้เรียนประเมินตนเอง",
+        "D": "portfolio เก็บผลงานตามเวลา"
+      },
+      "trick_th": "compare with others → norm · with standard → criterion",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A test that compares each student's score with the scores of other students is ______."
+    },
+    {
+      "item_id": "KRU-K08-P07",
+      "section": "teaching",
+      "question_type": "rubric_type",
+      "rule": "AS3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "analytic",
+        "B": "diagnostic",
+        "C": "holistic",
+        "D": "objective"
+      },
+      "key": "C",
+      "rationale_th": "holistic = ให้คะแนนรวมครั้งเดียว",
+      "distractor_notes_th": {
+        "A": "analytic แยกคะแนนแต่ละด้าน",
+        "B": "diagnostic เป็นประเภทการประเมิน ไม่ใช่ rubric",
+        "D": "objective ใช้กับข้อสอบปรนัย"
+      },
+      "trick_th": "one overall → holistic · separate areas → analytic",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A rubric that gives one overall score for a piece of writing is a(n) ______ rubric."
+    },
+    {
+      "item_id": "KRU-K08-P08",
+      "section": "teaching",
+      "question_type": "performance_assessment",
+      "rule": "AS3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "multiple-choice testing",
+        "B": "performance assessment",
+        "C": "a cloze test",
+        "D": "a true/false test"
+      },
+      "key": "B",
+      "rationale_th": "ให้ลงมือแสดงทักษะจริง = performance assessment",
+      "distractor_notes_th": {
+        "A": "ปรนัยไม่ได้ให้พูด",
+        "C": "cloze test เติมคำในบทอ่าน",
+        "D": "ถูก/ผิดไม่ได้ให้พูด"
+      },
+      "trick_th": "show the skill by doing it → performance",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Asking students to give a short presentation to show their speaking skills is an example of ______."
+    },
+    {
+      "item_id": "KRU-K08-P09",
+      "section": "teaching",
+      "question_type": "feedback_elicitation",
+      "rule": "AS4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "elicitation",
+        "B": "recast",
+        "C": "explicit correction",
+        "D": "translation"
+      },
+      "key": "A",
+      "rationale_th": "elicitation = กระตุ้นให้ผู้เรียนแก้เอง (พูดค้างไว้ให้เติม)",
+      "distractor_notes_th": {
+        "B": "recast ครูพูดรูปที่ถูกให้เลย",
+        "C": "explicit correction ครูบอกตรง ๆ ว่าผิดและแก้",
+        "D": "ไม่มีการแปล"
+      },
+      "trick_th": "ครูพูดค้าง/ถามให้ผู้เรียนแก้เอง → elicitation",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Student: \"She go to school every day.\"\nTeacher: \"She go...?\" (waits for the student to correct it)\nThis type of feedback is ______."
+    },
+    {
+      "item_id": "KRU-K08-P10",
+      "section": "teaching",
+      "question_type": "feedback_explicit",
+      "rule": "AS4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "recast",
+        "B": "elicitation",
+        "C": "explicit correction",
+        "D": "a clarification request"
+      },
+      "key": "C",
+      "rationale_th": "บอกตรง ๆ ว่าผิดและให้รูปที่ถูก = explicit correction",
+      "distractor_notes_th": {
+        "A": "recast แก้แบบแฝงโดยไม่บอกว่าผิด",
+        "B": "elicitation ให้ผู้เรียนแก้เอง",
+        "D": "clarification request ขอให้พูดใหม่"
+      },
+      "trick_th": "No + บอกรูปที่ถูก → explicit",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Teacher: \"No, not 'she go'. You need -s after 'she': she goes.\"\nThis is an example of ______."
+    },
+    {
+      "item_id": "KRU-K08-P11",
+      "section": "teaching",
+      "question_type": "curriculum_standards",
+      "rule": "CU1",
+      "difficulty_level": 6,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "four",
+        "B": "eight",
+        "C": "six",
+        "D": "twelve"
+      },
+      "key": "B",
+      "rationale_th": "4 สาระ 8 มาตรฐาน (ต 1.1–1.3, 2.1–2.2, 3.1, 4.1–4.2)",
+      "distractor_notes_th": {
+        "A": "4 คือจำนวนสาระ ไม่ใช่มาตรฐาน",
+        "C": "ไม่ตรงกับหลักสูตร",
+        "D": "ไม่ตรงกับหลักสูตร"
+      },
+      "trick_th": "4 สาระ · 8 มาตรฐาน",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In the Basic Education Core Curriculum B.E. 2551, the foreign-language learning area has ______ standards."
+    },
+    {
+      "item_id": "KRU-K08-P12",
+      "section": "teaching",
+      "question_type": "learning_objective",
+      "rule": "CU2",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Students will understand the present simple tense very well by the end of class.",
+        "B": "Students will know a lot about daily routines in English-speaking countries.",
+        "C": "Students will be able to describe their daily routine using five present-simple verbs.",
+        "D": "Students will really appreciate and enjoy learning English grammar in class."
+      },
+      "key": "C",
+      "rationale_th": "วัตถุประสงค์ที่ดีใช้กริยาที่สังเกตได้ (describe) และมีเกณฑ์ (five verbs)",
+      "distractor_notes_th": {
+        "A": "understand วัดโดยตรงไม่ได้",
+        "B": "know a lot ไม่มีเกณฑ์",
+        "D": "appreciate / enjoy วัดไม่ได้"
+      },
+      "trick_th": "หากริยาที่สังเกตได้ + ตัวเลขเกณฑ์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which learning objective is the most measurable?"
+    }
+  ]
+}

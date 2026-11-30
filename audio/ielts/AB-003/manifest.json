@@ -1,0 +1,680 @@
+{
+ "set_id": "AB-003",
+ "engine": "edge-tts (prototype)",
+ "rate": "-5%",
+ "pauses_sec": {
+  "read_first": 30,
+  "read_second": 30,
+  "check": 30,
+  "between_turns": 0.35,
+  "after_announcement": 1.0
+ },
+ "sections": [
+  {
+   "part": 1,
+   "label": "Section 1",
+   "file": "AB-003_S1.mp3",
+   "duration_sec": 369.7,
+   "timeline": [
+    {
+     "segment": "S1:intro0",
+     "start": 0.0,
+     "end": 11.9
+    },
+    {
+     "segment": "AB-003-S1A:line0",
+     "start": 41.9,
+     "end": 48.41,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line1",
+     "start": 48.76,
+     "end": 55.12,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line2",
+     "start": 55.47,
+     "end": 60.68,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line3",
+     "start": 61.03,
+     "end": 62.9,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line4",
+     "start": 63.25,
+     "end": 66.37,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line5",
+     "start": 66.72,
+     "end": 72.93,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line6",
+     "start": 73.28,
+     "end": 76.57,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line7",
+     "start": 76.92,
+     "end": 79.44,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line8",
+     "start": 79.79,
+     "end": 83.46,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line9",
+     "start": 83.81,
+     "end": 92.21,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line10",
+     "start": 92.56,
+     "end": 99.36,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line11",
+     "start": 99.71,
+     "end": 108.71,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line12",
+     "start": 109.06,
+     "end": 121.46,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line13",
+     "start": 121.81,
+     "end": 131.27,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line14",
+     "start": 131.62,
+     "end": 138.7,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line15",
+     "start": 139.05,
+     "end": 142.36,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line16",
+     "start": 142.71,
+     "end": 150.44,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line17",
+     "start": 150.79,
+     "end": 157.01,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line18",
+     "start": 157.36,
+     "end": 161.29,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1A:line19",
+     "start": 161.64,
+     "end": 163.51,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1A:line20",
+     "start": 163.86,
+     "end": 168.04,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "S1:intro1",
+     "start": 169.54,
+     "end": 175.54
+    },
+    {
+     "segment": "AB-003-S1B:line0",
+     "start": 205.54,
+     "end": 222.65,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line1",
+     "start": 223.0,
+     "end": 232.58,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line2",
+     "start": 232.93,
+     "end": 238.71,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1B:line3",
+     "start": 239.06,
+     "end": 251.37,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line4",
+     "start": 251.72,
+     "end": 257.7,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1B:line5",
+     "start": 258.05,
+     "end": 266.88,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line6",
+     "start": 267.23,
+     "end": 270.66,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1B:line7",
+     "start": 271.01,
+     "end": 283.01,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line8",
+     "start": 283.36,
+     "end": 293.06,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line9",
+     "start": 293.41,
+     "end": 299.87,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1B:line10",
+     "start": 300.22,
+     "end": 310.13,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line11",
+     "start": 310.48,
+     "end": 313.12,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "AB-003-S1B:line12",
+     "start": 313.47,
+     "end": 328.49,
+     "speaker": "Agent"
+    },
+    {
+     "segment": "AB-003-S1B:line13",
+     "start": 328.84,
+     "end": 332.13,
+     "speaker": "Daniel"
+    },
+    {
+     "segment": "S1:end",
+     "start": 333.63,
+     "end": 339.7
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "label": "Section 2",
+   "file": "AB-003_S2.mp3",
+   "duration_sec": 328.8,
+   "timeline": [
+    {
+     "segment": "S2:intro0",
+     "start": 0.0,
+     "end": 11.06
+    },
+    {
+     "segment": "AB-003-S2A:line0",
+     "start": 41.06,
+     "end": 54.98,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2A:line1",
+     "start": 55.33,
+     "end": 72.06,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2A:line2",
+     "start": 72.41,
+     "end": 93.89,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2A:line3",
+     "start": 94.24,
+     "end": 117.93,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2A:line4",
+     "start": 118.28,
+     "end": 137.98,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2A:line5",
+     "start": 138.33,
+     "end": 154.7,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "S2:intro1",
+     "start": 156.2,
+     "end": 159.51
+    },
+    {
+     "segment": "AB-003-S2B:line0",
+     "start": 189.51,
+     "end": 213.59,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2B:line1",
+     "start": 213.94,
+     "end": 236.16,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2B:line2",
+     "start": 236.51,
+     "end": 263.13,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2B:line3",
+     "start": 263.48,
+     "end": 283.54,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S2B:line4",
+     "start": 283.89,
+     "end": 291.14,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "S2:end",
+     "start": 292.64,
+     "end": 298.81
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "label": "Section 3",
+   "file": "AB-003_S3.mp3",
+   "duration_sec": 360.8,
+   "timeline": [
+    {
+     "segment": "S3:intro0",
+     "start": 0.0,
+     "end": 13.78
+    },
+    {
+     "segment": "AB-003-S3A:line0",
+     "start": 43.78,
+     "end": 48.72,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line1",
+     "start": 49.07,
+     "end": 59.87,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3A:line2",
+     "start": 60.22,
+     "end": 65.64,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line3",
+     "start": 65.99,
+     "end": 78.11,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3A:line4",
+     "start": 78.46,
+     "end": 85.42,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line5",
+     "start": 85.77,
+     "end": 93.89,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3A:line6",
+     "start": 94.24,
+     "end": 101.2,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3A:line7",
+     "start": 101.55,
+     "end": 107.16,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line8",
+     "start": 107.51,
+     "end": 110.9,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3A:line9",
+     "start": 111.25,
+     "end": 113.62,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line10",
+     "start": 113.97,
+     "end": 130.22,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3A:line11",
+     "start": 130.57,
+     "end": 136.98,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3A:line12",
+     "start": 137.33,
+     "end": 142.61,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3A:line13",
+     "start": 142.96,
+     "end": 149.44,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3A:line14",
+     "start": 149.79,
+     "end": 162.03,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "S3:intro1",
+     "start": 163.53,
+     "end": 167.03
+    },
+    {
+     "segment": "AB-003-S3B:line0",
+     "start": 197.03,
+     "end": 203.32,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line1",
+     "start": 203.67,
+     "end": 209.43,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3B:line2",
+     "start": 209.78,
+     "end": 217.12,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3B:line3",
+     "start": 217.47,
+     "end": 222.56,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3B:line4",
+     "start": 222.91,
+     "end": 226.56,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line5",
+     "start": 226.91,
+     "end": 232.45,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3B:line6",
+     "start": 232.8,
+     "end": 252.1,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line7",
+     "start": 252.45,
+     "end": 256.99,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3B:line8",
+     "start": 257.34,
+     "end": 271.88,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line9",
+     "start": 272.23,
+     "end": 275.54,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3B:line10",
+     "start": 275.89,
+     "end": 282.78,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line11",
+     "start": 283.13,
+     "end": 287.09,
+     "speaker": "Leo"
+    },
+    {
+     "segment": "AB-003-S3B:line12",
+     "start": 287.44,
+     "end": 299.08,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line13",
+     "start": 299.43,
+     "end": 304.57,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3B:line14",
+     "start": 304.92,
+     "end": 312.74,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "AB-003-S3B:line15",
+     "start": 313.09,
+     "end": 315.25,
+     "speaker": "Maya"
+    },
+    {
+     "segment": "AB-003-S3B:line16",
+     "start": 315.6,
+     "end": 323.09,
+     "speaker": "Tutor"
+    },
+    {
+     "segment": "S3:end",
+     "start": 324.59,
+     "end": 330.83
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "label": "Section 4",
+   "file": "AB-003_S4.mp3",
+   "duration_sec": 345.0,
+   "timeline": [
+    {
+     "segment": "S4:intro0",
+     "start": 0.0,
+     "end": 11.59
+    },
+    {
+     "segment": "AB-003-S4A:line0",
+     "start": 41.59,
+     "end": 58.15,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4A:line1",
+     "start": 58.5,
+     "end": 80.92,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4A:line2",
+     "start": 81.27,
+     "end": 99.68,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4A:line3",
+     "start": 100.03,
+     "end": 118.84,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4A:line4",
+     "start": 119.19,
+     "end": 136.59,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4A:line5",
+     "start": 136.94,
+     "end": 157.77,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "S4:intro1",
+     "start": 159.27,
+     "end": 162.71
+    },
+    {
+     "segment": "AB-003-S4B:line0",
+     "start": 192.71,
+     "end": 216.61,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4B:line1",
+     "start": 216.96,
+     "end": 229.92,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4B:line2",
+     "start": 230.27,
+     "end": 252.21,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4B:line3",
+     "start": 252.56,
+     "end": 270.39,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4B:line4",
+     "start": 270.74,
+     "end": 295.63,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "AB-003-S4B:line5",
+     "start": 295.98,
+     "end": 307.35,
+     "speaker": "speaker"
+    },
+    {
+     "segment": "S4:end",
+     "start": 308.85,
+     "end": 315.04
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "AB-003-S1A": {
+   "file": "groups/AB-003-S1A.mp3",
+   "duration_sec": 126.1
+  },
+  "AB-003-S1B": {
+   "file": "groups/AB-003-S1B.mp3",
+   "duration_sec": 126.6
+  },
+  "AB-003-S3A": {
+   "file": "groups/AB-003-S3A.mp3",
+   "duration_sec": 118.3
+  },
+  "AB-003-S3B": {
+   "file": "groups/AB-003-S3B.mp3",
+   "duration_sec": 126.1
+  },
+  "AB-003-S2A": {
+   "file": "groups/AB-003-S2A.mp3",
+   "duration_sec": 113.6
+  },
+  "AB-003-S2B": {
+   "file": "groups/AB-003-S2B.mp3",
+   "duration_sec": 101.6
+  },
+  "AB-003-S4A": {
+   "file": "groups/AB-003-S4A.mp3",
+   "duration_sec": 116.2
+  },
+  "AB-003-S4B": {
+   "file": "groups/AB-003-S4B.mp3",
+   "duration_sec": 114.6
+  }
+ }
+}

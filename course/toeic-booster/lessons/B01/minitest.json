@@ -1,0 +1,234 @@
+{
+  "set_id": "BST-B01-M",
+  "lesson": "B01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 2 min 48 s total (21 s per item, real Part 5 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "BST-B01-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "The report was ______ prepared by the finance team.",
+      "options": {
+        "A": "careful",
+        "B": "care",
+        "C": "carefully",
+        "D": "caring"
+      },
+      "key": "C",
+      "rationale_th": "was ___ V3 → adverb",
+      "distractor_notes_th": {
+        "A": "adjective",
+        "B": "คำนาม / กริยา",
+        "D": "adjective"
+      },
+      "trick_th": "be ___ V3 → adverb",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "business_general",
+      "rule": "H4",
+      "stem": "______ the budget cuts, the project will continue.",
+      "options": {
+        "A": "Despite",
+        "B": "Although",
+        "C": "Unless",
+        "D": "Because"
+      },
+      "key": "A",
+      "rationale_th": "คำนาม + ขัดแย้ง → Despite",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยประโยค",
+        "C": "ต้องตามด้วยประโยค",
+        "D": "ต้องตามด้วยประโยค และความหมายผิด"
+      },
+      "trick_th": "คำนาม → despite",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H2",
+      "stem": "The new policy ______ effective since January 1.",
+      "options": {
+        "A": "is",
+        "B": "was",
+        "C": "will be",
+        "D": "has been"
+      },
+      "key": "D",
+      "rationale_th": "since → present perfect",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้กับ since",
+        "B": "ไม่ใช้กับ since",
+        "C": "อนาคต ขัดกับ since"
+      },
+      "trick_th": "since → has been",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H3",
+      "stem": "Please return the forms to Ms. Patel or ______ assistant.",
+      "options": {
+        "A": "she",
+        "B": "her",
+        "C": "hers",
+        "D": "herself"
+      },
+      "key": "B",
+      "rationale_th": "หน้าคำนาม assistant → her",
+      "distractor_notes_th": {
+        "A": "ประธาน",
+        "C": "hers ไม่วางหน้าคำนาม",
+        "D": "สรรพนามสะท้อน"
+      },
+      "trick_th": "หน้าคำนาม → her / his / their",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H5",
+      "stem": "The company plans to ______ its operations to Southeast Asia next year.",
+      "options": {
+        "A": "expand",
+        "B": "enlarge",
+        "C": "grow up",
+        "D": "widen"
+      },
+      "key": "A",
+      "rationale_th": "expand operations = ขยายกิจการ",
+      "distractor_notes_th": {
+        "B": "enlarge ใช้กับขนาดสิ่งของ / รูปภาพ",
+        "C": "grow up = โตเป็นผู้ใหญ่",
+        "D": "widen ใช้กับถนน / ช่องว่าง"
+      },
+      "trick_th": "expand + operations / business / market",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H1",
+      "stem": "The proposal was rejected because the costs were ______ high.",
+      "options": {
+        "A": "except",
+        "B": "exception",
+        "C": "exceptionally",
+        "D": "exceptional"
+      },
+      "key": "C",
+      "rationale_th": "ขยาย adjective high → adverb",
+      "distractor_notes_th": {
+        "A": "บุพบท",
+        "B": "คำนาม",
+        "D": "adjective ขยาย adjective ไม่ได้"
+      },
+      "trick_th": "___ + adjective → adverb (very, extremely, exceptionally)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H2",
+      "stem": "By the time the manager arrived, the meeting ______.",
+      "options": {
+        "A": "already ends",
+        "B": "has already ended",
+        "C": "is ending",
+        "D": "had already ended"
+      },
+      "key": "D",
+      "rationale_th": "By the time + อดีต → past perfect",
+      "distractor_notes_th": {
+        "A": "ปัจจุบัน",
+        "B": "present perfect ไม่ใช้กับเหตุการณ์ก่อนอดีต",
+        "C": "ปัจจุบัน"
+      },
+      "trick_th": "By the time + V2 → had V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "BST-B01-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "grammar",
+      "difficulty_level": 7,
+      "cefr": "B2",
+      "domain": "business_general",
+      "rule": "H4",
+      "stem": "Please keep your receipt ______ you need to return the item.",
+      "options": {
+        "A": "unless",
+        "B": "in case",
+        "C": "despite",
+        "D": "so that"
+      },
+      "key": "B",
+      "rationale_th": "เก็บใบเสร็จเผื่อต้องคืน → in case",
+      "distractor_notes_th": {
+        "A": "unless = ถ้าไม่ ความหมายกลับ",
+        "C": "despite ต้องตามด้วยคำนาม",
+        "D": "so that = เพื่อที่ ความหมายไม่เข้ากับ need to return"
+      },
+      "trick_th": "in case = เผื่อ",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

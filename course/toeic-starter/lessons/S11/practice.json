@@ -1,0 +1,514 @@
+{
+  "set_id": "STR-S11-P",
+  "lesson": "S11",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "sets": [
+    {
+      "group_id": "STR-S11-PG1",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "sign",
+          "title": "Sign at a gate",
+          "body": "NO PARKING\nIn front of this gate\n7:00 a.m. – 7:00 p.m., Monday to Friday\nCars will be towed."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-PG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E1",
+          "question": "What does the sign say?",
+          "options": {
+            "A": "You cannot park here on weekdays during the day.",
+            "B": "You can park here all day.",
+            "C": "The gate is closed on Mondays.",
+            "D": "Cars are for sale here."
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "No parking 7 โมงเช้าถึง 1 ทุ่ม วันจันทร์ถึงศุกร์ = ห้ามจอดวันธรรมดาตอนกลางวัน",
+          "distractor_notes_th": {
+            "B": "ป้ายบอกห้ามจอด",
+            "C": "ไม่ได้บอกว่าประตูปิด",
+            "D": "ทวนคำ cars แต่ไม่ได้ขายรถ"
+          },
+          "trick_th": "No + คำนาม = ห้าม · weekdays = Monday to Friday",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E5",
+          "question": "When can people park in front of the gate?",
+          "options": {
+            "A": "At 10 a.m. on Monday",
+            "B": "On Saturday afternoon",
+            "C": "At noon on Friday",
+            "D": "At 8 a.m. on Wednesday"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "ห้ามจอดเฉพาะจันทร์ถึงศุกร์ วันเสาร์จึงจอดได้",
+          "distractor_notes_th": {
+            "A": "วันจันทร์ 10 โมงอยู่ในช่วงห้าม",
+            "C": "วันศุกร์เที่ยงอยู่ในช่วงห้าม",
+            "D": "วันพุธ 8 โมงอยู่ในช่วงห้าม"
+          },
+          "trick_th": "หาเวลาที่อยู่นอกช่วงห้าม: วันเสาร์-อาทิตย์ หรือหลัง 1 ทุ่ม",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-PG2",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Notice to all staff",
+          "body": "Notice to all staff\nThe canteen will be closed on Friday, May 9, for cleaning. Lunch boxes will be available in Meeting Room 2 from 11:30 a.m. to 1:00 p.m. They are free for all staff."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-PG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "Why will the canteen be closed?",
+          "options": {
+            "A": "For a meeting",
+            "B": "For a holiday",
+            "C": "For cleaning",
+            "D": "For a party"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "closed ... for cleaning",
+          "distractor_notes_th": {
+            "A": "Meeting Room 2 คือที่แจกข้าว ไม่ใช่เหตุผล",
+            "B": "ไม่ได้บอกว่าเป็นวันหยุด",
+            "D": "ไม่มีงานเลี้ยง"
+          },
+          "trick_th": "Why → หาคำว่า for / because หลังคำว่า closed",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "Where can staff get lunch on Friday?",
+          "options": {
+            "A": "In the canteen",
+            "B": "At the front desk",
+            "C": "Outside the building",
+            "D": "In Meeting Room 2"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ข้าวกล่องอยู่ที่ห้องประชุม 2",
+          "distractor_notes_th": {
+            "A": "โรงอาหารปิด",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Where → scan หาชื่อสถานที่",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "How much are the lunch boxes?",
+          "options": {
+            "A": "They cost nothing.",
+            "B": "They cost 30 baht.",
+            "C": "They are half price.",
+            "D": "They cost 1 baht."
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "They are free = ไม่เสียเงิน",
+          "distractor_notes_th": {
+            "B": "ไม่มีราคา 30 บาท",
+            "C": "ไม่ได้ลดครึ่งราคา แต่ฟรี",
+            "D": "ไม่มีราคานี้"
+          },
+          "trick_th": "free = cost nothing คำต่างแต่ความหมายเดียวกัน",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-PG3",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "title": "Chat",
+          "body": "Nok (9:05): Hi Ben, I'm stuck in traffic. I'll be 20 minutes late. Can you tell the client I'm on my way? The meeting file is on my desk.\nBen (9:06): No problem. I'll get the file and wait with the client in the lobby."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-PG3-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E3",
+          "question": "Why did Nok send the message?",
+          "options": {
+            "A": "To cancel the meeting",
+            "B": "To say she will be late",
+            "C": "To ask for a new file",
+            "D": "To book a room"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "Nok ติดรถ จะสาย 20 นาที",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ยกเลิก แค่มาสาย",
+            "C": "ไม่ได้ขอไฟล์ใหม่",
+            "D": "ไม่ได้จองห้อง"
+          },
+          "trick_th": "Why did ... send → อ่าน 1–2 ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG3-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E3",
+          "question": "What will Ben do?",
+          "options": {
+            "A": "Drive to Nok's house",
+            "B": "Call the client",
+            "C": "Wait with the client",
+            "D": "Cancel the meeting"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "Ben บอกว่าจะรอกับลูกค้าที่ล็อบบี้",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้บอกว่าจะโทร",
+            "D": "ไม่ได้ยกเลิก"
+          },
+          "trick_th": "What will X do → หาประโยค I'll ... ของคนนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG3-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "Where is the meeting file?",
+          "options": {
+            "A": "In Ben's bag",
+            "B": "In the lobby",
+            "C": "In the car",
+            "D": "On Nok's desk"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "The meeting file is on my desk (โต๊ะของ Nok)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ล็อบบี้คือที่ที่ Ben จะรอ",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "my desk ในข้อความของ Nok = Nok's desk",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-PG4",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: All tenants | From: Building Manager | Subject: Water off on Sunday",
+          "body": "The water will be turned off on Sunday, June 15, from 9 a.m. to 3 p.m. Workers will repair a pipe on the 4th floor. Please keep some water for cooking and washing. Sorry for the trouble."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-PG4-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "main_idea",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "What is the email about?",
+          "options": {
+            "A": "A time with no water",
+            "B": "A new building manager",
+            "C": "A party on Sunday",
+            "D": "The rent for June"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "อีเมลแจ้งปิดน้ำวันอาทิตย์",
+          "distractor_notes_th": {
+            "B": "ผู้จัดการอาคารเป็นคนส่ง ไม่ได้เป็นคนใหม่",
+            "C": "ไม่มีงานเลี้ยง",
+            "D": "ไม่ได้พูดถึงค่าเช่า"
+          },
+          "trick_th": "เรื่องหลักอยู่ใน Subject และประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG4-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E5",
+          "question": "How long will the water be off?",
+          "options": {
+            "A": "Three hours",
+            "B": "Six hours",
+            "C": "All day",
+            "D": "Nine hours"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "9 โมงเช้าถึงบ่าย 3 = 6 ชั่วโมง",
+          "distractor_notes_th": {
+            "A": "คิดเลขผิด",
+            "C": "ปิดแค่ 9 a.m. ถึง 3 p.m.",
+            "D": "ใช้เลข 9 จากเวลาเริ่ม"
+          },
+          "trick_th": "How long → นับจากเวลาเริ่มถึงเวลาจบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG4-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E3",
+          "question": "What should people do?",
+          "options": {
+            "A": "Repair their pipes",
+            "B": "Go to the 4th floor",
+            "C": "Save some water",
+            "D": "Call the manager"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "Please keep some water = เก็บน้ำไว้",
+          "distractor_notes_th": {
+            "A": "ช่างเป็นคนซ่อม",
+            "B": "ชั้น 4 คือที่ที่ซ่อมท่อ",
+            "D": "ไม่ได้ให้โทร"
+          },
+          "trick_th": "should → หาประโยค Please ... · keep = save",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG4-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "Why will the water be off?",
+          "options": {
+            "A": "The building is closing",
+            "B": "It is a holiday",
+            "C": "The water is dirty",
+            "D": "A pipe needs repair"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "Workers will repair a pipe",
+          "distractor_notes_th": {
+            "A": "ไม่ได้ปิดอาคาร",
+            "B": "ไม่ได้กล่าวถึงวันหยุด",
+            "C": "ไม่ได้บอกว่าน้ำสกปรก"
+          },
+          "trick_th": "repair a pipe = a pipe needs repair",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "STR-S11-PG5",
+      "passage_kind": "single",
+      "domain": "signs_notices",
+      "passages": [
+        {
+          "passage_type": "sign",
+          "title": "Library sign",
+          "body": "LIBRARY HOURS\nMon–Fri 8:00–20:00\nSat 9:00–17:00\nSun closed\nPlease keep your phone on silent."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "STR-S11-PG5-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E2",
+          "question": "When is the library closed?",
+          "options": {
+            "A": "On Saturday",
+            "B": "On Sunday",
+            "C": "On Friday evening",
+            "D": "On Monday morning"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "Sun closed",
+          "distractor_notes_th": {
+            "A": "วันเสาร์เปิด 9:00–17:00",
+            "C": "วันศุกร์เปิดถึง 20:00",
+            "D": "วันจันทร์เปิด 8:00"
+          },
+          "trick_th": "closed → หาวันที่เขียนว่า closed",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "STR-S11-PG5-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "paraphrase",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "signs_notices",
+          "rule": "E4",
+          "question": "What must people do in the library?",
+          "options": {
+            "A": "Read for one hour",
+            "B": "Show an ID card",
+            "C": "Turn their phone to silent",
+            "D": "Bring their own books"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "keep your phone on silent",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "must → หาประโยค Please ...",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

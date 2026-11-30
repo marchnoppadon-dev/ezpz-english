@@ -1,0 +1,339 @@
+{
+ "set_id": "FND-L16-M",
+ "lesson": "L16",
+ "part": 4,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed like the real Part 4: each talk plays once; 8 s per question (12 s for graphic) after it ends; pass 7/9",
+ "audio": {
+  "start_number": 1,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "talks": [
+  {
+   "talk_id": "FND-L16-MT01",
+   "talk_type": "broadcast_news",
+   "domain": "entertainment_community",
+   "speaker": {
+    "gender": "M",
+    "accent": "UK"
+   },
+   "script": [
+    "This is Radio 98 with your local news. The city council announced today that work on the new Riverside Bridge will begin next Monday. The project is expected to take about eight months.",
+    "During construction, River Road will be closed to all traffic between First Street and Park Avenue. Drivers are advised to use Hill Street instead, which may add ten to fifteen minutes to their trip.",
+    "To help commuters, the city will run extra buses on Route 5 during morning and evening rush hours. The mayor says the new bridge will be wider and will include a bicycle lane.",
+    "Now, here's Jenny with the weather."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L16-M01",
+     "question_type": "purpose",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What is the news report mainly about?",
+     "options": {
+      "A": "A construction project",
+      "B": "A new bus company",
+      "C": "A bicycle race",
+      "D": "A city election"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ข่าวเรื่องการสร้างสะพานใหม่",
+     "distractor_notes_th": {
+      "B": "มีรถเมล์เสริม แต่ไม่ใช่บริษัทใหม่",
+      "C": "พูดถึงเลนจักรยาน ไม่ใช่การแข่ง",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M02",
+     "question_type": "detail",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "How long will the project take?",
+     "options": {
+      "A": "One week",
+      "B": "About fifteen minutes",
+      "C": "About eight months",
+      "D": "Five years"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "mentioned_not_answer",
+      "D": "association"
+     },
+     "rationale_th": "expected to take about eight months",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "15 นาทีคือเวลาเดินทางที่เพิ่ม",
+      "D": "5 คือเลขสายรถเมล์"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M03",
+     "question_type": "next_action_request",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What are drivers advised to do?",
+     "options": {
+      "A": "Ride a bicycle",
+      "B": "Take a different road",
+      "C": "Park on First Street",
+      "D": "Listen to the weather report"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "association",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rationale_th": "use Hill Street instead = ใช้ถนนอื่น",
+     "distractor_notes_th": {
+      "A": "เลนจักรยานเป็นของสะพานใหม่",
+      "C": "First Street เป็นจุดที่ปิดถนน",
+      "D": "ข่าวอากาศเป็นรายการถัดไป"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L16-MT02",
+   "talk_type": "meeting_excerpt",
+   "domain": "customer_service",
+   "speaker": {
+    "gender": "F",
+    "accent": "CA"
+   },
+   "script": [
+    "Before we finish today's meeting, I have one more announcement. As many of you know, our team has been receiving more calls than ever since the company launched its new mobile app.",
+    "To handle the extra work, we've decided to hire five new customer service representatives. They'll start on the first of next month.",
+    "I'd like each of you to spend some time with one new team member during their first week, so they can learn how we handle common questions.",
+    "I'll send around a sign-up sheet this afternoon. Please put your name down by Friday and choose the days that work best for you."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L16-M04",
+     "question_type": "speaker_or_audience",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "Who most likely are the listeners?",
+     "options": {
+      "A": "New customers",
+      "B": "App developers",
+      "C": "Job applicants",
+      "D": "Customer service staff"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "C": "association"
+     },
+     "rationale_th": "ทีมที่รับสายลูกค้า และจะจ้าง customer service representatives เพิ่ม",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "แอปถูกพูดถึงแต่คนฟังไม่ได้ทำแอป",
+      "C": "คนใหม่ยังไม่เริ่มงาน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M05",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "Why are new employees being hired?",
+     "options": {
+      "A": "Some staff members have left.",
+      "B": "The number of calls has increased.",
+      "C": "A new office has opened.",
+      "D": "The app has technical problems."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "receiving more calls than ever",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง",
+      "D": "แอปใหม่ทำให้มีสายมาก แต่ไม่ได้บอกว่ามีปัญหา"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M06",
+     "question_type": "next_action_request",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "customer_service",
+     "question": "What does the speaker ask the listeners to do?",
+     "options": {
+      "A": "Volunteer to help new team members",
+      "B": "Download the new app",
+      "C": "Interview some candidates",
+      "D": "Answer more calls on Friday"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "association",
+      "D": "mentioned_not_answer"
+     },
+     "rationale_th": "ให้ลงชื่อเพื่อประกบพนักงานใหม่ (sign-up sheet)",
+     "distractor_notes_th": {
+      "B": "แอปถูกพูดถึงแต่ไม่ได้ขอ",
+      "C": "จ้างแล้ว ไม่ต้องสัมภาษณ์",
+      "D": "Friday คือกำหนดลงชื่อ"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  },
+  {
+   "talk_id": "FND-L16-MT03",
+   "talk_type": "speaker_introduction",
+   "domain": "manufacturing",
+   "speaker": {
+    "gender": "M",
+    "accent": "AU"
+   },
+   "script": [
+    "Good evening, and thank you all for coming to this year's Bayview Business Awards. Our first speaker tonight is someone many of you already know.",
+    "Dr. Helen Cho founded Greenway Packaging fifteen years ago with just three employees. Today, her company has over four hundred workers and makes packaging from recycled materials for clients around the world.",
+    "Tonight, Dr. Cho will talk about how small companies can reduce waste and save money at the same time.",
+    "After her talk, there will be a short question-and-answer session, so please write your questions on the cards on your tables. Please join me in welcoming Dr. Helen Cho."
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "FND-L16-M07",
+     "question_type": "speaker_or_audience",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "question": "Where most likely is the talk taking place?",
+     "options": {
+      "A": "At a job fair",
+      "B": "At a recycling plant",
+      "C": "At an awards event",
+      "D": "At a packaging factory"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "association",
+      "D": "association"
+     },
+     "rationale_th": "this year's Bayview Business Awards",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "รีไซเคิลคือวัสดุของบริษัท",
+      "D": "บริษัทของผู้บรรยาย ไม่ใช่สถานที่จัดงาน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M08",
+     "question_type": "detail",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "manufacturing",
+     "question": "What is Greenway Packaging known for?",
+     "options": {
+      "A": "Having offices worldwide",
+      "B": "Hiring young workers",
+      "C": "Offering low prices",
+      "D": "Using recycled materials"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "association",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "makes packaging from recycled materials",
+     "distractor_notes_th": {
+      "A": "ลูกค้าอยู่ทั่วโลก ไม่ใช่สำนักงาน",
+      "B": "ไม่มีการพูดถึง",
+      "C": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    },
+    {
+     "item_id": "FND-L16-M09",
+     "question_type": "next_action_request",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "manufacturing",
+     "question": "What are the listeners asked to do?",
+     "options": {
+      "A": "Write down their questions",
+      "B": "Vote for an award winner",
+      "C": "Visit a website",
+      "D": "Recycle their cards"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "not_in_stimulus",
+      "D": "association"
+     },
+     "rationale_th": "please write your questions on the cards",
+     "distractor_notes_th": {
+      "B": "เป็นงานมอบรางวัล แต่ไม่ได้ขอให้โหวต",
+      "C": "ไม่มีการพูดถึง",
+      "D": "ใช้การ์ดเขียนคำถาม ไม่ใช่รีไซเคิล"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 4,
+     "skill": "listening"
+    }
+   ]
+  }
+ ]
+}

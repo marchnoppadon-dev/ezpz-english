@@ -1,0 +1,474 @@
+{
+ "set_id": "FND-L20-P",
+ "lesson": "L20",
+ "part": 7,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the passage(s), answer the questions, then check",
+ "sets": [
+  {
+   "group_id": "FND-L20-PG01",
+   "passage_kind": "single",
+   "domain": "entertainment_community",
+   "passages": [
+    {
+     "passage_type": "article",
+     "title": "Riverside Theater Reopens After Renovation",
+     "body": "GREENVILLE (March 3) - The Riverside Theater will reopen on April 5 after a ten-month renovation. - [1] - The 90-year-old building now has 600 new seats, a larger stage, and an elevator that makes all three floors accessible to wheelchair users.\n\n\"We wanted to keep the building's history while making it comfortable for modern audiences,\" said theater director Anna Kowalski. - [2] - Workers carefully restored the original painted ceiling, which had been hidden behind panels since the 1970s.\n\nThe opening night will feature a performance by the Greenville Symphony Orchestra. - [3] - Tickets go on sale March 10 and can be purchased online or at the box office. - [4] - Residents of Greenville will receive a 10 percent discount on all shows in April."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-P01",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What is NOT mentioned as part of the renovation?",
+     "options": {
+      "A": "New seats",
+      "B": "A new parking area",
+      "C": "A bigger stage",
+      "D": "An elevator"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "บทความพูดถึงที่นั่ง เวที และลิฟต์ ไม่มีที่จอดรถ",
+     "distractor_notes_th": {
+      "A": "มี: 600 new seats",
+      "C": "มี: a larger stage",
+      "D": "มี: an elevator"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P02",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "entertainment_community",
+     "question": "What is suggested about the painted ceiling?",
+     "options": {
+      "A": "It is on the second floor.",
+      "B": "It was painted last year.",
+      "C": "It was removed from the building.",
+      "D": "It could not be seen for many years."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "contradiction",
+      "C": "contradiction"
+     },
+     "rule": "N2",
+     "rationale_th": "hidden behind panels since the 1970s = มองไม่เห็นมาหลายสิบปี",
+     "distractor_notes_th": {
+      "A": "ไม่มีการพูดถึง",
+      "B": "เป็นของเดิม (original)",
+      "C": "ถูกบูรณะ ไม่ได้ถูกรื้อ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P03",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "sentence_position",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "entertainment_community",
+     "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The orchestra will play music that was written for the theater's first opening in 1935.\"",
+     "options": {
+      "A": "[1]",
+      "B": "[2]",
+      "C": "[3]",
+      "D": "[4]"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "meaning",
+      "D": "meaning"
+     },
+     "rule": "N3",
+     "rationale_th": "ประโยคพูดถึง The orchestra จึงต้องอยู่หลังประโยคที่แนะนำวงออร์เคสตราครั้งแรก = [3]",
+     "distractor_notes_th": {
+      "A": "ยังไม่มีการพูดถึงวงดนตรี",
+      "B": "ช่วงนี้พูดถึงเพดาน",
+      "D": "ช่วงนี้พูดถึงตั๋ว"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L20-PG02",
+   "passage_kind": "single",
+   "domain": "office_meetings",
+   "passages": [
+    {
+     "passage_type": "online_chat",
+     "title": "Online chat",
+     "body": "Ken Ito [11:02 A.M.]\nThe client just moved our presentation from Friday to tomorrow morning.\n\nSara Malik [11:03 A.M.]\nTomorrow? The sales figures aren't even in the slides yet.\n\nBen Ruiz [11:05 A.M.]\nI have the figures. I can add them by three this afternoon.\n\nKen Ito [11:06 A.M.]\nGreat. Sara, could you practice the opening with me at four?\n\nSara Malik [11:07 A.M.]\nI'll be there.\n\nBen Ruiz [11:08 A.M.]\nI'll also print copies for the client, just in case the projector doesn't work."
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-P04",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "writer_intent",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "At 11:03 A.M., what does Ms. Malik most likely mean when she writes, \"The sales figures aren't even in the slides yet\"?",
+     "options": {
+      "A": "She thinks the figures are wrong.",
+      "B": "She wants to cancel the presentation.",
+      "C": "She is worried that the presentation is not ready.",
+      "D": "She has finished the slides."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "not_in_stimulus",
+      "D": "contradiction"
+     },
+     "rule": "N4",
+     "rationale_th": "พูดต่อจากที่ลูกค้าเลื่อนมาเป็นพรุ่งนี้ = กังวลว่าเตรียมไม่ทัน",
+     "distractor_notes_th": {
+      "A": "ตัวเลขยังไม่ได้ใส่ ไม่ได้บอกว่าผิด",
+      "B": "ไม่มีใครเสนอยกเลิก",
+      "D": "กลับกัน สไลด์ยังไม่เสร็จ"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P05",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What is suggested about Mr. Ruiz?",
+     "options": {
+      "A": "He has information needed for the slides.",
+      "B": "He will give the presentation alone.",
+      "C": "He works for the client.",
+      "D": "He will not attend tomorrow."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rule": "N2",
+     "rationale_th": "I have the figures = มีข้อมูลที่สไลด์ต้องใช้",
+     "distractor_notes_th": {
+      "B": "ไม่มีการพูดถึง",
+      "C": "เขาจะพิมพ์เอกสารให้ลูกค้า แต่เป็นทีมเดียวกัน",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P06",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "question": "What is NOT mentioned as something the writers will do?",
+     "options": {
+      "A": "Print copies",
+      "B": "Add the sales figures",
+      "C": "Practice the opening",
+      "D": "Call the client"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "B": "mentioned_not_answer",
+      "C": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "ไม่มีใครบอกว่าจะโทรหาลูกค้า",
+     "distractor_notes_th": {
+      "A": "Mr. Ruiz จะพิมพ์สำเนา",
+      "B": "Mr. Ruiz จะใส่ตัวเลข",
+      "C": "Ken กับ Sara ซ้อมตอน 4 โมง"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L20-PG03",
+   "passage_kind": "single",
+   "domain": "finance_budget",
+   "passages": [
+    {
+     "passage_type": "email",
+     "title": "To: All Employees | From: Grace Lin, Finance | Date: January 20 | Subject: New expense app",
+     "body": "Dear colleagues,\n\nBeginning February 1, all expense claims must be submitted through our new app, ExpenseEasy, instead of on paper forms. With the app, you can take a photo of each receipt with your phone, and the amount and date will be filled in automatically. Claims will be approved by your manager within three working days, and payments will be added to your next paycheck.\n\nPaper forms will still be accepted until January 31. Training sessions on the app will be held in Room 210 on January 27 and 28. Each session lasts 30 minutes, and no sign-up is needed.\n\nGrace Lin\nFinance Department"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-P07",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "finance_budget",
+     "question": "What is NOT stated about ExpenseEasy?",
+     "options": {
+      "A": "It reads information from receipt photos.",
+      "B": "It converts foreign currencies.",
+      "C": "It can be used on a phone.",
+      "D": "It replaces paper forms."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "ไม่มีการพูดถึงการแปลงสกุลเงิน",
+     "distractor_notes_th": {
+      "A": "มี: amount and date filled in automatically",
+      "C": "มี: take a photo with your phone",
+      "D": "มี: instead of on paper forms"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P08",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "finance_budget",
+     "question": "What is suggested about the training sessions?",
+     "options": {
+      "A": "They take place online.",
+      "B": "They last one hour.",
+      "C": "Employees can attend without registering.",
+      "D": "They are required for managers only."
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "contradiction",
+      "D": "not_in_stimulus"
+     },
+     "rule": "N2",
+     "rationale_th": "no sign-up is needed",
+     "distractor_notes_th": {
+      "A": "จัดที่ห้อง 210",
+      "B": "ครั้งละ 30 นาที",
+      "D": "ไม่มีการพูดถึง"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P09",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "finance_budget",
+     "question": "What will most likely happen to a paper form submitted on February 3?",
+     "options": {
+      "A": "It will not be accepted.",
+      "B": "It will be paid more quickly.",
+      "C": "It will be approved by Ms. Lin.",
+      "D": "It will be added to the next paycheck."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "N2",
+     "rationale_th": "ฟอร์มกระดาษรับถึง 31 ม.ค. หลังจากนั้นต้องใช้แอป จึงไม่รับ",
+     "distractor_notes_th": {
+      "B": "ไม่มีเหตุผลให้เร็วขึ้น",
+      "C": "ผู้จัดการเป็นคนอนุมัติ",
+      "D": "ใช้กับคำขอผ่านแอปที่อนุมัติแล้ว"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  },
+  {
+   "group_id": "FND-L20-PG04",
+   "passage_kind": "single",
+   "domain": "customer_service",
+   "passages": [
+    {
+     "passage_type": "letter",
+     "title": "Greenleaf Bank | 45 King Street | May 2",
+     "body": "Dear Ms. Alvarez,\n\nThank you for being a Greenleaf Bank customer for over ten years. - [1] - We are writing to let you know that our King Street branch will move to a new location at 180 Harbor Road on June 16. - [2] -\n\nThe new branch will have longer opening hours, from 8:00 A.M. to 6:00 P.M. on weekdays, as well as a free parking lot for customers. - [3] - Your account number and online banking details will not change.\n\nIf you have a safe deposit box at King Street, please visit us before June 9 to arrange its transfer. - [4] -\n\nSincerely,\nTom Becker, Branch Manager"
+    }
+   ],
+   "items": [
+    {
+     "item_id": "FND-L20-P10",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "inference",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "Why most likely did Ms. Alvarez receive the letter?",
+     "options": {
+      "A": "She uses the King Street branch.",
+      "B": "She recently opened an account.",
+      "C": "She asked about a safe deposit box.",
+      "D": "She lives on Harbor Road."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "association",
+      "D": "association"
+     },
+     "rule": "N2",
+     "rationale_th": "จดหมายแจ้งว่าสาขา King Street จะย้าย จึงส่งถึงลูกค้าของสาขานี้",
+     "distractor_notes_th": {
+      "B": "เป็นลูกค้ามากว่า 10 ปี",
+      "C": "ตู้นิรภัยพูดถึงแบบมีเงื่อนไข if",
+      "D": "Harbor Road คือที่ตั้งใหม่"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P11",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "not_true",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "question": "What is NOT mentioned about the new branch?",
+     "options": {
+      "A": "It will have longer hours.",
+      "B": "It will open on weekends.",
+      "C": "It will offer free parking.",
+      "D": "It will be on Harbor Road."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "mentioned_not_answer",
+      "C": "mentioned_not_answer",
+      "D": "mentioned_not_answer"
+     },
+     "rule": "N1",
+     "rationale_th": "บอกเวลาเฉพาะวันธรรมดา ไม่ได้พูดถึงวันหยุด",
+     "distractor_notes_th": {
+      "A": "มี: longer opening hours",
+      "C": "มี: free parking lot",
+      "D": "มี: 180 Harbor Road"
+     },
+     "status": "draft",
+     "pool": "course"
+    },
+    {
+     "item_id": "FND-L20-P12",
+     "part": 7,
+     "skill": "reading",
+     "question_type": "sentence_position",
+     "needs_passages": [
+      1
+     ],
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "customer_service",
+     "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Our staff will help you move its contents to a box at the new branch.\"",
+     "options": {
+      "A": "[1]",
+      "B": "[2]",
+      "C": "[3]",
+      "D": "[4]"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "meaning",
+      "C": "meaning"
+     },
+     "rule": "N3",
+     "rationale_th": "its contents หมายถึงตู้นิรภัย จึงต้องอยู่หลังประโยค safe deposit box = [4]",
+     "distractor_notes_th": {
+      "A": "ยังไม่มีการพูดถึงตู้",
+      "B": "ช่วงนี้พูดถึงการย้ายสาขา",
+      "C": "ช่วงนี้พูดถึงเวลาเปิดและที่จอดรถ"
+     },
+     "status": "draft",
+     "pool": "course"
+    }
+   ]
+  }
+ ]
+}

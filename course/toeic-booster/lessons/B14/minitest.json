@@ -1,0 +1,286 @@
+{
+  "set_id": "BST-B14-M",
+  "lesson": "B14",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, real Part 7 pace); pass 6/8",
+  "sets": [
+    {
+      "group_id": "BST-B14-MG1",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "text_message_chain",
+          "title": "Online chat",
+          "body": "Tom Reyes (2:15): The projector in Room 5 isn't turning on.\nAna Silva (2:16): The training starts in fifteen minutes!\nTom Reyes (2:17): I know. Is there a spare one?\nAna Silva (2:18): IT keeps one on the third floor. I'll run up and get it.\nTom Reyes (2:19): Great. I'll keep the trainees busy with the introduction."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B14-MG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What problem does Mr. Reyes report?",
+          "options": {
+            "A": "A room is double-booked",
+            "B": "A projector is not working",
+            "C": "Trainees are late",
+            "D": "A file is missing"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "projector isn't turning on",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "problem → ข้อความแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "intent",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R3",
+          "question": "At 2:16, what does Ms. Silva imply when she writes, \"The training starts in fifteen minutes!\"?",
+          "options": {
+            "A": "The problem must be fixed quickly",
+            "B": "She will be late",
+            "C": "The training should be canceled",
+            "D": "She has the wrong time"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "ตอบเรื่องเครื่องเสียด้วยการเตือนว่าเวลาเหลือน้อย",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "พวกเขาหาทางแก้ ไม่ได้ยกเลิก",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ข้อความก่อนหน้าเป็นปัญหา → ประโยคนี้ = ต้องรีบแก้",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "next_action",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What will Ms. Silva do next?",
+          "options": {
+            "A": "Call the trainees",
+            "B": "Move to another room",
+            "C": "Start the introduction",
+            "D": "Go to the third floor"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "I'll run up and get it (third floor)",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "Mr. Reyes จะทำ"
+          },
+          "trick_th": "I'll... ของคนนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "next_action",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What will Mr. Reyes do?",
+          "options": {
+            "A": "Fix the projector",
+            "B": "Contact IT",
+            "C": "Begin with the introduction",
+            "D": "Reschedule the training"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "keep the trainees busy with the introduction",
+          "distractor_notes_th": {
+            "A": "ใช้เครื่องสำรอง",
+            "B": "Ms. Silva ไปเอง",
+            "D": "ไม่ได้เลื่อน"
+          },
+          "trick_th": "ระวังสลับคนพูด",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B14-MG2",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "Greenway Apartments – Recycling Changes",
+          "body": "Beginning March 1, recycling will be collected on Wednesdays instead of Mondays. Please separate paper, plastic, and glass into the colored bins in the basement. Electronic items will no longer be accepted; residents may take them to the city collection center on Elm Road. Questions may be directed to the building office."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B14-MG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What is the purpose of the notice?",
+          "options": {
+            "A": "To announce changes to recycling",
+            "B": "To introduce a new manager",
+            "C": "To advertise a city center",
+            "D": "To request repairs"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "Recycling Changes",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "แค่แนะนำที่ทิ้ง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "purpose → หัวเรื่อง + ประโยคแรก",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "What is suggested about recycling before March 1?",
+          "options": {
+            "A": "It was collected daily",
+            "B": "It was collected on Mondays",
+            "C": "It was not separated",
+            "D": "It was free"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "on Wednesdays instead of Mondays = เดิมเก็บวันจันทร์",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "instead of X → เดิมคือ X",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R2",
+          "question": "What is NOT mentioned as a recyclable item?",
+          "options": {
+            "A": "Paper",
+            "B": "Plastic",
+            "C": "Glass",
+            "D": "Metal"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "มี paper, plastic, glass ไม่มี metal",
+          "distractor_notes_th": {
+            "A": "มี",
+            "B": "มี",
+            "C": "มี"
+          },
+          "trick_th": "NOT → ตัดทีละตัว",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B14-MG2-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "R1",
+          "question": "Where should residents take electronic items?",
+          "options": {
+            "A": "To the basement",
+            "B": "To the building office",
+            "C": "To a city collection center",
+            "D": "To Elm Apartments"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "the city collection center on Elm Road",
+          "distractor_notes_th": {
+            "A": "ถังรีไซเคิลอื่น",
+            "B": "ที่ถามคำถาม",
+            "D": "Elm เป็นชื่อถนน"
+          },
+          "trick_th": "electronic → ประโยคที่มีคำนี้",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

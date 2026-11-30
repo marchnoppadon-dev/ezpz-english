@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J02-M",
+  "lesson": "J02",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J02-M01",
+      "section": "interview",
+      "question_type": "star",
+      "rule": "IN3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "the skills you are proud of",
+        "B": "the salary you expect",
+        "C": "the background of the story",
+        "D": "the final result of your work"
+      },
+      "key": "C",
+      "rationale_th": "Situation = พื้นหลังของเรื่อง",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่ส่วน S",
+        "B": "ไม่เกี่ยวข้อง",
+        "D": "เป็นส่วน R"
+      },
+      "trick_th": "S = Situation",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "In STAR, the \"S\" describes ______."
+    },
+    {
+      "item_id": "JOB-J02-M02",
+      "section": "interview",
+      "question_type": "star",
+      "rule": "IN3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "As a result, waiting times fell by half.",
+        "B": "Last March, our hotel was extremely busy.",
+        "C": "My job was to reduce waiting times at the front desk.",
+        "D": "I created a new online check-in system."
+      },
+      "key": "C",
+      "rationale_th": "Task = หน้าที่/เป้าหมายที่ได้รับ (My job was to...)",
+      "distractor_notes_th": {
+        "A": "เป็น Result",
+        "B": "เป็น Situation",
+        "D": "เป็น Action"
+      },
+      "trick_th": "My job was to → Task",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence belongs to the \"Task\" part of STAR?"
+    },
+    {
+      "item_id": "JOB-J02-M03",
+      "section": "interview",
+      "question_type": "present_perfect",
+      "rule": "IN5",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "managed",
+        "B": "have managed",
+        "C": "manage",
+        "D": "was managing"
+      },
+      "key": "B",
+      "rationale_th": "since + ยังทำอยู่ → present perfect",
+      "distractor_notes_th": {
+        "A": "V2 ใช้กับ since ไม่ได้",
+        "C": "present simple ไม่ใช้กับ since",
+        "D": "past continuous ไม่ใช้กับ since"
+      },
+      "trick_th": "since → have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Since 2022, I ______ the company's social media accounts."
+    },
+    {
+      "item_id": "JOB-J02-M04",
+      "section": "interview",
+      "question_type": "weakness",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I used to avoid public speaking, so I joined a club to practise.",
+        "B": "I'm a perfectionist, which is really a strength.",
+        "C": "I have no weaknesses that affect my work.",
+        "D": "I get angry easily when people make mistakes."
+      },
+      "key": "A",
+      "rationale_th": "จุดอ่อนจริง + กำลังแก้",
+      "distractor_notes_th": {
+        "B": "คำตอบสำเร็จรูปที่ผู้สัมภาษณ์ไม่เชื่อ",
+        "C": "ไม่ตอบคำถาม",
+        "D": "จุดอ่อนร้ายแรงไม่มีการแก้"
+      },
+      "trick_th": "used to ... so I ... (กำลังแก้)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which weakness answer is the most effective?"
+    },
+    {
+      "item_id": "JOB-J02-M05",
+      "section": "interview",
+      "question_type": "word_meaning",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "valuable",
+        "B": "suitable",
+        "C": "capable",
+        "D": "available"
+      },
+      "key": "D",
+      "rationale_th": "available to start = พร้อมเริ่มงาน",
+      "distractor_notes_th": {
+        "A": "มีค่า",
+        "B": "เหมาะสม (ไม่ตามด้วย to start)",
+        "C": "capable ตามด้วย of"
+      },
+      "trick_th": "start date → available",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm ______ to start next month if I'm offered the job."
+    },
+    {
+      "item_id": "JOB-J02-M06",
+      "section": "interview",
+      "question_type": "company_research",
+      "rule": "IN4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Not much, but I'm sure it's a good company to work for.",
+        "B": "You opened three new branches this year and focus on eco-friendly products.",
+        "C": "I once saw your logo on a bus when I was visiting Bangkok.",
+        "D": "I know that you pay your staff well and give big bonuses."
+      },
+      "key": "B",
+      "rationale_th": "แสดงว่าค้นข้อมูลบริษัทมาแล้ว",
+      "distractor_notes_th": {
+        "A": "ไม่เตรียมตัว",
+        "C": "ข้อมูลผิวเผิน",
+        "D": "เน้นเงิน"
+      },
+      "trick_th": "ตอบด้วยข้อเท็จจริงเฉพาะของบริษัท",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"What do you know about our company?\" Which answer is best?"
+    },
+    {
+      "item_id": "JOB-J02-M07",
+      "section": "interview",
+      "question_type": "verb_choice",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "train",
+        "B": "teach to",
+        "C": "learn",
+        "D": "study"
+      },
+      "key": "A",
+      "rationale_th": "ask someone to + V1, train staff = ฝึกพนักงาน",
+      "distractor_notes_th": {
+        "B": "teach ไม่ตามด้วย to + คน ในรูปนี้",
+        "C": "learn = เรียน (ตัวเอง)",
+        "D": "study = ศึกษา"
+      },
+      "trick_th": "ฝึกคนอื่น → train",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "My previous manager often asked me to ______ new staff."
+    },
+    {
+      "item_id": "JOB-J02-M08",
+      "section": "interview",
+      "question_type": "word_form",
+      "rule": "IN2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "reliance",
+        "B": "rely",
+        "C": "relying",
+        "D": "reliable"
+      },
+      "key": "D",
+      "rationale_th": "a + ___ + person → คุณศัพท์",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "กริยา",
+        "C": "V-ing"
+      },
+      "trick_th": "a ___ person → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm a ______ person; I always finish what I start."
+    }
+  ]
+}

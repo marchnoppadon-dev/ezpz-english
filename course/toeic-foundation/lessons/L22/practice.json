@@ -1,0 +1,630 @@
+{
+  "set_id": "FND-L22-P",
+  "lesson": "L22",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "FND-L22-P01",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "marketing_sales",
+      "stem": "\"We need to push back the product launch.\" = We need to ______ the product launch.",
+      "options": {
+        "A": "cancel",
+        "B": "postpone",
+        "C": "announce",
+        "D": "speed up"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "push back = เลื่อนออกไป = postpone",
+      "distractor_notes_th": {
+        "A": "cancel = ยกเลิก ไม่จัดเลย",
+        "C": "announce = ประกาศ",
+        "D": "speed up = เร่ง ความหมายกลับกัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P02",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA2",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "technology_it",
+      "stem": "\"My laptop stopped working.\" = A ______ is not working.",
+      "options": {
+        "A": "delivery",
+        "B": "desk",
+        "C": "document",
+        "D": "device"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "meaning"
+      },
+      "rationale_th": "laptop เป็นอุปกรณ์ชนิดหนึ่ง (คำแคบ → คำกว้าง device)",
+      "distractor_notes_th": {
+        "A": "delivery = การส่งของ",
+        "B": "desk = โต๊ะ",
+        "C": "document = เอกสาร"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P03",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "purchasing_orders",
+      "stem": "\"We can deliver it at no extra cost.\" = Delivery is ______.",
+      "options": {
+        "A": "free",
+        "B": "expensive",
+        "C": "late",
+        "D": "required"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "at no extra cost = ไม่เสียเงินเพิ่ม = free",
+      "distractor_notes_th": {
+        "B": "ความหมายกลับกัน",
+        "C": "ไม่ได้พูดถึงเวลา",
+        "D": "required = ต้องมี ความหมายไม่ตรง"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P04",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "hr_recruiting",
+      "stem": "\"She turned down the job offer.\" = She ______ the job offer.",
+      "options": {
+        "A": "wrote",
+        "B": "accepted",
+        "C": "rejected",
+        "D": "changed"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "turn down = ปฏิเสธ = reject",
+      "distractor_notes_th": {
+        "A": "ไม่ได้เขียน",
+        "B": "ความหมายกลับกัน",
+        "D": "ไม่ได้เปลี่ยน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P05",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "dining_catering",
+      "stem": "\"The chef wants to add salmon and tuna to the menu.\" = The chef wants to add ______ to the menu.",
+      "options": {
+        "A": "seafood",
+        "B": "vegetables",
+        "C": "desserts",
+        "D": "drinks"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "salmon, tuna = ปลา → คำกว้าง seafood",
+      "distractor_notes_th": {
+        "B": "ผัก",
+        "C": "ของหวาน",
+        "D": "เครื่องดื่ม"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P06",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_meetings",
+      "stem": "\"Can you look into the problem?\" = Can you ______ the problem?",
+      "options": {
+        "A": "report",
+        "B": "ignore",
+        "C": "cause",
+        "D": "investigate"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "meaning"
+      },
+      "rationale_th": "look into = ตรวจสอบ = investigate",
+      "distractor_notes_th": {
+        "A": "report = รายงาน ยังไม่ใช่การตรวจสอบ",
+        "B": "ignore = ไม่สนใจ กลับกัน",
+        "C": "cause = ทำให้เกิด"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P07",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "finance_budget",
+      "stem": "\"Our sales went up by 20 percent.\" = Sales ______.",
+      "options": {
+        "A": "stopped",
+        "B": "decreased",
+        "C": "increased",
+        "D": "stayed the same"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "went up = increased",
+      "distractor_notes_th": {
+        "A": "หยุด",
+        "B": "ลดลง กลับกัน",
+        "D": "เท่าเดิม"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P08",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "customer_service",
+      "stem": "\"Please fill out this form.\" = Please ______ this form.",
+      "options": {
+        "A": "sign",
+        "B": "complete",
+        "C": "print",
+        "D": "read"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "fill out = กรอกให้ครบ = complete",
+      "distractor_notes_th": {
+        "A": "sign = เซ็น เป็นแค่ส่วนหนึ่ง",
+        "C": "print = พิมพ์",
+        "D": "read = อ่าน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P09",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "travel_hotels",
+      "stem": "\"The flight did not leave on time.\" = The flight was ______.",
+      "options": {
+        "A": "delayed",
+        "B": "canceled",
+        "C": "early",
+        "D": "full"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "did not leave on time = ออกช้า = delayed",
+      "distractor_notes_th": {
+        "B": "canceled = ไม่ได้บิน ไม่ใช่แค่ช้า",
+        "C": "early = กลับกัน",
+        "D": "full = ที่นั่งเต็ม"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P10",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "shipping_logistics",
+      "stem": "\"Your boxes, envelopes, and labels have been shipped.\" = Your ______ have been shipped.",
+      "options": {
+        "A": "furniture",
+        "B": "payments",
+        "C": "supplies",
+        "D": "tickets"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "กล่อง ซอง ฉลาก = supplies (ของใช้สำนักงาน)",
+      "distractor_notes_th": {
+        "A": "เฟอร์นิเจอร์",
+        "B": "การชำระเงิน",
+        "D": "ตั๋ว"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P11",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "hr_recruiting",
+      "stem": "\"He has worked here for ten years.\" = He is an ______ employee.",
+      "options": {
+        "A": "part-time",
+        "B": "temporary",
+        "C": "new",
+        "D": "experienced"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "meaning"
+      },
+      "rationale_th": "ทำงานมา 10 ปี = มีประสบการณ์",
+      "distractor_notes_th": {
+        "A": "ไม่ได้บอกเวลาทำงาน",
+        "B": "temporary = ชั่วคราว",
+        "C": "new = ใหม่ กลับกัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P12",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "manufacturing",
+      "stem": "\"We need to cut down on waste.\" = We need to ______ waste.",
+      "options": {
+        "A": "measure",
+        "B": "reduce",
+        "C": "collect",
+        "D": "sell"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "cut down on = ลด = reduce",
+      "distractor_notes_th": {
+        "A": "measure = วัด",
+        "C": "collect = เก็บรวบรวม",
+        "D": "sell = ขาย"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P13",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA4",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "housing_property",
+      "stem": "\"The apartment is not far from the station.\" = The apartment is ______ the station.",
+      "options": {
+        "A": "far from",
+        "B": "across from",
+        "C": "inside",
+        "D": "close to"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "meaning"
+      },
+      "rationale_th": "not far from = close to",
+      "distractor_notes_th": {
+        "A": "ตัดคำว่า not ทิ้ง ความหมายกลับกัน",
+        "B": "across from = ฝั่งตรงข้าม ระบุมากเกินที่ประโยคบอก",
+        "C": "inside = ข้างใน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P14",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA3",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "office_facilities",
+      "stem": "\"The elevator will be out of order until Friday.\" = The elevator will be ______ until Friday.",
+      "options": {
+        "A": "unavailable",
+        "B": "crowded",
+        "C": "cleaned",
+        "D": "installed"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "out of order = เสีย ใช้ไม่ได้ = unavailable",
+      "distractor_notes_th": {
+        "B": "crowded = คนแน่น",
+        "C": "cleaned = ทำความสะอาด",
+        "D": "installed = ติดตั้ง"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P15",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "marketing_sales",
+      "stem": "\"Let's go over the results together.\" = Let's ______ the results together.",
+      "options": {
+        "A": "publish",
+        "B": "celebrate",
+        "C": "review",
+        "D": "ignore"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "go over = ทบทวน ดูอย่างละเอียด = review",
+      "distractor_notes_th": {
+        "A": "publish = เผยแพร่",
+        "B": "celebrate = ฉลอง",
+        "D": "ignore = เพิกเฉย"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P16",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "entertainment_community",
+      "stem": "\"Guitars, drums, and pianos are on sale.\" = ______ are on sale.",
+      "options": {
+        "A": "Office supplies",
+        "B": "Musical instruments",
+        "C": "Sports goods",
+        "D": "Kitchen tools"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "กีตาร์ กลอง เปียโน = เครื่องดนตรี",
+      "distractor_notes_th": {
+        "A": "ของใช้สำนักงาน",
+        "C": "อุปกรณ์กีฬา",
+        "D": "อุปกรณ์ครัว"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P17",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "finance_budget",
+      "stem": "\"The project did not go over budget.\" = The project ______.",
+      "options": {
+        "A": "was canceled before it was finished",
+        "B": "cost more than the team had planned",
+        "C": "did not spend more than planned",
+        "D": "received extra money from the owner"
+      },
+      "key": "C",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "did not go over budget = ไม่ใช้เงินเกินงบที่วางไว้",
+      "distractor_notes_th": {
+        "A": "ไม่มีการพูดถึง",
+        "B": "ตัด not ทิ้ง ความหมายกลับกัน",
+        "D": "ไม่มีการพูดถึง"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P18",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "hr_recruiting",
+      "stem": "\"Ms. Ito will take over the team next month.\" = Ms. Ito will ______ the team next month.",
+      "options": {
+        "A": "start leading",
+        "B": "leave",
+        "C": "join as a trainee",
+        "D": "visit"
+      },
+      "key": "A",
+      "distractor_types": {
+        "B": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "take over = รับช่วงดูแล = เริ่มเป็นผู้นำ",
+      "distractor_notes_th": {
+        "B": "leave = ออกจาก กลับกัน",
+        "C": "trainee = ผู้ฝึกงาน ไม่ใช่ผู้นำ",
+        "D": "visit = แค่มาเยี่ยม"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P19",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "customer_service",
+      "stem": "\"Our store is open around the clock.\" = The store is open ______.",
+      "options": {
+        "A": "around the city",
+        "B": "every weekend",
+        "C": "only in the morning",
+        "D": "24 hours a day"
+      },
+      "key": "D",
+      "distractor_types": {
+        "A": "meaning",
+        "B": "meaning",
+        "C": "meaning"
+      },
+      "rationale_th": "around the clock = ตลอด 24 ชั่วโมง",
+      "distractor_notes_th": {
+        "A": "around ซ้ำ แต่ความหมายต่าง",
+        "B": "ไม่ได้บอกวัน",
+        "C": "กลับกัน"
+      },
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "FND-L22-P20",
+      "part": 5,
+      "skill": "reading",
+      "question_type": "vocabulary_collocation",
+      "rule": "PA4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "technology_it",
+      "stem": "\"None of the files were lost.\" = All of the files were ______.",
+      "options": {
+        "A": "deleted",
+        "B": "kept safely",
+        "C": "sent out",
+        "D": "printed"
+      },
+      "key": "B",
+      "distractor_types": {
+        "A": "meaning",
+        "C": "meaning",
+        "D": "meaning"
+      },
+      "rationale_th": "None ... lost = ทุกไฟล์ยังอยู่ = kept safely",
+      "distractor_notes_th": {
+        "A": "deleted = หาย ความหมายกลับกัน",
+        "C": "ไม่มีการพูดถึง",
+        "D": "ไม่มีการพูดถึง"
+      },
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

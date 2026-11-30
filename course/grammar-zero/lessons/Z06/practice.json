@@ -1,0 +1,402 @@
+{
+  "set_id": "GZ-Z06-P",
+  "lesson": "Z06",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GZ-Z06-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I ______ my grandmother last Sunday.",
+      "options": {
+        "A": "was visit",
+        "B": "visit",
+        "C": "have visited",
+        "D": "visited"
+      },
+      "key": "D",
+      "rationale_th": "last Sunday → V2",
+      "distractor_notes_th": {
+        "A": "was + V1 ผิด",
+        "B": "last Sunday เป็นอดีต",
+        "C": "last Sunday ไม่ใช้กับ Perfect"
+      },
+      "trick_th": "last ... → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "She ______ come to the party yesterday.",
+      "options": {
+        "A": "wasn't",
+        "B": "didn't",
+        "C": "doesn't",
+        "D": "don't"
+      },
+      "key": "B",
+      "rationale_th": "ปฏิเสธอดีต + V1 → didn't",
+      "distractor_notes_th": {
+        "A": "wasn't + V1 ผิด",
+        "C": "yesterday เป็นอดีต",
+        "D": "เป็นปัจจุบัน และ she ใช้ doesn't"
+      },
+      "trick_th": "didn't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Did you ______ the email?",
+      "options": {
+        "A": "sent",
+        "B": "sending",
+        "C": "send",
+        "D": "sends"
+      },
+      "key": "C",
+      "rationale_th": "Did + V1",
+      "distractor_notes_th": {
+        "A": "หลัง Did ใช้ V1",
+        "B": "หลัง Did ใช้ V1",
+        "D": "หลัง Did ใช้ V1"
+      },
+      "trick_th": "Did แบกอดีตไปแล้ว → V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "At 9 p.m. last night, I ______ TV.",
+      "options": {
+        "A": "watch",
+        "B": "was watching",
+        "C": "am watching",
+        "D": "watched at"
+      },
+      "key": "B",
+      "rationale_th": "ณ จุดเวลาในอดีต กำลังทำ → was + V-ing",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "last night เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "at + เวลา + อดีต → was/were + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I was having a shower when the phone ______.",
+      "options": {
+        "A": "ring",
+        "B": "rings",
+        "C": "rang",
+        "D": "was ringing"
+      },
+      "key": "C",
+      "rationale_th": "เหตุการณ์สั้นหลัง when → V2",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น V2",
+        "B": "เป็นปัจจุบัน",
+        "D": "เหตุการณ์สั้นที่ขัดจังหวะ ใช้ V2"
+      },
+      "trick_th": "when + สั้น (V2)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "They ______ in Chiang Mai two years ago.",
+      "options": {
+        "A": "have lived",
+        "B": "live",
+        "C": "lived",
+        "D": "were live"
+      },
+      "key": "C",
+      "rationale_th": "ago → V2",
+      "distractor_notes_th": {
+        "A": "ago ไม่ใช้กับ Perfect",
+        "B": "ago = อดีต",
+        "D": "were + V1 ผิด"
+      },
+      "trick_th": "ago → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "While we ______ dinner, the lights went out.",
+      "options": {
+        "A": "were having",
+        "B": "had",
+        "C": "are having",
+        "D": "have"
+      },
+      "key": "A",
+      "rationale_th": "while + เหตุการณ์ยาว → were + V-ing",
+      "distractor_notes_th": {
+        "B": "หลัง while ใช้เหตุการณ์ยาว (was/were + ing)",
+        "C": "เป็นปัจจุบัน",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "while + ยาว (be + ing)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "What ______ you doing at 10 o'clock this morning?",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "are",
+        "D": "did"
+      },
+      "key": "B",
+      "rationale_th": "V-ing + อดีต + you → were",
+      "distractor_notes_th": {
+        "A": "you ใช้ were",
+        "C": "this morning ผ่านไปแล้ว",
+        "D": "doing ต้องใช้ be"
+      },
+      "trick_th": "you / we / they → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He got up, ______ a shower and left the house.",
+      "options": {
+        "A": "took",
+        "B": "taken",
+        "C": "was taking",
+        "D": "takes"
+      },
+      "key": "A",
+      "rationale_th": "ทำทีละอย่างต่อกัน → V2 ทั้งหมด",
+      "distractor_notes_th": {
+        "B": "taken เป็น V3",
+        "C": "เหตุการณ์ต่อเนื่องเป็นลำดับใช้ V2",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "ลำดับเหตุการณ์ → V2, V2, V2",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "We ______ the answer, so we asked the teacher.",
+      "options": {
+        "A": "weren't know",
+        "B": "didn't knew",
+        "C": "don't know",
+        "D": "didn't know"
+      },
+      "key": "D",
+      "rationale_th": "อดีต + ปฏิเสธ → didn't + V1",
+      "distractor_notes_th": {
+        "A": "weren't + V1 ผิด",
+        "B": "หลัง didn't ใช้ V1",
+        "C": "asked เป็นอดีต"
+      },
+      "trick_th": "didn't + V1 (ไม่ใช่ V2)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "While I was studying, my brother ______ games.",
+      "options": {
+        "A": "played",
+        "B": "is playing",
+        "C": "plays",
+        "D": "was playing"
+      },
+      "key": "D",
+      "rationale_th": "2 เหตุการณ์ยาวพร้อมกัน → was + V-ing ทั้งคู่",
+      "distractor_notes_th": {
+        "A": "เหตุการณ์ยาว 2 อันพร้อมกัน ใช้ was + ing ทั้งคู่",
+        "B": "เป็นปัจจุบัน",
+        "C": "เป็นปัจจุบัน"
+      },
+      "trick_th": "while + ยาว, ยาว",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She ______ her leg when she was skiing.",
+      "options": {
+        "A": "broke",
+        "B": "was breaking",
+        "C": "breaks",
+        "D": "broken"
+      },
+      "key": "A",
+      "rationale_th": "เหตุการณ์สั้นที่เกิดระหว่างเหตุการณ์ยาว → V2",
+      "distractor_notes_th": {
+        "B": "ขาหักเป็นเหตุการณ์สั้น",
+        "C": "เป็นปัจจุบัน",
+        "D": "broken เป็น V3"
+      },
+      "trick_th": "สั้น = V2 · ยาว = was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "It ______ all morning, so we stayed inside.",
+      "options": {
+        "A": "rains",
+        "B": "was raining",
+        "C": "rained at",
+        "D": "is raining"
+      },
+      "key": "B",
+      "rationale_th": "all morning = ต่อเนื่องในอดีต → was + V-ing",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "ผิดรูป",
+        "D": "stayed เป็นอดีต"
+      },
+      "trick_th": "all morning / all day + อดีต → was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z06-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_tenses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "When I was a child, I ______ afraid of dogs.",
+      "options": {
+        "A": "was",
+        "B": "have been",
+        "C": "were",
+        "D": "am"
+      },
+      "key": "A",
+      "rationale_th": "อดีต + I → was",
+      "distractor_notes_th": {
+        "B": "ช่วงวัยเด็กจบไปแล้ว",
+        "C": "I ใช้ was",
+        "D": "When I was a child = อดีต"
+      },
+      "trick_th": "I / he / she / it → was",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

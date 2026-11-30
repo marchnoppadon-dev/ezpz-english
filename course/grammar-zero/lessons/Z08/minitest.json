@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z08-M",
+  "lesson": "Z08",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z08-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "She ______ English for two years.",
+      "options": {
+        "A": "have been studying",
+        "B": "is studying for",
+        "C": "studies",
+        "D": "has been studying"
+      },
+      "key": "D",
+      "rationale_th": "เรียนต่อเนื่องมา 2 ปี",
+      "distractor_notes_th": {
+        "A": "she ใช้ has",
+        "B": "ผิดรูป",
+        "C": "for + ช่วงเวลา ต้องเป็น Perfect"
+      },
+      "trick_th": "for → has been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "I realised that I ______ my wallet at home.",
+      "options": {
+        "A": "had left",
+        "B": "leave",
+        "C": "was leave",
+        "D": "have left"
+      },
+      "key": "A",
+      "rationale_th": "ลืมไว้ก่อนที่จะรู้ตัว → had + V3",
+      "distractor_notes_th": {
+        "B": "เป็นปัจจุบัน",
+        "C": "ผิดรูป",
+        "D": "realised เป็นอดีต"
+      },
+      "trick_th": "เกิดก่อน → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I ______ two books this month.",
+      "options": {
+        "A": "am reading",
+        "B": "have read",
+        "C": "have been reading",
+        "D": "read at"
+      },
+      "key": "B",
+      "rationale_th": "บอกจำนวน → have + V3",
+      "distractor_notes_th": {
+        "A": "บอกจำนวนที่อ่านจบแล้ว",
+        "C": "บอกจำนวน (two books)",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "มีจำนวน → have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Before I moved to Bangkok, I ______ in Khon Kaen.",
+      "options": {
+        "A": "had lived",
+        "B": "have lived",
+        "C": "was live",
+        "D": "live"
+      },
+      "key": "A",
+      "rationale_th": "อยู่ขอนแก่นก่อนย้าย → had + V3",
+      "distractor_notes_th": {
+        "B": "moved เป็นอดีต",
+        "C": "ผิดรูป",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "before + V2 → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The ground was wet because it ______.",
+      "options": {
+        "A": "has been raining",
+        "B": "rains",
+        "C": "had been raining",
+        "D": "is raining"
+      },
+      "key": "C",
+      "rationale_th": "ฝนตกต่อเนื่องก่อนหน้า เป็นสาเหตุในอดีต",
+      "distractor_notes_th": {
+        "A": "was เป็นอดีต",
+        "B": "เป็นปัจจุบัน",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "สาเหตุในอดีต → had been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "How long have you ______ here?",
+      "options": {
+        "A": "worked at",
+        "B": "work",
+        "C": "working",
+        "D": "been working"
+      },
+      "key": "D",
+      "rationale_th": "have + been + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ผิดรูป",
+        "C": "ขาด been"
+      },
+      "trick_th": "have you + been ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By the time we got to the station, the train ______.",
+      "options": {
+        "A": "leaves",
+        "B": "had left",
+        "C": "has left",
+        "D": "was leave"
+      },
+      "key": "B",
+      "rationale_th": "By the time + V2 → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "C": "got เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "By the time → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z08-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "perfect_continuous",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "He said he ______ to Japan three times.",
+      "options": {
+        "A": "has been",
+        "B": "was go",
+        "C": "had been",
+        "D": "goes"
+      },
+      "key": "C",
+      "rationale_th": "เล่าประสบการณ์ที่เกิดก่อน → had been",
+      "distractor_notes_th": {
+        "A": "said เป็นอดีต",
+        "B": "ผิดรูป",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "said + เรื่องก่อนหน้า → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

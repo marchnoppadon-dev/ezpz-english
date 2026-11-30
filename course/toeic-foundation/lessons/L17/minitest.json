@@ -1,0 +1,276 @@
+{
+ "set_id": "FND-L17-M",
+ "lesson": "L17",
+ "part": 6,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "timed: 8 items, 5 min 20 s total (40 s per item, real Part 6 pace); pass 6/8",
+ "texts": [
+  {
+   "text_id": "FND-L17-MT01",
+   "text_type": "email",
+   "domain": "customer_service",
+   "heading": "To: Laura Kim\nFrom: Orion Electronics Customer Care\nSubject: Your repair request",
+   "body": "Dear Ms. Kim,\n\nThank you for contacting Orion Electronics about your coffee machine. We are sorry to hear that it stopped working after only three months. Because your machine is still under warranty, the repair will be [1] of charge.\n\nPlease pack the machine carefully in its original box, if possible, and send it to our service center using the prepaid shipping label attached to this e-mail. [2] Once we receive the machine, our technicians will inspect it within two business days. If the problem cannot be fixed, we will send you a [3] machine at no cost.\n\nWe apologize for the inconvenience. [4] you have any further questions, please reply to this e-mail.\n\nSincerely,\nOrion Electronics Customer Care",
+   "items": [
+    {
+     "item_id": "FND-L17-M01",
+     "question_type": "vocabulary_collocation",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "blank": 1,
+     "rule": "P3",
+     "options": {
+      "A": "out",
+      "B": "without",
+      "C": "free",
+      "D": "clear"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "collocation",
+      "B": "collocation",
+      "D": "collocation"
+     },
+     "rationale_th": "free of charge = ไม่เสียค่าใช้จ่าย",
+     "distractor_notes_th": {
+      "A": "out of charge ไม่มีความหมายนี้",
+      "B": "without charge ไม่มี of",
+      "D": "clear of charge ไม่ใช้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M02",
+     "question_type": "sentence_insertion",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "blank": 2,
+     "rule": "P4",
+     "options": {
+      "A": "Simply print the label and attach it to the box.",
+      "B": "Our new coffee machines will be released next month.",
+      "C": "Thank you for your recent purchase of a laptop.",
+      "D": "Unfortunately, your warranty has expired."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "not_in_stimulus",
+      "C": "contradiction",
+      "D": "contradiction"
+     },
+     "rationale_th": "ประโยคก่อนพูดถึงฉลากส่งของที่แนบมา ประโยคนี้บอกวิธีใช้ฉลาก",
+     "distractor_notes_th": {
+      "B": "เรื่องสินค้าใหม่ไม่เกี่ยว",
+      "C": "สินค้าคือเครื่องชงกาแฟ",
+      "D": "ขัดกับที่บอกว่ายังอยู่ในประกัน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M03",
+     "question_type": "word_form",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "blank": 3,
+     "rule": "P1",
+     "options": {
+      "A": "replace",
+      "B": "replaced",
+      "C": "replacing",
+      "D": "replacement"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "word_form",
+      "B": "word_form",
+      "C": "word_form"
+     },
+     "rationale_th": "a ___ machine ต้องเป็นคำนามขยายคำนาม replacement machine = เครื่องทดแทน",
+     "distractor_notes_th": {
+      "A": "กริยาวางตรงนี้ไม่ได้",
+      "B": "V3 ความหมายไม่ถูก (เครื่องที่ถูกแทน)",
+      "C": "-ing ไม่ถูกความหมาย"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M04",
+     "question_type": "conjunction_connector",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "customer_service",
+     "blank": 4,
+     "rule": "P2",
+     "options": {
+      "A": "Unless",
+      "B": "If",
+      "C": "Although",
+      "D": "Because"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "ถ้ามีคำถามเพิ่ม ให้ตอบกลับ = If",
+     "distractor_notes_th": {
+      "A": "unless = ถ้าไม่ ความหมายกลับกัน",
+      "C": "although = แม้ว่า ไม่เข้ากัน",
+      "D": "because ไม่ใช่เหตุผล"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    }
+   ]
+  },
+  {
+   "text_id": "FND-L17-MT02",
+   "text_type": "notice",
+   "domain": "housing_property",
+   "heading": "NOTICE TO RESIDENTS",
+   "body": "Maple Court Apartments will replace the windows in all units on the north side of the building next month. The work [1] on May 5 and is expected to take three weeks. Each apartment will need about one day of work. [2]\n\nOn the day of the work, please move furniture at least one meter away from the windows. Workers will cover your floors to protect them from dust. [3], we recommend keeping small children and pets in another room while the windows are being replaced.\n\nThe new windows will keep apartments warmer in winter and help residents [4] on heating costs. Thank you for your cooperation.\nMaple Court Management",
+   "items": [
+    {
+     "item_id": "FND-L17-M05",
+     "question_type": "tense_voice_agreement",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "blank": 1,
+     "rule": "P1",
+     "options": {
+      "A": "began",
+      "B": "will begin",
+      "C": "has begun",
+      "D": "beginning"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "wrong_time",
+      "C": "wrong_time",
+      "D": "grammar"
+     },
+     "rationale_th": "next month คืออนาคต ใช้ will begin",
+     "distractor_notes_th": {
+      "A": "อดีต ขัดกับ next month",
+      "C": "ทำไปแล้ว ขัดกับ next month",
+      "D": "-ing เป็นกริยาแท้ไม่ได้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M06",
+     "question_type": "sentence_insertion",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "housing_property",
+     "blank": 2,
+     "rule": "P4",
+     "options": {
+      "A": "The windows were last replaced two years ago.",
+      "B": "The parking lot will be repainted in June.",
+      "C": "Rent is due on the first day of each month.",
+      "D": "You will receive a notice with your scheduled date one week in advance."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "contradiction",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ประโยคก่อนบอกว่าแต่ละห้องใช้ 1 วัน ประโยคนี้บอกว่าจะแจ้งวันของแต่ละห้อง จึงต่อกัน",
+     "distractor_notes_th": {
+      "A": "ขัดกับเรื่องที่ต้องเปลี่ยนหน้าต่างเก่า",
+      "B": "เรื่องที่จอดรถไม่เกี่ยว",
+      "C": "เรื่องค่าเช่าไม่เกี่ยว"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M07",
+     "question_type": "conjunction_connector",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "blank": 3,
+     "rule": "P2",
+     "options": {
+      "A": "In addition",
+      "B": "However",
+      "C": "As a result",
+      "D": "Otherwise"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "เพิ่มคำแนะนำอีกข้อ (ให้เด็กและสัตว์อยู่อีกห้อง) จึงใช้ In addition",
+     "distractor_notes_th": {
+      "B": "ไม่ได้ขัดแย้ง",
+      "C": "ไม่ใช่ผลของการคลุมพื้น",
+      "D": "otherwise = มิฉะนั้น ไม่เข้ากัน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-M08",
+     "question_type": "vocabulary_collocation",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "housing_property",
+     "blank": 4,
+     "rule": "P3",
+     "options": {
+      "A": "pay",
+      "B": "spend",
+      "C": "save",
+      "D": "cost"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "collocation",
+      "D": "collocation"
+     },
+     "rationale_th": "save on heating costs = ประหยัดค่าทำความร้อน",
+     "distractor_notes_th": {
+      "A": "pay on ไม่ใช้",
+      "B": "หน้าต่างใหม่ช่วยให้จ่ายน้อยลง ไม่ใช่ใช้มากขึ้น",
+      "D": "cost เป็นกริยาไม่ใช้กับคนแบบนี้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "PV1": "passive: be + V3 ทุกกาล (will be V3, must be V3, has been V3, is being V3) · ผู้รับการกระทำเป็นประธาน",
+  "PV2": "causative: have/get + สิ่งของ + V3 (have it repaired) · make/let + คน + V1 · get + คน + to V",
+  "PV3": "passive รายงาน: It is said/believed that + ประโยค · ประธาน + is said to + V1 / to have + V3",
+  "VP1": "กริยา + to V (decide, plan, refuse, hope, agree) · กริยา + V-ing (avoid, enjoy, suggest, consider, finish)",
+  "VP2": "remember/forget/stop/try: + to V = สิ่งที่ต้องทำ/จุดประสงค์ · + V-ing = เรื่องที่ทำไปแล้ว",
+  "VP3": "used to + V1 (เคยทำในอดีต) · be/get used to + V-ing / คำนาม (คุ้นเคย)",
+  "RS1": "reported speech: กริยาเล่าเป็นอดีต → ถอยกาล (V1→V2, V2→had V3, will→would) · yesterday → the day before",
+  "RS2": "reported question: ใช้ลำดับประโยคบอกเล่า (where I had studied) · Yes/No question → if / whether"
+}

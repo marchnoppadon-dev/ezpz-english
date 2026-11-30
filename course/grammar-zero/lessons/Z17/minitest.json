@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z17-M",
+  "lesson": "Z17",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z17-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "An elephant is ______ than a horse.",
+      "options": {
+        "A": "bigger",
+        "B": "more big",
+        "C": "biggest",
+        "D": "big"
+      },
+      "key": "A",
+      "rationale_th": "big → bigger",
+      "distractor_notes_th": {
+        "B": "คำสั้นใช้ -er",
+        "C": "มี than",
+        "D": "ต้องเป็นขั้นกว่า"
+      },
+      "trick_th": "-er than",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Gold is ______ than silver.",
+      "options": {
+        "A": "more valuable",
+        "B": "valuabler",
+        "C": "the valuable",
+        "D": "most valuable"
+      },
+      "key": "A",
+      "rationale_th": "คำยาว → more",
+      "distractor_notes_th": {
+        "B": "คำยาวใช้ more",
+        "C": "ผิดรูป",
+        "D": "มี than"
+      },
+      "trick_th": "more ... than",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "This is the ______ day of my life!",
+      "options": {
+        "A": "better",
+        "B": "most good",
+        "C": "best",
+        "D": "goodest"
+      },
+      "key": "C",
+      "rationale_th": "good → best",
+      "distractor_notes_th": {
+        "A": "the ... of my life → ขั้นสูงสุด",
+        "B": "good เป็นคำพิเศษ",
+        "D": "good เป็นคำพิเศษ"
+      },
+      "trick_th": "good-better-best",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Ken is as old ______ Tom.",
+      "options": {
+        "A": "so",
+        "B": "as",
+        "C": "than",
+        "D": "like"
+      },
+      "key": "B",
+      "rationale_th": "as ... as",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "as ... as",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "as คู่ as",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "She is the youngest ______ the four sisters.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "than",
+        "D": "of"
+      },
+      "key": "D",
+      "rationale_th": "the -est + of + กลุ่ม",
+      "distractor_notes_th": {
+        "A": "กลุ่มคนใช้ of",
+        "B": "ผิดรูป",
+        "C": "ขั้นสูงสุดไม่ใช้ than"
+      },
+      "trick_th": "กลุ่ม → of",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "Today is ______ than yesterday.",
+      "options": {
+        "A": "hoter",
+        "B": "hotter",
+        "C": "more hot",
+        "D": "hottest"
+      },
+      "key": "B",
+      "rationale_th": "hot → hotter",
+      "distractor_notes_th": {
+        "A": "ต้องเบิ้ล t",
+        "C": "คำสั้นใช้ -er",
+        "D": "มี than"
+      },
+      "trick_th": "เบิ้ลตัวท้าย",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The traffic is getting ______ every year.",
+      "options": {
+        "A": "more bad",
+        "B": "worst",
+        "C": "badder",
+        "D": "worse"
+      },
+      "key": "D",
+      "rationale_th": "bad → worse",
+      "distractor_notes_th": {
+        "A": "bad เป็นคำพิเศษ",
+        "B": "ขั้นกว่า (getting) ใช้ worse",
+        "C": "bad เป็นคำพิเศษ"
+      },
+      "trick_th": "bad-worse-worst",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z17-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "comparison",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This is ______ hotel in town.",
+      "options": {
+        "A": "the popularest",
+        "B": "most popular than",
+        "C": "the most popular",
+        "D": "more popular"
+      },
+      "key": "C",
+      "rationale_th": "the most + คำยาว",
+      "distractor_notes_th": {
+        "A": "คำยาวใช้ most",
+        "B": "ผิดรูป",
+        "D": "in town → ขั้นสูงสุด"
+      },
+      "trick_th": "the most",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "course_id": "TOEIC-BOOST",
+  "title_th": "TOEIC Booster: จาก 550 สู่ 750+",
+  "title_en": "TOEIC Booster",
+  "version": 1,
+  "status": "draft",
+  "target": {"entry_level": [5.5, 7], "exit_level": 7, "entry_toeic": "550-700", "exit_toeic": "750+", "cefr": "B1+ -> B2"},
+  "length": {"weeks": 8, "lessons": 16, "per_week": 2, "minutes_per_lesson": 45},
+  "lesson_template": {
+    "video": "วิดีโอ 8-10 นาที: จุดที่คะแนนรั่ว + ทำข้อยาก 3 ข้อแบบคิดออกเสียง",
+    "sheet": "สรุป 1-2 หน้า: กฎ ตาราง กับดักระดับกลาง-สูง",
+    "practice": "แบบฝึก 14 ข้อ ไม่จับเวลา เฉลยทุกตัวเลือก + ทริค",
+    "mini_test": "8 ข้อ จับเวลาเท่าข้อสอบจริง ผ่าน 6/8"
+  },
+  "lessons": [
+    {"id": "B01", "week": 1, "skill": "strategy", "parts": [5], "title_th": "คะแนนรั่วตรงไหนในระดับ 600: ข้อ Part 5 ยาก + แผนเวลา", "focus": ["ข้อ Part 5 ที่คนระดับ 600 พลาด", "งบเวลา 75 นาทีของ Reading", "ตั้งเป้า Listening / Reading แยก"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6, "free_preview": true},
+    {"id": "B02", "week": 1, "skill": "listening", "parts": [2], "title_th": "Part 2 คำตอบอ้อมและประโยคบอกเล่า", "focus": ["คำตอบอ้อม: I'll check / Let me ask", "ประโยคบอกเล่า ไม่ใช่คำถาม", "ตัดคำซ้ำและเสียงคล้าย"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6, "free_preview": true},
+    {"id": "B03", "week": 2, "skill": "grammar", "parts": [5], "title_th": "Part 5 ระดับ B2: participle, ประโยคย่อ, subjunctive, whoever", "focus": ["V-ing / V3 ขยายคำนาม", "ประโยคย่อหลัง when / once / if", "request that + V1, whoever / whatever"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B04", "week": 2, "skill": "listening", "parts": [3], "title_th": "Part 3 อนุมานและเจตนาผู้พูด", "focus": ["Why does the man say...?", "What does the woman imply?", "What will the speakers probably do next?"], "level_out": 7, "practice_items": 12, "mini_test_items": 9, "mini_test_pass": 6},
+    {"id": "B05", "week": 3, "skill": "vocab", "parts": [5], "title_th": "Part 5 คำศัพท์ใกล้เคียงและ collocation ระดับ B2", "focus": ["คำความหมายใกล้กันแต่ใช้ต่าง", "คำที่ต้องมีบุพบทเฉพาะ", "collocation ในธุรกิจ"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B06", "week": 3, "skill": "listening", "parts": [4], "title_th": "Part 4 ทอล์กเร็ว + ข้อกราฟิก", "focus": ["อ่านคำถาม 3 ข้อก่อนเสียงเริ่ม", "ข้อกราฟิก: คำตอบอยู่คนละคอลัมน์กับที่ได้ยิน", "ประกาศ ข้อความเสียง ทัวร์"], "level_out": 7, "practice_items": 12, "mini_test_items": 9, "mini_test_pass": 6},
+    {"id": "B07", "week": 4, "skill": "reading", "parts": [6], "title_th": "Part 6 ข้อแทรกประโยคและ tense จากบริบท", "focus": ["ประโยคที่แทรกต้องโยงกับประโยคก่อน-หลัง", "tense ดูจากวันที่ในเอกสาร", "คำเชื่อมระหว่างประโยค"], "level_out": 7, "practice_items": 12, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B08", "week": 4, "skill": "reading", "parts": [7], "title_th": "Part 7 เอกสาร 3 ชิ้น: โยงข้อมูลข้ามเอกสาร", "focus": ["หาคำถามที่ต้องใช้ 2 เอกสาร", "จับคู่ชื่อ วันที่ ราคา ข้ามเอกสาร", "อ่านตารางก่อนอีเมล"], "level_out": 7, "practice_items": 10, "mini_test_items": 5, "mini_test_pass": 4},
+    {"id": "B09", "week": 5, "skill": "grammar", "parts": [5], "title_th": "คำเชื่อม บุพบท และ adverb ระดับสูง", "focus": ["provided that / unless / in case", "notwithstanding / in spite of / despite", "otherwise / nevertheless / consequently"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B10", "week": 5, "skill": "listening", "parts": [3], "title_th": "Part 3 ผู้พูด 3 คนและข้อกราฟิกที่ยากขึ้น", "focus": ["ใครพูดอะไร เมื่อมี 3 คน", "ข้อกราฟิกแบบคำนวณ / เปลี่ยนแผน", "ข้อ Who is the woman?"], "level_out": 7, "practice_items": 12, "mini_test_items": 9, "mini_test_pass": 6},
+    {"id": "B11", "week": 6, "skill": "reading", "parts": [7], "title_th": "Part 7 คำศัพท์ในบริบท closest in meaning", "focus": ["ความหมายที่สองของคำที่รู้จัก", "แทนคำในประโยคแล้วอ่านใหม่", "คำ: address, cover, run, carry, figure"], "level_out": 7, "practice_items": 12, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B12", "week": 6, "skill": "grammar", "parts": [5], "title_th": "กับดัก Part 5: สรรพนาม การผันกริยา ขั้นกว่า-ขั้นสุด", "focus": ["themselves / their own / theirs", "ประธานยาว + กริยา", "the + ขั้นกว่า, the more... the more"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B13", "week": 7, "skill": "listening", "parts": [2], "title_th": "Part 2 ความเร็วจริง สำเนียง UK / AU และคำถามซ้อน", "focus": ["Do you know when...?", "คำถาม tag: ..., isn't it?", "สำเนียง UK / AU"], "level_out": 7, "practice_items": 14, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B14", "week": 7, "skill": "reading", "parts": [7], "title_th": "Part 7 อนุมาน ข้อ NOT และข้อความแชท", "focus": ["What is suggested / implied", "NOT mentioned: ตัดทีละตัว", "What does X mean when she writes...?"], "level_out": 7, "practice_items": 12, "mini_test_items": 8, "mini_test_pass": 6},
+    {"id": "B15", "week": 8, "skill": "listening", "parts": [4], "title_th": "Part 4 ความหมายแฝงและสิ่งที่จะเกิดต่อ", "focus": ["Why does the speaker say...?", "What will listeners do next?", "ประโยคท้ายทอล์กบอกคำตอบ"], "level_out": 7, "practice_items": 12, "mini_test_items": 9, "mini_test_pass": 6},
+    {"id": "B16", "week": 8, "skill": "strategy", "parts": [5, 6, 7], "title_th": "แบบทดสอบท้ายคอร์ส Reading 40 ข้อ + แผนก่อนสอบจริง", "focus": ["Part 5 20 ข้อ / Part 6 8 ข้อ / Part 7 12 ข้อ", "25 นาที ผ่าน 30 ข้อ", "แผน 14 วันก่อนสอบ"], "level_out": 7, "practice_items": 0, "mini_test_items": 0}
+  ]
+}
+

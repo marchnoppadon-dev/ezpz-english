@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z18-M",
+  "lesson": "Z18",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z18-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "The boy ______ is singing is my son.",
+      "options": {
+        "A": "whose",
+        "B": "where",
+        "C": "who",
+        "D": "which"
+      },
+      "key": "C",
+      "rationale_th": "คน → who",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยคำนาม",
+        "B": "ไม่ใช่สถานที่",
+        "D": "boy เป็นคน"
+      },
+      "trick_th": "คน → who",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "I like the dress ______ you are wearing.",
+      "options": {
+        "A": "where",
+        "B": "which",
+        "C": "who",
+        "D": "whose"
+      },
+      "key": "B",
+      "rationale_th": "ของ → which",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่สถานที่",
+        "C": "ชุดไม่ใช่คน",
+        "D": "ไม่ได้ตามด้วยคำนาม"
+      },
+      "trick_th": "ของ → which",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "This is the school ______ I studied as a child.",
+      "options": {
+        "A": "where",
+        "B": "whose",
+        "C": "who",
+        "D": "which"
+      },
+      "key": "A",
+      "rationale_th": "สถานที่ + ประโยคครบ → where",
+      "distractor_notes_th": {
+        "B": "ต้องตามด้วยคำนาม",
+        "C": "ไม่ใช่คน",
+        "D": "ตามด้วยประโยคครบ"
+      },
+      "trick_th": "where",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "He is the student ______ essay won the prize.",
+      "options": {
+        "A": "whose",
+        "B": "who",
+        "C": "which",
+        "D": "where"
+      },
+      "key": "A",
+      "rationale_th": "ของ + คำนาม → whose",
+      "distractor_notes_th": {
+        "B": "ตามด้วยคำนาม essay",
+        "C": "ใช้กับสิ่งของ",
+        "D": "ไม่ใช่สถานที่"
+      },
+      "trick_th": "whose + คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "My car, ______ is ten years old, still runs well.",
+      "options": {
+        "A": "where",
+        "B": "that",
+        "C": "who",
+        "D": "which"
+      },
+      "key": "D",
+      "rationale_th": "comma + ของ → which",
+      "distractor_notes_th": {
+        "A": "ตามด้วยกริยา",
+        "B": "มี comma ห้าม that",
+        "C": "รถไม่ใช่คน"
+      },
+      "trick_th": "comma → ห้าม that",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The children who ______ in the park are my nephews.",
+      "options": {
+        "A": "plays",
+        "B": "are playing",
+        "C": "is playing",
+        "D": "they are playing"
+      },
+      "key": "B",
+      "rationale_th": "ผันตาม the children",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "C": "children พหูพจน์",
+        "D": "ใส่ประธานซ้ำ"
+      },
+      "trick_th": "ผันตามคำนามหน้า who",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The cake ______ she made was delicious.",
+      "options": {
+        "A": "where",
+        "B": "whose",
+        "C": "who",
+        "D": "that"
+      },
+      "key": "D",
+      "rationale_th": "ของ → that / which (ละได้)",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่สถานที่",
+        "B": "ไม่ได้ตามด้วยคำนาม",
+        "C": "เค้กไม่ใช่คน"
+      },
+      "trick_th": "ตามด้วยประธานใหม่ → ละได้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z18-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "relative_clauses",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Bangkok is the city ______ I was born.",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "where",
+        "D": "which"
+      },
+      "key": "C",
+      "rationale_th": "สถานที่ + ประโยคครบ → where",
+      "distractor_notes_th": {
+        "A": "ต้องการ where เพราะประโยคหลังครบ",
+        "B": "ไม่ใช่คน",
+        "D": "ตามด้วยประโยคครบ"
+      },
+      "trick_th": "where",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

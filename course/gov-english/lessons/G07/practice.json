@@ -1,0 +1,387 @@
+{
+  "set_id": "GOV-G07-P",
+  "lesson": "G07",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "GOV-G07-P01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 2,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Hello. May I speak to Khun Somsak, please?\nB: ______ I'll put you through.",
+      "options": {
+        "A": "Hold on a moment, please.",
+        "B": "Yes, you may speak.",
+        "C": "I'm speaking English.",
+        "D": "Please speak louder."
+      },
+      "key": "A",
+      "rationale_th": "A ขอสายคุณสมศักดิ์ B จะโอนสายให้ จึงบอกให้รอสักครู่ Hold on a moment",
+      "distractor_notes_th": {
+        "B": "ตอบ May I ตรงตัวว่าพูดได้ ไม่ใช่การรับสาย",
+        "C": "ทวนคำ speak แต่ไม่เกี่ยวกับการขอสาย",
+        "D": "ไม่เกี่ยวกับการขอสายและไม่เข้ากับ I'll put you through"
+      },
+      "trick_th": "May I speak to...? + ประโยคหลังช่อง I'll put you through (โอนสาย) → ให้รอ: Hold on / Just a moment ตัดตัวที่ทวนคำ speak",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P02",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Khun Wanna is out of the office today. ______\nB: Yes, please. Could you ask her to call me back?",
+      "options": {
+        "A": "Who's calling?",
+        "B": "Would you like to leave a message?",
+        "C": "Hold the line, please.",
+        "D": "You have the wrong number."
+      },
+      "key": "B",
+      "rationale_th": "B ตอบ Yes, please แล้วฝากให้โทรกลับ คำถามก่อนหน้าจึงต้องเป็นการเสนอรับฝากข้อความ",
+      "distractor_notes_th": {
+        "A": "ถ้าถามว่าใครโทรมา B จะตอบชื่อ ไม่ใช่ Yes, please",
+        "C": "ให้ถือสายรอ แต่คุณวรรณาไม่อยู่ รอไปก็ไม่มีคนรับ",
+        "D": "ถ้าโทรผิด B จะไม่ฝากข้อความถึงคุณวรรณา"
+      },
+      "trick_th": "ช่องว่างอยู่ฝั่ง A → ดูคำตอบของ B (Yes, please + ฝากโทรกลับ) แล้วหาคำถามที่ตอบแบบนั้นได้: Would you like to leave a message?",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P03",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Hello, is this the Revenue Department?\nB: ______ This is a private home.",
+      "options": {
+        "A": "Yes, speaking. How can I help?",
+        "B": "Hold on, please. I'll check.",
+        "C": "I'm afraid you have the wrong number.",
+        "D": "I'll put you through to them."
+      },
+      "key": "C",
+      "rationale_th": "ประโยคหลังบอกว่าเป็นบ้านส่วนตัว ผู้โทรจึงโทรผิด wrong number",
+      "distractor_notes_th": {
+        "A": "ตอบรับว่าใช่ ขัดกับ This is a private home",
+        "B": "ให้รอสาย แต่ที่นี่ไม่ใช่กรมสรรพากร",
+        "D": "โอนสายไม่ได้เพราะเป็นบ้าน ไม่ใช่หน่วยงาน"
+      },
+      "trick_th": "ประโยคหลังช่อง private home = ไม่ใช่หน่วยงาน → โทรผิด (wrong number) ตัดคำตอบที่ใช้รับสายตามปกติ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C8",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Good morning. I'd like to apply for a new ID card.\nB: ______",
+      "options": {
+        "A": "I applied for one last year.",
+        "B": "Nice to meet you too, sir.",
+        "C": "You're welcome. Come again.",
+        "D": "Please take a queue number first."
+      },
+      "key": "D",
+      "rationale_th": "A มาขอทำบัตรใหม่ เจ้าหน้าที่ตอบด้วยขั้นตอนแรกคือรับบัตรคิว",
+      "distractor_notes_th": {
+        "A": "เป็นคำพูดของผู้มาติดต่อ ไม่ใช่เจ้าหน้าที่ และทวนคำ apply",
+        "B": "ใช้ตอบ Nice to meet you",
+        "C": "ใช้ตอบคำขอบคุณ"
+      },
+      "trick_th": "I'd like to apply for... ที่หน่วยงาน → เจ้าหน้าที่บอกขั้นตอน (queue number / form / documents) ตัดตัวที่ทวนคำ apply",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P05",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C8",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: What documents do I need to change my address?\nB: ______",
+      "options": {
+        "A": "Your ID card and house registration.",
+        "B": "At Counter 3, on the left.",
+        "C": "It takes about 20 minutes.",
+        "D": "Yes, you need them all."
+      },
+      "key": "A",
+      "rationale_th": "What documents → ต้องตอบว่าเอกสารอะไร คือบัตรประชาชนกับทะเบียนบ้าน",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่ (Where)",
+        "C": "ตอบระยะเวลา (How long)",
+        "D": "ตอบ Yes ใช้กับคำถาม Wh- ไม่ได้"
+      },
+      "trick_th": "ฟังคำแรก What documents → คำตอบต้องเป็นชื่อเอกสาร ตัดคำตอบที่เป็นสถานที่ เวลา และ Yes/No",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P06",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C9",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Excuse me. How can I get to the district office?\nB: ______",
+      "options": {
+        "A": "By the district officer, I think.",
+        "B": "Go straight and turn left at the lights.",
+        "C": "It opens at 8:30 every morning.",
+        "D": "I got there yesterday by bus."
+      },
+      "key": "B",
+      "rationale_th": "How can I get to...? ถามทาง จึงตอบด้วยการบอกทาง",
+      "distractor_notes_th": {
+        "A": "ทวนคำ district และ by ไม่ได้บอกทาง",
+        "C": "ตอบเวลาเปิด ไม่ได้ถามเวลา",
+        "D": "ทวนคำ get และเล่าเรื่องตัวเอง"
+      },
+      "trick_th": "How can I get to + สถานที่ = ถามทาง → go straight / turn left / it's next to... ตัดตัวที่ทวนคำจากคำถาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P07",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Excuse me, is this seat taken?\nB: ______ Please sit down.",
+      "options": {
+        "A": "Yes, it is.",
+        "B": "Yes, I took it.",
+        "C": "No, it's free.",
+        "D": "I'll take it."
+      },
+      "key": "C",
+      "rationale_th": "is this seat taken = ที่นั่งนี้มีคนจองไหม ประโยคหลังเชิญนั่ง จึงตอบว่าว่าง No, it's free",
+      "distractor_notes_th": {
+        "A": "Yes = มีคนนั่งแล้ว ขัดกับ Please sit down",
+        "B": "ทวนคำ take และขัดกับการเชิญนั่ง",
+        "D": "ทวนคำ take ไม่ได้ตอบคำถาม"
+      },
+      "trick_th": "Is this seat taken? คำถามกลับด้าน: ว่าง = No ประโยคหลังช่อง Please sit down ยืนยันว่าว่าง ตัด Yes ทั้งหมด",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P08",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C10",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Are you ready to order?\nB: ______",
+      "options": {
+        "A": "Yes, I'm ready to go home now.",
+        "B": "The bill, please. It was good.",
+        "C": "I ordered it yesterday, thanks.",
+        "D": "Yes, I'll have the fried rice, please."
+      },
+      "key": "D",
+      "rationale_th": "พนักงานถามว่าพร้อมสั่งอาหารไหม ตอบด้วยการสั่ง I'll have...",
+      "distractor_notes_th": {
+        "A": "ready to go = พร้อมออกไป ทวนคำ ready",
+        "B": "ขอเช็กบิลหลังกินเสร็จ ไม่ใช่ตอนสั่ง",
+        "C": "ทวนคำ order และเป็นอดีต"
+      },
+      "trick_th": "Are you ready to order? → I'll have... / Could I have...? ตัดตัวที่ทวนคำ ready, order",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P09",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C10",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could we have the bill, please?\nB: ______",
+      "options": {
+        "A": "Certainly. I'll bring it right away.",
+        "B": "Yes, you could have one.",
+        "C": "No, thanks. I'm full now.",
+        "D": "Enjoy your meal. It's hot."
+      },
+      "key": "A",
+      "rationale_th": "ลูกค้าขอเช็กบิล พนักงานตอบรับ Certainly และจะนำมาให้",
+      "distractor_notes_th": {
+        "B": "ตอบ Could ตรงตัว ไม่เป็นธรรมชาติ",
+        "C": "เป็นคำตอบของลูกค้าเมื่อถูกเสนออาหาร",
+        "D": "พูดตอนเสิร์ฟอาหาร ไม่ใช่ตอนเช็กบิล"
+      },
+      "trick_th": "Could we have...? = ขอ → Certainly / Sure ตัด Yes, you could (ตอบตรงตัวผิดเสมอ)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P10",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C11",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: We're having a farewell party for Khun Anan on Friday. Would you like to come?\nB: ______ I have to go to Chiang Mai that day.",
+      "options": {
+        "A": "I'd love to. What time?",
+        "B": "I'd love to, but I can't.",
+        "C": "Yes, I like parties.",
+        "D": "Congratulations!"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังบอกว่าวันนั้นต้องไปเชียงใหม่ จึงต้องปฏิเสธสุภาพ I'd love to, but I can't",
+      "distractor_notes_th": {
+        "A": "ตอบรับและถามเวลา ขัดกับที่ต้องไปเชียงใหม่",
+        "C": "ตอบ Do you like ไม่ใช่ Would you like และไม่ได้ปฏิเสธ",
+        "D": "งานเลี้ยงส่งไม่ใช่ข่าวดีของ A"
+      },
+      "trick_th": "ประโยคหลังช่องมีธุระ → ปฏิเสธสุภาพ I'd love to, but... / I'm afraid I can't ตัดตัวที่ตอบรับ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P11",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could I see your ID card, please?\nB: ______",
+      "options": {
+        "A": "Yes, you could see.",
+        "B": "I can see it.",
+        "C": "Sure. Here you are.",
+        "D": "No, thank you."
+      },
+      "key": "C",
+      "rationale_th": "เจ้าหน้าที่ขอดูบัตร ยื่นให้และตอบ Here you are (นี่ครับ/ค่ะ)",
+      "distractor_notes_th": {
+        "A": "ตอบ could ตรงตัวและประโยคไม่ครบ",
+        "B": "ทวนคำ see แต่ไม่ได้ยื่นบัตรให้",
+        "D": "No, thank you ใช้ปฏิเสธเมื่อมีคนเสนอของให้"
+      },
+      "trick_th": "Could I see your...? = ขอดูของ → ยื่นให้: Here you are / Here it is ตัดตัวที่ทวนคำ see",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P12",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could you tell him that the meeting has been moved to 3 p.m.?\nB: ______",
+      "options": {
+        "A": "He's moving to 3 p.m. today.",
+        "B": "Hold on, I'm busy right now.",
+        "C": "Yes, he could tell you later.",
+        "D": "Of course. I'll give him the message."
+      },
+      "key": "D",
+      "rationale_th": "A ฝากข้อความ B รับปากว่าจะบอกให้ Of course. I'll give him the message",
+      "distractor_notes_th": {
+        "A": "ทวนคำ moved และความหมายผิด",
+        "B": "ไม่สุภาพและไม่ได้รับฝากข้อความ",
+        "C": "สลับคน: A ขอให้ B ไปบอกเขา ไม่ใช่ให้เขามาบอก A"
+      },
+      "trick_th": "Could you tell him...? = ฝากข้อความ → Of course / I'll give him the message ตัดตัวที่ทวนคำและตอบตรงตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P13",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C9",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: How far is the post office from here?\nB: ______",
+      "options": {
+        "A": "It's about ten minutes on foot.",
+        "B": "It's very old, from 1950.",
+        "C": "You can go there by bus.",
+        "D": "It closes at 4 p.m. today."
+      },
+      "key": "A",
+      "rationale_th": "How far = ไกลแค่ไหน ตอบด้วยระยะทางหรือเวลาเดินทาง",
+      "distractor_notes_th": {
+        "B": "ตอบอายุของอาคาร",
+        "C": "ตอบวิธีเดินทาง (How do I get there)",
+        "D": "ตอบเวลาปิด"
+      },
+      "trick_th": "How far → ระยะทาง (2 kilometres) หรือเวลาเดินทาง (ten minutes on foot) ตัดคำตอบของ How / When",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-P14",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C11",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Why don't we have lunch together tomorrow?\nB: ______ How about Thursday instead?",
+      "options": {
+        "A": "That's a great idea. See you tomorrow.",
+        "B": "I'm afraid I'm busy tomorrow.",
+        "C": "Because I'm hungry.",
+        "D": "I don't know why."
+      },
+      "key": "B",
+      "rationale_th": "Why don't we...? เป็นการชวน ไม่ใช่ถามเหตุผล ประโยคหลังเสนอวันพฤหัสแทน จึงปฏิเสธพรุ่งนี้",
+      "distractor_notes_th": {
+        "A": "ตอบรับพรุ่งนี้ ขัดกับการเสนอวันพฤหัสแทน",
+        "C": "ตอบเหตุผลเพราะแปล Why ตรงตัว",
+        "D": "แปล Why ตรงตัวเช่นกัน"
+      },
+      "trick_th": "Why don't we...? = ชวน ห้ามตอบ Because ประโยคหลังช่องเสนอวันอื่น → ปฏิเสธวันเดิม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z04-M",
+  "lesson": "Z04",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z04-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "Be quiet! I ______ on the phone.",
+      "options": {
+        "A": "am talking",
+        "B": "have talked",
+        "C": "talked",
+        "D": "talk"
+      },
+      "key": "A",
+      "rationale_th": "ตอนนี้กำลังคุย → am + V-ing",
+      "distractor_notes_th": {
+        "B": "ไม่ได้เสร็จแล้ว",
+        "C": "เป็นอดีต",
+        "D": "Be quiet! = ตอนนี้"
+      },
+      "trick_th": "กำลัง = be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "He ______ his car last week.",
+      "options": {
+        "A": "will sell",
+        "B": "sold",
+        "C": "sells",
+        "D": "has sold"
+      },
+      "key": "B",
+      "rationale_th": "last week → V2 sold",
+      "distractor_notes_th": {
+        "A": "เป็นอนาคต",
+        "C": "last week เป็นอดีต",
+        "D": "last week ไม่ใช้กับ Perfect"
+      },
+      "trick_th": "last ... → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "I ______ this phone for three years.",
+      "options": {
+        "A": "have",
+        "B": "had",
+        "C": "am having",
+        "D": "have had"
+      },
+      "key": "D",
+      "rationale_th": "for + ช่วงเวลา → have + V3",
+      "distractor_notes_th": {
+        "A": "for three years ต่อเนื่องมาถึงตอนนี้",
+        "B": "ยังมีอยู่ ไม่ใช่จบในอดีต",
+        "C": "have ที่แปลว่ามีไม่ใช้ ing"
+      },
+      "trick_th": "for / since → have + V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "It ______ when we left the house.",
+      "options": {
+        "A": "is raining",
+        "B": "was raining",
+        "C": "will rain",
+        "D": "rains"
+      },
+      "key": "B",
+      "rationale_th": "ตอนออกจากบ้าน (อดีต) ฝนกำลังตก",
+      "distractor_notes_th": {
+        "A": "left เป็นอดีต",
+        "C": "เป็นอนาคต",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "was + ing = Past Continuous",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By the time we got there, the shop ______.",
+      "options": {
+        "A": "closes",
+        "B": "has closed",
+        "C": "had closed",
+        "D": "was closing at"
+      },
+      "key": "C",
+      "rationale_th": "ร้านปิดก่อนเราไปถึง → had + V3",
+      "distractor_notes_th": {
+        "A": "เป็นปัจจุบัน",
+        "B": "got เป็นอดีต ใช้ had",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "อดีตซ้อนอดีต → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Next month she ______ to Japan.",
+      "options": {
+        "A": "will travel",
+        "B": "has travelled",
+        "C": "travelled",
+        "D": "travels at"
+      },
+      "key": "A",
+      "rationale_th": "next month → will + V1",
+      "distractor_notes_th": {
+        "B": "ไม่ใช่เสร็จแล้ว",
+        "C": "next month เป็นอนาคต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "next ... → will",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "They ______ English for six months now.",
+      "options": {
+        "A": "are learning since",
+        "B": "learned",
+        "C": "learn",
+        "D": "have been learning"
+      },
+      "key": "D",
+      "rationale_th": "เรียนมา 6 เดือนจนถึงตอนนี้และยังเรียนอยู่",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ยังเรียนอยู่",
+        "C": "ระยะเวลาต่อเนื่องถึงตอนนี้"
+      },
+      "trick_th": "for ... now + ยังทำอยู่ → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z04-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "tense_map",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "By 2030, they ______ the new airport.",
+      "options": {
+        "A": "have built",
+        "B": "built",
+        "C": "will have built",
+        "D": "will build"
+      },
+      "key": "C",
+      "rationale_th": "เสร็จก่อนปี 2030 → will have + V3",
+      "distractor_notes_th": {
+        "A": "2030 เป็นอนาคต ต้องมี will",
+        "B": "เป็นอดีต",
+        "D": "By + อนาคต = เสร็จก่อนจุดนั้น"
+      },
+      "trick_th": "By + อนาคต → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

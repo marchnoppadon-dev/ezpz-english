@@ -1,0 +1,28 @@
+{
+  "course_id": "ABR-ENG",
+  "title_th": "ไปเรียนต่อ: ทักษะวิชาการ + แนว IELTS Academic ใน 6 สัปดาห์",
+  "title_en": "Study Abroad English (IELTS Academic style)",
+  "version": 1,
+  "status": "draft",
+  "created": "2026-11-28",
+  "research": "README.md",
+  "target": {"exams": ["ielts_academic_style"], "entry": "B1+ (AB-001 12+ of 24)", "exit_goal": "AB-002 22/32 · IELTS 6.0–6.5", "cefr": "B1+ -> B2"},
+  "length": {"weeks": 6, "lessons": 12, "per_week": 2, "minutes_per_lesson": 45},
+  "diagnostic": "items/abroad/AB-001.json",
+  "mock": "items/abroad/AB-002.json",
+  "lessons": [
+    {"id": "A01", "week": 1, "skill": "strategy", "title_th": "รู้จัก IELTS Academic + แบบวัดพื้นฐาน 24 ข้อ", "focus": ["4 ส่วนของ IELTS", "band score", "แบบวัด AB-001"], "free_preview": true},
+    {"id": "A02", "week": 1, "skill": "reading", "title_th": "อ่าน 1: skimming, scanning และ matching headings", "focus": ["ประโยคแรกของย่อหน้า", "scan ตัวเลข/ชื่อ", "heading = ใจความรวม"], "free_preview": true, "mini_test_pass": 6},
+    {"id": "A03", "week": 2, "skill": "reading", "title_th": "อ่าน 2: True / False / Not Given", "focus": ["False vs Not Given", "คำบอกปริมาณ", "ไม่ใช้ความรู้ตัวเอง"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A04", "week": 2, "skill": "reading", "title_th": "อ่าน 3: summary completion และ matching", "focus": ["paraphrase", "matching ชื่อ", "ข้อ NOT"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A05", "week": 3, "skill": "vocabulary", "title_th": "คำศัพท์วิชาการ (Academic Word List)", "focus": ["กริยา/คำนามวิชาการ", "คำเชื่อม + hedging", "รูปคำ"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A06", "week": 3, "skill": "listening", "title_th": "ฟัง 1: เลกเชอร์และ signposts", "focus": ["หัวข้อจากประโยคแนะนำ", "ป้ายบอกทาง", "ประโยคเน้น"], "free_preview": false, "mini_test_pass": 7},
+    {"id": "A07", "week": 4, "skill": "listening", "title_th": "ฟัง 2: ข้อมูลในมหาวิทยาลัย ตัวเลข และการแก้ข้อมูล", "focus": ["-teen vs -ty", "Sorry, I mean...", "เดาประเภทคำตอบ"], "free_preview": false, "mini_test_pass": 7},
+    {"id": "A08", "week": 4, "skill": "listening", "title_th": "ฟัง 3: การอภิปรายกับเพื่อนและติวเตอร์", "focus": ["ใครคิดอะไร", "เห็นด้วย/ไม่เห็นด้วย", "ข้อสรุป"], "free_preview": false, "mini_test_pass": 7},
+    {"id": "A09", "week": 5, "skill": "writing", "title_th": "เขียน 1: ภาษาบรรยายกราฟ (Task 1)", "focus": ["overview", "คำบอกแนวโน้ม", "เปรียบเทียบ"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A10", "week": 5, "skill": "writing", "title_th": "เขียน 2: เรียงความแสดงความเห็น (Task 2)", "focus": ["thesis", "topic sentence", "น้ำเสียงวิชาการ"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A11", "week": 6, "skill": "speaking", "title_th": "ภาษาสำหรับ IELTS Speaking", "focus": ["Part 1 ขยายคำตอบ", "Part 2 โครง", "Part 3 ความเห็น"], "free_preview": false, "mini_test_pass": 6},
+    {"id": "A12", "week": 6, "skill": "strategy", "title_th": "Full Mock แนว IELTS 80 ข้อ + Mock อ่าน/ภาษา 32 ข้อ + แผน 4 สัปดาห์", "focus": ["Full Mock AB-003 (ฟัง 4 Section + อ่าน 3 บทความ)",
+    "Mock AB-002", "แผน 4 สัปดาห์", "เช็กลิสต์วันสอบ"], "free_preview": false}
+  ]
+}

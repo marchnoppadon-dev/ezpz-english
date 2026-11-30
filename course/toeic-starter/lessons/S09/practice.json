@@ -1,0 +1,402 @@
+{
+  "set_id": "STR-S09-P",
+  "lesson": "S09",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed, instant feedback, adaptive order (start level 2, +1 after 2 right, -1 after a wrong)",
+  "items": [
+    {
+      "item_id": "STR-S09-P01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D1",
+      "stem": "I ______ at home yesterday.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "A",
+      "rationale_th": "yesterday = อดีต I ใช้ was",
+      "distractor_notes_th": {
+        "B": "were ใช้กับ you / we / they",
+        "C": "am เป็นปัจจุบัน",
+        "D": "be ต้องผันก่อน"
+      },
+      "trick_th": "yesterday + I → was",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D2",
+      "stem": "We ______ in Japan last year.",
+      "options": {
+        "A": "work",
+        "B": "worked",
+        "C": "working",
+        "D": "works"
+      },
+      "key": "B",
+      "rationale_th": "last year = อดีต work → worked",
+      "distractor_notes_th": {
+        "A": "V1 เป็นปัจจุบัน",
+        "C": "ต้องมี were อยู่หน้า",
+        "D": "ปัจจุบันและ we ไม่เติม s"
+      },
+      "trick_th": "last + เวลา → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D3",
+      "stem": "She ______ to the bank this morning.",
+      "options": {
+        "A": "go",
+        "B": "goes",
+        "C": "went",
+        "D": "gone"
+      },
+      "key": "C",
+      "rationale_th": "go เป็น V2 พิเศษ = went",
+      "distractor_notes_th": {
+        "A": "V1 เป็นปัจจุบัน",
+        "B": "ปัจจุบัน",
+        "D": "gone เป็น V3 ต้องมี has"
+      },
+      "trick_th": "go → went (ไม่ใช่ goed)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D1",
+      "stem": "The customers ______ very happy with the food last night.",
+      "options": {
+        "A": "was",
+        "B": "is",
+        "C": "be",
+        "D": "were"
+      },
+      "key": "D",
+      "rationale_th": "customers พหูพจน์ + อดีต ใช้ were",
+      "distractor_notes_th": {
+        "A": "was ใช้กับเอกพจน์",
+        "B": "is เป็นปัจจุบัน",
+        "C": "be ต้องผันก่อน"
+      },
+      "trick_th": "อดีต + พหูพจน์ → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D4",
+      "stem": "I ______ get your message yesterday. Can you send it again?",
+      "options": {
+        "A": "didn't",
+        "B": "don't",
+        "C": "wasn't",
+        "D": "not"
+      },
+      "key": "A",
+      "rationale_th": "ขอให้ส่งใหม่ แปลว่าไม่ได้รับ อดีตใช้ didn't + V1",
+      "distractor_notes_th": {
+        "B": "don't เป็นปัจจุบัน แต่มี yesterday",
+        "C": "wasn't ใช้คู่กับ V1 ไม่ได้",
+        "D": "ต้องมี didn't"
+      },
+      "trick_th": "อดีต + ปฏิเสธกริยาแท้ → didn't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D3",
+      "stem": "He ______ a new phone last week.",
+      "options": {
+        "A": "buyed",
+        "B": "bought",
+        "C": "buy",
+        "D": "buys"
+      },
+      "key": "B",
+      "rationale_th": "buy เป็น V2 พิเศษ = bought",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูป buyed",
+        "C": "V1 เป็นปัจจุบัน",
+        "D": "ปัจจุบัน"
+      },
+      "trick_th": "buy → bought",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D4",
+      "stem": "______ you call the hotel yesterday?",
+      "options": {
+        "A": "Do",
+        "B": "Were",
+        "C": "Did",
+        "D": "Does"
+      },
+      "key": "C",
+      "rationale_th": "อดีต + กริยาแท้ call ใช้ Did",
+      "distractor_notes_th": {
+        "A": "Do เป็นปัจจุบัน",
+        "B": "Were ใช้คู่กับ V1 ไม่ได้",
+        "D": "Does เป็นปัจจุบัน"
+      },
+      "trick_th": "yesterday + กริยาแท้ → Did + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D3",
+      "stem": "We ______ Mr. Lee at the conference two days ago.",
+      "options": {
+        "A": "meet",
+        "B": "meeted",
+        "C": "meets",
+        "D": "met"
+      },
+      "key": "D",
+      "rationale_th": "meet เป็น V2 พิเศษ = met",
+      "distractor_notes_th": {
+        "A": "V1 เป็นปัจจุบัน",
+        "B": "ไม่มีรูป meeted",
+        "C": "ปัจจุบัน"
+      },
+      "trick_th": "ago → V2 · meet → met",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P09",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_routine",
+      "rule": "D2",
+      "stem": "The meeting ______ at 3 p.m. and finished at 4.",
+      "options": {
+        "A": "started",
+        "B": "starts",
+        "C": "start",
+        "D": "starting"
+      },
+      "key": "A",
+      "rationale_th": "finished เป็นอดีต กริยาคู่กันจึงเป็นอดีต started",
+      "distractor_notes_th": {
+        "B": "ต้องเป็นอดีตเหมือน finished",
+        "C": "ต้องเป็นอดีต",
+        "D": "ต้องมี was อยู่หน้า"
+      },
+      "trick_th": "and + กริยาอดีต → ช่องก็เป็นอดีต",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P10",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "D4",
+      "stem": "She didn't ______ the bus. She took a taxi.",
+      "options": {
+        "A": "took",
+        "B": "take",
+        "C": "takes",
+        "D": "taking"
+      },
+      "key": "B",
+      "rationale_th": "หลัง didn't ใช้ V1",
+      "distractor_notes_th": {
+        "A": "หลัง didn't ห้ามใช้ V2",
+        "C": "หลัง didn't ไม่เติม s",
+        "D": "หลัง didn't ไม่ใช้ V-ing"
+      },
+      "trick_th": "didn't + V1 เสมอ (อดีตอยู่ที่ did แล้ว)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P11",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "D1",
+      "stem": "A: Were you at the party?\nB: No, I ______.",
+      "options": {
+        "A": "didn't",
+        "B": "weren't",
+        "C": "wasn't",
+        "D": "don't"
+      },
+      "key": "C",
+      "rationale_th": "ถาม Were you ตอบ I wasn't",
+      "distractor_notes_th": {
+        "A": "ถาม Were ตอบ didn't ไม่ได้",
+        "B": "weren't ไม่ใช้กับ I",
+        "D": "don't เป็นปัจจุบัน"
+      },
+      "trick_th": "Were you → I was / wasn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P12",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "D3",
+      "stem": "I ______ the report to my boss an hour ago.",
+      "options": {
+        "A": "send",
+        "B": "sended",
+        "C": "sends",
+        "D": "sent"
+      },
+      "key": "D",
+      "rationale_th": "send เป็น V2 พิเศษ = sent",
+      "distractor_notes_th": {
+        "A": "V1 เป็นปัจจุบัน",
+        "B": "ไม่มีรูป sended",
+        "C": "ปัจจุบัน"
+      },
+      "trick_th": "send → sent",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P13",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "D5",
+      "stem": "They ______ dinner at a Thai restaurant last night.",
+      "options": {
+        "A": "had",
+        "B": "have",
+        "C": "has",
+        "D": "having"
+      },
+      "key": "A",
+      "rationale_th": "last night = อดีต have → had",
+      "distractor_notes_th": {
+        "B": "ปัจจุบัน",
+        "C": "ปัจจุบันและใช้กับ he / she / it",
+        "D": "ต้องมี were อยู่หน้า"
+      },
+      "trick_th": "last night → V2 · have → had",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S09-P14",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_routine",
+      "rule": "D2",
+      "stem": "He ______ for the exam all weekend.",
+      "options": {
+        "A": "studyed",
+        "B": "studied",
+        "C": "studies",
+        "D": "study"
+      },
+      "key": "B",
+      "rationale_th": "study พยัญชนะ + y → studied",
+      "distractor_notes_th": {
+        "A": "ต้องเปลี่ยน y เป็น i",
+        "C": "ปัจจุบัน",
+        "D": "ปัจจุบัน"
+      },
+      "trick_th": "พยัญชนะ + y → ied",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

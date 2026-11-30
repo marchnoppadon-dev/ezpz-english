@@ -1,0 +1,225 @@
+{
+  "set_id": "UNI-U06-M",
+  "lesson": "U06",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, the TGAT1 pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "UNI-U06-M01",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "spend",
+        "B": "waste",
+        "C": "save",
+        "D": "use"
+      },
+      "key": "C",
+      "rationale_th": "save energy = ประหยัดพลังงาน",
+      "distractor_notes_th": {
+        "A": "ใช้จ่าย ขัดกับการปิดไฟ",
+        "B": "สิ้นเปลือง ตรงข้าม",
+        "D": "ใช้ ขัดกับการปิดไฟ"
+      },
+      "trick_th": "energy + turning off the lights → save",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "We should ______ energy by turning off the lights."
+    },
+    {
+      "item_id": "UNI-U06-M02",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "student_life",
+      "options": {
+        "A": "includes",
+        "B": "hides",
+        "C": "protects",
+        "D": "pays for"
+      },
+      "key": "A",
+      "rationale_th": "cover ในที่นี้ = ครอบคลุม รวมถึง",
+      "distractor_notes_th": {
+        "B": "ปิดซ่อน ความหมายตรงตัวของ cover",
+        "C": "ปกป้อง",
+        "D": "จ่ายค่า"
+      },
+      "trick_th": "ข้อสอบใช้ความหมายรอง: course covers + หัวข้อ = includes",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The course covers basic grammar and vocabulary.\nThe word \"covers\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-M03",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "changed",
+        "B": "recovered",
+        "C": "developed",
+        "D": "worsened"
+      },
+      "key": "D",
+      "rationale_th": "improve = ดีขึ้น ตรงข้ามคือ worsen = แย่ลง",
+      "distractor_notes_th": {
+        "A": "เปลี่ยน ไม่บอกทิศ",
+        "B": "หายป่วย ความหมายเหมือน",
+        "C": "พัฒนา ไปทางเดียวกัน"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำที่ไปทางดีขึ้น (recovered, developed)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The patient's condition has improved.\nWhich word is OPPOSITE in meaning to \"improved\"? ______"
+    },
+    {
+      "item_id": "UNI-U06-M04",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "happy",
+        "B": "worried",
+        "C": "bored",
+        "D": "sure"
+      },
+      "key": "B",
+      "rationale_th": "be concerned about = กังวลเกี่ยวกับ",
+      "distractor_notes_th": {
+        "A": "ดีใจ",
+        "C": "เบื่อ",
+        "D": "แน่ใจ"
+      },
+      "trick_th": "concerned about = worried about",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Many people are concerned about online privacy.\nThe word \"concerned\" is closest in meaning to ______."
+    },
+    {
+      "item_id": "UNI-U06-M05",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E5",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "responsible",
+        "B": "response",
+        "C": "responsibly",
+        "D": "responsibility"
+      },
+      "key": "A",
+      "rationale_th": "be responsible for = รับผิดชอบ หลัง is ต้องเป็นคำคุณศัพท์",
+      "distractor_notes_th": {
+        "B": "คำนาม (การตอบสนอง)",
+        "C": "คำวิเศษณ์",
+        "D": "คำนาม"
+      },
+      "trick_th": "is + ___ + for → คำคุณศัพท์ responsible",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "She is ______ for organising the school festival."
+    },
+    {
+      "item_id": "UNI-U06-M06",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "unkind",
+        "B": "difficult",
+        "C": "fair",
+        "D": "strict"
+      },
+      "key": "C",
+      "rationale_th": "ตัด un- ออกได้ fair คำตรงข้าม",
+      "distractor_notes_th": {
+        "A": "ไปทางลบเหมือนกัน",
+        "B": "ยาก ไม่ใช่ตรงข้าม",
+        "D": "เข้มงวด ไม่ใช่ตรงข้าม"
+      },
+      "trick_th": "คำที่มี un- → ตัด un- ได้คำตรงข้ามทันที",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The rule seemed unfair to many students.\nWhich word is OPPOSITE in meaning to \"unfair\"? ______"
+    },
+    {
+      "item_id": "UNI-U06-M07",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "student_life",
+      "options": {
+        "A": "make",
+        "B": "take",
+        "C": "do",
+        "D": "pay"
+      },
+      "key": "D",
+      "rationale_th": "pay attention = ตั้งใจฟัง ใส่ใจ",
+      "distractor_notes_th": {
+        "A": "make ไม่ใช้กับ attention",
+        "B": "take ไม่ใช้กับ attention",
+        "C": "do ไม่ใช้กับ attention"
+      },
+      "trick_th": "attention คู่กับ pay เสมอ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Students should ______ attention to the teacher's instructions."
+    },
+    {
+      "item_id": "UNI-U06-M08",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "E1",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "student_life",
+      "options": {
+        "A": "things she lost",
+        "B": "results of a study",
+        "C": "questions",
+        "D": "places she visited"
+      },
+      "key": "B",
+      "rationale_th": "findings = ผลการวิจัย สิ่งที่ค้นพบ",
+      "distractor_notes_th": {
+        "A": "แปลตาม find ตรงตัว",
+        "C": "คำถาม ไม่ได้ตีพิมพ์ในฐานะ findings",
+        "D": "สถานที่ ไม่เกี่ยว"
+      },
+      "trick_th": "research + findings + published → ผลการศึกษา ตัดตัวที่แปลตาม find ตรงตัว",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Her research findings were published in an international journal.\nThe word \"findings\" is closest in meaning to ______."
+    }
+  ]
+}

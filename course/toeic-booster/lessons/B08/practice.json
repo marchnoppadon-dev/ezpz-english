@@ -1,0 +1,375 @@
+{
+  "set_id": "BST-B08-P",
+  "lesson": "B08",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the questions first, then the documents",
+  "sets": [
+    {
+      "group_id": "BST-B08-PG1",
+      "passage_kind": "triple",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "web_page",
+          "title": "Asia Retail Forum – Day 2 Sessions (May 21)",
+          "body": "Morning sessions (9:00–11:30)\nRoom A: Building Customer Loyalty – speaker: Nadia Rahman\nRoom B: Mobile Payments in Southeast Asia – speaker: Victor Lim\nRoom C: Managing Seasonal Staff – speaker: Grace Ito\n\nAfternoon sessions (1:30–4:00)\nRoom A: Social Media for Small Shops – speaker: Diana Park\nRoom B: Reducing Packaging Waste – speaker: Sara Okafor\n\nAll sessions include a 15-minute question-and-answer period. Registered attendees may attend one morning and one afternoon session."
+        },
+        {
+          "passage_type": "email",
+          "title": "To: registration@asiaretailforum.com | From: Kanya Suwan | Date: May 2 | Subject: Session choices",
+          "body": "Hello,\nI am registered for the Asia Retail Forum (registration number 4471). For Day 2, I would like to attend the session on mobile payments in the morning and the one on social media in the afternoon. Our company is planning to accept mobile payments in our stores next year, so the morning session is especially important for me.\nBest regards,\nKanya Suwan\nOperations Manager, Baan Craft Stores"
+        },
+        {
+          "passage_type": "email",
+          "title": "To: Kanya Suwan | From: Asia Retail Forum | Date: May 15 | Subject: Change to your schedule",
+          "body": "Dear Ms. Suwan,\nWe regret to inform you that the speaker for one of your selected sessions has had to cancel because of a family emergency. The session will instead be given by his colleague, Mei Tan, at the same time and in the same room. All other details of your registration remain unchanged. We look forward to seeing you on May 21.\nForum Registration Team"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B08-PG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "Y1",
+          "question": "What is the purpose of the first e-mail?",
+          "options": {
+            "A": "To choose sessions",
+            "B": "To cancel a registration",
+            "C": "To request a refund",
+            "D": "To propose a new topic"
+          },
+          "needs_passages": [
+            2
+          ],
+          "key": "A",
+          "rationale_th": "I would like to attend the session on...",
+          "distractor_notes_th": {
+            "B": "ยังลงทะเบียนอยู่",
+            "C": "ไม่ได้ขอเงินคืน",
+            "D": "ไม่ได้เสนอหัวข้อ"
+          },
+          "trick_th": "purpose → ประโยค I would like to... ในเอกสารนั้น",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "In which room will Ms. Suwan's morning session be held?",
+          "options": {
+            "A": "Room A",
+            "B": "Room C",
+            "C": "Room B",
+            "D": "The main hall"
+          },
+          "needs_passages": [
+            1,
+            2
+          ],
+          "key": "C",
+          "rationale_th": "เลือก mobile payments ตอนเช้า → Room B",
+          "distractor_notes_th": {
+            "A": "Customer Loyalty",
+            "B": "Seasonal Staff",
+            "D": "ไม่มีในตาราง"
+          },
+          "trick_th": "หัวข้อในอีเมล → หาห้องในตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "inference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y4",
+          "question": "What is suggested about Baan Craft Stores?",
+          "options": {
+            "A": "It is hosting the forum",
+            "B": "It sells products online only",
+            "C": "It does not currently accept mobile payments",
+            "D": "It has reduced its packaging"
+          },
+          "needs_passages": [
+            2
+          ],
+          "key": "C",
+          "rationale_th": "planning to accept mobile payments next year = ตอนนี้ยังไม่รับ",
+          "distractor_notes_th": {
+            "A": "ผู้จัดคือ Asia Retail Forum",
+            "B": "มีหน้าร้าน (in our stores)",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "planning to ... next year → does not ... yet",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "Who will lead the session on mobile payments?",
+          "options": {
+            "A": "Victor Lim",
+            "B": "Diana Park",
+            "C": "Grace Ito",
+            "D": "Mei Tan"
+          },
+          "needs_passages": [
+            1,
+            2,
+            3
+          ],
+          "key": "D",
+          "rationale_th": "วิทยากรที่ยกเลิกเป็นผู้ชาย (his) ในสองหัวข้อที่เธอเลือก คือ Victor Lim → Mei Tan สอนแทน",
+          "distractor_notes_th": {
+            "A": "ยกเลิกแล้ว",
+            "B": "สอนเรื่อง social media",
+            "C": "ไม่ใช่หัวข้อที่เลือก"
+          },
+          "trick_th": "ข้อ 3 เอกสาร: his + หัวข้อที่เลือก + ชื่อในตาราง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG1-5",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y5",
+          "question": "According to the web page, what is true about all sessions?",
+          "options": {
+            "A": "They include time for questions",
+            "B": "They are held in Room A",
+            "C": "They last one hour",
+            "D": "They require an extra fee"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "All sessions include a 15-minute question-and-answer period",
+          "distractor_notes_th": {
+            "B": "มีหลายห้อง",
+            "C": "2 ชั่วโมงครึ่ง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "All ... → ประโยคท้ายตาราง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B08-PG2",
+      "passage_kind": "triple",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "price_list",
+          "title": "Sunrise Catering – Office Lunch Menu (price per person)",
+          "body": "Sandwich Box ... $8\nThai Rice Set ... $10\nSalad Bowl ... $9\nPremium Bento ... $15\n\nOrders of 30 or more meals receive a 10% discount. Free delivery within the city center."
+        },
+        {
+          "passage_type": "form",
+          "title": "Order #2218",
+          "body": "Customer: Lotus Design Co.\nDelivery date: Tuesday, August 12, 11:45 a.m.\nItem: Thai Rice Set x 25\nItem: Salad Bowl x 10\nSpecial request: 5 of the rice sets vegetarian\nDelivery address: 88 Silom Road (city center)"
+        },
+        {
+          "passage_type": "email",
+          "title": "To: orders@sunrisecatering.com | From: Arthit Chai, Lotus Design Co. | Date: August 12 | Subject: Today's order #2218",
+          "body": "Hello,\nOur lunch order arrived on time, and the food was excellent. However, none of the rice sets were vegetarian, so several of our guests could not eat them. I would appreciate it if you could refund the cost of the sets we requested to be vegetarian.\nThank you,\nArthit Chai"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B08-PG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "Why most likely did Lotus Design Co. receive a discount?",
+          "options": {
+            "A": "It ordered 35 meals",
+            "B": "It is a new customer",
+            "C": "It ordered online",
+            "D": "It paid in advance"
+          },
+          "needs_passages": [
+            1,
+            2
+          ],
+          "key": "A",
+          "rationale_th": "25 + 10 = 35 มื้อ เกิน 30 จึงได้ส่วนลด",
+          "distractor_notes_th": {
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "รวมจำนวนในฟอร์ม → เทียบเงื่อนไขในรายการราคา",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "cross_reference",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "What is indicated about the delivery?",
+          "options": {
+            "A": "It cost extra",
+            "B": "It was free of charge",
+            "C": "It arrived late",
+            "D": "It was made on Monday"
+          },
+          "needs_passages": [
+            1,
+            2
+          ],
+          "key": "B",
+          "rationale_th": "ที่อยู่ใน city center → ส่งฟรี",
+          "distractor_notes_th": {
+            "A": "ส่งฟรีในเมือง",
+            "C": "arrived on time",
+            "D": "ส่งวันอังคาร"
+          },
+          "trick_th": "ที่อยู่ในฟอร์ม (city center) → เงื่อนไขส่งฟรี",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "problem",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "Y3",
+          "question": "What problem does Mr. Chai mention?",
+          "options": {
+            "A": "The food was cold",
+            "B": "The delivery was late",
+            "C": "A special request was not followed",
+            "D": "Some items were missing"
+          },
+          "needs_passages": [
+            3
+          ],
+          "key": "C",
+          "rationale_th": "However, none of the rice sets were vegetarian",
+          "distractor_notes_th": {
+            "A": "อาหารดีมาก",
+            "B": "มาตรงเวลา",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ปัญหาอยู่หลัง However",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG2-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "calculation",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y2",
+          "question": "How much money does Mr. Chai most likely want returned, before any discount?",
+          "options": {
+            "A": "$40",
+            "B": "$50",
+            "C": "$90",
+            "D": "$150"
+          },
+          "needs_passages": [
+            1,
+            2,
+            3
+          ],
+          "key": "B",
+          "rationale_th": "ขอเงินคืนชุดมังสวิรัติ 5 ชุด × $10 = $50",
+          "distractor_notes_th": {
+            "A": "คิดจากสลัดผิด",
+            "C": "ราคาสลัด 10 ชาม",
+            "D": "คิดจาก bento"
+          },
+          "trick_th": "จำนวนจากฟอร์ม × ราคาจากรายการ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B08-PG2-5",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "Y5",
+          "question": "In the e-mail, the word \"appreciate\" in paragraph 1, line 3, is closest in meaning to",
+          "options": {
+            "A": "understand",
+            "B": "increase in value",
+            "C": "recognize",
+            "D": "be grateful for"
+          },
+          "needs_passages": [
+            3
+          ],
+          "key": "D",
+          "rationale_th": "I would appreciate it if... = จะขอบคุณมากถ้า...",
+          "distractor_notes_th": {
+            "A": "ความหมายอื่นของ appreciate",
+            "B": "ความหมายด้านมูลค่า",
+            "C": "ไม่เข้ากับคำขอ"
+          },
+          "trick_th": "แทนคำในประโยค: I would be grateful if you could...",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

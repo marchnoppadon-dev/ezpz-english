@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z01-M",
+  "lesson": "Z01",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z01-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "They ______ students.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "are",
+        "D": "be"
+      },
+      "key": "C",
+      "rationale_th": "They + are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "B": "am ใช้กับ I",
+        "D": "be ต้องผันก่อน"
+      },
+      "trick_th": "they → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "It is a ______ day today.",
+      "options": {
+        "A": "hot",
+        "B": "heats",
+        "C": "hotly",
+        "D": "heat"
+      },
+      "key": "A",
+      "rationale_th": "หน้าคำนาม day ใช้คำคุณศัพท์",
+      "distractor_notes_th": {
+        "B": "heats เป็นกริยา",
+        "C": "adverb ขยายคำนามไม่ได้",
+        "D": "heat เป็นคำนาม"
+      },
+      "trick_th": "a + adj + คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He runs very ______.",
+      "options": {
+        "A": "speedy",
+        "B": "fastly",
+        "C": "quick",
+        "D": "fast"
+      },
+      "key": "D",
+      "rationale_th": "fast เป็นทั้ง adj และ adverb",
+      "distractor_notes_th": {
+        "A": "speedy เป็นคำคุณศัพท์",
+        "B": "ไม่มีคำนี้ fast ใช้เป็น adverb ได้เลย",
+        "C": "quick เป็นคำคุณศัพท์"
+      },
+      "trick_th": "fast ไม่เติม ly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "Can you help ______? I can't open this box.",
+      "options": {
+        "A": "I",
+        "B": "mine",
+        "C": "me",
+        "D": "my"
+      },
+      "key": "C",
+      "rationale_th": "หลัง help เป็นกรรม ใช้ me",
+      "distractor_notes_th": {
+        "A": "I เป็นประธาน",
+        "B": "mine ใช้แทนคำนาม",
+        "D": "my ต้องมีคำนามตาม"
+      },
+      "trick_th": "หลังกริยา → me",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "I need some ______ about the course.",
+      "options": {
+        "A": "informative",
+        "B": "informed",
+        "C": "inform",
+        "D": "information"
+      },
+      "key": "D",
+      "rationale_th": "หลัง some ต้องเป็นคำนาม",
+      "distractor_notes_th": {
+        "A": "informative เป็นคำคุณศัพท์",
+        "B": "informed เป็นคำคุณศัพท์หรือ V2",
+        "C": "inform เป็นกริยา"
+      },
+      "trick_th": "some + คำนาม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "My brother ______ in Chiang Mai.",
+      "options": {
+        "A": "living",
+        "B": "lives",
+        "C": "life",
+        "D": "live"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคต้องมีกริยา ประธานคนเดียว → lives",
+      "distractor_notes_th": {
+        "A": "ขาด is",
+        "C": "life เป็นคำนาม",
+        "D": "ประธานคนเดียวต้องเติม s"
+      },
+      "trick_th": "ต้องมีกริยา + เขาคนเดียวเติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "Please read the instructions ______.",
+      "options": {
+        "A": "carefully",
+        "B": "care",
+        "C": "careless",
+        "D": "careful"
+      },
+      "key": "A",
+      "rationale_th": "ขยายกริยา read ใช้ adverb",
+      "distractor_notes_th": {
+        "B": "เป็นคำนามหรือกริยา",
+        "C": "ความหมายตรงข้ามและเป็นคำคุณศัพท์",
+        "D": "เป็นคำคุณศัพท์ ขยายกริยา read ไม่ได้"
+      },
+      "trick_th": "ขยายกริยา → -ly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z01-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "sentence_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "The new phone is very ______.",
+      "options": {
+        "A": "spend",
+        "B": "expensive",
+        "C": "expensively",
+        "D": "expense"
+      },
+      "key": "B",
+      "rationale_th": "หลัง is very ใช้คำคุณศัพท์",
+      "distractor_notes_th": {
+        "A": "spend เป็นกริยา",
+        "C": "หลัง is ใช้คำคุณศัพท์",
+        "D": "expense เป็นคำนาม"
+      },
+      "trick_th": "very + adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

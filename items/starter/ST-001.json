@@ -1,0 +1,887 @@
+{
+  "set_id": "ST-001",
+  "exam": "starter_exit",
+  "version": 1,
+  "created": "2026-11-27",
+  "minutes": 30,
+  "pass_items": 21,
+  "note": "EZPZ Starter exit test (S12). New items, not used in any lesson.",
+  "sections": [
+    [
+      "grammar",
+      "ไวยากรณ์"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์"
+    ],
+    [
+      "conversation",
+      "บทสนทนา"
+    ],
+    [
+      "reading",
+      "การอ่าน"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "แบบทดสอบจบคอร์ส Starter",
+    "src": "st-exit",
+    "goal": "สอบ TOEIC",
+    "bar": "EZPZ Starter · แบบทดสอบจบคอร์ส 30 ข้อ 30 นาที · ผ่าน 21 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท ผลใช้ดูว่าพร้อมเรียน TOEIC Foundation หรือยัง",
+    "pass_head": "พร้อมเรียน TOEIC Foundation แล้ว",
+    "pass_advice": "พื้นฐานแน่นพอแล้ว เริ่ม TOEIC Foundation ได้เลย ทำแบบทดสอบวัดระดับ 15 ข้อในหน้าแรกอีกครั้งเพื่อดูเส้นทางเรียนใหม่",
+    "near_head": "เกือบพร้อมแล้ว",
+    "near_advice": "ทวนบทของหมวดที่ได้ % ต่ำสุดในตารางด้านล่าง 2–3 วัน แล้วทำแบบทดสอบนี้ใหม่",
+    "low_head": "ควรทวนพื้นฐานอีกรอบ",
+    "low_advice": "ทำแบบฝึกของบทในหมวดที่อ่อนอีกรอบ (ตารางด้านล่างลิงก์ไปที่บท) แล้วค่อยทำแบบทดสอบใหม่",
+    "near_from": 16,
+    "error_note": "ข้อสอบ 30 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ ใช้ดูความพร้อมคร่าว ๆ",
+    "lessons": {
+      "grammar": "S01, S03, S04, S07, S08, S09",
+      "vocabulary": "S06",
+      "conversation": "S02, S05, S10",
+      "reading": "S11"
+    }
+  },
+  "items": [
+    {
+      "item_id": "ST-001-01",
+      "n": 1,
+      "section": "grammar",
+      "question_type": "verb_to_be",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
+      },
+      "key": "B",
+      "rationale_th": "My sister คนเดียว ใช้ is",
+      "distractor_notes_th": {
+        "A": "are ใช้กับพหูพจน์",
+        "C": "am ใช้กับ I",
+        "D": "be ต้องผันก่อน"
+      },
+      "trick_th": "ประธานคนเดียว → is",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "My sister ______ a teacher."
+    },
+    {
+      "item_id": "ST-001-02",
+      "n": 2,
+      "section": "grammar",
+      "question_type": "there_is",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "be",
+        "D": "are"
+      },
+      "key": "D",
+      "rationale_th": "five people พหูพจน์ ใช้ are",
+      "distractor_notes_th": {
+        "A": "is ใช้กับเอกพจน์",
+        "B": "am ใช้กับ I",
+        "C": "be ต้องผันก่อน"
+      },
+      "trick_th": "people → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "There ______ five people in my team."
+    },
+    {
+      "item_id": "ST-001-03",
+      "n": 3,
+      "section": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "goes",
+        "B": "go",
+        "C": "going",
+        "D": "is go"
+      },
+      "key": "A",
+      "rationale_th": "every day + he → goes",
+      "distractor_notes_th": {
+        "B": "he ต้องเติม es",
+        "C": "ต้องมี is",
+        "D": "is ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "he + every day → V-s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "He ______ to work by bus every day."
+    },
+    {
+      "item_id": "ST-001-04",
+      "n": 4,
+      "section": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "lose",
+        "B": "loses",
+        "C": "lost",
+        "D": "losed"
+      },
+      "key": "C",
+      "rationale_th": "yesterday → V2 lose → lost",
+      "distractor_notes_th": {
+        "A": "ปัจจุบัน",
+        "B": "ปัจจุบัน",
+        "D": "ไม่มีรูป losed"
+      },
+      "trick_th": "yesterday → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "I ______ my keys yesterday, so I couldn't open the door."
+    },
+    {
+      "item_id": "ST-001-05",
+      "n": 5,
+      "section": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "Are",
+        "B": "Do",
+        "C": "Does",
+        "D": "Is"
+      },
+      "key": "B",
+      "rationale_th": "like เป็นกริยาแท้ ประธาน you ใช้ Do",
+      "distractor_notes_th": {
+        "A": "Are ใช้คู่กับ V1 ไม่ได้",
+        "C": "Does ใช้กับ he / she / it",
+        "D": "Is ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "มีกริยาแท้ → Do / Does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "______ you like coffee?"
+    },
+    {
+      "item_id": "ST-001-06",
+      "n": 6,
+      "section": "grammar",
+      "question_type": "present_continuous",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "waiting",
+        "B": "wait",
+        "C": "waits",
+        "D": "waited"
+      },
+      "key": "A",
+      "rationale_th": "are + V-ing",
+      "distractor_notes_th": {
+        "B": "หลัง are ต้องเป็น V-ing",
+        "C": "หลัง are ต้องเป็น V-ing",
+        "D": "หลัง are ต้องเป็น V-ing"
+      },
+      "trick_th": "are + now → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "We are ______ for the train now."
+    },
+    {
+      "item_id": "ST-001-07",
+      "n": 7,
+      "section": "grammar",
+      "question_type": "can",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "types",
+        "B": "typing",
+        "C": "type",
+        "D": "to type"
+      },
+      "key": "C",
+      "rationale_th": "can + V1",
+      "distractor_notes_th": {
+        "A": "ไม่เติม s",
+        "B": "ไม่ใช้ V-ing",
+        "D": "ไม่มี to"
+      },
+      "trick_th": "can + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "She can ______ very fast."
+    },
+    {
+      "item_id": "ST-001-08",
+      "n": 8,
+      "section": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "saw",
+        "B": "sees",
+        "C": "seeing",
+        "D": "see"
+      },
+      "key": "D",
+      "rationale_th": "didn't + V1",
+      "distractor_notes_th": {
+        "A": "หลัง didn't ไม่ใช้ V2",
+        "B": "ไม่เติม s",
+        "C": "ไม่ใช้ V-ing"
+      },
+      "trick_th": "didn't + V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "I didn't ______ the email until this morning."
+    },
+    {
+      "item_id": "ST-001-09",
+      "n": 9,
+      "section": "grammar",
+      "question_type": "prepositions",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "at",
+        "B": "on",
+        "C": "between",
+        "D": "of"
+      },
+      "key": "B",
+      "rationale_th": "วางบนโต๊ะ on",
+      "distractor_notes_th": {
+        "A": "at ใช้กับจุด",
+        "C": "between ต้องมี 2 อย่าง",
+        "D": "of ไม่บอกตำแหน่ง"
+      },
+      "trick_th": "บนผิว → on",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "Please put the cups ______ the table."
+    },
+    {
+      "item_id": "ST-001-10",
+      "n": 10,
+      "section": "grammar",
+      "question_type": "articles",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "a",
+        "B": "these",
+        "C": "an",
+        "D": "those"
+      },
+      "key": "C",
+      "rationale_th": "umbrella เสียงสระ ใช้ an",
+      "distractor_notes_th": {
+        "A": "a ใช้กับเสียงพยัญชนะ",
+        "B": "these ใช้กับพหูพจน์",
+        "D": "those ใช้กับพหูพจน์"
+      },
+      "trick_th": "เสียงสระ → an",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "Don't forget to take ______ umbrella. It's raining."
+    },
+    {
+      "item_id": "ST-001-11",
+      "n": 11,
+      "section": "grammar",
+      "question_type": "past_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "were",
+        "B": "was",
+        "C": "are",
+        "D": "is"
+      },
+      "key": "A",
+      "rationale_th": "children พหูพจน์ + อดีต → were",
+      "distractor_notes_th": {
+        "B": "was ใช้กับเอกพจน์",
+        "C": "ปัจจุบัน",
+        "D": "ปัจจุบันและเอกพจน์"
+      },
+      "trick_th": "พหูพจน์ + yesterday → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "The children ______ at school yesterday."
+    },
+    {
+      "item_id": "ST-001-12",
+      "n": 12,
+      "section": "grammar",
+      "question_type": "present_simple",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "don't",
+        "B": "isn't",
+        "C": "aren't",
+        "D": "doesn't"
+      },
+      "key": "D",
+      "rationale_th": "My manager เอกพจน์ + กริยาแท้ like → doesn't",
+      "distractor_notes_th": {
+        "A": "don't ใช้กับพหูพจน์",
+        "B": "isn't ใช้คู่กับ V1 ไม่ได้",
+        "C": "aren't ใช้คู่กับ V1 ไม่ได้"
+      },
+      "trick_th": "เอกพจน์ + กริยาแท้ → doesn't",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "My manager ______ like long meetings."
+    },
+    {
+      "item_id": "ST-001-13",
+      "n": 13,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "elevator",
+        "B": "canteen",
+        "C": "form",
+        "D": "parking lot"
+      },
+      "key": "C",
+      "rationale_th": "เขียนชื่อในแบบฟอร์ม",
+      "distractor_notes_th": {
+        "A": "ลิฟต์",
+        "B": "โรงอาหาร",
+        "D": "ที่จอดรถ"
+      },
+      "trick_th": "write your name → form",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "Please write your name on this ______."
+    },
+    {
+      "item_id": "ST-001-14",
+      "n": 14,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "chef",
+        "B": "driver",
+        "C": "accountant",
+        "D": "receptionist"
+      },
+      "key": "A",
+      "rationale_th": "คนทำอาหาร = chef",
+      "distractor_notes_th": {
+        "B": "คนขับรถ",
+        "C": "นักบัญชี",
+        "D": "พนักงานต้อนรับ"
+      },
+      "trick_th": "cooks → chef",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "The ______ cooks the food in the restaurant."
+    },
+    {
+      "item_id": "ST-001-15",
+      "n": 15,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "menu",
+        "B": "chair",
+        "C": "table",
+        "D": "bill"
+      },
+      "key": "D",
+      "rationale_th": "จะจ่ายเงินจึงขอใบเรียกเก็บเงิน bill",
+      "distractor_notes_th": {
+        "A": "เมนูใช้ตอนสั่ง",
+        "B": "เก้าอี้",
+        "C": "โต๊ะ"
+      },
+      "trick_th": "pay → bill",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "Can I have the ______, please? I want to pay."
+    },
+    {
+      "item_id": "ST-001-16",
+      "n": 16,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "floor",
+        "B": "room",
+        "C": "desk",
+        "D": "lobby"
+      },
+      "key": "B",
+      "rationale_th": "ห้อง 204",
+      "distractor_notes_th": {
+        "A": "ไม่มีชั้นที่ 204",
+        "C": "โต๊ะไม่ใช้จัดประชุม",
+        "D": "ล็อบบี้ไม่มีเลข"
+      },
+      "trick_th": "ตัวเลข 3 หลัก → room",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "The meeting is in ______ 204."
+    },
+    {
+      "item_id": "ST-001-17",
+      "n": 17,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "elevator",
+        "B": "canteen",
+        "C": "receipt",
+        "D": "envelope"
+      },
+      "key": "A",
+      "rationale_th": "ชั้น 10 ขึ้นลิฟต์",
+      "distractor_notes_th": {
+        "B": "โรงอาหาร",
+        "C": "ใบเสร็จ",
+        "D": "ซอง"
+      },
+      "trick_th": "floor + take → elevator",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "My office is on the tenth floor, so I take the ______."
+    },
+    {
+      "item_id": "ST-001-18",
+      "n": 18,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "print",
+        "B": "order",
+        "C": "sign",
+        "D": "book"
+      },
+      "key": "C",
+      "rationale_th": "สัญญาสมบูรณ์เมื่อเซ็น",
+      "distractor_notes_th": {
+        "A": "พิมพ์",
+        "B": "สั่ง",
+        "D": "จอง"
+      },
+      "trick_th": "contract → sign",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "Please ______ here and here. Then the contract is complete."
+    },
+    {
+      "item_id": "ST-001-19",
+      "n": 19,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "engineer",
+        "B": "chef",
+        "C": "driver",
+        "D": "customer"
+      },
+      "key": "D",
+      "rationale_th": "คนคืนสินค้าคือลูกค้า",
+      "distractor_notes_th": {
+        "A": "วิศวกร",
+        "B": "พ่อครัว",
+        "C": "คนขับรถ"
+      },
+      "trick_th": "return + shoes → customer",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "The ______ wants to return the shoes because they are too small."
+    },
+    {
+      "item_id": "ST-001-20",
+      "n": 20,
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "sign",
+        "B": "book",
+        "C": "print",
+        "D": "repair"
+      },
+      "key": "B",
+      "rationale_th": "จองห้อง book a room",
+      "distractor_notes_th": {
+        "A": "เซ็น",
+        "C": "พิมพ์",
+        "D": "ซ่อม"
+      },
+      "trick_th": "book a room = จองห้อง",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "I'd like to ______ a room for two nights."
+    },
+    {
+      "item_id": "ST-001-21",
+      "n": 21,
+      "section": "conversation",
+      "question_type": "conversation_fill",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "It's 450 baht.",
+        "B": "It's black.",
+        "C": "It's on the shelf.",
+        "D": "It's a big bag."
+      },
+      "key": "A",
+      "rationale_th": "How much → ราคา",
+      "distractor_notes_th": {
+        "B": "สี",
+        "C": "ตำแหน่ง",
+        "D": "ทวนคำ bag"
+      },
+      "trick_th": "How much → ราคา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "A: How much is this bag?\nB: ______"
+    },
+    {
+      "item_id": "ST-001-22",
+      "n": 22,
+      "section": "conversation",
+      "question_type": "conversation_fill",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "Yes, please.",
+        "B": "I'd love to.",
+        "C": "No, thanks.",
+        "D": "Here you are."
+      },
+      "key": "C",
+      "rationale_th": "กำลังลดน้ำหนัก จึงปฏิเสธ",
+      "distractor_notes_th": {
+        "A": "ตอบรับ ขัดกับ on a diet",
+        "B": "ตอบรับ ขัดกับ on a diet",
+        "D": "ใช้ตอนยื่นของให้"
+      },
+      "trick_th": "ดูประโยคหลังช่องก่อนว่าตอบรับหรือปฏิเสธ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "A: Would you like some cake?\nB: ______ I'm on a diet."
+    },
+    {
+      "item_id": "ST-001-23",
+      "n": 23,
+      "section": "conversation",
+      "question_type": "conversation_fill",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_general",
+      "options": {
+        "A": "At two o'clock.",
+        "B": "On the third floor.",
+        "C": "With Mr. Kim.",
+        "D": "For one hour."
+      },
+      "key": "B",
+      "rationale_th": "Where → สถานที่",
+      "distractor_notes_th": {
+        "A": "เวลา",
+        "C": "บุคคล",
+        "D": "ระยะเวลา"
+      },
+      "trick_th": "Where → สถานที่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "A: Where is the meeting room?\nB: ______"
+    },
+    {
+      "item_id": "ST-001-24",
+      "n": 24,
+      "section": "conversation",
+      "question_type": "conversation_fill",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "Yes, I can help.",
+        "B": "It's heavy.",
+        "C": "I bought it.",
+        "D": "Sure, no problem."
+      },
+      "key": "D",
+      "rationale_th": "ขอร้อง ตอบ Sure",
+      "distractor_notes_th": {
+        "A": "ไม่เป็นธรรมชาติ",
+        "B": "บอกลักษณะ",
+        "C": "ไม่เกี่ยว"
+      },
+      "trick_th": "Can you...? → Sure",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "A: Can you help me with my bag?\nB: ______"
+    },
+    {
+      "item_id": "ST-001-25",
+      "n": 25,
+      "section": "conversation",
+      "question_type": "conversation_fill",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_general",
+      "options": {
+        "A": "At nine o'clock.",
+        "B": "In the mall.",
+        "C": "It's open.",
+        "D": "For ten hours."
+      },
+      "key": "A",
+      "rationale_th": "When → เวลา",
+      "distractor_notes_th": {
+        "B": "สถานที่",
+        "C": "ทวนคำ open",
+        "D": "ระยะเวลา"
+      },
+      "trick_th": "When → at + เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "starter_exit",
+      "stem": "A: When does the shop open?\nB: ______"
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "ST-001-R1",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "sign",
+          "body": "FITNESS ROOM\nOpen: 6 a.m. – 10 p.m. every day\nFree for all hotel guests\nPlease bring a towel and wear sports shoes.\nNo food or drinks except water."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ST-001-26",
+          "n": 26,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 1,
+          "cefr": "A1",
+          "domain": "office_general",
+          "options": {
+            "A": "Everyone in the city",
+            "B": "Hotel guests",
+            "C": "Hotel staff only",
+            "D": "Children"
+          },
+          "key": "B",
+          "rationale_th": "Free for all hotel guests",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึงพนักงาน",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "free for → ใคร",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "starter_exit",
+          "question": "Who can use the fitness room for free?"
+        },
+        {
+          "item_id": "ST-001-27",
+          "n": 27,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "office_general",
+          "options": {
+            "A": "Coffee",
+            "B": "Juice",
+            "C": "Water",
+            "D": "Nothing"
+          },
+          "key": "C",
+          "rationale_th": "No food or drinks except water",
+          "distractor_notes_th": {
+            "A": "ห้าม",
+            "B": "ห้าม",
+            "D": "น้ำดื่มได้"
+          },
+          "trick_th": "except = ยกเว้น",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "starter_exit",
+          "question": "What can people drink in the fitness room?"
+        },
+        {
+          "item_id": "ST-001-28",
+          "n": 28,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "office_general",
+          "options": {
+            "A": "6 a.m.",
+            "B": "6 p.m.",
+            "C": "10 a.m.",
+            "D": "10 p.m."
+          },
+          "key": "D",
+          "rationale_th": "Open 6 a.m. – 10 p.m.",
+          "distractor_notes_th": {
+            "A": "เวลาเปิด",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "สลับ a.m."
+          },
+          "trick_th": "ตัวเลขหลังขีด = เวลาปิด",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "starter_exit",
+          "question": "What time does the fitness room close?"
+        }
+      ]
+    },
+    {
+      "group_id": "ST-001-R2",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "email",
+          "body": "Hi Ploy,\nThe printer on our floor is broken. A technician will come to fix it on Thursday morning. Until then, please use the printer on the 3rd floor.\nThanks,\nAnan (IT Department)"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "ST-001-29",
+          "n": 29,
+          "section": "reading",
+          "question_type": "purpose",
+          "difficulty_level": 2,
+          "cefr": "A1",
+          "domain": "office_general",
+          "options": {
+            "A": "To say a printer is not working",
+            "B": "To order a new printer",
+            "C": "To ask Ploy to fix the printer",
+            "D": "To invite Ploy to a meeting"
+          },
+          "key": "A",
+          "rationale_th": "The printer ... is broken",
+          "distractor_notes_th": {
+            "B": "ไม่ได้สั่งใหม่",
+            "C": "ช่างเป็นคนซ่อม",
+            "D": "ไม่ได้เชิญประชุม"
+          },
+          "trick_th": "broken = not working",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "starter_exit",
+          "question": "Why did Anan write the email?"
+        },
+        {
+          "item_id": "ST-001-30",
+          "n": 30,
+          "section": "reading",
+          "question_type": "detail",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "office_general",
+          "options": {
+            "A": "Fix the printer",
+            "B": "Call the IT department",
+            "C": "Use another printer",
+            "D": "Buy some paper"
+          },
+          "key": "C",
+          "rationale_th": "Until then, please use the printer on the 3rd floor",
+          "distractor_notes_th": {
+            "A": "ช่างจะซ่อม",
+            "B": "ไม่ได้ให้โทร",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Until then + Please ... → สิ่งที่ต้องทำ",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "starter_exit",
+          "question": "What should Ploy do before Thursday?"
+        }
+      ]
+    }
+  ]
+}

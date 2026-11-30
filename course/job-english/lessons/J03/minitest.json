@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J03-M",
+  "lesson": "J03",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J03-M01",
+      "section": "interview",
+      "question_type": "indirect_question",
+      "rule": "IN7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "what are the main responsibilities",
+        "B": "what the main responsibilities",
+        "C": "what the main responsibilities are",
+        "D": "the main responsibilities are what"
+      },
+      "key": "C",
+      "rationale_th": "คำถามอ้อม: what + ประธาน + กริยา",
+      "distractor_notes_th": {
+        "A": "สลับแบบคำถามตรง",
+        "B": "ขาดกริยา",
+        "D": "ลำดับผิด"
+      },
+      "trick_th": "S + V ในคำถามอ้อม",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Could you explain ______ in this role?"
+    },
+    {
+      "item_id": "JOB-J03-M02",
+      "section": "interview",
+      "question_type": "questions_to_ask",
+      "rule": "IN6",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Is it OK if I'm late sometimes?",
+        "B": "How do you measure success in this position?",
+        "C": "How soon can I get a promotion?",
+        "D": "Will I have to work very hard?"
+      },
+      "key": "B",
+      "rationale_th": "ถามเรื่องการวัดผลงาน แสดงความตั้งใจ",
+      "distractor_notes_th": {
+        "A": "แสดงความไม่รับผิดชอบ",
+        "C": "เร็วเกินไป",
+        "D": "แสดงว่าไม่อยากทำงานหนัก"
+      },
+      "trick_th": "ถามเรื่องผลงาน/ทีม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which question gives the best impression?"
+    },
+    {
+      "item_id": "JOB-J03-M03",
+      "section": "interview",
+      "question_type": "look_forward",
+      "rule": "IN9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "waiting",
+        "B": "hoping",
+        "C": "expecting",
+        "D": "looking"
+      },
+      "key": "D",
+      "rationale_th": "look forward to = ตั้งตารอ",
+      "distractor_notes_th": {
+        "A": "wait for",
+        "B": "hope for",
+        "C": "expect ไม่ใช้กับ forward"
+      },
+      "trick_th": "look forward to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I'm ______ forward to your reply."
+    },
+    {
+      "item_id": "JOB-J03-M04",
+      "section": "interview",
+      "question_type": "salary_negotiation",
+      "rule": "IN8",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Give me more money or I won't take the job.",
+        "B": "Is there any flexibility on the starting salary?",
+        "C": "The salary is too low; your company is cheap.",
+        "D": "I want double this amount, at least."
+      },
+      "key": "B",
+      "rationale_th": "ถามความยืดหยุ่นอย่างสุภาพ",
+      "distractor_notes_th": {
+        "A": "ข่มขู่",
+        "C": "ดูถูก",
+        "D": "เรียกร้องเกินจริง"
+      },
+      "trick_th": "Is there any flexibility...?",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the most polite way to ask for a higher salary?"
+    },
+    {
+      "item_id": "JOB-J03-M05",
+      "section": "interview",
+      "question_type": "past_continuous_polite",
+      "rule": "IN7",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "wondering",
+        "B": "wonder",
+        "C": "wondered",
+        "D": "to wonder"
+      },
+      "key": "A",
+      "rationale_th": "I was wondering + wh- = ถามอย่างสุภาพ",
+      "distractor_notes_th": {
+        "B": "ต้องเป็น V-ing หลัง was",
+        "C": "ไม่ใช่ passive",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "I was wondering...",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "\"Do you have any questions for us?\" \"Yes, I was ______ what training new staff receive.\""
+    },
+    {
+      "item_id": "JOB-J03-M06",
+      "section": "interview",
+      "question_type": "notice",
+      "rule": "IN8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "note",
+        "B": "notion",
+        "C": "notice",
+        "D": "notification"
+      },
+      "key": "C",
+      "rationale_th": "give notice = แจ้งลาออกล่วงหน้า",
+      "distractor_notes_th": {
+        "A": "บันทึก",
+        "B": "ความคิด",
+        "D": "การแจ้งเตือนทั่วไป ไม่ใช้ใน collocation นี้"
+      },
+      "trick_th": "give ... notice",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I need to give one month's ______ to my current employer."
+    },
+    {
+      "item_id": "JOB-J03-M07",
+      "section": "interview",
+      "question_type": "preposition",
+      "rule": "IN9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "about",
+        "B": "for",
+        "C": "with",
+        "D": "at"
+      },
+      "key": "A",
+      "rationale_th": "let someone know about",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "let me know about",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "When will you let me know ______ the decision?"
+    },
+    {
+      "item_id": "JOB-J03-M08",
+      "section": "interview",
+      "question_type": "thank_you_email",
+      "rule": "IN9",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Thanks for the interview, so did I get the job?",
+        "B": "Please reply quickly; I'm waiting for your answer.",
+        "C": "Hello, it's me from yesterday, remember?",
+        "D": "Thank you again for the opportunity to discuss the role yesterday."
+      },
+      "key": "D",
+      "rationale_th": "ขอบคุณและอ้างถึงการสัมภาษณ์",
+      "distractor_notes_th": {
+        "A": "เร่งผล",
+        "B": "เร่งและไม่สุภาพ",
+        "C": "ไม่เป็นทางการ"
+      },
+      "trick_th": "ขอบคุณ + อ้างการสัมภาษณ์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "You are writing to thank an interviewer. Which opening sentence is best?"
+    }
+  ]
+}

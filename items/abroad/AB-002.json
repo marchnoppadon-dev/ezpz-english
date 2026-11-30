@@ -1,0 +1,955 @@
+{
+  "set_id": "AB-002",
+  "exam": "ielts_academic_style",
+  "version": 1,
+  "created": "2026-11-28",
+  "minutes": 40,
+  "pass_items": 22,
+  "sections": [
+    [
+      "rd",
+      "การอ่าน"
+    ],
+    [
+      "vc",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "wr",
+      "ภาษาสำหรับเขียน"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "Mock ไปเรียนต่อ อ่าน + ภาษา 32 ข้อ",
+    "src": "abroad-mock",
+    "goal": "เรียนต่อต่างประเทศ",
+    "bar": "Mock ไปเรียนต่อ · อ่าน + ภาษา 32 ข้อ 40 นาที · เป้าหมาย 22 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท เป็นแนว IELTS Academic ไม่ใช่ข้อสอบจริงและไม่ใช่การประเมิน band score",
+    "pass_head": "ถึงเป้าหมายแล้ว",
+    "pass_advice": "ทำตามแผน 4 สัปดาห์ในเอกสารสรุป A12 และฝึกเขียน/พูดจริงเพิ่ม",
+    "near_head": "ใกล้ถึงเป้าหมาย",
+    "near_advice": "ทวนบทของหมวดที่ต่ำสุด (ตารางลิงก์ไปที่บท) แล้วทำ Mock ใหม่ใน 1 สัปดาห์",
+    "low_head": "ยังห่างจากเป้าหมาย",
+    "low_advice": "กลับไปทำแบบฝึก A02–A05 ให้ถูก 8/10 ก่อน แล้วค่อยทำ Mock ใหม่",
+    "near_from": 18,
+    "error_note": "ข้อสอบ 32 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ",
+    "lessons": {
+      "rd": "A02, A03, A04",
+      "vc": "A05",
+      "wr": "A09, A10"
+    }
+  },
+  "items": [
+    {
+      "item_id": "AB-002-01",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "introduce",
+        "B": "induce",
+        "C": "deduce",
+        "D": "reduce"
+      },
+      "key": "A",
+      "rationale_th": "introduce rules = ออกกฎใหม่",
+      "distractor_notes_th": {
+        "B": "ชักนำ",
+        "C": "อนุมาน",
+        "D": "ลด (ไม่ใช้กับ new rules)"
+      },
+      "trick_th": "new rules → introduce",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The government plans to ______ new rules on air quality next year.",
+      "n": 1
+    },
+    {
+      "item_id": "AB-002-02",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "focus",
+        "B": "focused",
+        "C": "focal",
+        "D": "focusing"
+      },
+      "key": "B",
+      "rationale_th": "ประธาน + กริยาแท้ (V2)",
+      "distractor_notes_th": {
+        "A": "ไม่ผันกาล",
+        "C": "คุณศัพท์",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "ประธาน + ___ on → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The research ______ on the effects of music on concentration.",
+      "n": 2
+    },
+    {
+      "item_id": "AB-002-03",
+      "section": "vc",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "revise",
+        "B": "review",
+        "C": "revue",
+        "D": "reviewer"
+      },
+      "key": "B",
+      "rationale_th": "A + adj + คำนาม: review = การทบทวน",
+      "distractor_notes_th": {
+        "A": "กริยา",
+        "C": "การแสดง",
+        "D": "ผู้ทบทวน (ไม่ใช้กับ of the data)"
+      },
+      "trick_th": "A careful ___ of → คำนาม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A careful ______ of the data showed no clear pattern.",
+      "n": 3
+    },
+    {
+      "item_id": "AB-002-04",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "project",
+        "B": "prospect",
+        "C": "protest",
+        "D": "protect"
+      },
+      "key": "D",
+      "rationale_th": "protect privacy = ปกป้องความเป็นส่วนตัว",
+      "distractor_notes_th": {
+        "A": "ฉาย/โครงการ",
+        "B": "ผู้มีแนวโน้ม",
+        "C": "ประท้วง"
+      },
+      "trick_th": "privacy → protect",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Researchers must ______ the privacy of participants.",
+      "n": 4
+    },
+    {
+      "item_id": "AB-002-05",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "consisted",
+        "B": "consistent",
+        "C": "consistency",
+        "D": "consistently"
+      },
+      "key": "B",
+      "rationale_th": "be consistent with = สอดคล้องกับ",
+      "distractor_notes_th": {
+        "A": "V2 ของ consist",
+        "C": "คำนาม",
+        "D": "adverb"
+      },
+      "trick_th": "were + adj + with",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The results were ______ with earlier studies.",
+      "n": 5
+    },
+    {
+      "item_id": "AB-002-06",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "limitations",
+        "B": "limited",
+        "C": "limitless",
+        "D": "limiting"
+      },
+      "key": "A",
+      "rationale_th": "several + คำนามพหูพจน์",
+      "distractor_notes_th": {
+        "B": "คุณศัพท์",
+        "C": "คุณศัพท์",
+        "D": "V-ing"
+      },
+      "trick_th": "several ___ → คำนาม -s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The study had several ______, such as a small sample.",
+      "n": 6
+    },
+    {
+      "item_id": "AB-002-07",
+      "section": "vc",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "globe",
+        "B": "global",
+        "C": "globally",
+        "D": "globalise"
+      },
+      "key": "B",
+      "rationale_th": "a + adj + คำนาม",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "C": "adverb",
+        "D": "กริยา"
+      },
+      "trick_th": "a ___ issue → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Climate change is a ______ issue that affects every country.",
+      "n": 7
+    },
+    {
+      "item_id": "AB-002-08",
+      "section": "vc",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "summary",
+        "B": "summarised",
+        "C": "summarily",
+        "D": "summarising"
+      },
+      "key": "B",
+      "rationale_th": "ประธาน + กริยาแท้ (V2)",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "C": "adverb",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "ประธาน + ___ + กรรม → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The professor ______ the main points at the end of the lecture.",
+      "n": 8
+    },
+    {
+      "item_id": "AB-002-09",
+      "section": "wr",
+      "question_type": "intro_verb",
+      "rule": "W1",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "compares",
+        "B": "compare",
+        "C": "comparison",
+        "D": "comparing"
+      },
+      "key": "A",
+      "rationale_th": "The chart + V1+s",
+      "distractor_notes_th": {
+        "B": "ไม่เติม s",
+        "C": "คำนาม",
+        "D": "ไม่ใช่กริยาแท้"
+      },
+      "trick_th": "The chart compares / shows",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The bar chart ______ the average monthly rainfall in four cities.",
+      "n": 9
+    },
+    {
+      "item_id": "AB-002-10",
+      "section": "wr",
+      "question_type": "comparative",
+      "rule": "W3",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "highest",
+        "B": "high",
+        "C": "higher",
+        "D": "more high"
+      },
+      "key": "C",
+      "rationale_th": "ขั้นกว่า + than",
+      "distractor_notes_th": {
+        "A": "ขั้นสูงสุด",
+        "B": "ไม่เปรียบเทียบ",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "___ than → -er",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Rainfall in London was ______ than in Madrid in every month.",
+      "n": 10
+    },
+    {
+      "item_id": "AB-002-11",
+      "section": "wr",
+      "question_type": "from_to",
+      "rule": "W4",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "at ... in",
+        "B": "by ... of",
+        "C": "from ... to",
+        "D": "in ... at"
+      },
+      "key": "C",
+      "rationale_th": "rose from X to Y",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "from ... to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "The percentage of graduates rose ______ 45% in 2010 ______ 60% in 2020.",
+      "n": 11
+    },
+    {
+      "item_id": "AB-002-12",
+      "section": "wr",
+      "question_type": "overview",
+      "rule": "W1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "In 2020, a coffee in Tokyo cost exactly $4.50 per cup.",
+        "B": "I was very surprised by the prices shown in this table.",
+        "C": "Overall, Tokyo was the most expensive city, while Hanoi was the cheapest.",
+        "D": "The table has five rows, three columns and some numbers."
+      },
+      "key": "C",
+      "rationale_th": "Overall + จุดเด่นสูงสุด/ต่ำสุด ไม่มีตัวเลขละเอียด",
+      "distractor_notes_th": {
+        "A": "รายละเอียด",
+        "B": "ความเห็น",
+        "D": "บรรยายหน้าตาตาราง"
+      },
+      "trick_th": "overview = Overall + เด่นที่สุด",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which is the best overview for a table of coffee prices in five cities?",
+      "n": 12
+    },
+    {
+      "item_id": "AB-002-13",
+      "section": "wr",
+      "question_type": "therefore",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "However",
+        "B": "For example",
+        "C": "Therefore",
+        "D": "Despite this"
+      },
+      "key": "C",
+      "rationale_th": "ปัญหา → ข้อเสนอที่เป็นผล",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "B": "ตัวอย่าง",
+        "D": "ขัดแย้ง"
+      },
+      "trick_th": "เหตุ → ผล/ข้อเสนอ = Therefore",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Many young people struggle to find work. ______, governments should invest in job training.",
+      "n": 13
+    },
+    {
+      "item_id": "AB-002-14",
+      "section": "wr",
+      "question_type": "tone",
+      "rule": "E4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "This policy is a total disaster, in my view, honestly.",
+        "B": "Honestly, this policy just doesn't work at all for anyone.",
+        "C": "Everyone hates this policy, so it's obviously bad.",
+        "D": "There are several reasons why this policy may be ineffective."
+      },
+      "key": "D",
+      "rationale_th": "เป็นกลาง + hedging (may)",
+      "distractor_notes_th": {
+        "A": "รุนแรงและภาษาพูด",
+        "B": "ภาษาพูด",
+        "C": "เหมารวม"
+      },
+      "trick_th": "academic = may + ไม่ฟันธง",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "Which sentence is most appropriate in an academic essay?",
+      "n": 14
+    },
+    {
+      "item_id": "AB-002-15",
+      "section": "wr",
+      "question_type": "despite",
+      "rule": "E3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Although",
+        "B": "Because",
+        "C": "Unless",
+        "D": "Despite"
+      },
+      "key": "D",
+      "rationale_th": "Despite + คำนาม + ขัดแย้ง",
+      "distractor_notes_th": {
+        "A": "ต้องตามด้วยประโยค",
+        "B": "เหตุผล",
+        "C": "เงื่อนไข"
+      },
+      "trick_th": "+ คำนาม → Despite",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "______ the benefits, there are also some serious drawbacks.",
+      "n": 15
+    },
+    {
+      "item_id": "AB-002-16",
+      "section": "wr",
+      "question_type": "conclusion",
+      "rule": "E1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "restate your position and summarise the main points",
+        "B": "introduce a completely new argument",
+        "C": "include several new statistics",
+        "D": "ask the reader many questions"
+      },
+      "key": "A",
+      "rationale_th": "สรุป = ย้ำจุดยืน + สรุปประเด็น",
+      "distractor_notes_th": {
+        "B": "ไม่ควรมีประเด็นใหม่",
+        "C": "ไม่ควรมีข้อมูลใหม่",
+        "D": "ไม่เหมาะกับเรียงความวิชาการ"
+      },
+      "trick_th": "conclusion = restate + summarise",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course_mock",
+      "stem": "A conclusion should ______.",
+      "n": 16
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "AB-002-RD1",
+      "section": "rd",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "The Science of Procrastination",
+          "body": "Almost everyone procrastinates sometimes, but for about 20 percent of adults it is a chronic problem. Psychologists once saw procrastination as a time-management issue. More recent research, however, suggests it is mainly about managing emotions: people delay tasks that make them feel anxious, bored or frustrated.\n\nA study at Carleton University in Canada found that students who forgave themselves for procrastinating before a first exam were less likely to procrastinate before the second. Self-criticism, it seems, makes the problem worse.\n\nExperts recommend breaking large tasks into small steps and starting with just five minutes of work. Removing distractions, such as phones, also helps. Interestingly, rewards work best when they are immediate rather than distant."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "AB-002-17",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "about 20 percent = one fifth",
+          "distractor_notes_th": {
+            "B": "ตรงกับบทความ",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "20% = one fifth → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Procrastination is a serious problem for about one fifth of adults.",
+          "n": 17
+        },
+        {
+          "item_id": "AB-002-18",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "once saw it as a time-management issue",
+          "distractor_notes_th": {
+            "A": "always ขัดกับ once saw ... as time management",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "always ↔ once → False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Psychologists have always believed that procrastination is about emotions.",
+          "n": 18
+        },
+        {
+          "item_id": "AB-002-19",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF3",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "C",
+          "rationale_th": "บทความไม่ได้บอกระยะเวลาการศึกษา",
+          "distractor_notes_th": {
+            "A": "ไม่มีข้อมูลยืนยัน",
+            "B": "ไม่มีข้อมูลขัดแย้ง"
+          },
+          "trick_th": "ไม่มีข้อมูลระยะเวลา → NG",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "The Carleton study was carried out over several years.",
+          "n": 19
+        },
+        {
+          "item_id": "AB-002-20",
+          "section": "rd",
+          "question_type": "cause",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "they have poor time-management skills",
+            "B": "they are too busy with other work",
+            "C": "the tasks are far too easy",
+            "D": "the tasks cause unpleasant feelings"
+          },
+          "key": "D",
+          "rationale_th": "delay tasks that make them feel anxious, bored or frustrated",
+          "distractor_notes_th": {
+            "A": "เป็นความเชื่อเก่า",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "More recent research, however → คำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "According to recent research, people delay tasks mainly because ______.",
+          "n": 20
+        },
+        {
+          "item_id": "AB-002-21",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "got lower grades on the exam",
+            "B": "were less likely to procrastinate later",
+            "C": "studied for fewer hours",
+            "D": "felt more anxious afterwards"
+          },
+          "key": "B",
+          "rationale_th": "were less likely to procrastinate before the second",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "forgave → ประโยคเดียวกัน",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Students who forgave themselves ______.",
+          "n": 21
+        },
+        {
+          "item_id": "AB-002-22",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "Self-criticism ... makes the problem worse",
+          "distractor_notes_th": {
+            "A": "ขัดกับบทความ",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "helps ↔ makes worse → False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Self-criticism helps people stop procrastinating.",
+          "n": 22
+        },
+        {
+          "item_id": "AB-002-23",
+          "section": "rd",
+          "question_type": "advice",
+          "rule": "SC3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "planning the whole task in detail",
+            "B": "working on it for just five minutes",
+            "C": "waiting until you feel motivated",
+            "D": "asking someone else to begin it"
+          },
+          "key": "B",
+          "rationale_th": "starting with just five minutes of work",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "recommend → ย่อหน้าสุดท้าย",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Experts suggest starting a large task by ______.",
+          "n": 23
+        },
+        {
+          "item_id": "AB-002-24",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "rewards work best when they are immediate",
+          "distractor_notes_th": {
+            "B": "ตรงกับบทความ",
+            "C": "บทความระบุไว้"
+          },
+          "trick_th": "work best = most effective → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Rewards are most effective when they are given immediately.",
+          "n": 24
+        }
+      ]
+    },
+    {
+      "group_id": "AB-002-RD2",
+      "section": "rd",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "Desalination",
+          "body": "A. Desalination, the process of removing salt from seawater, now supplies drinking water to around 300 million people worldwide. Most plants use reverse osmosis, which pushes seawater through very fine membranes at high pressure.\n\nB. The technology has become much cheaper. Thanks to better membranes and energy-recovery devices, the energy needed to produce one cubic metre of fresh water has fallen by about 75 percent since the 1970s.\n\nC. However, desalination still has environmental costs. For every litre of fresh water, plants produce about 1.5 litres of brine, a very salty liquid that is usually returned to the sea, where it can harm marine life near the outlet.\n\nD. Researchers are now looking for uses for this brine. Some projects extract valuable minerals such as lithium and magnesium from it, while others use it to produce chemicals for industry. If these methods become affordable, brine could turn from a waste product into a resource."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "AB-002-25",
+          "section": "rd",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "What desalination is and how it works",
+            "B": "Falling costs",
+            "C": "Environmental problems",
+            "D": "Turning waste into a resource"
+          },
+          "key": "A",
+          "rationale_th": "A: นิยามและวิธีการ (reverse osmosis)",
+          "distractor_notes_th": {
+            "B": "B",
+            "C": "C",
+            "D": "D"
+          },
+          "trick_th": "heading = ใจความรวม",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Which heading best fits paragraph A?",
+          "n": 25
+        },
+        {
+          "item_id": "AB-002-26",
+          "section": "rd",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Falling costs",
+            "B": "What desalination is",
+            "C": "New uses for brine",
+            "D": "Environmental problems"
+          },
+          "key": "D",
+          "rationale_th": "C: brine ทำร้ายสัตว์ทะเล",
+          "distractor_notes_th": {
+            "A": "B",
+            "B": "A",
+            "C": "D"
+          },
+          "trick_th": "However → ปัญหา",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Which heading best fits paragraph C?",
+          "n": 26
+        },
+        {
+          "item_id": "AB-002-27",
+          "section": "rd",
+          "question_type": "heading",
+          "rule": "RD3",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "Turning waste into a resource",
+            "B": "Environmental problems",
+            "C": "How membranes work",
+            "D": "The history of desalination"
+          },
+          "key": "A",
+          "rationale_th": "D: หาประโยชน์จาก brine",
+          "distractor_notes_th": {
+            "B": "C",
+            "C": "รายละเอียดใน A/B",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "ประโยคสุดท้ายของ D สรุปใจความ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Which heading best fits paragraph D?",
+          "n": 27
+        },
+        {
+          "item_id": "AB-002-28",
+          "section": "rd",
+          "question_type": "scan_number",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "75 million",
+            "B": "1.5 million",
+            "C": "300 million",
+            "D": "3 billion"
+          },
+          "key": "C",
+          "rationale_th": "around 300 million people",
+          "distractor_notes_th": {
+            "A": "75 คือเปอร์เซ็นต์พลังงานที่ลด",
+            "B": "1.5 คือลิตรของ brine",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "scan million",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "About how many people get drinking water from desalination?",
+          "n": 28
+        },
+        {
+          "item_id": "AB-002-29",
+          "section": "rd",
+          "question_type": "cause",
+          "rule": "RD2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "cheaper supplies of seawater from the coast",
+            "B": "better membranes and energy-recovery devices",
+            "C": "smaller plants built much closer to cities",
+            "D": "large subsidies from national governments"
+          },
+          "key": "B",
+          "rationale_th": "Thanks to better membranes and energy-recovery devices",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "Thanks to → สาเหตุ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "According to paragraph B, desalination has become cheaper mainly because of ______.",
+          "n": 29
+        },
+        {
+          "item_id": "AB-002-30",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF1",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "A",
+          "rationale_th": "1 litre fresh water → 1.5 litres brine",
+          "distractor_notes_th": {
+            "B": "ตรงกับบทความ",
+            "C": "บทความให้ตัวเลขไว้"
+          },
+          "trick_th": "1.5 > 1 → True",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Desalination plants produce more brine than fresh water.",
+          "n": 30
+        },
+        {
+          "item_id": "AB-002-31",
+          "section": "rd",
+          "question_type": "tfng",
+          "rule": "TF2",
+          "difficulty_level": 5,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Not Given"
+          },
+          "key": "B",
+          "rationale_th": "it can harm marine life near the outlet",
+          "distractor_notes_th": {
+            "A": "always safe ขัดกับ can harm",
+            "C": "บทความพูดถึงเรื่องนี้"
+          },
+          "trick_th": "always → ระวัง False",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Brine is always safe for marine life.",
+          "n": 31
+        },
+        {
+          "item_id": "AB-002-32",
+          "section": "rd",
+          "question_type": "detail",
+          "rule": "RD2",
+          "difficulty_level": 4,
+          "cefr": "B2",
+          "domain": "education",
+          "options": {
+            "A": "gold and silver",
+            "B": "iron and copper",
+            "C": "salt and sugar",
+            "D": "lithium and magnesium"
+          },
+          "key": "D",
+          "rationale_th": "minerals such as lithium and magnesium",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "B": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "such as → ตัวอย่าง",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course_mock",
+          "question": "Which minerals can be extracted from brine?",
+          "n": 32
+        }
+      ]
+    }
+  ]
+}

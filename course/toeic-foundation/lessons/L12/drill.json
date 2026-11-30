@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L12-D",
+  "lesson": "L12",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังแล้วเลือกความหมาย",
+      "prompt_th": "คำที่ได้ยินในประโยคแปลว่าอะไร",
+      "instructions_th": "ฟังประโยคเรื่อง HR การเงิน และการสั่งซื้อ แล้วเลือกความหมายของคำหลัก",
+      "items": [
+        {"id": "FND-L12-D01", "accent": "US", "text": "Our annual revenue grew by ten percent.", "answer": "รายได้", "other": "การทบทวน"},
+        {"id": "FND-L12-D02", "accent": "UK", "text": "Please pay the invoice by Friday.", "answer": "ใบแจ้งหนี้", "other": "คำเชิญ"},
+        {"id": "FND-L12-D03", "accent": "AU", "text": "She was promoted to sales director.", "answer": "ได้เลื่อนตำแหน่ง", "other": "ถูกโปรโมตสินค้า"},
+        {"id": "FND-L12-D04", "accent": "CA", "text": "We need to reduce our expenses.", "answer": "ค่าใช้จ่าย", "other": "ผู้เชี่ยวชาญ"},
+        {"id": "FND-L12-D05", "accent": "US", "text": "The supplier gave us a discount.", "answer": "ผู้จัดส่งสินค้า", "other": "ลูกค้า"},
+        {"id": "FND-L12-D06", "accent": "UK", "text": "Mr. Tan will retire next year.", "answer": "เกษียณ", "other": "ขายปลีก"},
+        {"id": "FND-L12-D07", "accent": "AU", "text": "The item is out of stock.", "answer": "หมดสต็อก", "other": "ราคาตก"},
+        {"id": "FND-L12-D08", "accent": "CA", "text": "Each applicant will receive an email.", "answer": "ผู้สมัคร", "other": "ใบสมัคร"},
+        {"id": "FND-L12-D09", "accent": "US", "text": "Profits rose in the third quarter.", "answer": "ไตรมาส", "other": "เหรียญ 25 เซนต์"},
+        {"id": "FND-L12-D10", "accent": "UK", "text": "Our inventory is checked every month.", "answer": "สินค้าคงคลัง", "other": "สิ่งประดิษฐ์"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: วลีคู่",
+      "instructions_th": "ฟังประโยคแล้วพิมพ์คำที่หายไป (1-3 คำ)",
+      "items": [
+        {"id": "FND-L12-D11", "accent": "CA", "text": "I'd like to place an order.", "gap": "I'd like to ______ an order.", "answer": "place", "note_th": "place an order = สั่งซื้อ"},
+        {"id": "FND-L12-D12", "accent": "US", "text": "Please apply for the position online.", "gap": "Please ______ the position online.", "answer": "apply for", "note_th": "apply for = สมัคร"},
+        {"id": "FND-L12-D13", "accent": "UK", "text": "The company will cover the cost.", "gap": "The company will ______ the cost.", "answer": "cover", "note_th": "cover the cost = ออกค่าใช้จ่าย"},
+        {"id": "FND-L12-D14", "accent": "AU", "text": "We offer free shipping on all orders.", "gap": "We offer ______ on all orders.", "answer": "free shipping", "note_th": "free shipping = ส่งฟรี"},
+        {"id": "FND-L12-D15", "accent": "CA", "text": "Please submit a request in advance.", "gap": "Please ______ a request in advance.", "answer": "submit", "note_th": "submit a request = ยื่นคำขอ"},
+        {"id": "FND-L12-D16", "accent": "US", "text": "We hired three new engineers.", "gap": "We ______ three new engineers.", "answer": "hired", "note_th": "hire = จ้าง"},
+        {"id": "FND-L12-D17", "accent": "UK", "text": "The budget was approved yesterday.", "gap": "The ______ was approved yesterday.", "answer": "budget", "note_th": "budget = งบประมาณ"},
+        {"id": "FND-L12-D18", "accent": "AU", "text": "She's taking sick leave this week.", "gap": "She's taking ______ this week.", "answer": "sick leave", "note_th": "sick leave = ลาป่วย"},
+        {"id": "FND-L12-D19", "accent": "CA", "text": "Your payment has been processed.", "gap": "Your payment has been ______.", "answer": "processed", "note_th": "process a payment = ดำเนินการชำระเงิน"},
+        {"id": "FND-L12-D20", "accent": "US", "text": "Our annual performance review is in June.", "gap": "Our annual ______ is in June.", "answer": "performance review", "note_th": "performance review = การประเมินผลงาน"}
+      ]
+    }
+  ]
+}

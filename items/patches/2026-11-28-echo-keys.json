@@ -1,0 +1,6 @@
+{
+  "_note": "Key no longer repeats a stem word (tools/qc_items.py ECHO). STR-S04-P08 (Yes, she does) and UT-002-05 (That would help) echo on purpose and are left. ก.พ. items left out (on hold).",
+  "FND-L05-P14": {"@stem": "The clinic usually ______ at 8 a.m., but on holidays the doors stay closed until ten."},
+  "FND-L22-P17": {"#key_ok": true, "C": "did not spend more than planned", "A": "was canceled before it was finished", "B": "cost more than the team had planned", "D": "received extra money from the owner", "@rationale_th": "did not go over budget = ไม่ใช้เงินเกินงบที่วางไว้"},
+  "UNI-U06-P08": {"#key_ok": true, "D": "money given to pay for a course", "A": "a ticket for a flight abroad", "B": "a part-time job at a university", "C": "a visa to live in another country", "@trick_th": "awarded + to study → เงินที่ได้รับมาช่วยจ่ายค่าเรียน"}
+}

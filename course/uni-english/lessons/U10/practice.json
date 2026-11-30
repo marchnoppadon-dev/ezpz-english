@@ -1,0 +1,479 @@
+{
+  "set_id": "UNI-U10-P",
+  "lesson": "U10",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U10-PA1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) As a result, they often feel tired at school the next day.\n(2) Many teenagers use their phones in bed every night.\n(3) To avoid this, doctors suggest turning off phones an hour before bed.\n(4) However, the blue light from screens can make it harder to fall asleep."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA1-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "B",
+          "rationale_th": "(2) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "As a result ต้องตามหลังสาเหตุ",
+            "C": "To avoid this อ้างถึงปัญหาที่ต้องบอกก่อน",
+            "D": "However ต้องตามหลังประโยคที่ขัดกัน"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA1-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "2-4-1-3",
+            "B": "2-1-4-3",
+            "C": "4-2-1-3",
+            "D": "2-4-3-1"
+          },
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (2) → (4) → (1) → (3) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "B": "As a result (1) มาก่อนบอกสาเหตุ (4) ผลจึงไม่มีเหตุ",
+            "C": "However (4) ขึ้นต้นย่อหน้าไม่ได้",
+            "D": "To avoid this (3) ต้องมาหลังผลเสียทั้งหมด (1)"
+          },
+          "trick_th": "หาประโยคแรกก่อน แล้วต่อด้วยคู่ที่ชัดที่สุด (this → สิ่งที่ถูกอ้างถึง, First → Then → Finally) ตัดตัวเลือกที่ขัดกับคู่นั้น",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) Finally, pour the tea over ice and top it with fresh milk.\n(2) After five minutes, strain the tea to remove the leaves.\n(3) First, boil water and add two spoons of Thai tea leaves.\n(4) Then add sugar and condensed milk while the tea is still hot."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA2-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "C",
+          "rationale_th": "(3) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "Finally เป็นขั้นตอนสุดท้าย",
+            "B": "After five minutes ต้องมีขั้นตอนก่อนหน้า",
+            "D": "Then ต้องตามหลังขั้นตอนอื่น"
+          },
+          "trick_th": "ย่อหน้าบอกขั้นตอน → ประโยคแรกคือ First",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA2-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "3-2-4-1",
+            "B": "3-4-2-1",
+            "C": "3-2-1-4",
+            "D": "2-3-4-1"
+          },
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (3) → (2) → (4) → (1) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "B": "Then ... while the tea is still hot (4) ต้องหลังการกรองใบชา (2) ที่บอกว่าผ่านไปห้านาที",
+            "C": "Finally (1) ต้องอยู่ท้ายสุด",
+            "D": "After five minutes (2) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "ย่อหน้าขั้นตอน: เรียงตาม First → After / Then → Finally",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA3",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) During the trip, they painted classrooms and taught English games.\n(2) The children enjoyed the games so much that they asked the volunteers to come back.\n(3) Before leaving, they collected books and school supplies to donate.\n(4) Last summer, twenty students from our school joined a volunteer trip to a village in Nan."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA3-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "D",
+          "rationale_th": "(4) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "During the trip อ้างถึงทริปที่ต้องบอกก่อน",
+            "B": "the games อ้างถึงเกมที่ต้องพูดถึงก่อน",
+            "C": "they อ้างถึงคนที่ยังไม่ได้แนะนำ"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA3-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "4-3-1-2",
+            "B": "4-1-3-2",
+            "C": "4-3-2-1",
+            "D": "1-4-3-2"
+          },
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (4) → (3) → (1) → (2) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "B": "During (1) มาก่อน Before leaving (3) ผิดลำดับเวลา",
+            "C": "the games ใน (2) ต้องมาหลัง (1) ที่พูดถึงเกม",
+            "D": "During the trip (1) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "ลำดับเวลา: Last summer → Before leaving → During the trip → ผลลัพธ์",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA4",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) However, students often could not find the books they needed.\n(2) Since the app was launched, the number of books borrowed has doubled.\n(3) Our school library has more than 10,000 books.\n(4) To solve this problem, two students created an app that shows where each book is."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA4-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "C",
+          "rationale_th": "(3) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "However ต้องตามหลังประโยคที่ขัดกัน",
+            "B": "the app อ้างถึงแอปที่ต้องแนะนำก่อน",
+            "D": "this problem อ้างถึงปัญหาก่อนหน้า"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA4-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "3-1-4-2",
+            "B": "3-4-1-2",
+            "C": "3-1-2-4",
+            "D": "1-3-4-2"
+          },
+          "key": "A",
+          "rationale_th": "ลำดับที่ถูกคือ (3) → (1) → (4) → (2) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "B": "this problem ใน (4) ต้องมาหลังปัญหาใน (1)",
+            "C": "the app ใน (2) ต้องมาหลังการสร้างแอปใน (4)",
+            "D": "However (1) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "รูปแบบ ปัญหา → ทางแก้ → ผล: ข้อมูล → However (ปัญหา) → To solve this → Since ... (ผล)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA5",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) Scientists are now growing young corals in tanks to replace the ones that have died.\n(2) This process, called coral bleaching, has damaged reefs in the Andaman Sea.\n(3) Coral reefs are home to about a quarter of all sea life.\n(4) Unfortunately, rising sea temperatures are causing many reefs to turn white and die."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA5-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "C",
+          "rationale_th": "(3) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "the ones that have died ต้องมีการตายก่อน",
+            "B": "This process อ้างถึงกระบวนการก่อนหน้า",
+            "D": "Unfortunately ต้องตามหลังเรื่องดีที่เปลี่ยนเป็นปัญหา"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA5-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "3-2-4-1",
+            "B": "3-4-2-1",
+            "C": "3-4-1-2",
+            "D": "1-3-4-2"
+          },
+          "key": "B",
+          "rationale_th": "ลำดับที่ถูกคือ (3) → (4) → (2) → (1) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "A": "This process (2) ต้องมาหลัง (4) ที่อธิบายกระบวนการ",
+            "C": "ทางแก้ (1) ควรอยู่ท้าย หลังความเสียหายใน (2)",
+            "D": "ประโยคทางแก้ (1) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "This process / This problem → ต้องตามหลังประโยคที่อธิบายสิ่งนั้นทันที",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA6",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) These jobs help them earn money and learn skills such as time management.\n(2) Some work in cafés, while others teach younger students.\n(3) However, students should make sure that work does not affect their studies.\n(4) Many university students in Thailand have part-time jobs."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA6-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "D",
+          "rationale_th": "(4) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "These jobs อ้างถึงงานก่อนหน้า",
+            "B": "Some ... others อ้างถึงกลุ่มที่ต้องแนะนำก่อน",
+            "C": "However ต้องตามหลังประโยคที่ขัดกัน"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA6-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "4-1-2-3",
+            "B": "4-2-1-3",
+            "C": "4-3-2-1",
+            "D": "2-4-1-3"
+          },
+          "key": "B",
+          "rationale_th": "ลำดับที่ถูกคือ (4) → (2) → (1) → (3) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "A": "These jobs (1) ต้องมาหลังตัวอย่างงานใน (2)",
+            "C": "However (3) เป็นข้อควรระวังท้ายย่อหน้า ต้องมาหลังข้อดีใน (1)",
+            "D": "Some (2) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "These + คำนาม → ต้องตามหลังประโยคที่ยกตัวอย่างสิ่งนั้น",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U10-PA7",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "paragraph",
+          "title": "",
+          "body": "(1) One simple solution is to encourage people to ride bicycles.\n(2) In Chiang Mai, for example, a new bike lane has already increased the number of cyclists.\n(3) For this to work, however, cities need safe bike lanes and parking areas.\n(4) In many Asian cities, traffic jams waste millions of hours every year."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U10-PA7-1",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "(1)",
+            "B": "(2)",
+            "C": "(3)",
+            "D": "(4)"
+          },
+          "key": "D",
+          "rationale_th": "(4) บอกหัวข้อกว้างและไม่มีคำที่อ้างถึงสิ่งก่อนหน้า จึงขึ้นต้นได้",
+          "distractor_notes_th": {
+            "A": "One simple solution ต้องมีปัญหาก่อน",
+            "B": "for example ต้องตามหลังประโยคหลัก",
+            "C": "For this to work อ้างถึงทางแก้ก่อนหน้า"
+          },
+          "trick_th": "ประโยคแรกไม่มีคำโยงไปข้างหน้า ตัดทุกประโยคที่ขึ้นต้นด้วย However / This / Then / They / the + คำที่ยังไม่เคยพูดถึง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which sentence should come first?"
+        },
+        {
+          "item_id": "UNI-U10-PA7-2",
+          "section": "writing",
+          "question_type": "paragraph_organisation",
+          "rule": "O2",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "4-1-2-3",
+            "B": "4-1-3-2",
+            "C": "4-3-1-2",
+            "D": "1-4-3-2"
+          },
+          "key": "B",
+          "rationale_th": "ลำดับที่ถูกคือ (4) → (1) → (3) → (2) ทุกประโยคต่อจากประโยคก่อนหน้าด้วยคำโยงหรือลำดับเวลา",
+          "distractor_notes_th": {
+            "A": "for example (2) เป็นตัวอย่างของเลนจักรยานใน (3) จึงต้องมาหลัง",
+            "C": "this ใน (3) ต้องมาหลังทางแก้ใน (1)",
+            "D": "ประโยคทางแก้ (1) ขึ้นต้นไม่ได้"
+          },
+          "trick_th": "for example → ต้องตามหลังประโยคที่มันยกตัวอย่าง",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "question": "Which is the best order of the sentences?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+ "set_id": "FND-L03-P",
+ "lesson": "L03",
+ "part": 5,
+ "version": 1,
+ "created": "2026-11-25",
+ "mode": "practice: untimed, instant feedback, adaptive order (start level 3, +1 after 2 right, -1 after a wrong)",
+ "items": [
+  {
+   "item_id": "FND-L03-P01",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R1",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "office_facilities",
+   "stem": "The ______ of the new printer took less than an hour.",
+   "options": {
+    "A": "install",
+    "B": "installation",
+    "C": "installed",
+    "D": "installs"
+   },
+   "key": "B",
+   "rationale_th": "หลัง The และก่อน of ต้องเป็นคำนาม installation = การติดตั้ง",
+   "distractor_notes_th": {
+    "A": "install เป็นกริยา",
+    "C": "installed เป็นกริยาช่อง 2/3",
+    "D": "installs เป็นกริยาเติม s"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P02",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 2,
+   "cefr": "A2",
+   "domain": "dining_catering",
+   "stem": "The restaurant on the top floor offers a ______ view of the city.",
+   "options": {
+    "A": "beauty",
+    "B": "beautify",
+    "C": "beautiful",
+    "D": "beautifully"
+   },
+   "key": "C",
+   "rationale_th": "ช่องว่างอยู่ระหว่าง a กับคำนาม view จึงต้องเป็นคุณศัพท์มาขยายคำนาม",
+   "distractor_notes_th": {
+    "A": "beauty เป็นคำนาม",
+    "B": "beautify เป็นกริยา",
+    "D": "beautifully เป็นกริยาวิเศษณ์ ขยายคำนามไม่ได้"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P03",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "hr_recruiting",
+   "stem": "Ms. Park ______ reviews every application before the interview stage.",
+   "options": {
+    "A": "personal",
+    "B": "personally",
+    "C": "personalize",
+    "D": "personality"
+   },
+   "key": "B",
+   "rationale_th": "ช่องว่างอยู่ระหว่างประธาน Ms. Park กับกริยา reviews จึงต้องเป็นกริยาวิเศษณ์ personally = ด้วยตัวเอง",
+   "distractor_notes_th": {
+    "A": "personal เป็นคุณศัพท์ ต้องมีคำนามตามหลัง",
+    "C": "personalize เป็นกริยา ประโยคมีกริยาแล้ว",
+    "D": "personality เป็นคำนาม"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P04",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "shipping_logistics",
+   "stem": "Please handle the boxes ______ because they contain glass items.",
+   "options": {
+    "A": "care",
+    "B": "careful",
+    "C": "carefully",
+    "D": "caring"
+   },
+   "key": "C",
+   "rationale_th": "ประโยคครบแล้ว (handle the boxes) ช่องว่างขยายกริยา handle จึงต้องเป็นกริยาวิเศษณ์ carefully",
+   "distractor_notes_th": {
+    "A": "care เป็นคำนาม/กริยา",
+    "B": "careful เป็นคุณศัพท์ ขยายกริยาไม่ได้",
+    "D": "caring เป็นคุณศัพท์ แปลว่าใส่ใจผู้อื่น"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P05",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R4",
+   "difficulty_level": 3,
+   "cefr": "A2",
+   "domain": "marketing_sales",
+   "stem": "The marketing team will ______ the results of the customer survey next Monday.",
+   "options": {
+    "A": "analyze",
+    "B": "analysis",
+    "C": "analytical",
+    "D": "analyst"
+   },
+   "key": "A",
+   "rationale_th": "หลัง will ต้องเป็นกริยาช่อง 1 analyze = วิเคราะห์",
+   "distractor_notes_th": {
+    "B": "analysis เป็นคำนาม",
+    "C": "analytical เป็นคุณศัพท์",
+    "D": "analyst เป็นคำนาม (นักวิเคราะห์)"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P06",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "travel_hotels",
+   "stem": "Travelers should keep their passports in a ______ place at all times.",
+   "options": {
+    "A": "secure",
+    "B": "securely",
+    "C": "security",
+    "D": "secures"
+   },
+   "key": "A",
+   "rationale_th": "อยู่ระหว่าง a กับคำนาม place ต้องเป็นคุณศัพท์ secure = ปลอดภัย",
+   "distractor_notes_th": {
+    "B": "securely เป็นกริยาวิเศษณ์",
+    "C": "security เป็นคำนาม (a security place ไม่ใช้)",
+    "D": "secures เป็นกริยาเติม s"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P07",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "finance_budget",
+   "stem": "The company reported a ______ increase in profits this quarter.",
+   "options": {
+    "A": "signify",
+    "B": "significance",
+    "C": "significantly",
+    "D": "significant"
+   },
+   "key": "D",
+   "rationale_th": "increase ในประโยคนี้เป็นคำนาม (a ... increase) ช่องว่างจึงเป็นคุณศัพท์ significant = อย่างมีนัยสำคัญ/มาก",
+   "distractor_notes_th": {
+    "A": "signify เป็นกริยา",
+    "B": "significance เป็นคำนาม",
+    "C": "significantly เป็นกริยาวิเศษณ์ ใช้ขยายกริยา increased ได้ แต่ที่นี่ increase เป็นคำนาม"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P08",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 4,
+   "cefr": "B1",
+   "domain": "technology_it",
+   "stem": "Our IT department responded ______ to the network problem this morning.",
+   "options": {
+    "A": "quickness",
+    "B": "quick",
+    "C": "quicken",
+    "D": "quickly"
+   },
+   "key": "D",
+   "rationale_th": "ขยายกริยา responded ต้องเป็นกริยาวิเศษณ์ quickly",
+   "distractor_notes_th": {
+    "A": "quickness เป็นคำนาม",
+    "B": "quick เป็นคุณศัพท์",
+    "C": "quicken เป็นกริยา"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P09",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R1",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "health_clinic",
+   "stem": "Patients should bring proof of ______ when they visit the clinic for the first time.",
+   "options": {
+    "A": "insure",
+    "B": "insurance",
+    "C": "insured",
+    "D": "insuring"
+   },
+   "key": "B",
+   "rationale_th": "หลังบุพบท of ต้องเป็นคำนาม proof of insurance = หลักฐานการมีประกัน",
+   "distractor_notes_th": {
+    "A": "insure เป็นกริยา",
+    "C": "insured เป็นคุณศัพท์/V3",
+    "D": "insuring เป็น V-ing ต้องมีกรรมตามหลัง (insuring what?)"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P10",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R2",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "manufacturing",
+   "stem": "The factory's new machines have made the production process much more ______.",
+   "options": {
+    "A": "efficient",
+    "B": "efficiency",
+    "C": "efficiently",
+    "D": "efficiencies"
+   },
+   "key": "A",
+   "rationale_th": "make + สิ่งของ + คุณศัพท์ (ทำให้...เป็นอย่างไร) more efficient = มีประสิทธิภาพมากขึ้น",
+   "distractor_notes_th": {
+    "B": "efficiency เป็นคำนาม",
+    "C": "efficiently เป็นกริยาวิเศษณ์ ใช้หลัง make + กรรมไม่ได้",
+    "D": "efficiencies เป็นคำนามพหูพจน์"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P11",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R5",
+   "difficulty_level": 5,
+   "cefr": "B1",
+   "domain": "customer_service",
+   "stem": "Customer ______ has improved since we extended our support hours.",
+   "options": {
+    "A": "satisfy",
+    "B": "satisfied",
+    "C": "satisfying",
+    "D": "satisfaction"
+   },
+   "key": "D",
+   "rationale_th": "ช่องว่างเป็นประธานของ has improved และต่อจาก Customer เป็นคำนามประสม customer satisfaction = ความพึงพอใจของลูกค้า",
+   "distractor_notes_th": {
+    "A": "satisfy เป็นกริยา",
+    "B": "satisfied เป็นคุณศัพท์ ต้องอยู่หน้าคำนาม (satisfied customers)",
+    "C": "satisfying เป็นคุณศัพท์"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "C": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P12",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R3",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "housing_property",
+   "stem": "The building's owners ______ renovated the lobby last spring.",
+   "options": {
+    "A": "extensive",
+    "B": "extend",
+    "C": "extensively",
+    "D": "extension"
+   },
+   "key": "C",
+   "rationale_th": "ระหว่างประธานกับกริยา renovated ต้องเป็นกริยาวิเศษณ์ extensively = อย่างครอบคลุม/ขนานใหญ่",
+   "distractor_notes_th": {
+    "A": "extensive เป็นคุณศัพท์",
+    "B": "extend เป็นกริยา ประโยคมีกริยาแล้ว",
+    "D": "extension เป็นคำนาม"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P13",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R6",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "entertainment_community",
+   "stem": "Volunteers at the festival were ______ for their help with setup and cleanup.",
+   "options": {
+    "A": "appreciation",
+    "B": "appreciate",
+    "C": "appreciated",
+    "D": "appreciative"
+   },
+   "key": "C",
+   "rationale_th": "อาสาสมัครเป็นผู้ถูกขอบคุณ จึงเป็น passive: were + V3 appreciated",
+   "distractor_notes_th": {
+    "A": "appreciation เป็นคำนาม",
+    "B": "appreciate เป็นกริยาช่อง 1 ใช้หลัง were ไม่ได้",
+    "D": "appreciative = รู้สึกขอบคุณ (ใช้กับ of) ความหมายกลับกัน"
+   },
+   "distractor_types": {
+    "A": "word_form",
+    "B": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  },
+  {
+   "item_id": "FND-L03-P14",
+   "part": 5,
+   "skill": "reading",
+   "question_type": "word_form",
+   "rule": "R1",
+   "difficulty_level": 6,
+   "cefr": "B2",
+   "domain": "office_meetings",
+   "stem": "Employees who wish to work from home must get ______ from their manager in advance.",
+   "options": {
+    "A": "approval",
+    "B": "approve",
+    "C": "approvingly",
+    "D": "approved"
+   },
+   "key": "A",
+   "rationale_th": "ช่องว่างเป็นกรรมของ get จึงต้องเป็นคำนาม get approval = ได้รับอนุมัติ",
+   "distractor_notes_th": {
+    "B": "approve เป็นกริยา",
+    "C": "approvingly เป็นกริยาวิเศษณ์",
+    "D": "get approved ต้องใช้กับสิ่งที่ถูกอนุมัติเป็นประธาน และตามด้วย from ไม่ได้"
+   },
+   "distractor_types": {
+    "B": "word_form",
+    "C": "word_form",
+    "D": "word_form"
+   },
+   "status": "draft",
+   "pool": "course"
+  }
+ ]
+}

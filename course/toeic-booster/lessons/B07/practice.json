@@ -1,0 +1,373 @@
+{
+  "set_id": "BST-B07-P",
+  "lesson": "B07",
+  "part": 6,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "texts": [
+    {
+      "text_id": "BST-B07-PG1",
+      "text_type": "email",
+      "heading": "To: All staff | From: Facilities | Subject: Elevator maintenance | Date: March 3",
+      "domain": "business_general",
+      "body": "Please note that the main elevators in our building [1] on Saturday, March 8, for scheduled maintenance. The work will take most of the day. [2] Staff who need to come in on Saturday may use the freight elevator at the back of the building. [3], it can carry only four people at a time, so please allow extra time. We [4] your patience while this important work is completed.",
+      "items": [
+        {
+          "item_id": "BST-B07-PG1-1",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "verb_tense",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "X2",
+          "blank": 1,
+          "options": {
+            "A": "were inspected",
+            "B": "will be inspected",
+            "C": "have been inspected",
+            "D": "inspect"
+          },
+          "key": "B",
+          "rationale_th": "อีเมลลงวันที่ 3 มี.ค. งานวันที่ 8 มี.ค. = อนาคต + ลิฟต์ถูกตรวจ",
+          "distractor_notes_th": {
+            "A": "อดีต ขัดกับวันที่",
+            "C": "present perfect = ตรวจแล้ว",
+            "D": "ลิฟต์ตรวจเองไม่ได้"
+          },
+          "trick_th": "เทียบวันที่ในหัวเอกสารกับวันที่ในเนื้อหา → อนาคต",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG1-2",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X1",
+          "blank": 2,
+          "options": {
+            "A": "We expect the elevators to be back in service by 6 p.m.",
+            "B": "The elevators were installed in 1998.",
+            "C": "Please submit your timesheet by Friday.",
+            "D": "Thank you for attending the meeting."
+          },
+          "key": "A",
+          "rationale_th": "ต่อจาก The work will take most of the day ด้วยเวลาที่จะกลับมาใช้ได้",
+          "distractor_notes_th": {
+            "B": "ถูกไวยากรณ์แต่ไม่โยงกับเรื่องซ่อม",
+            "C": "ผิดเรื่อง",
+            "D": "ผิดเรื่อง"
+          },
+          "trick_th": "ประโยคแทรกต้องต่อเรื่องจากประโยคก่อนหน้า (most of the day → back by 6 p.m.)",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG1-3",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "connector",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X3",
+          "blank": 3,
+          "options": {
+            "A": "Therefore",
+            "B": "However",
+            "C": "For example",
+            "D": "Similarly"
+          },
+          "key": "B",
+          "rationale_th": "ใช้ลิฟต์ขนของได้ แต่ขึ้นได้แค่ 4 คน = ขัดแย้ง",
+          "distractor_notes_th": {
+            "A": "ผลลัพธ์ ไม่เข้ากับข้อจำกัด",
+            "C": "ยกตัวอย่าง",
+            "D": "คล้ายกัน"
+          },
+          "trick_th": "ข้อดี → ข้อจำกัด = However",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG1-4",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X4",
+          "blank": 4,
+          "options": {
+            "A": "apologize",
+            "B": "require",
+            "C": "deserve",
+            "D": "appreciate"
+          },
+          "key": "D",
+          "rationale_th": "appreciate your patience = ขอบคุณที่อดทน",
+          "distractor_notes_th": {
+            "A": "apologize ต้องมี for",
+            "B": "require your patience ไม่สุภาพในบริบทนี้",
+            "C": "ความหมายผิด"
+          },
+          "trick_th": "ท้ายประกาศ: We appreciate your patience / understanding",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "text_id": "BST-B07-PG2",
+      "text_type": "advertisement",
+      "heading": "Riverside Fitness Center",
+      "domain": "business_general",
+      "body": "Riverside Fitness Center is pleased to announce the opening of [1] second location on Pine Avenue. The new center features a heated pool, a yoga studio, and over 50 exercise machines. [2], members who join before May 31 will receive a 20 percent discount on their first year. [3] Classes will be led by certified instructors, many of whom [4] at our original location for over five years.",
+      "items": [
+        {
+          "item_id": "BST-B07-PG2-1",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "pronoun",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "X5",
+          "blank": 1,
+          "options": {
+            "A": "it",
+            "B": "their",
+            "C": "its",
+            "D": "his"
+          },
+          "key": "C",
+          "rationale_th": "Riverside Fitness Center เป็นบริษัทเดียว → its",
+          "distractor_notes_th": {
+            "A": "it วางหน้าคำนามไม่ได้",
+            "B": "บริษัทเป็นเอกพจน์",
+            "D": "ใช้กับผู้ชาย"
+          },
+          "trick_th": "บริษัท / องค์กร → its",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG2-2",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "connector",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X3",
+          "blank": 2,
+          "options": {
+            "A": "In addition",
+            "B": "Instead",
+            "C": "Otherwise",
+            "D": "Nevertheless"
+          },
+          "key": "A",
+          "rationale_th": "เพิ่มข้อมูลข้อดี (ส่วนลด) ต่อจากสิ่งอำนวยความสะดวก",
+          "distractor_notes_th": {
+            "B": "แทนที่ ไม่เข้ากับการเพิ่ม",
+            "C": "มิฉะนั้น",
+            "D": "แม้กระนั้น (ขัดแย้ง)"
+          },
+          "trick_th": "ข้อดี + ข้อดี → In addition / Moreover",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG2-3",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X1",
+          "blank": 3,
+          "options": {
+            "A": "Membership forms are available at the front desk and on our website.",
+            "B": "The pool was closed for repairs last year.",
+            "C": "Many gyms have raised their prices recently.",
+            "D": "Yoga is a popular activity among office workers."
+          },
+          "key": "A",
+          "rationale_th": "ต่อจากส่วนลดสำหรับคนสมัคร → บอกว่าสมัครได้ที่ไหน",
+          "distractor_notes_th": {
+            "B": "ขัดกับศูนย์ใหม่ที่เพิ่งเปิด",
+            "C": "พูดถึงคู่แข่ง ไม่เข้ากับโฆษณา",
+            "D": "ทั่วไปเกินไป ไม่โยงกับประโยครอบข้าง"
+          },
+          "trick_th": "หลังพูดถึงการสมัครสมาชิก → ประโยคเรื่องวิธีสมัคร",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG2-4",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "verb_tense",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X2",
+          "blank": 4,
+          "options": {
+            "A": "teach",
+            "B": "will teach",
+            "C": "have taught",
+            "D": "were taught"
+          },
+          "key": "C",
+          "rationale_th": "for over five years จนถึงตอนนี้ → present perfect",
+          "distractor_notes_th": {
+            "A": "ไม่มีช่วงเวลา",
+            "B": "อนาคต ขัดกับ for over five years",
+            "D": "passive = ถูกสอน"
+          },
+          "trick_th": "for + ช่วงเวลา (ถึงปัจจุบัน) → have V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "text_id": "BST-B07-PG3",
+      "text_type": "letter",
+      "heading": "Letter to Ms. Romero",
+      "domain": "business_general",
+      "body": "Dear Ms. Romero,\nThank you for your order of 300 custom notebooks. Unfortunately, the blue cover material you selected is [1] out of stock. Our supplier has informed us that new stock will not arrive until the end of next month. [2] If you would prefer to wait for the blue material, we will ship your order as soon as it [3]. Please let us know your decision by Friday so that we can [4] accordingly.\nSincerely,\nPaul Ng, Customer Service",
+      "items": [
+        {
+          "item_id": "BST-B07-PG3-1",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "X4",
+          "blank": 1,
+          "options": {
+            "A": "recently",
+            "B": "lately",
+            "C": "currently",
+            "D": "formerly"
+          },
+          "key": "C",
+          "rationale_th": "currently out of stock = ตอนนี้ของหมด",
+          "distractor_notes_th": {
+            "A": "recently ไม่ใช้กับ is out of stock",
+            "B": "lately ใช้กับ present perfect",
+            "D": "formerly = เมื่อก่อน ขัดกับปัญหาตอนนี้"
+          },
+          "trick_th": "is + ___ + out of stock → currently",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG3-2",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "sentence_insertion",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X1",
+          "blank": 2,
+          "options": {
+            "A": "Our company was founded in 1985 by two brothers.",
+            "B": "Alternatively, we can make your notebooks in navy, which is available now.",
+            "C": "Your payment has already been refunded to your card.",
+            "D": "We hope you enjoyed your recent visit to our store."
+          },
+          "key": "B",
+          "rationale_th": "ประโยคต่อไปพูดว่า ถ้าอยากรอสีฟ้า... แปลว่าก่อนหน้าต้องเสนอทางเลือกอื่น",
+          "distractor_notes_th": {
+            "A": "ไม่เกี่ยวกับปัญหา",
+            "C": "ขัดกับข้อเสนอให้รอสินค้า",
+            "D": "ผิดเรื่อง"
+          },
+          "trick_th": "ดูประโยคหลังช่อง (If you would prefer to wait...) → ก่อนหน้าต้องมีทางเลือก",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG3-3",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "verb_tense",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X2",
+          "blank": 3,
+          "options": {
+            "A": "arrive",
+            "B": "will arrive",
+            "C": "arrived",
+            "D": "arrives"
+          },
+          "key": "D",
+          "rationale_th": "as soon as + present simple (it → arrives)",
+          "distractor_notes_th": {
+            "A": "it ต้องเติม s",
+            "B": "as soon as ไม่ใช้ will",
+            "C": "อดีต ไม่เข้ากับเหตุการณ์อนาคต"
+          },
+          "trick_th": "as soon as / when / after + present (ไม่ใช้ will)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B07-PG3-4",
+          "part": 6,
+          "skill": "reading",
+          "question_type": "word_form",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "X4",
+          "blank": 4,
+          "options": {
+            "A": "plans",
+            "B": "planning",
+            "C": "planned",
+            "D": "plan"
+          },
+          "key": "D",
+          "rationale_th": "can + V1",
+          "distractor_notes_th": {
+            "A": "หลัง can ไม่เติม s",
+            "B": "หลัง can ไม่ใช้ V-ing",
+            "C": "หลัง can ไม่ใช้ V3"
+          },
+          "trick_th": "can + V1",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

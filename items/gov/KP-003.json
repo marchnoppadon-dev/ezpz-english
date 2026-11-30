@@ -1,0 +1,739 @@
+{
+  "set_id": "KP-003",
+  "exam": "ocsc_pak_kor_english_style",
+  "version": 1,
+  "created": "2026-11-27",
+  "note": "EZPZ original mock in the style of the ก.พ. ภาค ก English paper; used in GOV-ENG G12. Not an official OCSC paper.",
+  "pass_items": 13,
+  "minutes": 30,
+  "items": [
+    {
+      "item_id": "KP-003-01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Thank you for showing me around the office.\nB: ______",
+      "options": {
+        "A": "Never mind. It wasn't your fault.",
+        "B": "Help yourself to some coffee.",
+        "C": "My pleasure. Enjoy your first day.",
+        "D": "Same to you. Have a nice day."
+      },
+      "key": "C",
+      "rationale_th": "ตอบคำขอบคุณ My pleasure",
+      "distractor_notes_th": {
+        "A": "ตอบคำขอโทษ",
+        "B": "เชิญหยิบอาหาร",
+        "D": "ตอบคำอวยพร"
+      },
+      "trick_th": "Thank you → My pleasure / You're welcome",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 1
+    },
+    {
+      "item_id": "KP-003-02",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C4",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Can I pay the fee by credit card?\nB: ______ We only accept cash.",
+      "options": {
+        "A": "I'm afraid not.",
+        "B": "Of course. Go ahead.",
+        "C": "Yes, you can pay.",
+        "D": "Here you are."
+      },
+      "key": "A",
+      "rationale_th": "ประโยคหลังบอกว่ารับแต่เงินสด จึงไม่อนุญาต",
+      "distractor_notes_th": {
+        "B": "อนุญาต ขัดกับประโยคหลัง",
+        "C": "อนุญาต ขัดกับประโยคหลัง",
+        "D": "ใช้ตอนยื่นของให้"
+      },
+      "trick_th": "ประโยคหลังช่อง only accept cash → ไม่อนุญาต: I'm afraid not",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 2
+    },
+    {
+      "item_id": "KP-003-03",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Could you speak more slowly, please?\nB: ______",
+      "options": {
+        "A": "Yes, I could speak.",
+        "B": "No, I'm speaking.",
+        "C": "I'm slow.",
+        "D": "Of course. Sorry about that."
+      },
+      "key": "D",
+      "rationale_th": "Could you...please? เป็นการขอร้อง ตอบรับ Of course",
+      "distractor_notes_th": {
+        "A": "ตอบ could ตรงตัว",
+        "B": "ทวนคำ speaking",
+        "C": "ทวนคำ slow ความหมายผิด"
+      },
+      "trick_th": "Could you + please = ขอร้อง → Of course / Sure ตัดตัวที่ทวนคำ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 3
+    },
+    {
+      "item_id": "KP-003-04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: My mother is in hospital.\nB: ______ I hope she gets well soon.",
+      "options": {
+        "A": "Congratulations.",
+        "B": "I'm sorry to hear that.",
+        "C": "Never mind.",
+        "D": "That's a good idea."
+      },
+      "key": "B",
+      "rationale_th": "ข่าวร้าย ตอบ I'm sorry to hear that",
+      "distractor_notes_th": {
+        "A": "ใช้กับข่าวดี",
+        "C": "ใช้ตอบคำขอโทษ",
+        "D": "ใช้ตอบคำแนะนำ"
+      },
+      "trick_th": "ข่าวร้าย → I'm sorry to hear that · ข่าวดี → Congratulations",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 4
+    },
+    {
+      "item_id": "KP-003-05",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Shall I send you the report by email?\nB: ______ I'd like to read it before Friday.",
+      "options": {
+        "A": "No, thanks. I don't need it.",
+        "B": "I sent it to you.",
+        "C": "Yes, please. That would be great.",
+        "D": "You're welcome."
+      },
+      "key": "C",
+      "rationale_th": "Shall I...? เป็นการเสนอ ประโยคหลังบอกว่าอยากอ่าน จึงตอบรับ",
+      "distractor_notes_th": {
+        "A": "ปฏิเสธ ขัดกับประโยคหลัง",
+        "B": "ทวนคำ send และเป็นอดีต",
+        "D": "ตอบคำขอบคุณ"
+      },
+      "trick_th": "Shall I...? = เสนอ → Yes, please / No, thanks ประโยคหลังช่องตัดสินว่ารับหรือไม่",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 5
+    },
+    {
+      "item_id": "KP-003-06",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Neither the manager nor the assistants ______ aware of the change.",
+      "options": {
+        "A": "were",
+        "B": "was",
+        "C": "has",
+        "D": "is"
+      },
+      "key": "A",
+      "rationale_th": "neither...nor ตามคำนามที่ใกล้ช่อง the assistants (พหูพจน์): were",
+      "distractor_notes_th": {
+        "B": "ผันตาม the manager",
+        "C": "has ใช้กับ aware ไม่ได้",
+        "D": "เอกพจน์"
+      },
+      "trick_th": "neither...nor → ดูคำที่ติดช่อง",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 6
+    },
+    {
+      "item_id": "KP-003-07",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV3",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The application form can ______ from the website.",
+      "options": {
+        "A": "download",
+        "B": "downloading",
+        "C": "downloaded",
+        "D": "be downloaded"
+      },
+      "key": "D",
+      "rationale_th": "แบบฟอร์มถูกดาวน์โหลด หลัง can ใช้ be + V3",
+      "distractor_notes_th": {
+        "A": "active แบบฟอร์มดาวน์โหลดเองไม่ได้",
+        "B": "หลัง can ใช้ V-ing ไม่ได้",
+        "C": "หลัง can ต้องมี be"
+      },
+      "trick_th": "can + ___ + ไม่มีกรรม → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 7
+    },
+    {
+      "item_id": "KP-003-08",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "IF2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "If I ______ the answer, I would tell you.",
+      "options": {
+        "A": "know",
+        "B": "knew",
+        "C": "will know",
+        "D": "had known"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลักใช้ would + V1 จึงเป็น if แบบที่ 2: knew",
+      "distractor_notes_th": {
+        "A": "ใช้คู่กับ will",
+        "C": "ห้ามใช้ will ในประโยค if",
+        "D": "ใช้คู่กับ would have"
+      },
+      "trick_th": "อีกประโยคมี would + V1 → if + V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 8
+    },
+    {
+      "item_id": "KP-003-09",
+      "section": "grammar",
+      "question_type": "tense",
+      "rule": "T4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "She ______ in this department for five years, and she still enjoys her job.",
+      "options": {
+        "A": "worked",
+        "B": "works",
+        "C": "has worked",
+        "D": "is working"
+      },
+      "key": "C",
+      "rationale_th": "for five years + still = ทำมาแล้วและยังทำอยู่ ใช้ present perfect",
+      "distractor_notes_th": {
+        "A": "จบแล้ว ขัดกับ still",
+        "B": "ใช้กับ for + ระยะเวลาที่นับถึงตอนนี้ไม่ได้",
+        "D": "ไม่ใช้กับ for five years"
+      },
+      "trick_th": "for + ระยะเวลา + ยังทำอยู่ (still) → has + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 9
+    },
+    {
+      "item_id": "KP-003-10",
+      "section": "grammar",
+      "question_type": "conditional_modal_relative",
+      "rule": "RC",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "This is the room ______ the interviews will take place.",
+      "options": {
+        "A": "where",
+        "B": "which",
+        "C": "who",
+        "D": "whose"
+      },
+      "key": "A",
+      "rationale_th": "the room เป็นสถานที่ และหลังช่องเป็นประโยคครบ จึงใช้ where",
+      "distractor_notes_th": {
+        "B": "ประโยคหลังครบแล้ว ใช้ which ไม่ได้",
+        "C": "ใช้กับคน",
+        "D": "ตามด้วยคำนามที่เป็นของคำหน้า"
+      },
+      "trick_th": "สถานที่ + ประโยคครบ (the interviews will take place) → where",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "n": 10
+    },
+    {
+      "item_id": "KP-003-11",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V2",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The city will provide free lunches for all students.\nThe word \"provide\" is closest in meaning to ______.",
+      "options": {
+        "A": "sell",
+        "B": "give",
+        "C": "cook",
+        "D": "check"
+      },
+      "key": "B",
+      "rationale_th": "provide = จัดให้ มอบให้ ตรงกับ give",
+      "distractor_notes_th": {
+        "A": "sell = ขาย ขัดกับ free",
+        "C": "cook = ทำอาหาร ไม่ใช่ความหมายของ provide",
+        "D": "check = ตรวจสอบ"
+      },
+      "trick_th": "provide ... free → give (ให้) ตัด sell ที่ขัดกับ free",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "n": 11
+    },
+    {
+      "item_id": "KP-003-12",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V1",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Please keep your receipt as proof of payment.\nThe word \"proof\" is closest in meaning to ______.",
+      "options": {
+        "A": "copy",
+        "B": "amount",
+        "C": "reason",
+        "D": "evidence"
+      },
+      "key": "D",
+      "rationale_th": "proof of payment = หลักฐานการชำระเงิน",
+      "distractor_notes_th": {
+        "A": "สำเนา",
+        "B": "จำนวนเงิน",
+        "C": "เหตุผล"
+      },
+      "trick_th": "proof = evidence (หลักฐาน)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "n": 12
+    },
+    {
+      "item_id": "KP-003-13",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "CX",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The director's instructions were vague, so nobody knew what to do.\nThe word \"vague\" is closest in meaning to ______.",
+      "options": {
+        "A": "unclear",
+        "B": "strict",
+        "C": "long",
+        "D": "new"
+      },
+      "key": "A",
+      "rationale_th": "so nobody knew what to do บอกว่าคำสั่งไม่ชัดเจน",
+      "distractor_notes_th": {
+        "B": "เข้มงวดยังรู้ว่าต้องทำอะไร",
+        "C": "ยาวไม่ได้ทำให้ไม่รู้ว่าต้องทำอะไร",
+        "D": "ใหม่"
+      },
+      "trick_th": "so + ผลลัพธ์ (ไม่มีใครรู้ว่าต้องทำอะไร) อธิบายคำนั้น → unclear",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "n": 13
+    },
+    {
+      "item_id": "KP-003-14",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V5",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Residents are asked to ______ their rubbish into the correct bins.",
+      "options": {
+        "A": "make",
+        "B": "give",
+        "C": "sort",
+        "D": "bring"
+      },
+      "key": "C",
+      "rationale_th": "sort rubbish = คัดแยกขยะ",
+      "distractor_notes_th": {
+        "A": "make ไม่ใช้กับ rubbish ในความหมายนี้",
+        "B": "give ไม่ใช้กับ into the correct bins",
+        "D": "bring ไม่บอกการแยก"
+      },
+      "trick_th": "into the correct bins (ลงถังที่ถูก) → sort (คัดแยก)",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "n": 14
+    },
+    {
+      "item_id": "KP-003-15",
+      "section": "vocabulary",
+      "question_type": "vocabulary",
+      "rule": "V6",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The number of tourists has fallen since last year.\nWhich word is OPPOSITE in meaning to \"fallen\"? ______",
+      "options": {
+        "A": "dropped",
+        "B": "risen",
+        "C": "stayed the same",
+        "D": "changed"
+      },
+      "key": "B",
+      "rationale_th": "fallen = ลดลง ตรงข้ามคือ risen = เพิ่มขึ้น",
+      "distractor_notes_th": {
+        "A": "ความหมายเหมือน (ลดลง)",
+        "C": "คงที่ ไม่ใช่ตรงข้าม",
+        "D": "เปลี่ยนแปลง กว้างเกินไป"
+      },
+      "trick_th": "ข้อ OPPOSITE: ตัดคำความหมายเหมือน (dropped) แล้วหาทิศตรงข้าม (ลด ↔ เพิ่ม)",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "n": 15
+    }
+  ],
+  "sets": [
+    {
+      "group_id": "KP-003-R1",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "",
+          "body": "To: Mr. Thanapon Srisuk\nFrom: Recruitment Unit, Provincial Tourism Office\nSubject: Written test\n\nDear Mr. Thanapon,\n\nYou have passed the first round for the position of Tourism Officer. Please come to a written test on Monday, 9 March, at 9:00 a.m. in Room 302 of the Provincial Training Center. The test is two hours long and covers English, tourism laws and Thai tourism.\n\nPlease bring your ID card and the admission card attached to this email. If you are more than 15 minutes late, you cannot enter the room. Please leave your mobile phone outside.\n\nThe results will be on our website on 20 March. People who pass will be invited to an interview."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KP-003-16",
+          "section": "reading",
+          "question_type": "main_idea_purpose",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why was the email sent?",
+          "options": {
+            "A": "To offer Mr. Thanapon a job",
+            "B": "To invite Mr. Thanapon to a written test",
+            "C": "To ask Mr. Thanapon to send his ID card",
+            "D": "To tell Mr. Thanapon the interview results"
+          },
+          "key": "B",
+          "rationale_th": "ย่อหน้าแรก: Please come to a written test",
+          "distractor_notes_th": {
+            "A": "ยังเป็นแค่การสอบรอบสอง ไม่ใช่เสนองาน",
+            "C": "ให้นำบัตรประชาชนไปวันสอบ ไม่ได้ให้ส่ง",
+            "D": "สัมภาษณ์ยังไม่เกิด"
+          },
+          "trick_th": "ข้อใจความหลัก/จุดประสงค์: อ่านหัวเรื่องและย่อหน้าแรก ตัดตัวเลือกที่เป็นแค่รายละเอียดย่อย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 16
+        },
+        {
+          "item_id": "KP-003-17",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "How long will the test take?",
+          "options": {
+            "A": "15 minutes",
+            "B": "One hour",
+            "C": "Three hours",
+            "D": "Two hours"
+          },
+          "key": "D",
+          "rationale_th": "The test is two hours long",
+          "distractor_notes_th": {
+            "A": "15 นาทีคือเวลาสายที่ยังให้เข้าห้อง",
+            "B": "ไม่มีในบทความ",
+            "C": "ไม่มีในบทความ"
+          },
+          "trick_th": "scan หา hours long (ระยะเวลา) ระวังตัวเลข 15 ที่เป็นเรื่องมาสาย",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 17
+        },
+        {
+          "item_id": "KP-003-18",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What can be inferred about Mr. Thanapon?",
+          "options": {
+            "A": "He applied for a job with the tourism office.",
+            "B": "He has already had an interview.",
+            "C": "He works at the Training Center.",
+            "D": "He failed the first round."
+          },
+          "key": "A",
+          "rationale_th": "เขาผ่านการคัดเลือกรอบแรกของตำแหน่งเจ้าหน้าที่ท่องเที่ยว แปลว่าเขาสมัครงานนี้",
+          "distractor_notes_th": {
+            "B": "สัมภาษณ์จะมีหลังประกาศผลสอบ",
+            "C": "ศูนย์ฝึกอบรมเป็นแค่สถานที่สอบ",
+            "D": "เขาผ่านรอบแรก"
+          },
+          "trick_th": "อนุมาน: คำตอบไม่เขียนตรง ๆ แต่ต้องมีประโยคในบทความรองรับ ตัดตัวที่ 'ฟังดูสมเหตุผล' แต่หาหลักฐานไม่เจอ",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 18
+        },
+        {
+          "item_id": "KP-003-19",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What is NOT mentioned as a subject of the test?",
+          "options": {
+            "A": "English",
+            "B": "Tourism laws",
+            "C": "Computer skills",
+            "D": "Thai tourism"
+          },
+          "key": "C",
+          "rationale_th": "วิชาที่สอบคือ English, tourism laws และ Thai tourism ไม่มีคอมพิวเตอร์",
+          "distractor_notes_th": {
+            "A": "มีในบทความ",
+            "B": "มีในบทความ",
+            "D": "มีในบทความ"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "n": 19
+        },
+        {
+          "item_id": "KP-003-20",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "What will happen on 20 March?",
+          "options": {
+            "A": "The interview will take place.",
+            "B": "The results will be published online.",
+            "C": "The written test will be held.",
+            "D": "Admission cards will be sent."
+          },
+          "key": "B",
+          "rationale_th": "The results will be on our website on 20 March",
+          "distractor_notes_th": {
+            "A": "สัมภาษณ์หลังประกาศผล ไม่ได้บอกวันที่",
+            "C": "สอบวันที่ 9 มีนาคม",
+            "D": "บัตรเข้าสอบแนบมากับอีเมลนี้แล้ว"
+          },
+          "trick_th": "scan หา 20 March แล้วเทียบคำ: on our website = online",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 20
+        }
+      ]
+    },
+    {
+      "group_id": "KP-003-R2",
+      "section": "reading",
+      "passages": [
+        {
+          "passage_type": "notice",
+          "title": "",
+          "body": "FREE ENGLISH FOR MARKET VENDORS\n\nMore and more foreign tourists are visiting the night market, so Mueang Municipality will offer free English classes for market vendors. You will learn useful phrases for greeting customers, telling prices and talking about your products. No previous knowledge of English is required.\n\nClasses are every Tuesday and Thursday from 3:00 to 4:30 p.m. for eight weeks, starting on 4 June, at the municipal meeting hall. This time was chosen so that vendors can come before the market opens at 5:00 p.m.\n\nOnly the first 40 people can join. To register, visit the Community Development Section with a copy of your vendor license. Vendors who attend at least 12 of the 16 classes will get a certificate."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "KP-003-21",
+          "section": "reading",
+          "question_type": "inference",
+          "rule": "N2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "Why is the municipality offering the course?",
+          "options": {
+            "A": "Because vendors asked for it",
+            "B": "Because the market is closing",
+            "C": "Because the municipality needs new staff",
+            "D": "Because more foreign visitors are coming to the market"
+          },
+          "key": "D",
+          "rationale_th": "ประโยคแรก: More and more foreign tourists are visiting the night market, so ... = นักท่องเที่ยวต่างชาติมากขึ้น จึงเปิดคอร์ส",
+          "distractor_notes_th": {
+            "A": "ไม่ได้บอกว่าพ่อค้าแม่ค้าขอ",
+            "B": "ตลาดยังเปิด 5 โมงเย็น",
+            "C": "ไม่ได้รับสมัครพนักงาน"
+          },
+          "trick_th": "คำถาม Why → ดูประโยคแรก เหตุผลอยู่ก่อน so",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 21
+        },
+        {
+          "item_id": "KP-003-22",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "Why are the classes held in the afternoon?",
+          "options": {
+            "A": "So vendors can attend before the market opens",
+            "B": "Because the hall is free only then",
+            "C": "Because the teacher works in the morning",
+            "D": "So tourists can join"
+          },
+          "key": "A",
+          "rationale_th": "This time was chosen so that vendors can attend before the market opens at 5:00 p.m.",
+          "distractor_notes_th": {
+            "B": "ไม่ได้พูดถึงห้องว่าง",
+            "C": "ไม่ได้พูดถึงครู",
+            "D": "คอร์สสำหรับพ่อค้าแม่ค้า ไม่ใช่นักท่องเที่ยว"
+          },
+          "trick_th": "scan หา so that (เพื่อที่จะ) คำตอบอยู่หลัง so that",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 22
+        },
+        {
+          "item_id": "KP-003-23",
+          "section": "reading",
+          "question_type": "word_in_context",
+          "rule": "S4",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "In paragraph 1, the word \"required\" is closest in meaning to",
+          "options": {
+            "A": "allowed",
+            "B": "taught",
+            "C": "needed",
+            "D": "tested"
+          },
+          "key": "C",
+          "rationale_th": "No previous knowledge of English is required = ไม่จำเป็นต้องมีพื้นภาษาอังกฤษมาก่อน",
+          "distractor_notes_th": {
+            "A": "อนุญาต",
+            "B": "สอน",
+            "D": "ทดสอบ"
+          },
+          "trick_th": "คำในบริบท: ใส่ตัวเลือกแทนคำนั้นในประโยค ข้อสอบมักใช้ความหมายรอง ตัดความหมายที่คุ้นที่สุดถ้าไม่เข้าประโยค",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course",
+          "n": 23
+        },
+        {
+          "item_id": "KP-003-24",
+          "section": "reading",
+          "question_type": "detail",
+          "rule": "S2",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "civil_service",
+          "question": "How many classes must a vendor attend to get a certificate?",
+          "options": {
+            "A": "8",
+            "B": "16",
+            "C": "40",
+            "D": "12"
+          },
+          "key": "D",
+          "rationale_th": "attend at least 12 of the 16 classes",
+          "distractor_notes_th": {
+            "A": "8 คือจำนวนสัปดาห์",
+            "B": "16 คือจำนวนคาบทั้งหมด",
+            "C": "40 คือจำนวนที่รับ"
+          },
+          "trick_th": "scan หา certificate ระวังตัวเลขอื่น (8 สัปดาห์, 16 คาบ, 40 คน)",
+          "trick_level": "strategy",
+          "status": "draft",
+          "pool": "course",
+          "n": 24
+        },
+        {
+          "item_id": "KP-003-25",
+          "section": "reading",
+          "question_type": "not_true",
+          "rule": "N1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "civil_service",
+          "question": "What is NOT mentioned about the course?",
+          "options": {
+            "A": "When it starts",
+            "B": "Where it is held",
+            "C": "The teacher's name",
+            "D": "How many people can join"
+          },
+          "key": "C",
+          "rationale_th": "ประกาศบอกวันเริ่ม (4 June), สถานที่ (municipal meeting hall), จำนวนคน (40) แต่ไม่ได้บอกชื่อครู",
+          "distractor_notes_th": {
+            "A": "มีในบทความ",
+            "B": "มีในบทความ",
+            "D": "มีในบทความ"
+          },
+          "trick_th": "ข้อ NOT: หาตัวเลือกในบทความทีละตัว เจอแล้วตัด ตัวที่หาไม่เจอคือคำตอบ",
+          "trick_level": "narrow",
+          "status": "draft",
+          "pool": "course",
+          "n": 25
+        }
+      ]
+    }
+  ]
+}

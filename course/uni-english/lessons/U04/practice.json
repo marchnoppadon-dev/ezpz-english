@@ -1,0 +1,414 @@
+{
+  "set_id": "UNI-U04-P",
+  "lesson": "U04",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "practice: untimed; read the text, answer, then check",
+  "part": 7,
+  "sets": [
+    {
+      "group_id": "UNI-U04-PT1",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Last year, our school [1] a recycling project. Every class [2] a box for paper and plastic bottles. At first, many students did not take it [3]. Some of them threw everything into the same box. So the student council [4] posters to explain the rules. They also gave a small prize to the class that [5] the most. After three months, the amount of waste from the school [6] by almost half. The project was so [7] that the city has asked other schools to copy it."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U04-PT1-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 2,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "started",
+            "B": "starts",
+            "C": "has started",
+            "D": "will start"
+          },
+          "key": "A",
+          "rationale_th": "Last year บอกอดีต ใช้ started",
+          "distractor_notes_th": {
+            "B": "ปัจจุบัน ขัดกับ Last year",
+            "C": "has + V3 ใช้กับ last year ไม่ได้",
+            "D": "อนาคต ขัดกับ Last year"
+          },
+          "trick_th": "คำบอกเวลาต้นย่อหน้า Last year → V2 ทั้งย่อหน้า",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U04-PT1-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "were given",
+            "B": "was given",
+            "C": "give",
+            "D": "giving"
+          },
+          "key": "B",
+          "rationale_th": "Every class เป็นเอกพจน์และถูกแจกกล่อง ใช้ was given",
+          "distractor_notes_th": {
+            "A": "were ใช้กับพหูพจน์ แต่ Every class เป็นเอกพจน์",
+            "C": "active ห้องเรียนเป็นผู้ให้ไม่ได้ และเวลาไม่ตรง",
+            "D": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "Every + เอกพจน์ → was ไม่ใช่ were และห้องเรียนถูกแจก → passive",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U04-PT1-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "serious",
+            "B": "seriousness",
+            "C": "seriously",
+            "D": "more serious"
+          },
+          "key": "C",
+          "rationale_th": "take it ___ ขยายกริยา take ต้องใช้คำวิเศษณ์ seriously",
+          "distractor_notes_th": {
+            "A": "คำคุณศัพท์ ขยายกริยาไม่ได้",
+            "B": "คำนาม",
+            "D": "คำคุณศัพท์ขั้นกว่า"
+          },
+          "trick_th": "กริยา + กรรม + ___ → คำวิเศษณ์ (-ly)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U04-PT1-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "make",
+            "B": "makes",
+            "C": "making",
+            "D": "made"
+          },
+          "key": "D",
+          "rationale_th": "ย่อหน้าเล่าเรื่องในอดีต (threw) จึงใช้ made",
+          "distractor_notes_th": {
+            "A": "ปัจจุบัน ไม่เข้ากับย่อหน้าอดีต",
+            "B": "ปัจจุบัน ไม่เข้ากับย่อหน้าอดีต",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "ประโยครอบ ๆ เป็นอดีต (threw, gave) → V2",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U04-PT1-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "collected",
+            "B": "collecting",
+            "C": "collection",
+            "D": "collects"
+          },
+          "key": "A",
+          "rationale_th": "the class that ___ the most ต้องเป็นกริยา และเป็นอดีตเหมือนทั้งย่อหน้า",
+          "distractor_notes_th": {
+            "B": "V-ing ใช้หลัง that เป็นกริยาแท้ไม่ได้",
+            "C": "คำนาม",
+            "D": "ปัจจุบัน ไม่เข้ากับ gave"
+          },
+          "trick_th": "that + ___ + the most → ต้องเป็นกริยาแท้ + ย่อหน้าอดีต → V2",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U04-PT1-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "P1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "reduce",
+            "B": "was reduced",
+            "C": "has reducing",
+            "D": "reduces"
+          },
+          "key": "B",
+          "rationale_th": "ปริมาณขยะถูกลด (by almost half) ใช้ passive อดีต was reduced",
+          "distractor_notes_th": {
+            "A": "active และเป็นปัจจุบัน",
+            "C": "ผิดไวยากรณ์ (has ต้องตามด้วย V3)",
+            "D": "active ปริมาณขยะลดเองไม่ได้ในประโยคนี้ และเป็นปัจจุบัน"
+          },
+          "trick_th": "ประธาน The amount ... ถูกลด + by + ตัวเลข → was + V3",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U04-PT1-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "success",
+            "B": "succeed",
+            "C": "successful",
+            "D": "successfully"
+          },
+          "key": "C",
+          "rationale_th": "so + ___ + that ต้องใช้คำคุณศัพท์ successful",
+          "distractor_notes_th": {
+            "A": "คำนาม",
+            "B": "กริยา",
+            "D": "คำวิเศษณ์ ใช้หลัง was ไม่ได้"
+          },
+          "trick_th": "was so ___ that → คำคุณศัพท์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        }
+      ]
+    },
+    {
+      "group_id": "UNI-U04-PT2",
+      "passage_kind": "single",
+      "passages": [
+        {
+          "passage_type": "article",
+          "title": "",
+          "body": "Many teenagers find it hard to get enough sleep. Doctors say that people aged 13 to 18 [1] eight to ten hours of sleep every night. However, a survey of 2,000 Thai students [2] that most of them sleep only six hours. One reason is that students often [3] their phones in bed. The light from the screen makes it [4] for the brain to fall asleep. Lack of sleep can affect students' [5] in class. Students who are tired find it hard to concentrate and [6] information. Experts suggest [7] phones outside the bedroom."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "UNI-U04-PT2-1",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "needs",
+            "B": "needing",
+            "C": "is needed",
+            "D": "need"
+          },
+          "key": "D",
+          "rationale_th": "people เป็นพหูพจน์ และเป็นความจริงทั่วไป ใช้ need",
+          "distractor_notes_th": {
+            "A": "เติม s ใช้กับเอกพจน์",
+            "B": "V-ing เป็นกริยาแท้ไม่ได้",
+            "C": "passive ความหมายผิด"
+          },
+          "trick_th": "ประธาน people (พหูพจน์) → ไม่เติม s",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 1
+        },
+        {
+          "item_id": "UNI-U04-PT2-2",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "T1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "showed",
+            "B": "show",
+            "C": "showing",
+            "D": "were shown"
+          },
+          "key": "A",
+          "rationale_th": "ประธานคือ a survey (เอกพจน์) และการสำรวจทำไปแล้ว ใช้ showed",
+          "distractor_notes_th": {
+            "B": "ไม่เติม s ใช้กับพหูพจน์ ผันตาม students ซึ่งอยู่ในวลีคั่น",
+            "C": "V-ing เป็นกริยาแท้ไม่ได้",
+            "D": "passive และพหูพจน์"
+          },
+          "trick_th": "ตัดวลี of 2,000 Thai students ออก → a survey (เอกพจน์) ตัดรูปพหูพจน์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 2
+        },
+        {
+          "item_id": "UNI-U04-PT2-3",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "S1",
+          "difficulty_level": 3,
+          "cefr": "A2",
+          "domain": "student_life",
+          "options": {
+            "A": "uses",
+            "B": "use",
+            "C": "used to using",
+            "D": "using"
+          },
+          "key": "B",
+          "rationale_th": "students เป็นพหูพจน์ และ often บอกนิสัย ใช้ use",
+          "distractor_notes_th": {
+            "A": "เติม s ใช้กับเอกพจน์",
+            "C": "ผิดไวยากรณ์",
+            "D": "V-ing เป็นกริยาแท้ไม่ได้"
+          },
+          "trick_th": "often + ประธานพหูพจน์ → V1 ไม่เติม s",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 3
+        },
+        {
+          "item_id": "UNI-U04-PT2-4",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "difficulty",
+            "B": "difficultly",
+            "C": "more difficult",
+            "D": "difficulties"
+          },
+          "key": "C",
+          "rationale_th": "makes it + คำคุณศัพท์ + for... ใช้ more difficult",
+          "distractor_notes_th": {
+            "A": "คำนาม",
+            "B": "ไม่มีคำนี้ใช้",
+            "D": "คำนามพหูพจน์"
+          },
+          "trick_th": "make it + ___ + for/to → คำคุณศัพท์",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 4
+        },
+        {
+          "item_id": "UNI-U04-PT2-5",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "W1",
+          "difficulty_level": 4,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "perform",
+            "B": "performing",
+            "C": "performed",
+            "D": "performance"
+          },
+          "key": "D",
+          "rationale_th": "หลัง students' (ของนักเรียน) ต้องเป็นคำนาม performance",
+          "distractor_notes_th": {
+            "A": "กริยา",
+            "B": "V-ing ไม่ใช้หลังคำแสดงความเป็นเจ้าของในความหมายนี้",
+            "C": "กริยาช่อง 2/3"
+          },
+          "trick_th": "possessive (students') + ___ → คำนาม (-ance / -ment / -tion)",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 5
+        },
+        {
+          "item_id": "UNI-U04-PT2-6",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "remember",
+            "B": "remembering",
+            "C": "remembered",
+            "D": "remembers"
+          },
+          "key": "A",
+          "rationale_th": "find it hard to concentrate and ___ → and เชื่อมกริยารูปเดียวกับ concentrate (to + V1)",
+          "distractor_notes_th": {
+            "B": "ไม่ขนานกับ concentrate",
+            "C": "ไม่ขนานกับ concentrate",
+            "D": "ไม่ขนานกับ concentrate"
+          },
+          "trick_th": "and เชื่อมสองสิ่งรูปเดียวกัน: to concentrate and (to) remember",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 6
+        },
+        {
+          "item_id": "UNI-U04-PT2-7",
+          "section": "reading",
+          "question_type": "text_completion",
+          "rule": "G1",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "student_life",
+          "options": {
+            "A": "to leave",
+            "B": "leaving",
+            "C": "leave",
+            "D": "left"
+          },
+          "key": "B",
+          "rationale_th": "suggest ตามด้วย V-ing: suggest leaving",
+          "distractor_notes_th": {
+            "A": "suggest ไม่ตามด้วย to V",
+            "C": "suggest ไม่ตามด้วย V1 โดยตรงในประโยคนี้",
+            "D": "ไม่ใช่รูปที่ใช้หลัง suggest"
+          },
+          "trick_th": "suggest / avoid / finish / enjoy + V-ing",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course",
+          "blank": 7
+        }
+      ]
+    }
+  ]
+}

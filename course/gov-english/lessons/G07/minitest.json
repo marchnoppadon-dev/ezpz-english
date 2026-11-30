@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G07-M",
+  "lesson": "G07",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G07-M01",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: Who's calling, please?\nB: ______",
+      "options": {
+        "A": "I'm calling the office.",
+        "B": "Hold on.",
+        "C": "This is Malee from the Land Office.",
+        "D": "Yes, I'm calling."
+      },
+      "key": "C",
+      "rationale_th": "Who's calling = ใครโทรมา ตอบด้วยชื่อ This is + ชื่อ",
+      "distractor_notes_th": {
+        "A": "ทวนคำ calling ไม่ได้บอกชื่อ",
+        "B": "เป็นคำของคนรับสาย",
+        "D": "ตอบ Yes ใช้กับคำถาม Who ไม่ได้"
+      },
+      "trick_th": "Who's calling? → This is + ชื่อ (ทางโทรศัพท์ไม่ใช้ I am) ตัดตัวที่ทวนคำ calling",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M02",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C8",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "A: How long will it take to get my new passport?\nB: ______",
+      "options": {
+        "A": "About two weeks.",
+        "B": "It's at Counter 5.",
+        "C": "Here you are.",
+        "D": "Yes, it's long."
+      },
+      "key": "A",
+      "rationale_th": "How long = ใช้เวลานานแค่ไหน ตอบด้วยระยะเวลา",
+      "distractor_notes_th": {
+        "B": "ตอบสถานที่",
+        "C": "ใช้ตอนยื่นของให้",
+        "D": "ทวนคำ long และตอบ Yes"
+      },
+      "trick_th": "How long → ระยะเวลา (about two weeks) ตัดคำตอบสถานที่และ Yes/No",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M03",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C10",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: A table for two, please.\nB: ______",
+      "options": {
+        "A": "Two tables are here.",
+        "B": "I'll have two.",
+        "C": "The bill, please.",
+        "D": "Certainly. This way, please."
+      },
+      "key": "D",
+      "rationale_th": "ลูกค้าขอโต๊ะสำหรับ 2 คน พนักงานพาไปที่โต๊ะ This way, please",
+      "distractor_notes_th": {
+        "A": "ทวนคำ two table แต่ความหมายผิด",
+        "B": "เป็นคำสั่งอาหารของลูกค้า",
+        "C": "เป็นคำขอเช็กบิลของลูกค้า"
+      },
+      "trick_th": "ลูกค้าขอโต๊ะ → พนักงานตอบ Certainly / This way, please ตัดตัวที่เป็นคำพูดของลูกค้า",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M04",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C7",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Could I speak to the director?\nB: ______ Can I take a message?",
+      "options": {
+        "A": "Speaking.",
+        "B": "I'm sorry, he's on another line.",
+        "C": "Yes, I'll put you through.",
+        "D": "Hold on, I'll get him."
+      },
+      "key": "B",
+      "rationale_th": "ประโยคหลังเสนอรับฝากข้อความ แปลว่าผู้อำนวยการรับสายไม่ได้ on another line = ติดสายอื่น",
+      "distractor_notes_th": {
+        "A": "Speaking = ผู้รับสายคือผู้อำนวยการเอง ไม่ต้องฝากข้อความ",
+        "C": "โอนสายได้ก็ไม่ต้องฝากข้อความ",
+        "D": "ไปตามได้ก็ไม่ต้องฝากข้อความ"
+      },
+      "trick_th": "ประโยคหลังช่อง Can I take a message? = คนที่ต้องการคุยด้วยไม่ว่าง → he's on another line / he's out ตัดตัวที่โอนสายได้",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M05",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C9",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Which bus goes to the provincial hall?\nB: ______",
+      "options": {
+        "A": "Number 12. It stops right in front of it.",
+        "B": "It goes every day of the week.",
+        "C": "Yes, the bus goes there often.",
+        "D": "I'll go there by car today."
+      },
+      "key": "A",
+      "rationale_th": "Which bus = รถสายไหน ตอบด้วยหมายเลขสาย",
+      "distractor_notes_th": {
+        "B": "ตอบความถี่ ไม่ใช่สาย",
+        "C": "ตอบ Yes ใช้กับ Which ไม่ได้ และทวนคำ goes",
+        "D": "เล่าเรื่องตัวเอง ไม่ได้ตอบ"
+      },
+      "trick_th": "Which bus → ตอบเลือกหนึ่งอย่าง (Number 12) ตัด Yes และตัวที่ทวนคำ goes",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M06",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C11",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Would you like to join our English club after work?\nB: ______ Maybe another time.",
+      "options": {
+        "A": "Sure, see you there at six.",
+        "B": "Yes, I like English very much.",
+        "C": "Thanks for asking, but I can't today.",
+        "D": "I joined it last year, thanks."
+      },
+      "key": "C",
+      "rationale_th": "Maybe another time = ไว้คราวหน้า แปลว่าวันนี้ปฏิเสธ จึงตอบ Thanks for asking, but I can't today",
+      "distractor_notes_th": {
+        "A": "ตอบรับ ขัดกับ Maybe another time",
+        "B": "ตอบ Do you like ไม่ใช่ Would you like",
+        "D": "ทวนคำ join และเป็นอดีต"
+      },
+      "trick_th": "ประโยคหลังช่อง Maybe another time → ปฏิเสธสุภาพ Thanks for asking, but... ตัดตัวที่ตอบรับและตัวที่ทวนคำ like",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M07",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C8",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: I've filled in the form. What should I do next?\nB: ______",
+      "options": {
+        "A": "Yes, you did. Well done.",
+        "B": "I'm next in the line, sorry.",
+        "C": "The form is right next to you.",
+        "D": "Please sign it and go to Counter 2."
+      },
+      "key": "D",
+      "rationale_th": "What should I do next = ต้องทำอะไรต่อ เจ้าหน้าที่ตอบขั้นตอนถัดไป",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes ใช้กับคำถาม What ไม่ได้",
+        "B": "ทวนคำ next ความหมายผิด",
+        "C": "ทวนคำ form และ next ไม่ได้บอกขั้นตอน"
+      },
+      "trick_th": "What should I do next? → ขั้นตอน (sign / hand it to / wait) ตัดตัวที่ทวนคำ next และ form",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G07-M08",
+      "section": "conversation",
+      "question_type": "function",
+      "rule": "C10",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "A: Is the service charge included in the bill?\nB: ______ so you don't need to leave a tip.",
+      "options": {
+        "A": "No, it isn't, I'm afraid,",
+        "B": "Yes, we've already added it,",
+        "C": "I'll bring the bill,",
+        "D": "Service is slow today,"
+      },
+      "key": "B",
+      "rationale_th": "so you don't need to leave a tip = ไม่ต้องให้ทิป เพราะบวกค่าบริการไว้ในบิลแล้ว",
+      "distractor_notes_th": {
+        "A": "ถ้าไม่รวม ก็ควรให้ทิป ขัดกับ so you don't need to",
+        "C": "ไม่ได้ตอบคำถามว่ารวมค่าบริการไหม",
+        "D": "บริการช้าไม่ใช่เหตุผลที่ไม่ต้องให้ทิป"
+      },
+      "trick_th": "ช่องว่างตามด้วย so... → ช่องคือเหตุผลของประโยคหลัง ไม่ต้องให้ทิป ← บวกค่าบริการแล้ว (Yes)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

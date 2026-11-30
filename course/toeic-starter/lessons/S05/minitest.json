@@ -1,0 +1,246 @@
+{
+  "set_id": "STR-S05-M",
+  "lesson": "S05",
+  "part": 2,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed like the real Part 2: each item plays once, 5 s to answer; 8 items; pass 6/8",
+  "audio": {
+    "directions": "standard_part2",
+    "gap_after_item_sec": 5
+  },
+  "items": [
+    {
+      "item_id": "STR-S05-M01",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_where",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W2",
+      "prompt_text": "Where is the post office?",
+      "responses": {
+        "A": "Next to the bank.",
+        "B": "At five o'clock.",
+        "C": "A letter, please."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Where → สถานที่",
+      "distractor_notes_th": {
+        "B": "ตอบเวลา",
+        "C": "ไม่ได้บอกสถานที่"
+      },
+      "trick_th": "Where → next to / near",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M02",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_who",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W4",
+      "prompt_text": "Who is the new receptionist?",
+      "responses": {
+        "A": "At the front desk.",
+        "B": "Since Monday.",
+        "C": "Her name is Fon."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "Who → ชื่อคน",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่",
+        "B": "ตอบเวลา"
+      },
+      "trick_th": "Who → ชื่อ",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M03",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_when",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W3",
+      "prompt_text": "When does the class start?",
+      "responses": {
+        "A": "In room ten.",
+        "B": "At seven p.m.",
+        "C": "The English class."
+      },
+      "accent_prompt": "AU",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "When → เวลา",
+      "distractor_notes_th": {
+        "A": "ตอบห้อง",
+        "C": "ทวนคำ class"
+      },
+      "trick_th": "When → at + เวลา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M04",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_how",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W5",
+      "prompt_text": "How do you spell your name?",
+      "responses": {
+        "A": "S-O-M-C-H-A-I.",
+        "B": "My name is long.",
+        "C": "Very well, thanks."
+      },
+      "accent_prompt": "US",
+      "accent_response": "AU",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "How do you spell → สะกดทีละตัว",
+      "distractor_notes_th": {
+        "B": "ทวนคำ name",
+        "C": "ตอบ How are you"
+      },
+      "trick_th": "spell → ตัวอักษรทีละตัว",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M05",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_what",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "office_daily",
+      "rule": "W1",
+      "prompt_text": "What's your job?",
+      "responses": {
+        "A": "At a hotel.",
+        "B": "Yes, I like it.",
+        "C": "I'm a chef."
+      },
+      "accent_prompt": "CA",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "What's your job → อาชีพ",
+      "distractor_notes_th": {
+        "A": "ตอบสถานที่ทำงาน",
+        "B": "คำถาม What ตอบ Yes ไม่ได้"
+      },
+      "trick_th": "job → อาชีพ (I'm a / an ...)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M06",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_why",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W5",
+      "prompt_text": "Why is the road closed?",
+      "responses": {
+        "A": "Yes, it's closed.",
+        "B": "Because of an accident.",
+        "C": "Turn left."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "CA",
+      "indirect_key": false,
+      "key": "B",
+      "rationale_th": "Why → เหตุผล",
+      "distractor_notes_th": {
+        "A": "ตอบ Yes และทวนคำ closed",
+        "C": "บอกทาง"
+      },
+      "trick_th": "Why → Because (of)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M07",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_which",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W1",
+      "prompt_text": "Which bag is yours?",
+      "responses": {
+        "A": "The black one.",
+        "B": "It's heavy.",
+        "C": "In the car."
+      },
+      "accent_prompt": "US",
+      "accent_response": "UK",
+      "indirect_key": false,
+      "key": "A",
+      "rationale_th": "Which → เลือก ตอบใบสีดำ",
+      "distractor_notes_th": {
+        "B": "ตอบลักษณะ ไม่ได้บอกว่าใบไหน",
+        "C": "ตอบสถานที่"
+      },
+      "trick_th": "Which → the + ลักษณะ + one",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "STR-S05-M08",
+      "part": 2,
+      "skill": "listening",
+      "question_type": "wh_whose",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "office_daily",
+      "rule": "W4",
+      "prompt_text": "Whose car is that?",
+      "responses": {
+        "A": "It's red.",
+        "B": "It's very fast.",
+        "C": "It's my boss's."
+      },
+      "accent_prompt": "UK",
+      "accent_response": "US",
+      "indirect_key": false,
+      "key": "C",
+      "rationale_th": "Whose → เจ้าของ",
+      "distractor_notes_th": {
+        "A": "ตอบสี",
+        "B": "ตอบลักษณะ"
+      },
+      "trick_th": "Whose → ของใคร ('s)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+ "set_id": "FND-L17-P",
+ "lesson": "L17",
+ "part": 6,
+ "version": 1,
+ "created": "2026-11-26",
+ "mode": "practice: untimed; read the passage, fill the 4 blanks, then check",
+ "texts": [
+  {
+   "text_id": "FND-L17-PT01",
+   "text_type": "email",
+   "domain": "office_meetings",
+   "heading": "To: All staff\nFrom: Daniel Ruiz, Office Manager\nSubject: Kitchen cleaning schedule",
+   "body": "Dear colleagues,\n\nStarting next Monday, we will introduce a new cleaning schedule for the staff kitchen. Each team [1] responsible for keeping the kitchen clean for one week at a time. The schedule is posted on the kitchen door. [2]\n\nDuring your team's week, please make sure the dishwasher is emptied every morning and the counters are wiped before 6 P.M. [3], please remember to label any food you leave in the refrigerator with your name and the date. All unlabeled items will be thrown away every Friday afternoon.\n\nThank you for helping to keep our workplace pleasant. If you have [4] about the schedule, please contact me directly.\n\nBest regards,\nDaniel Ruiz",
+   "items": [
+    {
+     "item_id": "FND-L17-P01",
+     "question_type": "tense_voice_agreement",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "office_meetings",
+     "blank": 1,
+     "rule": "P1",
+     "options": {
+      "A": "have been",
+      "B": "will be",
+      "C": "being",
+      "D": "to be"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "grammar",
+      "C": "grammar",
+      "D": "grammar"
+     },
+     "rationale_th": "Starting next Monday บอกว่าเป็นอนาคต จึงใช้ will be",
+     "distractor_notes_th": {
+      "A": "เป็นอดีตถึงปัจจุบัน แต่ตารางยังไม่เริ่ม",
+      "C": "-ing เป็นกริยาแท้ไม่ได้",
+      "D": "to V เป็นกริยาแท้ไม่ได้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P02",
+     "question_type": "sentence_insertion",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "blank": 2,
+     "rule": "P4",
+     "options": {
+      "A": "Please submit your expense reports by Monday.",
+      "B": "The kitchen was renovated last year.",
+      "C": "Lunch will be provided on Friday.",
+      "D": "You can also find a copy on the company intranet."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "not_in_stimulus",
+      "B": "meaning",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ประโยคก่อนหน้าบอกว่าตารางติดที่ประตู ประโยคนี้บอกอีกที่ที่หาได้ (also) จึงต่อกันพอดี",
+     "distractor_notes_th": {
+      "A": "ไม่เกี่ยวกับเรื่องในอีเมล",
+      "B": "เป็นอดีต ไม่เกี่ยวกับตาราง",
+      "C": "ไม่เกี่ยวกับเรื่องทำความสะอาด"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P03",
+     "question_type": "conjunction_connector",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "blank": 3,
+     "rule": "P2",
+     "options": {
+      "A": "In addition",
+      "B": "However",
+      "C": "Therefore",
+      "D": "Instead"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "เพิ่มอีกเรื่องที่ต้องทำ (ติดชื่อบนอาหาร) จึงใช้ In addition",
+     "distractor_notes_th": {
+      "B": "ไม่ได้ขัดแย้งกับประโยคก่อน",
+      "C": "ไม่ใช่ผลของประโยคก่อน",
+      "D": "ไม่ได้ทำแทนสิ่งที่พูดก่อน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P04",
+     "question_type": "vocabulary_collocation",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "office_meetings",
+     "blank": 4,
+     "rule": "P3",
+     "options": {
+      "A": "reasons",
+      "B": "answers",
+      "C": "questions",
+      "D": "results"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "meaning",
+      "B": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "If you have questions ... contact me = มีคำถามให้ติดต่อ",
+     "distractor_notes_th": {
+      "A": "ความหมายไม่เข้ากับ contact me",
+      "B": "ผู้อ่านไม่ได้มีคำตอบ",
+      "D": "ความหมายไม่เข้ากัน"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    }
+   ]
+  },
+  {
+   "text_id": "FND-L17-PT02",
+   "text_type": "advertisement",
+   "domain": "marketing_sales",
+   "heading": "Grand Opening: Bloom Home & Garden",
+   "body": "Bloom Home & Garden is excited to announce the opening of its second store, located at 210 Lake Street. The new store is [1] than our original shop and carries over 5,000 products, from indoor plants to outdoor furniture. [2]\n\nTo celebrate, we will offer 15 percent off all purchases during our opening weekend, March 8 and 9. The first 100 customers each day will also receive a free potted herb. [3], our gardening experts will be available all weekend to answer your questions.\n\nParking is free in the lot behind the store. We look forward to [4] you there!",
+   "items": [
+    {
+     "item_id": "FND-L17-P05",
+     "question_type": "word_form",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "marketing_sales",
+     "blank": 1,
+     "rule": "P1",
+     "options": {
+      "A": "largest",
+      "B": "large",
+      "C": "larger",
+      "D": "largely"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "word_form",
+      "B": "word_form",
+      "D": "word_form"
+     },
+     "rationale_th": "มี than ตามหลัง ต้องใช้ขั้นกว่า larger",
+     "distractor_notes_th": {
+      "A": "ขั้นสุดใช้กับ than ไม่ได้",
+      "B": "ขั้นปกติใช้กับ than ไม่ได้",
+      "D": "คำกริยาวิเศษณ์ใช้หลัง is ไม่ได้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P06",
+     "question_type": "sentence_insertion",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "marketing_sales",
+     "blank": 2,
+     "rule": "P4",
+     "options": {
+      "A": "It also has a cafe where shoppers can relax.",
+      "B": "Our original store will close next month.",
+      "C": "Plants should be watered twice a week.",
+      "D": "Applications for store managers are due on Friday."
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "meaning",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ย่อหน้าแรกบรรยายร้านใหม่ ประโยคนี้บอกสิ่งที่ร้านมีเพิ่ม (also has) จึงต่อกัน",
+     "distractor_notes_th": {
+      "B": "ไม่มีข้อมูลว่าร้านเดิมจะปิด",
+      "C": "เป็นวิธีดูแลต้นไม้ ไม่เข้ากับโฆษณาร้าน",
+      "D": "เรื่องรับสมัครงานไม่เกี่ยว"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P07",
+     "question_type": "conjunction_connector",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "marketing_sales",
+     "blank": 3,
+     "rule": "P2",
+     "options": {
+      "A": "Otherwise",
+      "B": "Moreover",
+      "C": "However",
+      "D": "Instead"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "meaning",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "เพิ่มข้อดีอีกข้อของงานเปิดร้าน จึงใช้ Moreover",
+     "distractor_notes_th": {
+      "A": "otherwise = มิฉะนั้น ไม่เข้ากัน",
+      "C": "ไม่ได้ขัดแย้งกัน",
+      "D": "ไม่ได้มาแทนส่วนลด"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P08",
+     "question_type": "word_form",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "marketing_sales",
+     "blank": 4,
+     "rule": "P1",
+     "options": {
+      "A": "be seen",
+      "B": "see",
+      "C": "saw",
+      "D": "seeing"
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "grammar",
+      "B": "grammar",
+      "C": "grammar"
+     },
+     "rationale_th": "look forward to + V-ing (to เป็นบุพบท)",
+     "distractor_notes_th": {
+      "A": "passive ไม่ถูกความหมาย",
+      "B": "to ในวลีนี้ไม่ใช่ to V",
+      "C": "V2 ใช้ไม่ได้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    }
+   ]
+  },
+  {
+   "text_id": "FND-L17-PT03",
+   "text_type": "press_release",
+   "domain": "technology_it",
+   "heading": "FOR IMMEDIATE RELEASE",
+   "body": "TORONTO, May 3 - Brightline Software announced today that it [1] a new office in Vancouver this fall. The office will employ about 60 people, most of whom will work on the company's popular scheduling app, PlanIt. [2]\n\n\"Vancouver has a large pool of talented developers,\" said CEO Maria Lopez. \"Opening an office there will help us [3] new features more quickly.\" Brightline will begin hiring in June. Job openings will be posted on the company's Web site, and [4] candidates can apply online.\n\nFounded in 2015, Brightline now serves more than two million users worldwide.",
+   "items": [
+    {
+     "item_id": "FND-L17-P09",
+     "question_type": "tense_voice_agreement",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "blank": 1,
+     "rule": "P1",
+     "options": {
+      "A": "will open",
+      "B": "opened",
+      "C": "has opened",
+      "D": "opening"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "wrong_time",
+      "C": "wrong_time",
+      "D": "grammar"
+     },
+     "rationale_th": "this fall คืออนาคต จึงใช้ will open",
+     "distractor_notes_th": {
+      "B": "อดีต ขัดกับ this fall",
+      "C": "ทำไปแล้ว ขัดกับ this fall",
+      "D": "-ing เป็นกริยาแท้ไม่ได้"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P10",
+     "question_type": "sentence_insertion",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "technology_it",
+     "blank": 2,
+     "rule": "P4",
+     "options": {
+      "A": "Interviews for the positions were held last month.",
+      "B": "The Toronto office will close at the end of the year.",
+      "C": "Ms. Lopez thanked the city for the award.",
+      "D": "PlanIt helps small businesses manage staff shifts and appointments."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "wrong_time",
+      "B": "not_in_stimulus",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ประโยคก่อนพูดถึงแอป PlanIt ประโยคนี้อธิบายว่าแอปทำอะไร จึงต่อกัน",
+     "distractor_notes_th": {
+      "A": "ขัดกับที่บอกว่าจะเริ่มรับคนเดือนมิถุนายน",
+      "B": "ไม่มีข้อมูลว่าจะปิด",
+      "C": "ไม่มีการพูดถึงรางวัล"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P11",
+     "question_type": "vocabulary_collocation",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "blank": 3,
+     "rule": "P3",
+     "options": {
+      "A": "establish",
+      "B": "develop",
+      "C": "employ",
+      "D": "attend"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "collocation",
+      "C": "meaning",
+      "D": "meaning"
+     },
+     "rationale_th": "develop new features = พัฒนาฟีเจอร์ใหม่",
+     "distractor_notes_th": {
+      "A": "establish ใช้กับบริษัท/ระบบ ไม่ใช้กับ features",
+      "C": "employ ใช้กับคน",
+      "D": "attend ใช้กับงาน/ประชุม"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    },
+    {
+     "item_id": "FND-L17-P12",
+     "question_type": "word_form",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "technology_it",
+     "blank": 4,
+     "rule": "P1",
+     "options": {
+      "A": "interest",
+      "B": "interesting",
+      "C": "interested",
+      "D": "interestingly"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "word_form",
+      "B": "word_form",
+      "D": "word_form"
+     },
+     "rationale_th": "ผู้สมัครที่สนใจ (คนที่รู้สึก) = interested",
+     "distractor_notes_th": {
+      "A": "คำนาม",
+      "B": "-ing = สิ่งที่น่าสนใจ ใช้กับคนในที่นี้ไม่ได้",
+      "D": "คำกริยาวิเศษณ์"
+     },
+     "status": "draft",
+     "pool": "course",
+     "part": 6,
+     "skill": "reading"
+    }
+   ]
+  }
+ ]
+}

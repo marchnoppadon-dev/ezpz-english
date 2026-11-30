@@ -1,0 +1,243 @@
+{
+  "set_id": "JOB-J04-M",
+  "lesson": "J04",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item); pass 6/8",
+  "sections": [
+    [
+      "interview",
+      "สัมภาษณ์งาน"
+    ],
+    [
+      "email",
+      "อีเมลงาน"
+    ],
+    [
+      "cv",
+      "CV และเรซูเม่"
+    ],
+    [
+      "workplace",
+      "ภาษาในที่ทำงาน"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "JOB-J04-M01",
+      "section": "email",
+      "question_type": "closing_sincerely",
+      "rule": "EM1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Yours faithfully",
+        "B": "Best wishes, mate",
+        "C": "See ya",
+        "D": "Yours sincerely"
+      },
+      "key": "D",
+      "rationale_th": "รู้ชื่อ → Yours sincerely",
+      "distractor_notes_th": {
+        "A": "ใช้เมื่อไม่รู้ชื่อ",
+        "B": "ไม่เป็นทางการ",
+        "C": "สแลง"
+      },
+      "trick_th": "ชื่อ → sincerely",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "An email that begins \"Dear Ms. Wong\" usually ends with ______."
+    },
+    {
+      "item_id": "JOB-J04-M02",
+      "section": "email",
+      "question_type": "purpose",
+      "rule": "EM3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "Hi, how are you? Long time no see.",
+        "B": "I just wanted to say something.",
+        "C": "I am writing to enquire about the internship programme.",
+        "D": "So, about that thing we talked about."
+      },
+      "key": "C",
+      "rationale_th": "บอกจุดประสงค์ทันที",
+      "distractor_notes_th": {
+        "A": "ทักทายแบบเพื่อน",
+        "B": "ไม่บอกจุดประสงค์",
+        "D": "คลุมเครือ"
+      },
+      "trick_th": "บรรทัดแรก = จุดประสงค์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which is the best first line of a formal email?"
+    },
+    {
+      "item_id": "JOB-J04-M03",
+      "section": "email",
+      "question_type": "would_appreciate",
+      "rule": "EM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "will be",
+        "B": "am",
+        "C": "would",
+        "D": "should be"
+      },
+      "key": "C",
+      "rationale_th": "I would appreciate it if you could... = สุภาพ",
+      "distractor_notes_th": {
+        "A": "ผิดโครงสร้าง",
+        "B": "ผิดโครงสร้าง",
+        "D": "ผิดโครงสร้าง"
+      },
+      "trick_th": "would appreciate it if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I ______ appreciate it if you could reply by Friday."
+    },
+    {
+      "item_id": "JOB-J04-M04",
+      "section": "email",
+      "question_type": "register_informal",
+      "rule": "EM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "I appreciate your prompt reply.",
+        "B": "Thanks a lot for getting back to me so fast!",
+        "C": "Thank you for your timely response.",
+        "D": "I am grateful for your quick response."
+      },
+      "key": "B",
+      "rationale_th": "Thanks a lot / getting back so fast = ไม่เป็นทางการ",
+      "distractor_notes_th": {
+        "A": "ทางการ",
+        "C": "ทางการ",
+        "D": "ทางการ"
+      },
+      "trick_th": "thanks a lot / get back → informal",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which sentence is informal?"
+    },
+    {
+      "item_id": "JOB-J04-M05",
+      "section": "email",
+      "question_type": "preposition",
+      "rule": "EM4",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "at",
+        "D": "by"
+      },
+      "key": "A",
+      "rationale_th": "for your reference = เพื่อใช้อ้างอิง",
+      "distractor_notes_th": {
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้",
+        "D": "ไม่ใช้"
+      },
+      "trick_th": "for your reference",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "I have attached my portfolio ______ your reference."
+    },
+    {
+      "item_id": "JOB-J04-M06",
+      "section": "email",
+      "question_type": "hesitate",
+      "rule": "EM2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "hesitate",
+        "B": "hesitating",
+        "C": "hesitant",
+        "D": "hesitation"
+      },
+      "key": "A",
+      "rationale_th": "do not + V1: do not hesitate to = อย่าลังเลที่จะ",
+      "distractor_notes_th": {
+        "B": "V-ing",
+        "C": "คุณศัพท์",
+        "D": "คำนาม"
+      },
+      "trick_th": "do not hesitate to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Please do not ______ to contact me if you need more information."
+    },
+    {
+      "item_id": "JOB-J04-M07",
+      "section": "email",
+      "question_type": "further_to",
+      "rule": "EM4",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "for",
+        "B": "with",
+        "C": "on",
+        "D": "to"
+      },
+      "key": "D",
+      "rationale_th": "Further to = ต่อจาก (ใช้ในอีเมลทางการ)",
+      "distractor_notes_th": {
+        "A": "ไม่ใช้",
+        "B": "ไม่ใช้",
+        "C": "ไม่ใช้"
+      },
+      "trick_th": "Further to",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Further ______ our conversation yesterday, here is the price list."
+    },
+    {
+      "item_id": "JOB-J04-M08",
+      "section": "email",
+      "question_type": "unprofessional",
+      "rule": "EM2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "education",
+      "options": {
+        "A": "a clear subject line",
+        "B": "emojis and slang",
+        "C": "a polite greeting",
+        "D": "a short signature"
+      },
+      "key": "B",
+      "rationale_th": "อีโมจิและสแลงไม่เหมาะกับอีเมลงาน",
+      "distractor_notes_th": {
+        "A": "ควรมี",
+        "C": "ควรมี",
+        "D": "ควรมี"
+      },
+      "trick_th": "NOT → หาสิ่งที่ไม่เป็นทางการ",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Which should NOT appear in a professional email?"
+    }
+  ]
+}

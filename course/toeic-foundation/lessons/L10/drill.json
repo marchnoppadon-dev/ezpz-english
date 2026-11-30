@@ -1,0 +1,44 @@
+{
+  "set_id": "FND-L10-D",
+  "lesson": "L10",
+  "version": 1,
+  "created": "2026-11-26",
+  "mode": "audio drill: unlimited replays, speed 1.0x or 0.8x, instant feedback",
+  "sections": [
+    {
+      "id": "pairs",
+      "title_th": "ฟังแล้วบอกแบบคำถาม",
+      "prompt_th": "ประโยคนี้เป็นแบบไหน",
+      "instructions_th": "ฟังประโยคแล้วเลือกว่าเป็นคำถามแบบไหน ถ้ารู้แบบได้เร็ว จะตัดตัวลวงได้เร็ว",
+      "items": [
+        {"id": "FND-L10-D01", "accent": "US", "text": "Would you rather meet today or tomorrow?", "answer": "ให้เลือก (or)", "other": "Yes/No"},
+        {"id": "FND-L10-D02", "accent": "UK", "text": "Did you get my message?", "answer": "Yes/No", "other": "ให้เลือก (or)"},
+        {"id": "FND-L10-D03", "accent": "AU", "text": "Why don't we take a short break?", "answer": "ข้อเสนอ", "other": "ถามเหตุผล"},
+        {"id": "FND-L10-D04", "accent": "CA", "text": "Why did the printer stop working?", "answer": "ถามเหตุผล", "other": "ข้อเสนอ"},
+        {"id": "FND-L10-D05", "accent": "US", "text": "Could you check these numbers for me?", "answer": "ขอร้อง", "other": "Yes/No"},
+        {"id": "FND-L10-D06", "accent": "UK", "text": "The new chairs arrived this morning.", "answer": "ประโยคบอกเล่า", "other": "Yes/No"},
+        {"id": "FND-L10-D07", "accent": "AU", "text": "You're coming to the dinner, aren't you?", "answer": "tag question", "other": "ให้เลือก (or)"},
+        {"id": "FND-L10-D08", "accent": "CA", "text": "Should I print it in color or black and white?", "answer": "ให้เลือก (or)", "other": "ขอร้อง"},
+        {"id": "FND-L10-D09", "accent": "US", "text": "How about meeting after lunch?", "answer": "ข้อเสนอ", "other": "ถามวิธี (How)"},
+        {"id": "FND-L10-D10", "accent": "UK", "text": "Haven't you finished the report yet?", "answer": "Yes/No (ปฏิเสธ)", "other": "ประโยคบอกเล่า"}
+      ]
+    },
+    {
+      "id": "dictation",
+      "title_th": "ฟังแล้วพิมพ์ตาม: คำตอบอ้อม",
+      "instructions_th": "ฟังคำตอบอ้อมที่เจอบ่อยใน Part 2 แล้วพิมพ์คำที่หายไป",
+      "items": [
+        {"id": "FND-L10-D11", "accent": "CA", "text": "I'm doing it right now.", "gap": "I'm doing it ______.", "answer": "right now", "note_th": "กำลังทำอยู่ (ยังไม่เสร็จ)"},
+        {"id": "FND-L10-D12", "accent": "US", "text": "It was moved to Friday.", "gap": "It was ______ to Friday.", "answer": "moved", "note_th": "ถูกเลื่อน/ย้ายไปวันศุกร์"},
+        {"id": "FND-L10-D13", "accent": "UK", "text": "Which one is cheaper?", "gap": "Which one is ______?", "answer": "cheaper", "note_th": "ถามกลับ: อันไหนถูกกว่า"},
+        {"id": "FND-L10-D14", "accent": "AU", "text": "Not yet, I'm still reviewing it.", "gap": "Not yet, I'm still ______ it.", "answer": "reviewing", "note_th": "ยัง กำลังตรวจอยู่"},
+        {"id": "FND-L10-D15", "accent": "CA", "text": "I'm in a meeting until three.", "gap": "I'm in a meeting ______ three.", "answer": "until", "note_th": "บอกเหตุผลที่ช่วยตอนนี้ไม่ได้"},
+        {"id": "FND-L10-D16", "accent": "US", "text": "Let me check my schedule.", "gap": "Let me ______ my schedule.", "answer": "check", "note_th": "ขอดูตารางก่อน"},
+        {"id": "FND-L10-D17", "accent": "UK", "text": "That would be great, thanks.", "gap": "That would be ______, thanks.", "answer": "great", "note_th": "ตอบรับข้อเสนอ"},
+        {"id": "FND-L10-D18", "accent": "AU", "text": "Whichever is easier for you.", "gap": "______ is easier for you.", "answer": "whichever", "note_th": "อันไหนก็ได้ที่สะดวก"},
+        {"id": "FND-L10-D19", "accent": "CA", "text": "I haven't decided yet.", "gap": "I haven't ______ yet.", "answer": "decided", "note_th": "ยังไม่ได้ตัดสินใจ"},
+        {"id": "FND-L10-D20", "accent": "US", "text": "Ask Ms. Park in accounting.", "gap": "______ Ms. Park in accounting.", "answer": "ask", "note_th": "โยนให้คนที่รู้"}
+      ]
+    }
+  ]
+}

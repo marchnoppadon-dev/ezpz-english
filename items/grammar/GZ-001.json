@@ -1,0 +1,1037 @@
+{
+  "set_id": "GZ-001",
+  "exam": "grammar_exit",
+  "version": 1,
+  "created": "2026-11-30",
+  "minutes": 35,
+  "pass_items": 25,
+  "note": "EZPZ Grammar Zero exit test (Z20). New items, not used in any lesson.",
+  "sections": [
+    [
+      "basics",
+      "พื้นฐานประโยค"
+    ],
+    [
+      "tense",
+      "Tense"
+    ],
+    [
+      "voice",
+      "Active / Passive"
+    ],
+    [
+      "structures",
+      "Modal / คำถาม / If"
+    ],
+    [
+      "extras",
+      "Gerund / เปรียบเทียบ / Relative / Reported"
+    ]
+  ],
+  "meta": {
+    "mode": "pass",
+    "title": "แบบทดสอบจบคอร์ส Grammar Zero",
+    "src": "gz-exit",
+    "goal": "ปูพื้นไวยากรณ์",
+    "bar": "EZPZ Grammar Zero · แบบทดสอบจบคอร์ส 35 ข้อ 35 นาที · ผ่าน 25 ข้อ",
+    "note": "ข้อสอบชุดนี้ EZPZ แต่งขึ้นใหม่ ไม่ซ้ำกับแบบฝึกในบท ผลใช้ดูว่าพื้นฐานไวยากรณ์แน่นพอจะไปคอร์สตามเป้าหมายหรือยัง",
+    "pass_head": "พื้นฐานไวยากรณ์แน่นแล้ว",
+    "pass_advice": "ไปต่อคอร์สตามเป้าหมายได้เลย: TOEIC, ก.พ., มหาวิทยาลัย หรือไปเรียนต่อ ทำแบบทดสอบวัดระดับในหน้าแรกเพื่อดูว่าควรเริ่มที่คอร์สไหน",
+    "near_head": "เกือบแน่นแล้ว",
+    "near_advice": "ทวนบทของหมวดที่ได้ % ต่ำสุดในตารางด้านล่าง 2–3 วัน แล้วทำแบบทดสอบนี้ใหม่",
+    "low_head": "ควรทวนพื้นฐานอีกรอบ",
+    "low_advice": "ทำแบบฝึกของบทในหมวดที่อ่อนอีกรอบ (ตารางด้านล่างลิงก์ไปที่บท) แล้วค่อยทำแบบทดสอบใหม่",
+    "near_from": 19,
+    "error_note": "ข้อสอบ 35 ข้อคลาดเคลื่อนได้ประมาณ ±3 ข้อ ใช้ดูความพร้อมคร่าว ๆ",
+    "lessons": {
+      "basics": "Z01, Z02, Z03",
+      "tense": "Z04, Z05, Z06, Z07, Z08, Z09, Z10",
+      "voice": "Z11, Z12",
+      "structures": "Z13, Z14, Z15",
+      "extras": "Z16, Z17, Z18, Z19"
+    }
+  },
+  "items": [
+    {
+      "item_id": "GZ-001-01",
+      "question_type": "exit_basics",
+      "difficulty_level": 1,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "My grandparents ______ in a small village.",
+      "options": {
+        "A": "lives",
+        "B": "is live",
+        "C": "living",
+        "D": "live"
+      },
+      "key": "D",
+      "rationale_th": "พหูพจน์ → V1",
+      "distractor_notes_th": {
+        "A": "my grandparents พหูพจน์",
+        "B": "is + V1 ผิด",
+        "C": "ขาด are"
+      },
+      "trick_th": "หลายคน → ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "basics",
+      "n": 1
+    },
+    {
+      "item_id": "GZ-001-02",
+      "question_type": "exit_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "The news ______ very surprising.",
+      "options": {
+        "A": "was",
+        "B": "have",
+        "C": "were",
+        "D": "are"
+      },
+      "key": "A",
+      "rationale_th": "news เป็นเอกพจน์",
+      "distractor_notes_th": {
+        "B": "ต้องมี be",
+        "C": "news นับไม่ได้ ใช้เอกพจน์",
+        "D": "news เอกพจน์"
+      },
+      "trick_th": "news / information = เอกพจน์",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "basics",
+      "n": 2
+    },
+    {
+      "item_id": "GZ-001-03",
+      "question_type": "exit_basics",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "She speaks Japanese ______.",
+      "options": {
+        "A": "fluent",
+        "B": "fluently",
+        "C": "more fluent",
+        "D": "fluency"
+      },
+      "key": "B",
+      "rationale_th": "ขยายกริยา → adverb",
+      "distractor_notes_th": {
+        "A": "ขยายกริยา speaks ต้องเป็น adverb",
+        "C": "ไม่มีการเปรียบเทียบ",
+        "D": "เป็นคำนาม"
+      },
+      "trick_th": "ขยายกริยา → -ly",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "basics",
+      "n": 3
+    },
+    {
+      "item_id": "GZ-001-04",
+      "question_type": "exit_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "I have ______ my phone. Have you seen it?",
+      "options": {
+        "A": "losed",
+        "B": "lose",
+        "C": "lost",
+        "D": "loosed"
+      },
+      "key": "C",
+      "rationale_th": "lose-lost-lost",
+      "distractor_notes_th": {
+        "A": "ไม่มีรูปนี้",
+        "B": "หลัง have ใช้ V3",
+        "D": "ไม่มีรูปนี้"
+      },
+      "trick_th": "ABB: lose lost lost",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "basics",
+      "n": 4
+    },
+    {
+      "item_id": "GZ-001-05",
+      "question_type": "exit_basics",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Every student ______ a laptop.",
+      "options": {
+        "A": "needs",
+        "B": "need",
+        "C": "needing",
+        "D": "are needing"
+      },
+      "key": "A",
+      "rationale_th": "every → เอกพจน์",
+      "distractor_notes_th": {
+        "B": "every + เอกพจน์ ต้องเติม s",
+        "C": "ขาดกริยาแท้",
+        "D": "need ไม่ใช้ ing"
+      },
+      "trick_th": "every → เติม s",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "basics",
+      "n": 5
+    },
+    {
+      "item_id": "GZ-001-06",
+      "question_type": "exit_tense",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "My mother ______ dinner right now.",
+      "options": {
+        "A": "has cooked at",
+        "B": "cooks",
+        "C": "cooked",
+        "D": "is cooking"
+      },
+      "key": "D",
+      "rationale_th": "right now → is + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "right now = กำลัง",
+        "C": "เป็นอดีต"
+      },
+      "trick_th": "now → be + ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 6
+    },
+    {
+      "item_id": "GZ-001-07",
+      "question_type": "exit_tense",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "We ______ to Hua Hin three years ago.",
+      "options": {
+        "A": "have moved",
+        "B": "move",
+        "C": "moved",
+        "D": "were move"
+      },
+      "key": "C",
+      "rationale_th": "ago → V2",
+      "distractor_notes_th": {
+        "A": "ago ใช้ V2",
+        "B": "ago เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "ago → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 7
+    },
+    {
+      "item_id": "GZ-001-08",
+      "question_type": "exit_tense",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "He ______ never eaten sushi.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "did",
+        "D": "is"
+      },
+      "key": "B",
+      "rationale_th": "has + never + V3",
+      "distractor_notes_th": {
+        "A": "he ใช้ has",
+        "C": "did + V3 ผิด",
+        "D": "is + V3 เป็น passive"
+      },
+      "trick_th": "never + V3 → has",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 8
+    },
+    {
+      "item_id": "GZ-001-09",
+      "question_type": "exit_tense",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "I ______ in this company since 2021.",
+      "options": {
+        "A": "worked",
+        "B": "have worked",
+        "C": "am working since",
+        "D": "work"
+      },
+      "key": "B",
+      "rationale_th": "since → have + V3",
+      "distractor_notes_th": {
+        "A": "ยังทำอยู่ถึงตอนนี้",
+        "C": "ผิดรูป",
+        "D": "since → Perfect"
+      },
+      "trick_th": "since → have V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 9
+    },
+    {
+      "item_id": "GZ-001-10",
+      "question_type": "exit_tense",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "While she ______, someone stole her bag.",
+      "options": {
+        "A": "has shopped",
+        "B": "shopped",
+        "C": "was shopping",
+        "D": "is shopping"
+      },
+      "key": "C",
+      "rationale_th": "while + was + V-ing",
+      "distractor_notes_th": {
+        "A": "ผิดแบบ",
+        "B": "while + เหตุการณ์ยาว",
+        "D": "stole เป็นอดีต"
+      },
+      "trick_th": "while → was + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 10
+    },
+    {
+      "item_id": "GZ-001-11",
+      "question_type": "exit_tense",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Look at the sky! It ______ snow.",
+      "options": {
+        "A": "will to",
+        "B": "goes to",
+        "C": "is going to",
+        "D": "is snowing to"
+      },
+      "key": "C",
+      "rationale_th": "เห็นหลักฐาน → going to",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "ผิดรูป",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "หลักฐาน → going to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 11
+    },
+    {
+      "item_id": "GZ-001-12",
+      "question_type": "exit_tense",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "I'll text you as soon as I ______.",
+      "options": {
+        "A": "land",
+        "B": "will land",
+        "C": "landed",
+        "D": "am land"
+      },
+      "key": "A",
+      "rationale_th": "as soon as + อนาคต → V1",
+      "distractor_notes_th": {
+        "B": "หลัง as soon as ห้าม will",
+        "C": "เป็นอดีต",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "as soon as / when → V1",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 12
+    },
+    {
+      "item_id": "GZ-001-13",
+      "question_type": "exit_tense",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "This soup ______ delicious.",
+      "options": {
+        "A": "taste",
+        "B": "is tasting",
+        "C": "tasted at",
+        "D": "tastes"
+      },
+      "key": "D",
+      "rationale_th": "taste = มีรสชาติ ไม่ใช้ ing",
+      "distractor_notes_th": {
+        "A": "this soup เอกพจน์",
+        "B": "taste (รสชาติ) ไม่ใช้ ing",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "stative → ไม่ใช้ ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 13
+    },
+    {
+      "item_id": "GZ-001-14",
+      "question_type": "exit_tense",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "When I got home, my sister ______ all the cake.",
+      "options": {
+        "A": "had eaten",
+        "B": "will eat",
+        "C": "eats",
+        "D": "has eaten"
+      },
+      "key": "A",
+      "rationale_th": "กินหมดก่อนฉันกลับถึงบ้าน → had + V3",
+      "distractor_notes_th": {
+        "B": "เป็นอนาคต",
+        "C": "เป็นปัจจุบัน",
+        "D": "got เป็นอดีต"
+      },
+      "trick_th": "เกิดก่อน → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 14
+    },
+    {
+      "item_id": "GZ-001-15",
+      "question_type": "exit_tense",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "She ______ for an hour. She's out of breath.",
+      "options": {
+        "A": "has been running",
+        "B": "ran at",
+        "C": "had been running",
+        "D": "runs"
+      },
+      "key": "A",
+      "rationale_th": "ทำต่อเนื่องมาถึงตอนนี้ → has been + V-ing",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "she's เป็นปัจจุบัน",
+        "D": "ไม่ใช่ประจำ"
+      },
+      "trick_th": "for + ผลตอนนี้ → have been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 15
+    },
+    {
+      "item_id": "GZ-001-16",
+      "question_type": "exit_tense",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "By the end of this year, I ______ 500 English words.",
+      "options": {
+        "A": "will learn at",
+        "B": "have learned",
+        "C": "learned",
+        "D": "will have learned"
+      },
+      "key": "D",
+      "rationale_th": "By + อนาคต → will have + V3",
+      "distractor_notes_th": {
+        "A": "ผิดรูป",
+        "B": "อนาคต ต้องมี will",
+        "C": "เป็นอดีต"
+      },
+      "trick_th": "By + อนาคต → will have V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 16
+    },
+    {
+      "item_id": "GZ-001-17",
+      "question_type": "exit_tense",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "At 7 p.m. tomorrow, we ______ dinner with our clients.",
+      "options": {
+        "A": "will be having",
+        "B": "will have at",
+        "C": "had",
+        "D": "have"
+      },
+      "key": "A",
+      "rationale_th": "จุดเวลาในอนาคต + กำลัง → will be + V-ing",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "เป็นอดีต",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "will be + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 17
+    },
+    {
+      "item_id": "GZ-001-18",
+      "question_type": "exit_tense",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "They ______ for two hours when the rain finally stopped.",
+      "options": {
+        "A": "have been walking",
+        "B": "had been walking",
+        "C": "are walking",
+        "D": "walk"
+      },
+      "key": "B",
+      "rationale_th": "ทำต่อเนื่องจนถึงจุดในอดีต → had been + V-ing",
+      "distractor_notes_th": {
+        "A": "stopped เป็นอดีต",
+        "C": "เป็นปัจจุบัน",
+        "D": "เป็นปัจจุบัน"
+      },
+      "trick_th": "had been + ing",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "tense",
+      "n": 18
+    },
+    {
+      "item_id": "GZ-001-19",
+      "question_type": "exit_voice",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Thai food ______ all over the world.",
+      "options": {
+        "A": "is loving",
+        "B": "is loved",
+        "C": "loved at",
+        "D": "loves"
+      },
+      "key": "B",
+      "rationale_th": "ถูกรัก → is + V3",
+      "distractor_notes_th": {
+        "A": "ความหมายผิด",
+        "C": "ผิดรูป",
+        "D": "อาหารรักเองไม่ได้"
+      },
+      "trick_th": "ทำเองไม่ได้ → be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "voice",
+      "n": 19
+    },
+    {
+      "item_id": "GZ-001-20",
+      "question_type": "exit_voice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "The thief ______ by the police yesterday.",
+      "options": {
+        "A": "was caught",
+        "B": "caught",
+        "C": "was catched",
+        "D": "is caught"
+      },
+      "key": "A",
+      "rationale_th": "อดีต + ถูกจับ → was + V3",
+      "distractor_notes_th": {
+        "B": "หัวขโมยไม่ได้เป็นผู้จับ",
+        "C": "catch-caught-caught",
+        "D": "yesterday เป็นอดีต"
+      },
+      "trick_th": "by + คน → passive",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "voice",
+      "n": 20
+    },
+    {
+      "item_id": "GZ-001-21",
+      "question_type": "exit_voice",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Your order ______ at the moment.",
+      "options": {
+        "A": "prepares",
+        "B": "has prepared",
+        "C": "is being prepared",
+        "D": "is preparing"
+      },
+      "key": "C",
+      "rationale_th": "กำลังถูกเตรียม → is being + V3",
+      "distractor_notes_th": {
+        "A": "ผิดความหมาย",
+        "B": "ผิดความหมาย",
+        "D": "ออร์เดอร์ทำตัวเองไม่ได้"
+      },
+      "trick_th": "กำลังถูกทำ → being V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "voice",
+      "n": 21
+    },
+    {
+      "item_id": "GZ-001-22",
+      "question_type": "exit_voice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "All the documents must ______ by Friday.",
+      "options": {
+        "A": "sign",
+        "B": "been signed",
+        "C": "signed",
+        "D": "be signed"
+      },
+      "key": "D",
+      "rationale_th": "must + be + V3",
+      "distractor_notes_th": {
+        "A": "เอกสารเซ็นตัวเองไม่ได้",
+        "B": "หลัง must ใช้ be",
+        "C": "หลัง must ต้องมี be"
+      },
+      "trick_th": "modal + be + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "voice",
+      "n": 22
+    },
+    {
+      "item_id": "GZ-001-23",
+      "question_type": "exit_voice",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Something strange ______ last night.",
+      "options": {
+        "A": "happened",
+        "B": "was happened",
+        "C": "has happen",
+        "D": "is happened"
+      },
+      "key": "A",
+      "rationale_th": "happen → active",
+      "distractor_notes_th": {
+        "B": "happen ทำ passive ไม่ได้",
+        "C": "ผิดรูป",
+        "D": "happen ไม่มีกรรม"
+      },
+      "trick_th": "happen ห้าม passive",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "voice",
+      "n": 23
+    },
+    {
+      "item_id": "GZ-001-24",
+      "question_type": "exit_structures",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "You ______ wear a helmet when you ride a motorbike. It's the law.",
+      "options": {
+        "A": "must",
+        "B": "might",
+        "C": "could",
+        "D": "don't have to"
+      },
+      "key": "A",
+      "rationale_th": "กฎหมาย → must",
+      "distractor_notes_th": {
+        "B": "เป็นกฎหมาย ไม่ใช่อาจจะ",
+        "C": "ไม่ใช่การขอร้อง",
+        "D": "ขัดกับกฎหมาย"
+      },
+      "trick_th": "กฎ → must",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 24
+    },
+    {
+      "item_id": "GZ-001-25",
+      "question_type": "exit_structures",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "______ your father work on weekends?",
+      "options": {
+        "A": "Is",
+        "B": "Does",
+        "C": "Do",
+        "D": "Has"
+      },
+      "key": "B",
+      "rationale_th": "ยืม Does + V1",
+      "distractor_notes_th": {
+        "A": "มีกริยาแท้ work",
+        "C": "your father เอกพจน์",
+        "D": "has + V1 ผิด"
+      },
+      "trick_th": "เอกพจน์ + กริยาแท้ → Does",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 25
+    },
+    {
+      "item_id": "GZ-001-26",
+      "question_type": "exit_structures",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "Who ______ you to the airport?",
+      "options": {
+        "A": "did drive",
+        "B": "did drove",
+        "C": "drove",
+        "D": "driving"
+      },
+      "key": "C",
+      "rationale_th": "Who เป็นประธาน → Who + V2",
+      "distractor_notes_th": {
+        "A": "ถามหาผู้ทำ ไม่ยืม did",
+        "B": "ผิดรูป",
+        "D": "ขาดกริยาแท้"
+      },
+      "trick_th": "ถามหาผู้ทำ → ไม่ยืม did",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 26
+    },
+    {
+      "item_id": "GZ-001-27",
+      "question_type": "exit_structures",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "If you ______ hungry, there's some food in the fridge.",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "will be",
+        "D": "would be"
+      },
+      "key": "A",
+      "rationale_th": "เป็นไปได้จริง → If + V1",
+      "distractor_notes_th": {
+        "B": "เป็นเรื่องจริงตอนนี้ ไม่ใช่สมมติ",
+        "C": "หลัง If ห้าม will",
+        "D": "หลัง If ห้าม would"
+      },
+      "trick_th": "หลัง If ห้าม will",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 27
+    },
+    {
+      "item_id": "GZ-001-28",
+      "question_type": "exit_structures",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "You ______ bring anything. We have everything.",
+      "options": {
+        "A": "have to",
+        "B": "don't have to",
+        "C": "must",
+        "D": "mustn't"
+      },
+      "key": "B",
+      "rationale_th": "ไม่จำเป็นต้องเอาอะไรมา",
+      "distractor_notes_th": {
+        "A": "ขัดกับ We have everything",
+        "C": "ขัดความหมาย",
+        "D": "= ห้าม ความหมายแรงเกิน"
+      },
+      "trick_th": "ไม่จำเป็น → don't have to",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 28
+    },
+    {
+      "item_id": "GZ-001-29",
+      "question_type": "exit_structures",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "If I ______ the answer, I would tell you.",
+      "options": {
+        "A": "will know",
+        "B": "would know",
+        "C": "knew",
+        "D": "know"
+      },
+      "key": "C",
+      "rationale_th": "would ↔ If + V2",
+      "distractor_notes_th": {
+        "A": "หลัง If ห้าม will",
+        "B": "หลัง If ห้าม would",
+        "D": "would → If + V2"
+      },
+      "trick_th": "would ↔ V2",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 29
+    },
+    {
+      "item_id": "GZ-001-30",
+      "question_type": "exit_structures",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "If you had asked me, I ______ you.",
+      "options": {
+        "A": "helped",
+        "B": "will help",
+        "C": "would help",
+        "D": "would have helped"
+      },
+      "key": "D",
+      "rationale_th": "had V3 ↔ would have V3",
+      "distractor_notes_th": {
+        "A": "ผิดแบบ",
+        "B": "ผิดแบบ",
+        "C": "อดีต → would have V3"
+      },
+      "trick_th": "แบบ 3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "structures",
+      "n": 30
+    },
+    {
+      "item_id": "GZ-001-31",
+      "question_type": "exit_extras",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "I'm thinking about ______ a new job.",
+      "options": {
+        "A": "to find",
+        "B": "found",
+        "C": "finding",
+        "D": "find"
+      },
+      "key": "C",
+      "rationale_th": "หลังบุพบท → V-ing",
+      "distractor_notes_th": {
+        "A": "หลังบุพบท about ใช้ V-ing",
+        "B": "หลังบุพบท about ใช้ V-ing",
+        "D": "หลังบุพบท about ใช้ V-ing"
+      },
+      "trick_th": "หลังบุพบท → V-ing",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "extras",
+      "n": 31
+    },
+    {
+      "item_id": "GZ-001-32",
+      "question_type": "exit_extras",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "They agreed ______ the meeting to Monday.",
+      "options": {
+        "A": "moved",
+        "B": "move",
+        "C": "moving",
+        "D": "to move"
+      },
+      "key": "D",
+      "rationale_th": "agree + to V1",
+      "distractor_notes_th": {
+        "A": "ต้องเป็น to V1",
+        "B": "ขาด to",
+        "C": "agree + to V1"
+      },
+      "trick_th": "agree → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "extras",
+      "n": 32
+    },
+    {
+      "item_id": "GZ-001-33",
+      "question_type": "exit_extras",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "This sofa is ______ than the old one.",
+      "options": {
+        "A": "more comfortable",
+        "B": "comfortabler",
+        "C": "most comfortable",
+        "D": "more comfortabler"
+      },
+      "key": "A",
+      "rationale_th": "คำยาว + than → more",
+      "distractor_notes_th": {
+        "B": "คำยาวใช้ more",
+        "C": "มี than ใช้ขั้นกว่า",
+        "D": "ห้ามซ้อน"
+      },
+      "trick_th": "นับพยางค์",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "extras",
+      "n": 33
+    },
+    {
+      "item_id": "GZ-001-34",
+      "question_type": "exit_extras",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "The woman ______ bag was stolen called the police.",
+      "options": {
+        "A": "which",
+        "B": "whose",
+        "C": "where",
+        "D": "who"
+      },
+      "key": "B",
+      "rationale_th": "ของ + คำนาม → whose",
+      "distractor_notes_th": {
+        "A": "ผู้หญิงเป็นคน",
+        "C": "ไม่ใช่สถานที่",
+        "D": "ตามด้วยคำนาม bag = กระเป๋าของเธอ"
+      },
+      "trick_th": "whose + คำนาม",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "extras",
+      "n": 34
+    },
+    {
+      "item_id": "GZ-001-35",
+      "question_type": "exit_extras",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": null,
+      "stem": "\"I will be there.\" → He said he ______ be there.",
+      "options": {
+        "A": "would",
+        "B": "is",
+        "C": "will",
+        "D": "can"
+      },
+      "key": "A",
+      "rationale_th": "will → would",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "said → ถอย will → would",
+        "D": "ผิดความหมาย"
+      },
+      "trick_th": "ถอย tense 1 ขั้น",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "grammar_exit",
+      "section": "extras",
+      "n": 35
+    }
+  ],
+  "sets": []
+}

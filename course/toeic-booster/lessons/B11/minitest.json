@@ -1,0 +1,286 @@
+{
+  "set_id": "BST-B11-M",
+  "lesson": "B11",
+  "part": 7,
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 8 min 0 s total (1 min per item, real Part 7 pace); pass 6/8",
+  "sets": [
+    {
+      "group_id": "BST-B11-MG1",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "email",
+          "title": "To: Sales team | From: Marcus | Subject: Sanwa Electronics",
+          "body": "Hi team,\nOur client, Sanwa Electronics, has asked us to cover the cost of shipping the replacement parts, since the original parts were damaged in our warehouse. I think this is a fair request. Please process the order today and charge the shipping to our account. Also, could someone check our stock? The warehouse may be running low on the model X2 cables.\nThanks,\nMarcus"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B11-MG1-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"cover\" in paragraph 1, line 1, is closest in meaning to",
+          "options": {
+            "A": "pay for",
+            "B": "hide",
+            "C": "report on",
+            "D": "protect"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "cover the cost = จ่ายค่าใช้จ่าย",
+          "distractor_notes_th": {
+            "B": "ซ่อน",
+            "C": "ทำข่าว",
+            "D": "ปกป้อง"
+          },
+          "trick_th": "cover the cost = pay for",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG1-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "detail",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "W4",
+          "question": "Why does Sanwa Electronics want the shipping paid?",
+          "options": {
+            "A": "It ordered extra parts",
+            "B": "The original parts were damaged",
+            "C": "It is a new client",
+            "D": "The parts arrived late"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "since the original parts were damaged in our warehouse",
+          "distractor_notes_th": {
+            "A": "ไม่ได้กล่าวถึง",
+            "C": "ไม่ได้กล่าวถึง",
+            "D": "ไม่ได้กล่าวถึง"
+          },
+          "trick_th": "since = because",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG1-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"process\" in paragraph 1, line 3, is closest in meaning to",
+          "options": {
+            "A": "change",
+            "B": "think about",
+            "C": "handle",
+            "D": "display"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "process the order = ดำเนินการคำสั่งซื้อ",
+          "distractor_notes_th": {
+            "A": "เปลี่ยน",
+            "B": "คิด",
+            "D": "แสดง"
+          },
+          "trick_th": "process an order = handle",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG1-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W2",
+          "question": "The phrase \"running low on\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "hurrying to",
+            "B": "operating",
+            "C": "selling quickly",
+            "D": "almost out of"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "ใกล้หมด",
+          "distractor_notes_th": {
+            "A": "รีบ",
+            "B": "ดำเนินการ",
+            "C": "ขายเร็ว"
+          },
+          "trick_th": "running low on = almost out of",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    },
+    {
+      "group_id": "BST-B11-MG2",
+      "passage_kind": "single",
+      "domain": "business_general",
+      "passages": [
+        {
+          "passage_type": "job_posting",
+          "title": "Assistant Store Manager – Lakeside Branch",
+          "body": "We are looking for an energetic person to help run our busy downtown store. Duties include training new staff, managing the weekly schedule, and handling customer issues. Candidates should have at least two years of retail experience. This is a full-time position with a competitive salary and generous benefits."
+        }
+      ],
+      "items": [
+        {
+          "item_id": "BST-B11-MG2-1",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 5,
+          "cefr": "B1",
+          "domain": "business_general",
+          "rule": "W3",
+          "question": "The word \"run\" in paragraph 1, line 1, is closest in meaning to",
+          "options": {
+            "A": "jog",
+            "B": "manage",
+            "C": "extend",
+            "D": "campaign"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "B",
+          "rationale_th": "help run the store = ช่วยบริหาร",
+          "distractor_notes_th": {
+            "A": "วิ่ง",
+            "C": "ขยาย",
+            "D": "ลงสมัคร (run for)"
+          },
+          "trick_th": "run + store = manage",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG2-2",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "not_true",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W4",
+          "question": "What is NOT mentioned as a duty?",
+          "options": {
+            "A": "Training staff",
+            "B": "Managing a schedule",
+            "C": "Handling customer issues",
+            "D": "Ordering stock"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "D",
+          "rationale_th": "หน้าที่ 3 อย่าง ไม่มีการสั่งสินค้า",
+          "distractor_notes_th": {
+            "A": "training new staff",
+            "B": "managing the weekly schedule",
+            "C": "handling customer issues"
+          },
+          "trick_th": "NOT → ตัดทีละตัว",
+          "trick_level": "solve",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG2-3",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 7,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"competitive\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "attractive",
+            "B": "aggressive",
+            "C": "athletic",
+            "D": "racing"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "A",
+          "rationale_th": "competitive salary = เงินเดือนที่ดี สู้ตลาดได้",
+          "distractor_notes_th": {
+            "B": "ก้าวร้าว",
+            "C": "นักกีฬา",
+            "D": "แข่ง"
+          },
+          "trick_th": "competitive salary / price = attractive",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        },
+        {
+          "item_id": "BST-B11-MG2-4",
+          "part": 7,
+          "skill": "reading",
+          "question_type": "vocabulary",
+          "difficulty_level": 6,
+          "cefr": "B2",
+          "domain": "business_general",
+          "rule": "W1",
+          "question": "The word \"generous\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "kind-hearted",
+            "B": "honest",
+            "C": "large",
+            "D": "expensive"
+          },
+          "needs_passages": [
+            1
+          ],
+          "key": "C",
+          "rationale_th": "generous benefits = สวัสดิการมาก",
+          "distractor_notes_th": {
+            "A": "ใจดี (ใช้กับคน)",
+            "B": "ซื่อสัตย์",
+            "D": "แพง"
+          },
+          "trick_th": "generous + benefits / discount = large",
+          "trick_level": "meaning",
+          "status": "draft",
+          "pool": "course"
+        }
+      ]
+    }
+  ]
+}

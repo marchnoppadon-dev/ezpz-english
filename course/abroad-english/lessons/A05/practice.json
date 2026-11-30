@@ -1,0 +1,355 @@
+{
+  "set_id": "ABR-A05-P",
+  "lesson": "A05",
+  "version": 1,
+  "created": "2026-11-28",
+  "mode": "untimed practice, explanation after each item",
+  "sections": [
+    [
+      "reading",
+      "การอ่านวิชาการ"
+    ],
+    [
+      "vocabulary",
+      "คำศัพท์วิชาการ"
+    ],
+    [
+      "listening",
+      "การฟังวิชาการ"
+    ],
+    [
+      "writing",
+      "ภาษาสำหรับเขียน"
+    ],
+    [
+      "speaking",
+      "ภาษาสำหรับพูด"
+    ]
+  ],
+  "items": [
+    {
+      "item_id": "ABR-A05-P01",
+      "section": "vocabulary",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "indicating",
+        "B": "indicate",
+        "C": "indication",
+        "D": "indicative"
+      },
+      "key": "B",
+      "rationale_th": "ประธาน (The results) + กริยา",
+      "distractor_notes_th": {
+        "A": "ไม่ใช่กริยาแท้",
+        "C": "คำนาม",
+        "D": "คุณศัพท์"
+      },
+      "trick_th": "ประธาน + ___ + that → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The results ______ that regular exercise improves memory."
+    },
+    {
+      "item_id": "ABR-A05-P02",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "evident",
+        "B": "evidently",
+        "C": "evidence",
+        "D": "evidences"
+      },
+      "key": "C",
+      "rationale_th": "strong + คำนาม (นับไม่ได้)",
+      "distractor_notes_th": {
+        "A": "คุณศัพท์",
+        "B": "กริยาวิเศษณ์",
+        "D": "evidence นับไม่ได้ ไม่เติม s"
+      },
+      "trick_th": "evidence ไม่เติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "There is strong ______ that sleep affects learning."
+    },
+    {
+      "item_id": "ABR-A05-P03",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "approve",
+        "B": "approximate",
+        "C": "appropriate",
+        "D": "approach"
+      },
+      "key": "D",
+      "rationale_th": "a new + คำนาม: approach = วิธีการ",
+      "distractor_notes_th": {
+        "A": "กริยา",
+        "B": "คุณศัพท์/กริยา",
+        "C": "คุณศัพท์"
+      },
+      "trick_th": "a new ___ → คำนาม",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Researchers used a new ______ to measure stress levels."
+    },
+    {
+      "item_id": "ABR-A05-P04",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "fact",
+        "B": "faction",
+        "C": "factor",
+        "D": "faculty"
+      },
+      "key": "C",
+      "rationale_th": "factor = ปัจจัย",
+      "distractor_notes_th": {
+        "A": "ข้อเท็จจริง",
+        "B": "กลุ่มย่อย",
+        "D": "คณะ"
+      },
+      "trick_th": "important ___ in → factor",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Diet is an important ______ in children's health."
+    },
+    {
+      "item_id": "ABR-A05-P05",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 4,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "trend",
+        "B": "tend",
+        "C": "trendy",
+        "D": "tender"
+      },
+      "key": "A",
+      "rationale_th": "an upward trend = แนวโน้มขาขึ้น",
+      "distractor_notes_th": {
+        "B": "กริยา",
+        "C": "คุณศัพท์ (ทันสมัย)",
+        "D": "นุ่ม/ประมูล"
+      },
+      "trick_th": "upward ___ → trend",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The data show a clear upward ______ in online shopping."
+    },
+    {
+      "item_id": "ABR-A05-P06",
+      "section": "vocabulary",
+      "question_type": "linker_contrast",
+      "rule": "AV3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "Therefore",
+        "B": "Moreover",
+        "C": "For example",
+        "D": "However"
+      },
+      "key": "D",
+      "rationale_th": "ประโยคหลังขัดแย้ง (ข้อดี → ข้อจำกัด)",
+      "distractor_notes_th": {
+        "A": "ผลลัพธ์",
+        "B": "เพิ่มเติมไปทางเดียวกัน",
+        "C": "ยกตัวอย่าง"
+      },
+      "trick_th": "ดี → จำกัด = However",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The study produced useful findings. ______, the sample size was small, so the results should be treated with caution."
+    },
+    {
+      "item_id": "ABR-A05-P07",
+      "section": "vocabulary",
+      "question_type": "linker_result",
+      "rule": "AV3",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "however",
+        "B": "consequently",
+        "C": "although",
+        "D": "despite"
+      },
+      "key": "B",
+      "rationale_th": "ผลที่ตามมา",
+      "distractor_notes_th": {
+        "A": "ขัดแย้ง",
+        "C": "ต้องตามด้วยประโยคและไม่ใช้หลัง ;",
+        "D": "ต้องตามด้วยคำนาม"
+      },
+      "trick_th": "; + ผล → consequently / therefore",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The new policy reduced costs; ______, more students could afford to study abroad."
+    },
+    {
+      "item_id": "ABR-A05-P08",
+      "section": "vocabulary",
+      "question_type": "hedging",
+      "rule": "AV3",
+      "difficulty_level": 6,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "appear",
+        "B": "appearing",
+        "C": "appearance",
+        "D": "apparent"
+      },
+      "key": "A",
+      "rationale_th": "appear to + V1 = ดูเหมือนจะ (hedging)",
+      "distractor_notes_th": {
+        "B": "ไม่ใช่กริยาแท้",
+        "C": "คำนาม",
+        "D": "คุณศัพท์"
+      },
+      "trick_th": "___ to support → appear",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "These results ______ to support the original hypothesis."
+    },
+    {
+      "item_id": "ABR-A05-P09",
+      "section": "vocabulary",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "significance",
+        "B": "significant",
+        "C": "signify",
+        "D": "significantly"
+      },
+      "key": "B",
+      "rationale_th": "was + adj (statistically ขยาย adj)",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "C": "กริยา",
+        "D": "กริยาวิเศษณ์"
+      },
+      "trick_th": "was + adverb + ___ → adj",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The difference between the two groups was statistically ______."
+    },
+    {
+      "item_id": "ABR-A05-P10",
+      "section": "vocabulary",
+      "question_type": "word_form",
+      "rule": "AV4",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "analysis",
+        "B": "analytical",
+        "C": "analyst",
+        "D": "analyse"
+      },
+      "key": "D",
+      "rationale_th": "need to + V1",
+      "distractor_notes_th": {
+        "A": "คำนาม",
+        "B": "คุณศัพท์",
+        "C": "นักวิเคราะห์"
+      },
+      "trick_th": "to + ___ → กริยา",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course",
+      "stem": "Before writing the report, we need to ______ the survey results carefully."
+    },
+    {
+      "item_id": "ABR-A05-P11",
+      "section": "vocabulary",
+      "question_type": "awl_noun",
+      "rule": "AV2",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "conclusion",
+        "B": "summary",
+        "C": "hypothesis",
+        "D": "reference"
+      },
+      "key": "C",
+      "rationale_th": "hypothesis = สมมติฐาน",
+      "distractor_notes_th": {
+        "A": "ข้อสรุป (หลังวิจัย)",
+        "B": "บทสรุป",
+        "D": "การอ้างอิง"
+      },
+      "trick_th": "idea + tested → hypothesis",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "A ______ is an idea that is tested through research."
+    },
+    {
+      "item_id": "ABR-A05-P12",
+      "section": "vocabulary",
+      "question_type": "awl_verb",
+      "rule": "AV1",
+      "difficulty_level": 5,
+      "cefr": "B2",
+      "domain": "education",
+      "options": {
+        "A": "establish",
+        "B": "estimate",
+        "C": "examine",
+        "D": "exclude"
+      },
+      "key": "A",
+      "rationale_th": "establish = ก่อตั้ง",
+      "distractor_notes_th": {
+        "B": "ประมาณการ",
+        "C": "ตรวจสอบ",
+        "D": "ไม่รวม"
+      },
+      "trick_th": "___ a centre → establish",
+      "trick_level": "meaning",
+      "status": "draft",
+      "pool": "course",
+      "stem": "The university aims to ______ a new research centre by 2027."
+    }
+  ]
+}

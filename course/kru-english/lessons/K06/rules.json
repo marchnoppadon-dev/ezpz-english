@@ -1,0 +1,8 @@
+{
+  "PH1": "-ed: เสียงท้าย /t/ /d/ → /ɪd/ (needed, visited) · เสียงไม่ก้อง (p k f s ʃ tʃ) → /t/ · เสียงก้อง/สระ → /d/",
+  "PH2": "-s/-es: เสียงท้าย s z ʃ tʃ dʒ → /ɪz/ (watches, buses) · ไม่ก้อง (p t k f θ) → /s/ · ก้อง/สระ → /z/",
+  "PH3": "stress: คำนาม/คุณศัพท์ 2 พยางค์มักหนักหน้า กริยามักหนักหลัง (PREsent / preSENT) · -tion -ic -ity หนักพยางค์ก่อนหน้า",
+  "PH4": "เสียง: minimal pair ต่างกัน 1 เสียงตำแหน่งเดียวกัน · th ไม่ก้อง /θ/ (think) กับ ก้อง /ð/ (this) · silent letters (k in knowledge)",
+  "MO1": "หน่วยคำ: free (teach) / bound (-er, -s, un-) · inflectional (-s, -ed, -ing ไม่เปลี่ยนชนิดคำ) / derivational (-ness, un- สร้างคำใหม่)",
+  "LI1": "สาขาภาษาศาสตร์: phonetics/phonology (เสียง) · morphology (หน่วยคำ) · syntax (ประโยค) · semantics (ความหมาย) · pragmatics (ความหมายในบริบท)"
+}

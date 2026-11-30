@@ -1,0 +1,234 @@
+{
+  "set_id": "GZ-Z19-M",
+  "lesson": "Z19",
+  "part": 5,
+  "version": 1,
+  "created": "2026-11-30",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item); pass 6/8",
+  "items": [
+    {
+      "item_id": "GZ-Z19-M01",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "\"We are ready.\" → They said they ______ ready.",
+      "options": {
+        "A": "have been",
+        "B": "are",
+        "C": "were",
+        "D": "was"
+      },
+      "key": "C",
+      "rationale_th": "are → were",
+      "distractor_notes_th": {
+        "A": "ถอย are → were",
+        "B": "ถอย are → were",
+        "D": "they ใช้ were"
+      },
+      "trick_th": "ถอย 1 ขั้น",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M02",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R2",
+      "stem": "Ken ______ us a funny story.",
+      "options": {
+        "A": "said",
+        "B": "spoke",
+        "C": "talked",
+        "D": "told"
+      },
+      "key": "D",
+      "rationale_th": "tell + คน",
+      "distractor_notes_th": {
+        "A": "say ไม่ตามด้วยคน",
+        "B": "ผิดความหมาย",
+        "C": "ผิดรูป"
+      },
+      "trick_th": "มีคน → tell",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M03",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 2,
+      "cefr": "A1",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "\"I want a coffee.\" → She said she ______ a coffee.",
+      "options": {
+        "A": "had wanted",
+        "B": "wanted",
+        "C": "wants",
+        "D": "want"
+      },
+      "key": "B",
+      "rationale_th": "want → wanted",
+      "distractor_notes_th": {
+        "A": "ถอยแค่ 1 ขั้น",
+        "C": "ถอย V1 → V2",
+        "D": "ต้องถอย"
+      },
+      "trick_th": "V1 → V2",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M04",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "He asked me ______ I spoke English.",
+      "options": {
+        "A": "that",
+        "B": "do",
+        "C": "what",
+        "D": "if"
+      },
+      "key": "D",
+      "rationale_th": "Yes/No → if",
+      "distractor_notes_th": {
+        "A": "คำถาม Yes/No ใช้ if",
+        "B": "ผิดรูป",
+        "C": "ไม่ใช่ Wh-"
+      },
+      "trick_th": "asked if",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M05",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R5",
+      "stem": "The doctor told him ______ more water.",
+      "options": {
+        "A": "to drink",
+        "B": "drinks",
+        "C": "drink",
+        "D": "drinking"
+      },
+      "key": "A",
+      "rationale_th": "told + คน + to V1",
+      "distractor_notes_th": {
+        "B": "ผิดรูป",
+        "C": "ขาด to",
+        "D": "ผิดรูป"
+      },
+      "trick_th": "คำแนะนำ/คำสั่ง → to V1",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M06",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R1",
+      "stem": "\"I bought a car.\" → He said he ______ a car.",
+      "options": {
+        "A": "had bought",
+        "B": "bought",
+        "C": "buys",
+        "D": "has bought"
+      },
+      "key": "A",
+      "rationale_th": "V2 → had V3",
+      "distractor_notes_th": {
+        "B": "ถอย V2 → had V3",
+        "C": "ผิดทิศ",
+        "D": "ถอยเป็น had"
+      },
+      "trick_th": "V2 → had V3",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M07",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R3",
+      "stem": "\"I'm busy now.\" → She said she was busy ______.",
+      "options": {
+        "A": "tomorrow",
+        "B": "now",
+        "C": "then",
+        "D": "today"
+      },
+      "key": "C",
+      "rationale_th": "now → then",
+      "distractor_notes_th": {
+        "A": "ผิดความหมาย",
+        "B": "เปลี่ยน now → then",
+        "D": "ผิดความหมาย"
+      },
+      "trick_th": "now → then",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GZ-Z19-M08",
+      "part": 5,
+      "skill": "grammar",
+      "question_type": "reported_speech",
+      "difficulty_level": 4,
+      "cefr": "A2",
+      "domain": "daily_life",
+      "rule": "R4",
+      "stem": "She asked me where I ______ the night before.",
+      "options": {
+        "A": "did go",
+        "B": "had been",
+        "C": "have been",
+        "D": "was I"
+      },
+      "key": "B",
+      "rationale_th": "ประโยคบอกเล่า + ถอย tense",
+      "distractor_notes_th": {
+        "A": "ไม่มี did",
+        "C": "ต้องถอยเป็น had",
+        "D": "ไม่สลับตำแหน่ง"
+      },
+      "trick_th": "คำถามรายงาน = บอกเล่า + ถอย",
+      "trick_level": "narrow",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}

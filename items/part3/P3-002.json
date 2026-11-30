@@ -1,0 +1,301 @@
+{
+ "set_id": "P3-002",
+ "part": 3,
+ "version": 1,
+ "created": "2026-11-27",
+ "note": "EZPZ TOEIC short test (40 items). Not used by the placement test, the course or the Full Mock.",
+ "audio": {
+  "start_number": 9,
+  "gap_after_question_sec": 8,
+  "gap_after_graphic_question_sec": 12
+ },
+ "conversations": [
+  {
+   "conv_id": "P3-002-C01",
+   "domain": "purchasing_orders",
+   "speakers": [
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "US"
+    },
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "W",
+     "text": "Hi, this is Laura Chen from Pinewood Accounting. We ordered twenty boxes of printer paper from your store last week, but only ten arrived this morning."
+    },
+    {
+     "speaker": "M",
+     "text": "I'm sorry about that, Ms. Chen. Let me check your order. It looks like the rest was out of stock at our warehouse. It should be ready to ship on Friday."
+    },
+    {
+     "speaker": "W",
+     "text": "Friday is too late. We have to print our clients' tax reports on Wednesday."
+    },
+    {
+     "speaker": "M",
+     "text": "I understand. Our downtown branch has some in stock. If you can pick it up there today, I'll take ten percent off your order."
+    },
+    {
+     "speaker": "W",
+     "text": "That works. I'll send someone over this afternoon."
+    }
+   ],
+   "graphic": null,
+   "items": [
+    {
+     "item_id": "P3-002-01",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "reason_problem",
+     "question": "What problem does the woman report?",
+     "difficulty_level": 4,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "options": {
+      "A": "A printer is not working.",
+      "B": "A delivery was damaged.",
+      "C": "She was charged the wrong price.",
+      "D": "Part of an order did not arrive."
+     },
+     "key": "D",
+     "distractor_types": {
+      "A": "repeated_word",
+      "B": "association",
+      "C": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้หญิงสั่งกระดาษ 20 กล่องแต่ได้มาแค่ 10 กล่อง = ของมาไม่ครบ",
+     "distractor_notes_th": {
+      "A": "มีคำว่า printer แต่เป็นกระดาษพิมพ์ ไม่ใช่เครื่องเสีย",
+      "B": "เป็นปัญหาการส่งของเหมือนกัน แต่ไม่ได้พูดว่าของเสียหาย",
+      "C": "ไม่มีการพูดถึงราคาผิด"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P3-002-02",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "detail",
+     "question": "According to the woman, what will happen on Wednesday?",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "options": {
+      "A": "A shipment will arrive.",
+      "B": "Some reports will be printed.",
+      "C": "A warehouse will reopen.",
+      "D": "Her company will move offices."
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "wrong_time",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้หญิงบอกว่า We have to print our clients' tax reports on Wednesday",
+     "distractor_notes_th": {
+      "A": "ของที่เหลือจะพร้อมส่งวันศุกร์ ไม่ใช่วันพุธ",
+      "C": "มีคำว่า warehouse แต่ไม่ได้พูดว่าจะเปิดใหม่",
+      "D": "ไม่มีการพูดถึงการย้ายออฟฟิศ"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P3-002-03",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "next_action",
+     "question": "What will the woman most likely do this afternoon?",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "purchasing_orders",
+     "options": {
+      "A": "Send an employee to a store",
+      "B": "Cancel her order",
+      "C": "Visit a client",
+      "D": "Pay for express shipping"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "contradiction",
+      "C": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้หญิงพูดว่า I'll send someone over this afternoon = จะส่งพนักงานไปรับของที่สาขา",
+     "distractor_notes_th": {
+      "B": "เธอตกลงไปรับของ ไม่ได้ยกเลิก",
+      "C": "มีคำว่า clients แต่ไม่ได้จะไปพบลูกค้า",
+      "D": "ไม่มีการพูดถึงการจ่ายค่าส่งด่วน"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    }
+   ]
+  },
+  {
+   "conv_id": "P3-002-C02",
+   "domain": "office_meetings",
+   "speakers": [
+    {
+     "label": "M",
+     "gender": "M",
+     "accent": "UK"
+    },
+    {
+     "label": "W",
+     "gender": "F",
+     "accent": "CA"
+    }
+   ],
+   "script": [
+    {
+     "speaker": "M",
+     "text": "Jessica, have you booked a room at the Riverside Hotel for next month's sales training?"
+    },
+    {
+     "speaker": "W",
+     "text": "Not yet. I've got their list of meeting rooms right here. How many people did you say are coming?"
+    },
+    {
+     "speaker": "M",
+     "text": "Eighteen have confirmed, and I don't expect more than that. The budget is tight this year, so let's not pay for space we don't need."
+    },
+    {
+     "speaker": "W",
+     "text": "Then we should take the smallest room that still fits everyone. I'll call the hotel this afternoon. Should I ask about lunch, too?"
+    },
+    {
+     "speaker": "M",
+     "text": "Yes, please. Find out whether they can provide sandwiches for the group."
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Riverside Hotel: Meeting Rooms",
+    "columns": [
+     "Room",
+     "Seats"
+    ],
+    "rows": [
+     [
+      "Maple Room",
+      "12"
+     ],
+     [
+      "Cedar Room",
+      "20"
+     ],
+     [
+      "Oak Room",
+      "35"
+     ],
+     [
+      "Pine Room",
+      "50"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "item_id": "P3-002-04",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "gist",
+     "question": "What are the speakers mainly discussing?",
+     "difficulty_level": 3,
+     "cefr": "A2",
+     "domain": "office_meetings",
+     "options": {
+      "A": "A hotel renovation",
+      "B": "A product launch",
+      "C": "A training session",
+      "D": "A job interview"
+     },
+     "key": "C",
+     "distractor_types": {
+      "A": "repeated_word",
+      "B": "association",
+      "D": "not_in_stimulus"
+     },
+     "rationale_th": "ผู้ชายถามเรื่องจองห้องสำหรับ next month's sales training = กำลังเตรียมงานอบรม",
+     "distractor_notes_th": {
+      "A": "มีคำว่า hotel แต่ไม่ได้พูดถึงการปรับปรุงโรงแรม",
+      "B": "เกี่ยวกับฝ่ายขายแต่ไม่ได้พูดถึงการเปิดตัวสินค้า",
+      "D": "ไม่มีการสัมภาษณ์งาน"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P3-002-05",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "graphic",
+     "question": "Look at the graphic. Which room will the woman most likely book?",
+     "difficulty_level": 6,
+     "cefr": "B2",
+     "domain": "office_meetings",
+     "options": {
+      "A": "Maple Room",
+      "B": "Cedar Room",
+      "C": "Oak Room",
+      "D": "Pine Room"
+     },
+     "key": "B",
+     "distractor_types": {
+      "A": "too_narrow",
+      "C": "too_broad",
+      "D": "too_broad"
+     },
+     "rationale_th": "มีคน 18 คน และจะเลือกห้องที่เล็กที่สุดที่ยังจุคนได้ทั้งหมด ห้องที่มี 20 ที่นั่งคือ Cedar Room",
+     "distractor_notes_th": {
+      "A": "12 ที่นั่ง ไม่พอสำหรับ 18 คน",
+      "C": "จุได้ แต่ใหญ่เกินไปและเปลืองงบ",
+      "D": "ใหญ่ที่สุด ขัดกับที่บอกว่างบจำกัด"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    },
+    {
+     "item_id": "P3-002-06",
+     "part": 3,
+     "skill": "listening",
+     "question_type": "suggestion_request",
+     "question": "What does the man ask the woman to do?",
+     "difficulty_level": 5,
+     "cefr": "B1",
+     "domain": "office_meetings",
+     "options": {
+      "A": "Find out about lunch options",
+      "B": "Send a list of attendees",
+      "C": "Confirm the training budget",
+      "D": "Book hotel rooms for guests"
+     },
+     "key": "A",
+     "distractor_types": {
+      "B": "association",
+      "C": "repeated_word",
+      "D": "association"
+     },
+     "rationale_th": "ผู้ชายขอให้ถามโรงแรมว่ามีแซนด์วิชให้กลุ่มได้ไหม = สอบถามเรื่องอาหารกลางวัน",
+     "distractor_notes_th": {
+      "B": "พูดถึงจำนวนคน แต่ไม่ได้ขอรายชื่อ",
+      "C": "มีคำว่า budget แต่ไม่ได้ขอให้ยืนยันงบ",
+      "D": "จองห้องประชุม ไม่ใช่ห้องพัก"
+     },
+     "status": "draft",
+     "pool": "free_short"
+    }
+   ]
+  }
+ ]
+}

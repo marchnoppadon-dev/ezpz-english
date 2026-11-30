@@ -1,0 +1,187 @@
+{
+  "set_id": "FND-L06-D",
+  "engine": "edge-tts (prototype)",
+  "rate": "-5%",
+  "items": [
+    {
+      "id": "FND-L06-D01",
+      "voice": "en-US-EmmaNeural",
+      "text": "The meeting has been postponed until Friday.",
+      "file": "FND-L06-D01.mp3",
+      "slow_file": "FND-L06-D01_slow.mp3",
+      "sec": 2.86,
+      "slow_sec": 3.54
+    },
+    {
+      "id": "FND-L06-D02",
+      "voice": "en-GB-RyanNeural",
+      "text": "Please keep your receipt for the refund.",
+      "file": "FND-L06-D02.mp3",
+      "slow_file": "FND-L06-D02_slow.mp3",
+      "sec": 3.1,
+      "slow_sec": 3.84
+    },
+    {
+      "id": "FND-L06-D03",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Could you forward this email to the sales team?",
+      "file": "FND-L06-D03.mp3",
+      "slow_file": "FND-L06-D03_slow.mp3",
+      "sec": 3.65,
+      "slow_sec": 4.53
+    },
+    {
+      "id": "FND-L06-D04",
+      "voice": "en-CA-LiamNeural",
+      "text": "The manager approved my travel request.",
+      "file": "FND-L06-D04.mp3",
+      "slow_file": "FND-L06-D04_slow.mp3",
+      "sec": 3.24,
+      "slow_sec": 4.02
+    },
+    {
+      "id": "FND-L06-D05",
+      "voice": "en-US-EmmaNeural",
+      "text": "Here is the agenda for tomorrow's meeting.",
+      "file": "FND-L06-D05.mp3",
+      "slow_file": "FND-L06-D05_slow.mp3",
+      "sec": 2.45,
+      "slow_sec": 3.03
+    },
+    {
+      "id": "FND-L06-D06",
+      "voice": "en-GB-RyanNeural",
+      "text": "The copier on this floor is out of order.",
+      "file": "FND-L06-D06.mp3",
+      "slow_file": "FND-L06-D06_slow.mp3",
+      "sec": 3.24,
+      "slow_sec": 4.02
+    },
+    {
+      "id": "FND-L06-D07",
+      "voice": "en-AU-NatashaNeural",
+      "text": "Ms. Ito will chair the budget meeting.",
+      "file": "FND-L06-D07.mp3",
+      "slow_file": "FND-L06-D07_slow.mp3",
+      "sec": 3.5,
+      "slow_sec": 4.35
+    },
+    {
+      "id": "FND-L06-D08",
+      "voice": "en-CA-LiamNeural",
+      "text": "Please confirm your appointment by phone.",
+      "file": "FND-L06-D08.mp3",
+      "slow_file": "FND-L06-D08_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    },
+    {
+      "id": "FND-L06-D09",
+      "voice": "en-US-EmmaNeural",
+      "text": "Your travel costs will be reimbursed next month.",
+      "file": "FND-L06-D09.mp3",
+      "slow_file": "FND-L06-D09_slow.mp3",
+      "sec": 3.26,
+      "slow_sec": 4.05
+    },
+    {
+      "id": "FND-L06-D10",
+      "voice": "en-GB-RyanNeural",
+      "text": "Mr. Chan took the minutes during the meeting.",
+      "file": "FND-L06-D10.mp3",
+      "slow_file": "FND-L06-D10_slow.mp3",
+      "sec": 3.38,
+      "slow_sec": 4.2
+    },
+    {
+      "id": "FND-L06-D11",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Please fill in this form before your interview.",
+      "file": "FND-L06-D11.mp3",
+      "slow_file": "FND-L06-D11_slow.mp3",
+      "sec": 3.58,
+      "slow_sec": 4.44
+    },
+    {
+      "id": "FND-L06-D12",
+      "voice": "en-US-AndrewNeural",
+      "text": "I'd like to book a meeting room for Monday.",
+      "file": "FND-L06-D12.mp3",
+      "slow_file": "FND-L06-D12_slow.mp3",
+      "sec": 2.35,
+      "slow_sec": 2.91
+    },
+    {
+      "id": "FND-L06-D13",
+      "voice": "en-GB-SoniaNeural",
+      "text": "We need to meet the deadline this week.",
+      "file": "FND-L06-D13.mp3",
+      "slow_file": "FND-L06-D13_slow.mp3",
+      "sec": 2.71,
+      "slow_sec": 3.36
+    },
+    {
+      "id": "FND-L06-D14",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Please sign in at the front desk.",
+      "file": "FND-L06-D14.mp3",
+      "slow_file": "FND-L06-D14_slow.mp3",
+      "sec": 2.33,
+      "slow_sec": 2.88
+    },
+    {
+      "id": "FND-L06-D15",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Visitors must show their ID badges.",
+      "file": "FND-L06-D15.mp3",
+      "slow_file": "FND-L06-D15_slow.mp3",
+      "sec": 3.58,
+      "slow_sec": 4.44
+    },
+    {
+      "id": "FND-L06-D16",
+      "voice": "en-US-AndrewNeural",
+      "text": "Please submit the report by Friday.",
+      "file": "FND-L06-D16.mp3",
+      "slow_file": "FND-L06-D16_slow.mp3",
+      "sec": 2.4,
+      "slow_sec": 2.97
+    },
+    {
+      "id": "FND-L06-D17",
+      "voice": "en-GB-SoniaNeural",
+      "text": "The elevator is closed for maintenance.",
+      "file": "FND-L06-D17.mp3",
+      "slow_file": "FND-L06-D17_slow.mp3",
+      "sec": 3.12,
+      "slow_sec": 3.87
+    },
+    {
+      "id": "FND-L06-D18",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "text": "Could you refill the paper tray?",
+      "file": "FND-L06-D18.mp3",
+      "slow_file": "FND-L06-D18_slow.mp3",
+      "sec": 2.3,
+      "slow_sec": 2.85
+    },
+    {
+      "id": "FND-L06-D19",
+      "voice": "en-CA-ClaraNeural",
+      "text": "Please turn off your phones during the presentation.",
+      "file": "FND-L06-D19.mp3",
+      "slow_file": "FND-L06-D19_slow.mp3",
+      "sec": 3.67,
+      "slow_sec": 4.56
+    },
+    {
+      "id": "FND-L06-D20",
+      "voice": "en-US-AndrewNeural",
+      "text": "The new employee orientation starts at nine.",
+      "file": "FND-L06-D20.mp3",
+      "slow_file": "FND-L06-D20_slow.mp3",
+      "sec": 2.9,
+      "slow_sec": 3.6
+    }
+  ]
+}

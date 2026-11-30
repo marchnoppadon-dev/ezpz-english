@@ -1,0 +1,225 @@
+{
+  "set_id": "GOV-G04-M",
+  "lesson": "G04",
+  "version": 1,
+  "created": "2026-11-27",
+  "mode": "timed: 8 items, 6 min 0 s total (45 s per item, the ก.พ. pace); pass 6/8",
+  "items": [
+    {
+      "item_id": "GOV-G04-M01",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "The quality of public services ______ improved a lot.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
+      },
+      "key": "A",
+      "rationale_th": "ประธานจริงคือ The quality (เอกพจน์) ส่วน of public services เป็นวลีคั่น จึงใช้ has",
+      "distractor_notes_th": {
+        "B": "have ผันตาม services ซึ่งอยู่ในวลีคั่น",
+        "C": "are เป็นพหูพจน์",
+        "D": "were เป็นพหูพจน์"
+      },
+      "trick_th": "ตัด of public services ออก เหลือ The quality → เอกพจน์ → has",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M02",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV1",
+      "difficulty_level": 3,
+      "cefr": "A2",
+      "domain": "civil_service",
+      "stem": "Visitors ______ to show their ID cards at the gate.",
+      "options": {
+        "A": "ask",
+        "B": "asking",
+        "C": "are asked",
+        "D": "have asked"
+      },
+      "key": "C",
+      "rationale_th": "ผู้มาติดต่อถูกขอให้แสดงบัตร (ไม่ได้ขอเอง) จึงใช้ passive are asked",
+      "distractor_notes_th": {
+        "A": "active แปลว่าผู้มาติดต่อเป็นผู้ขอ",
+        "B": "V-ing อย่างเดียวเป็นกริยาแท้ไม่ได้",
+        "D": "active present perfect ความหมายผิด"
+      },
+      "trick_th": "ประธานถูกกระทำ + to + กริยา → be + V3 + to (are asked to)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M03",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Every officer ______ a performance review once a year.",
+      "options": {
+        "A": "receive",
+        "B": "are receiving",
+        "C": "have received",
+        "D": "receives"
+      },
+      "key": "D",
+      "rationale_th": "Every + คำนามเอกพจน์ ใช้กริยาเอกพจน์ และ once a year เป็นเรื่องประจำ จึงใช้ receives",
+      "distractor_notes_th": {
+        "A": "ไม่เติม s ใช้กับพหูพจน์",
+        "B": "are เป็นพหูพจน์",
+        "C": "have เป็นพหูพจน์"
+      },
+      "trick_th": "Every → เอกพจน์ → กริยาเติม s",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M04",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV3",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Smoking ______ in all government buildings.",
+      "options": {
+        "A": "is not allowing",
+        "B": "is not allowed",
+        "C": "does not allow",
+        "D": "not allowed"
+      },
+      "key": "B",
+      "rationale_th": "การสูบบุหรี่ไม่ได้รับอนุญาต (ถูกห้าม) จึงใช้ passive is not allowed",
+      "distractor_notes_th": {
+        "A": "active continuous การสูบบุหรี่อนุญาตเองไม่ได้",
+        "C": "active แปลว่าการสูบบุหรี่ไม่อนุญาต",
+        "D": "ขาด be"
+      },
+      "trick_th": "ประกาศห้าม / กฎระเบียบ → be (not) + V3 (is not allowed / is prohibited)",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M05",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV2",
+      "difficulty_level": 4,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "Neither the director nor the staff ______ satisfied with the new schedule.",
+      "options": {
+        "A": "is",
+        "B": "was",
+        "C": "are",
+        "D": "has"
+      },
+      "key": "C",
+      "rationale_th": "neither...nor ให้กริยาตามคำนามที่ใกล้ที่สุด คือ the staff ซึ่งในประโยคนี้หมายถึงพนักงานหลายคน: are",
+      "distractor_notes_th": {
+        "A": "is ผันตาม the director ซึ่งอยู่ไกลช่อง",
+        "B": "was เป็นเอกพจน์และเป็นอดีต",
+        "D": "has ใช้กับ satisfied ไม่ได้"
+      },
+      "trick_th": "neither...nor → ดูคำติดช่อง (the staff = พนักงานหลายคน) → are",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M06",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV2",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The meeting room ______ at the moment, so we will meet in the lobby.",
+      "options": {
+        "A": "is being cleaned",
+        "B": "is cleaning",
+        "C": "cleans",
+        "D": "has cleaned"
+      },
+      "key": "A",
+      "rationale_th": "at the moment = กำลังเกิดอยู่ และห้องถูกทำความสะอาด จึงใช้ passive continuous is being cleaned",
+      "distractor_notes_th": {
+        "B": "active แปลว่าห้องทำความสะอาดเอง",
+        "C": "active และเป็นเรื่องประจำ ขัดกับ at the moment",
+        "D": "active present perfect"
+      },
+      "trick_th": "at the moment → is/are being + หลังช่องไม่มีกรรม → is being + V3",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M07",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "SV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The documents on the director's desk ______ signed yesterday.",
+      "options": {
+        "A": "was",
+        "B": "is",
+        "C": "has been",
+        "D": "were"
+      },
+      "key": "D",
+      "rationale_th": "ประธานจริงคือ The documents (พหูพจน์) ส่วน on the director's desk เป็นวลีคั่น yesterday บอกอดีต จึงใช้ were",
+      "distractor_notes_th": {
+        "A": "was ผันตาม desk ซึ่งอยู่ในวลีคั่น",
+        "B": "is เป็นปัจจุบันและเป็นเอกพจน์",
+        "C": "has been ใช้กับ yesterday ไม่ได้"
+      },
+      "trick_th": "ตัด on the director's desk ออก เหลือ The documents → พหูพจน์ + yesterday → were",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    },
+    {
+      "item_id": "GOV-G04-M08",
+      "section": "grammar",
+      "question_type": "agreement_passive",
+      "rule": "PV1",
+      "difficulty_level": 5,
+      "cefr": "B1",
+      "domain": "civil_service",
+      "stem": "The project, which ______ by the ministry in 2022, is now complete.",
+      "options": {
+        "A": "funded",
+        "B": "was funded",
+        "C": "has funded",
+        "D": "funds"
+      },
+      "key": "B",
+      "rationale_th": "โครงการถูกให้ทุน (มี by the ministry) และ in 2022 เป็นอดีต จึงใช้ was funded",
+      "distractor_notes_th": {
+        "A": "active แปลว่าโครงการให้ทุนเอง",
+        "C": "active และ present perfect ใช้กับ in 2022 ไม่ได้",
+        "D": "active และเป็นปัจจุบัน"
+      },
+      "trick_th": "which ___ by... → passive + in 2022 → was + V3 ไม่ต้องสนใจ is now complete ที่อยู่อีกประโยค",
+      "trick_level": "solve",
+      "status": "draft",
+      "pool": "course"
+    }
+  ]
+}
