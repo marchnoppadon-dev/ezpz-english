@@ -710,7 +710,7 @@
         "C": "grammar",
         "D": "grammar"
       },
-      "rationale_th": "someone else = เจ้าอื่น",
+      "rationale_th": "ซัพพลายเออร์ 2 เจ้าส่งไม่ทัน จึงต้องหาเจ้าอื่น someone else = คนอื่น/เจ้าอื่น ใช้กับ looking for ได้ความหมายถูก",
       "distractor_notes_th": {
         "B": "ขัดกับ looking for",
         "C": "ใช้กับการกระทำต่อกัน",
@@ -740,7 +740,7 @@
         "B": "word_form",
         "D": "word_form"
       },
-      "rationale_th": "become + คุณศัพท์",
+      "rationale_th": "become เป็นกริยาที่ตามด้วยคุณศัพท์ (become popular = กลายเป็นที่นิยม) increasingly เป็น adverb ขยาย popular อีกที",
       "distractor_notes_th": {
         "A": "คำนาม",
         "B": "กริยาวิเศษณ์",
@@ -800,7 +800,7 @@
         "C": "meaning",
         "D": "meaning"
       },
-      "rationale_th": "in excess of = เกิน",
+      "rationale_th": "in excess of = เกิน/มากกว่า ค่าใช้จ่ายที่เกิน 5,000 ดอลลาร์ต้องให้หัวหน้าแผนกอนุมัติ ตัวเลือกอื่นความหมายไม่เข้ากับตัวเลข",
       "distractor_notes_th": {
         "A": "ในนามของ",
         "C": "แม้ว่า",
@@ -860,7 +860,7 @@
         "C": "word_form",
         "D": "word_form"
       },
-      "rationale_th": "make + กรรม + คุณศัพท์",
+      "rationale_th": "โครงสร้าง make + กรรม + คุณศัพท์ (make deliveries reliable = ทำให้การส่งของเชื่อถือได้) far more ขยายคุณศัพท์ จึงตอบ reliable",
       "distractor_notes_th": {
         "B": "กริยาวิเศษณ์",
         "C": "คำนาม",
@@ -890,7 +890,7 @@
         "B": "meaning",
         "D": "meaning"
       },
-      "rationale_th": "revise a menu = ปรับเมนู",
+      "rationale_th": "revise = ปรับปรุง/แก้ไข ร้านปรับเมนูทุกฤดูเพื่อใช้วัตถุดิบท้องถิ่น ความหมายเข้ากับ every season",
       "distractor_notes_th": {
         "A": "กลับด้าน",
         "B": "เริ่มใหม่",

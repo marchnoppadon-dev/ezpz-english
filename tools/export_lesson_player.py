@@ -141,10 +141,13 @@ def strip_explanations(o):
     return o
 
 
-def export_mock(assets, sets=MOCK_SETS, name="mock", prefix="MOCK", reading_minutes=75, reading_tip=None):
+def export_mock(assets, sets=MOCK_SETS, name="mock", prefix="MOCK", reading_minutes=75, reading_tip=None, explained=True):
     """A full-format test -> player/<name>.json. L24 Full Mock uses the 200-item trial test; the short test
     uses SHORT_SETS. Listening uses each Part's continuous exam track (copied as audio/<prefix>-P<n>.mp3);
-    per-item and per-conversation clips are not shipped."""
+    per-item and per-conversation clips are not shipped.
+    explained: the course Full Mocks (mock, bmock) keep explanations: members get the detailed answer key
+    (REQUIREMENTS: สมาชิก = เฉลยละเอียด). tools/build_site.py strips mock.json for the free page, and phase 2 serves
+    mock/bmock only from site-private/. The free short test is exported with explained=False."""
     scratch = {"photos": set(), "audio": []}  # item/conversation clips land here and are dropped
     out, n = {"listening": [], "reading": []}, 1
     for rel in sets:
@@ -175,7 +178,7 @@ def export_mock(assets, sets=MOCK_SETS, name="mock", prefix="MOCK", reading_minu
     if reading_tip:
         out["reading_tip"] = reading_tip
     out["total"] = n - 1
-    if not FREE_TESTS_EXPLAINED:
+    if not (explained or FREE_TESTS_EXPLAINED):
         strip_explanations(out)
     (OUT / f"{name}.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     return {"file": f"{name}.json", "items": n - 1,
@@ -381,7 +384,7 @@ def main():
     bst_syllabus = json.loads((BOOSTER / "syllabus.json").read_text(encoding="utf-8"))
     bst_content = build_lessons(BOOSTER, bst_syllabus, assets)
     write_bundle(bst_syllabus, bst_content, "booster.json")
-    export_mock(assets, SHORT_SETS, "short", "SHORT", 16, "งบเวลา Part 5 3 นาที, Part 6 2 นาที, Part 7 11 นาที")
+    export_mock(assets, SHORT_SETS, "short", "SHORT", 16, "งบเวลา Part 5 3 นาที, Part 6 2 นาที, Part 7 11 นาที", explained=False)
     export_kp()
     export_kp("uni/UT-001", "tgat.json")
     export_kp("uni/UA-002", "alevel.json")

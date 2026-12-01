@@ -23,7 +23,7 @@
         "B": "wrong_q_type",
         "C": "association"
       },
-      "rationale_th": "Where → สถานที่",
+      "rationale_th": "คำถามขึ้นต้นด้วย Where จึงต้องตอบเป็นสถานที่ (A) บอกว่าตลับหมึกเก็บไว้ในห้องเก็บของชั้น 2 ตรงคำถามพอดี",
       "distractor_notes_th": {
         "B": "Yes/No ตอบ Where ไม่ได้",
         "C": "เกี่ยวกับการพิมพ์แต่ไม่ใช่สถานที่"
@@ -113,7 +113,7 @@
         "A": "wrong_q_type",
         "B": "wrong_q_type"
       },
-      "rationale_th": "Who → บุคคล",
+      "rationale_th": "คำถามขึ้นต้นด้วย Who จึงต้องตอบเป็นคน (C) บอกชื่อคนสัมภาษณ์ คือ Ms. Chen จากฝ่ายขาย",
       "distractor_notes_th": {
         "A": "ตอบเวลา/สถานที่",
         "B": "Yes/No ตอบ Who ไม่ได้"
@@ -173,7 +173,7 @@
         "A": "repeated_word",
         "B": "wrong_q_type"
       },
-      "rationale_th": "Why → เหตุผล",
+      "rationale_th": "คำถามขึ้นต้นด้วย Why จึงต้องตอบเป็นเหตุผล (C) บอกว่าผู้อำนวยการมีนัดชนกัน ประชุมจึงต้องเลื่อน",
       "distractor_notes_th": {
         "A": "moved ซ้ำแต่พูดถึงห้อง",
         "B": "Yes/No ตอบ Why ไม่ได้"
@@ -203,7 +203,7 @@
         "A": "sound_alike",
         "C": "repeated_word"
       },
-      "rationale_th": "ขอความช่วยเหลือ → ตอบรับ",
+      "rationale_th": "Could you help me...? เป็นการขอความช่วยเหลือ คำตอบที่เหมาะคือการตอบรับ (B) Sure ว่าง่ายหลังพักเที่ยง",
       "distractor_notes_th": {
         "A": "project เสียงคล้าย projector",
         "C": "set up ซ้ำแต่ผิดกาล"
@@ -293,7 +293,7 @@
         "B": "association",
         "C": "wrong_q_type"
       },
-      "rationale_th": "What time → เวลา",
+      "rationale_th": "What time ถามเวลาเริ่มงาน (A) บอกเวลาที่แน่นอน คือประมาณ 9 โมง ส่วน (C) เป็นระยะเวลา ไม่ใช่เวลาเริ่ม",
       "distractor_notes_th": {
         "B": "เกี่ยวกับคนไข้แต่ไม่ตอบ",
         "C": "ตอบระยะเวลา"
@@ -353,7 +353,7 @@
         "A": "wrong_q_type",
         "C": "repeated_word"
       },
-      "rationale_th": "ตอบอ้อม: เสนอล็อบบี้",
+      "rationale_th": "คำถาม Where ถามว่าควรจัดประชุมที่ไหน (B) ไม่ได้ตอบตรงๆ แต่เสนอทางเลือกว่าล็อบบี้มีที่กว้าง ซึ่งเป็นการตอบอ้อมที่ใช้ได้",
       "distractor_notes_th": {
         "A": "ตอบความถี่",
         "C": "tenant ซ้ำ"
@@ -383,7 +383,7 @@
         "B": "repeated_word",
         "C": "repeated_word"
       },
-      "rationale_th": "ยังไม่ตัดสินใจ = ตอบอ้อม",
+      "rationale_th": "ถามว่าจะไปคอนเสิร์ตไหม (A) ตอบว่ายังไม่ได้ตัดสินใจ ไม่ใช่ใช่หรือไม่ใช่ แต่ตอบคำถามได้จริง เป็นการตอบอ้อมที่ TOEIC ชอบใช้เป็นคำตอบ",
       "distractor_notes_th": {
         "B": "concert ซ้ำแต่ผิดกาล",
         "C": "Yes แต่ไม่ได้ตอบว่าจะไป"
@@ -413,7 +413,7 @@
         "A": "wrong_q_type",
         "C": "sound_alike"
       },
-      "rationale_th": "When → เวลา",
+      "rationale_th": "When ถามเวลา (B) บอกว่าจะได้เครื่องภายในวันศุกร์ ตอบตรงคำถาม",
       "distractor_notes_th": {
         "A": "Yes/No ตอบ When ไม่ได้",
         "C": "replace เสียงคล้าย replacement"
@@ -563,7 +563,7 @@
         "B": "repeated_word",
         "C": "sound_alike"
       },
-      "rationale_th": "ยืนยันข้อมูล",
+      "rationale_th": "ประโยคบอกข่าวว่า Maria จะย้ายไปสำนักงานสิงคโปร์ (A) ยืนยันข่าวและเพิ่มข้อมูลว่าเธอเริ่มงานที่นั่นเดือนหน้า",
       "distractor_notes_th": {
         "B": "office ซ้ำ",
         "C": "move เสียงใกล้ moving"
@@ -593,7 +593,7 @@
         "A": "association",
         "B": "repeated_word"
       },
-      "rationale_th": "ตอบอ้อม: กำลังโทรยืนยัน",
+      "rationale_th": "คำถามท้าย haven't you? ถามว่ายืนยันออเดอร์อาหารแล้วใช่ไหม (C) ตอบอ้อมว่ากำลังโทรหาร้านอยู่ตอนนี้ แปลว่ายังไม่ได้ยืนยัน แต่กำลังทำ",
       "distractor_notes_th": {
         "A": "เกี่ยวกับอาหารแต่ผิดกาล",
         "B": "order ซ้ำ"
@@ -623,7 +623,7 @@
         "A": "repeated_word",
         "B": "wrong_q_type"
       },
-      "rationale_th": "Why → เหตุผล",
+      "rationale_th": "Why ถามเหตุผลที่เว็บช้า (C) ให้เหตุผลว่าทีม IT กำลังอัปเดตเซิร์ฟเวอร์",
       "distractor_notes_th": {
         "A": "load ซ้ำ",
         "B": "Yes ตอบ Why ไม่ได้"
@@ -743,7 +743,7 @@
         "B": "repeated_word",
         "C": "repeated_word"
       },
-      "rationale_th": "เปิดเฉพาะเหตุฉุกเฉิน",
+      "rationale_th": "ถามว่าคลินิกเปิดวันหยุดนักขัตฤกษ์ไหม (A) ตอบว่าเปิดเฉพาะกรณีฉุกเฉิน ไม่ได้ตอบ Yes/No แต่ให้ข้อมูลที่ถามตรงๆ",
       "distractor_notes_th": {
         "B": "public ซ้ำ",
         "C": "open ซ้ำคนละความหมาย"

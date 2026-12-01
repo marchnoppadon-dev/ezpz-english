@@ -101,7 +101,7 @@
             "C": "contradiction",
             "D": "not_in_stimulus"
           },
-          "rationale_th": "Please call me back",
+          "rationale_th": "ท้ายข้อความผู้พูดบอกว่า Please call me back at 555-0190 คือขอให้ผู้ฟังโทรกลับไปบอกว่าจะเลือกแบบไหน",
           "distractor_notes_th": {
             "A": "มารับได้เฉพาะวันธรรมดา",
             "C": "ร้านคืนเงินให้แล้ว",
@@ -370,7 +370,7 @@
             "B": "mentioned_not_answer",
             "D": "not_in_stimulus"
           },
-          "rationale_th": "Easy Move ขนย้ายของ",
+          "rationale_th": "โฆษณาเริ่มด้วย Moving to a new home or office? และบอกว่าทีมงานแพ็ก ขนย้าย และแกะของให้ จึงเป็นบริการขนย้าย (C)",
           "distractor_notes_th": {
             "A": "ประกอบเฟอร์นิเจอร์เป็นบริการเสริม",
             "B": "มีประกันแต่ไม่ใช่บริษัทประกัน",

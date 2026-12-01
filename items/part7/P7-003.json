@@ -192,7 +192,7 @@
             "C": "mentioned_not_answer",
             "D": "mentioned_not_answer"
           },
-          "rationale_th": "ไม่มีสระว่ายน้ำในโฆษณา",
+          "rationale_th": "ข้อความกล่าวถึงระเบียง ยิม และเครื่องซักผ้า แต่ไม่มีสระว่ายน้ำ ข้อ NOT ให้หาสิ่งที่ไม่ได้อยู่ในโฆษณา จึงตอบ (B)",
           "distractor_notes_th": {
             "A": "มีระเบียง",
             "C": "มียิม",
@@ -225,7 +225,7 @@
             "C": "contradiction",
             "D": "meaning"
           },
-          "rationale_th": "Minimum lease: 12 months",
+          "rationale_th": "โฆษณาบอกว่า Minimum lease: 12 months ต้องเช่าอย่างน้อย 1 ปี คนที่สนใจจึงต้องเป็นคนที่อยากเช่าระยะยาว (A)",
           "distractor_notes_th": {
             "B": "สัญญาขั้นต่ำ 12 เดือน",
             "C": "เป็นอพาร์ตเมนต์ ไม่ใช่บ้าน",
@@ -531,7 +531,7 @@
             "B": "meaning",
             "D": "meaning"
           },
-          "rationale_th": "cut costs = ลดค่าใช้จ่าย",
+          "rationale_th": "cut storage costs by about 30 percent = ลดค่าเก็บข้อมูลลงราว 30% cut ในที่นี้จึงหมายถึง reduce (ลด)",
           "distractor_notes_th": {
             "A": "แบ่ง",
             "B": "เอาออก",
@@ -790,7 +790,7 @@
             "B": "mentioned_not_answer",
             "D": "mentioned_not_answer"
           },
-          "rationale_th": "ไม่มีราคา",
+          "rationale_th": "จดหมายบอกเวลาตรวจ (90 นาที) วิธีจอง (ออนไลน์/โทร) และนัดเช้าตั้งแต่ 7 โมง แต่ไม่ได้บอกราคา จึงตอบ (C)",
           "distractor_notes_th": {
             "A": "90 minutes",
             "B": "online / phone",
@@ -983,7 +983,7 @@
             "B": "not_in_stimulus",
             "D": "not_in_stimulus"
           },
-          "rationale_th": "starting March 2",
+          "rationale_th": "ประกาศบอกว่า Classes run for eight weeks, starting March 2 คลาสเริ่ม 2 มีนาคม ส่วน 1 กุมภาพันธ์เป็นวันเปิดลงทะเบียน",
           "distractor_notes_th": {
             "A": "วันเปิดลงทะเบียน",
             "B": "ไม่ได้กล่าวถึง",
@@ -1016,7 +1016,7 @@
             "B": "contradiction",
             "D": "contradiction"
           },
-          "rationale_th": "Mondays and Wednesdays",
+          "rationale_th": "Yoga for Seniors เรียน Mondays and Wednesdays คือสัปดาห์ละ 2 วัน คลาสอื่นเรียนสัปดาห์ละวันเดียว",
           "distractor_notes_th": {
             "A": "วันอังคารวันเดียว",
             "B": "วันเสาร์วันเดียว",
@@ -1049,7 +1049,7 @@
             "C": "not_in_stimulus",
             "D": "contradiction"
           },
-          "rationale_th": "(ingredients included)",
+          "rationale_th": "ราคาคลาสทำอาหารไทยเขียนว่า $150 (ingredients included) แปลว่าค่าเรียนรวมค่าวัตถุดิบแล้ว (A)",
           "distractor_notes_th": {
             "B": "ไม่ได้กล่าวถึง",
             "C": "ไม่ได้กล่าวถึง",
@@ -1082,7 +1082,7 @@
             "C": "mentioned_not_answer",
             "D": "mentioned_not_answer"
           },
-          "rationale_th": "ไม่ได้บอกวันปิดลงทะเบียน",
+          "rationale_th": "ประกาศบอกวันเปิดลงทะเบียน (1 ก.พ.) และวิธีลงทะเบียน (ออนไลน์หรือที่เคาน์เตอร์) แต่ไม่ได้บอกวันปิด ข้อ (B) ที่ว่าปิด 1 มี.ค. จึงไม่มีในประกาศ",
           "distractor_notes_th": {
             "A": "Register online",
             "C": "or at the front desk",
@@ -1167,7 +1167,7 @@
             "B": "not_in_stimulus",
             "C": "mentioned_not_answer"
           },
-          "rationale_th": "Please bring a laptop",
+          "rationale_th": "อีเมลบอกว่า Please bring a laptop เพราะห้องประชุมไม่มีคอมพิวเตอร์ให้ผู้สมัคร จึงตอบ (D)",
           "distractor_notes_th": {
             "A": "ไม่ได้กล่าวถึง",
             "B": "ไม่ได้กล่าวถึง",
@@ -1386,7 +1386,7 @@
             "C": "mentioned_not_answer",
             "D": "contradiction"
           },
-          "rationale_th": "35 แขก ≥ 30 → ส่งฟรี",
+          "rationale_th": "ต้องอ่าน 2 ข้อความ: ร้านบอกว่าออเดอร์ 30 คนขึ้นไปส่งฟรี และ Ms. Ortiz บอกว่ามีแขก 35 คน จึงได้ส่งฟรี (B)",
           "distractor_notes_th": {
             "A": "ไม่ได้กล่าวถึง",
             "C": "ฝ่ายการเงินจัดการค่าใช้จ่าย",
@@ -1453,7 +1453,7 @@
             "C": "mentioned_not_answer",
             "D": "mentioned_not_answer"
           },
-          "rationale_th": "ไม่ได้บอกชื่อบริษัท",
+          "rationale_th": "อีเมลบอกจำนวนแขก (35) ที่อยู่ (18 King Street) และเวลา (12:30) แต่ไม่ได้บอกชื่อบริษัท จึงตอบ (A)",
           "distractor_notes_th": {
             "B": "35 guests",
             "C": "18 King Street",
@@ -1834,7 +1834,7 @@
             "C": "mentioned_not_answer",
             "D": "mentioned_not_answer"
           },
-          "rationale_th": "ไม่มีเบอร์โทรผู้รับ",
+          "rationale_th": "ใบส่งของมีที่อยู่ผู้ส่ง ประเภทบริการ (Express) และคำแนะนำพิเศษ แต่ไม่มีเบอร์โทรของผู้รับ จึงตอบ (A)",
           "distractor_notes_th": {
             "B": "22 Silom Road",
             "C": "Express",
