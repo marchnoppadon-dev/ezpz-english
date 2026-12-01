@@ -7,11 +7,14 @@ site/            public, world-readable (deploy with Cloudflare Pages; functions
   test/          the phase-1 free-test page, identical (built by tools/build_site.py into this folder)
   course/        the lesson page in PHASE 2 mode (window.EZPZ_PHASE2): course hub, every course map,
                  FREE lessons only (free_preview in the syllabus) + the free tests; audio/photos those use
+  org/           phase 3 company page (mockup/org.html): employees join with a code, take the placement assessment,
+                 see their level + achievements; company admins see the dashboard. Data only via /api/org/* and /api/assess/*
   _routes.json   only /api/* runs Functions; _headers = basic security headers
 site-private/    MEMBER-ONLY (upload to the R2 bucket, never to Pages, never commit)
   <bundle>.json  member lessons of each course bundle ({"content": {...}}) and the full mocks (mock, bmock, abmock)
   media/         audio/photos used only by member content; their paths are rewritten to /api/content/<bundle>/...
   manifest.json  which media files each bundle may serve
+  assess/        phase 3 placement-assessment bank with keys + its listening clips (tools/build_assessment_bank.py)
 Bundles and prices: config/catalog.json. The page fetches member bundles from /api/content/<bundle> after login.
 """
 import contextlib
@@ -25,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build_site  # noqa: E402  (phase-1 builder: reused with another output folder)
+import build_assessment_bank  # noqa: E402  (phase 3: site-private/assess/)
 from export_lesson_player import strip_explanations  # noqa: E402
 
 PLAYER = ROOT / "player"
@@ -148,6 +152,8 @@ def main():
         (COURSE / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(PLAYER / rel, COURSE / rel)
     course_page(catalog, info)
+    (SITE / "org").mkdir()
+    (SITE / "org" / "index.html").write_text(build_site.page((ROOT / "mockup" / "org.html").read_text(encoding="utf-8")), encoding="utf-8")
 
     # 4) write private files; media only members use move behind /api/content/<bundle>/...
     manifest = {"bundles": {}}
@@ -166,10 +172,13 @@ def main():
         (PRIVATE / "media" / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(PLAYER / rel, PRIVATE / "media" / rel)
     (PRIVATE / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    build_assessment_bank.main()  # after site/ exists: it leaves out every item already public there
+    bank = json.loads((PRIVATE / "assess" / "bank.json").read_text(encoding="utf-8"))
+    strings([[it["q"] for it in bank["items"]], [p["body"] for p in bank["passages"].values()]], member_strings)
 
     # 5) leak checks: no member bundle file, no member lesson, no member-only text anywhere in site/
     names = {p.name for p in SITE.rglob("*.json")}
-    assert not {"bmock.json", "abmock.json"} & names, "full mock shipped publicly"
+    assert not {"bmock.json", "abmock.json", "bank.json"} & names, "full mock / assessment bank shipped publicly"
     assert not (COURSE / "mock.json").exists(), "mock.json must not be public on the course page"
     for name in public:
         d = json.loads((COURSE / name).read_text(encoding="utf-8"))

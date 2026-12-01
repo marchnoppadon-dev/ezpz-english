@@ -1,6 +1,7 @@
 {
-  "_note": "Phase 2 course catalog. price = baht per course (null = not on sale yet: pages show 'สมัครสมาชิก · เร็วๆ นี้' and /api/checkout refuses). access_days = null means lifetime access (owner to decide). bundles = player/*.json files of the course; the public part (lesson list + free lessons) goes to site/course/, the rest to site-private/ and is served by /api/content/<bundle> to members only.",
+  "_note": "line_oa = LINE Official Account add-friend link (e.g. https://lin.ee/xxxx); when set, member panels show 'สั่งซื้อทาง LINE' (manual sales with one-time codes, DEPLOY-PHASE2.md). Phase 2 course catalog. price = baht per course (null = not on sale yet: pages show 'สมัครสมาชิก · เร็วๆ นี้' and /api/checkout refuses). access_days = null means lifetime access (owner to decide). bundles = player/*.json files of the course; the public part (lesson list + free lessons) goes to site/course/, the rest to site-private/ and is served by /api/content/<bundle> to members only.",
   "currency": "THB",
+  "line_oa": "",
   "courses": [
     { "id": "toeic-foundation", "title_th": "TOEIC Foundation", "hash": "#map", "bundles": ["course", "mock"], "price": null, "access_days": null },
     { "id": "toeic-starter", "title_th": "EZPZ Starter (ก่อน TOEIC)", "hash": "#starter", "bundles": ["starter"], "price": null, "access_days": null },

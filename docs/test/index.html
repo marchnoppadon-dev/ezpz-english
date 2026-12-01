@@ -302,7 +302,14 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   };
   let progress = store.get("ezpz-fnd-progress", {});
   const saveProgress = () => store.set("ezpz-fnd-progress", progress);
-  const markDone = (lid, step, extra) => { progress[lid] = progress[lid] || {}; progress[lid][step] = extra ?? true; saveProgress(); };
+  const markDone = (lid, step, extra) => { progress[lid] = progress[lid] || {}; progress[lid][step] = extra ?? true; saveProgress(); syncProgress(lid, step, extra); };
+  // Phase 3: company members also send lesson steps to /api/progress (company dashboard + achievements). Others: browser only.
+  function syncProgress(lid, step, extra) {
+    if (!PHASE2 || !ME.org || ME.org.role !== "member" || !ME.org.consent || !DATA || !DATA.phase2) return;
+    const done = stepsOf(lid).filter(([k]) => k !== "locked").every(([k]) => isStepDone(lid, k));
+    const v = extra && typeof extra === "object" ? JSON.parse(JSON.stringify(extra, (k, x) => (k === "parts" ? undefined : x))) : true;
+    api("/api/progress", { course: DATA.phase2.course, lesson: lid, steps: { [step]: v }, complete: done }).catch(() => null);
+  }
   // Part 5 items answered wrong anywhere in the course (id -> lesson); L23's review set starts with these.
   const REVIEW_LESSON = "L23";
   let wrongBank = store.get("ezpz-fnd-wrong", {});
@@ -395,7 +402,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   // the lesson lists + free lessons; member lessons (DATA.phase2.member) and full mocks come from /api/content/<bundle> after login.
   // Without the flag (artifact pages, phase 1) none of this runs.
   const P2 = TEST_ONLY ? null : window.EZPZ_PHASE2 || null, PHASE2 = !!P2;
-  let ME = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false };
+  let ME = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false, org: null, sales: {}, profile: null };
   const isMember = (D, id) => PHASE2 && !!D && !!D.phase2 && D.phase2.member.includes(id);
   const dataURL = (f) => PHASE2 && P2.private.includes(f) ? "/api/content/" + f.replace(/\.json$/, "") : f;
   const homeHash = () => TEST_ONLY ? "#tests" : DATA === GOV ? "#gov" : DATA === UNI ? "#uni" : DATA === STR ? "#starter" : DATA === BST ? "#booster" : DATA === KRU ? "#kru" : DATA === JOB ? "#job" : DATA === ABR ? "#abroad" : DATA === GRM ? "#grammar" : "#map";
@@ -418,6 +425,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
   function route() {
     stopAudio(); clearTimers();
     const h = location.hash.replace("#", "");
+    if (PHASE2 && ME.user && !ME.profile && !profileSkipped()) return renderProfile();
     if (PHASE2 && (h === "" || h === "courses")) return renderCourseHub();
     if (TEST_ONLY) {
       const r = { short: renderShort, kp: renderKP, tgat: renderTGAT, alevel: renderALevel, krutest: renderKru, abroadtest: renderAbroadTest, mock200: renderMock200 }[h];
@@ -1645,7 +1653,9 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
     .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || r.status), { status: r.status, body: j }); return j; });
   const owns = (course) => ME.entitlements.includes(course) || ME.entitlements.includes("all");
   const priceOf = (course) => (ME.catalog[course] || {}).price ?? null;
-  const NO_API = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false };
+  const NO_API = { user: null, entitlements: [], auth: [], pay: null, catalog: {}, dev: false, org: null, sales: {}, profile: null };
+  // Analytics hook for a future Google Ads / GA4 tag (none is loaded yet: needs the owner's tag id + a cookie-consent banner).
+  const track = (event, params) => { try { (window.dataLayer = window.dataLayer || []).push({ event, ...params }); } catch { /* ignore */ } };
   function refreshMe() {
     return api("/api/me").then((j) => { ME = Object.assign({}, NO_API, j); })
       .catch(() => { ME = NO_API; }) // no API (plain static host): member lessons just say "เร็วๆ นี้"
@@ -1660,7 +1670,8 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
       bar.append(box, el("style", null, "#acct .btn{white-space:nowrap}@media (max-width:560px){#acct .who,.top .logo small,.top .wrap>a.btn{display:none}}"));
     }
     box.replaceChildren(ME.user
-      ? [el("span", { class: "muted who", style: "font-size:.85rem" }, ME.user.display),
+      ? [ME.org ? el("a", { class: "btn small ghost", href: "/org/" }, ME.org.role === "admin" ? "แดชบอร์ดองค์กร" : "องค์กรของฉัน") : null,
+        el("span", { class: "muted who", style: "font-size:.85rem" }, ME.user.display),
         el("button", { class: "btn small ghost", type: "button", onclick: () => api("/api/auth/logout", {}).catch(() => null).then(refreshMe).then(route) }, "ออกจากระบบ")]
       : ME.auth.length ? el("button", { class: "btn small", type: "button", onclick: renderLogin }, "เข้าสู่ระบบ") : null);
   }
@@ -1692,6 +1703,38 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
         mailBased.length ? el("div", { class: "row" }, email, ...mailBased.map((a) => el("button", { class: "btn", type: "button", onclick: () => start(a) }, a === "dev" ? "[DEV] เข้าสู่ระบบทันที" : "ส่งลิงก์เข้าสู่ระบบ"))) : null,
         ME.auth.includes("line") ? el("button", { class: "btn mint", type: "button", onclick: () => start("line") }, "เข้าสู่ระบบด้วย LINE") : null,
         ME.auth.length ? null : el("p", null, "ระบบสมาชิกเปิดเร็วๆ นี้"), msg));
+    if (ME.auth.includes("google")) $app.querySelector(".fb").prepend(el("button", { class: "btn", type: "button", onclick: () => start("google") }, "เข้าสู่ระบบด้วย Google (Gmail)"));
+    window.scrollTo(0, 0);
+  }
+  // Sign-up profile, asked once after the first login (owner's choice, 1 Dec 2026). Skippable for this visit.
+  const profileSkipped = () => { try { return sessionStorage.getItem("ezpz-profile-skip") === "1"; } catch { return true; } };
+  const GOALS = [["toeic", "สอบ TOEIC"], ["uni", "สอบเข้ามหาวิทยาลัย (TGAT / A-Level)"], ["gov", "สอบราชการ / ก.พ."], ["kru", "สอบครูผู้ช่วย"],
+    ["abroad", "เรียนต่อต่างประเทศ"], ["job", "สมัครงาน"], ["speak", "พูดให้คล่อง"], ["basics", "ปูพื้นฐานใหม่"]];
+  const GOAL_HASH = { toeic: "#map", uni: "#uni", gov: "#gov", kru: "#kru", abroad: "#abroad", job: "#job", speak: "#starter", basics: "#grammar" };
+  function renderProfile() {
+    const sel = (opts, first) => el("select", { style: "padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit" },
+      el("option", { value: "" }, first), opts.map(([v, t]) => el("option", { value: v }, t)));
+    const goal = sel(GOALS, "เลือกเป้าหมาย"), level = sel([["beginner", "เริ่มจากศูนย์"], ["basic", "พื้นฐาน"], ["middle", "กลางๆ"], ["good", "ค่อนข้างดี"]], "ไม่ระบุ");
+    const heard = sel([["google", "Google"], ["facebook", "Facebook"], ["tiktok", "TikTok"], ["line", "LINE"], ["friend", "เพื่อนแนะนำ"], ["other", "อื่นๆ"]], "ไม่ระบุ");
+    const month = el("input", { type: "month", style: "padding:9px;border:1px solid var(--line);border-radius:10px;font:inherit" });
+    const mkt = el("input", { type: "checkbox", id: "mkt" }), msg = el("p", { class: "muted" });
+    const back = location.hash && location.hash !== "#courses" ? location.hash : null;
+    const done = (g) => { if (back) route(); else location.hash = GOAL_HASH[g] || "#courses"; };
+    const save = () => {
+      if (!goal.value) { msg.textContent = "เลือกเป้าหมายก่อน"; return; }
+      msg.textContent = "กำลังบันทึก…";
+      api("/api/profile", { goal: goal.value, level: level.value, heard_from: heard.value, exam_month: month.value, marketing_consent: mkt.checked })
+        .then(() => { track("ezpz_profile", { goal: goal.value }); return refreshMe(); }).then(() => done(goal.value))
+        .catch(() => { msg.textContent = "บันทึกไม่สำเร็จ ลองอีกครั้ง"; });
+    };
+    const lab = (t, x) => el("label", { style: "display:grid;gap:4px;font-weight:500" }, t, x);
+    $app.replaceChildren(el("section", { class: "hero" }, el("h1", null, "ยินดีต้อนรับ"), el("p", null, "บอกเป้าหมายสั้นๆ เพื่อให้เราแนะนำคอร์สและบทเรียนที่เหมาะกับคุณ")),
+      el("div", { class: "fb", style: "display:grid;gap:12px;max-width:520px" },
+        lab("เป้าหมายหลักของคุณ", goal), lab("ภาษาอังกฤษตอนนี้ (ประเมินเอง)", level), lab("จะสอบเดือนไหน (ถ้ามี)", month), lab("รู้จัก EZPZ จากที่ไหน", heard),
+        el("label", { for: "mkt", style: "display:flex;align-items:flex-start;gap:8px" }, mkt,
+          el("span", null, "รับข่าวสาร โปรโมชัน และเคล็ดลับเตรียมสอบทางอีเมล (ไม่บังคับ ยกเลิกได้ทุกเมื่อ) · ", el("a", { href: "../privacy.html" }, "นโยบายความเป็นส่วนตัว"))),
+        el("div", { class: "row" }, el("button", { class: "btn", type: "button", onclick: save }, "บันทึก"),
+          el("button", { class: "btn small ghost", type: "button", onclick: () => { try { sessionStorage.setItem("ezpz-profile-skip", "1"); } catch { /* ignore */ } route(); } }, "ข้ามไปก่อน")), msg));
     window.scrollTo(0, 0);
   }
   function memberPanel(course) {
@@ -1703,15 +1746,32 @@ footer { border-top: 1px solid var(--line); background: var(--surface); padding-
         .then((j) => { if (j.redirect) location.href = j.redirect; else if (j.qr) msg.replaceChildren(el("img", { src: j.qr, alt: "QR PromptPay", style: "max-width:240px;display:block" }), "สแกนจ่ายแล้วรีเฟรชหน้านี้"); else refreshMe().then(route); })
         .catch((e) => { msg.textContent = e.status === 401 ? "เข้าสู่ระบบก่อน" : "ยังซื้อไม่ได้ตอนนี้ ลองใหม่ภายหลัง"; });
     };
+    const LINE = ME.sales && ME.sales.line;
+    const canPay = price != null && ME.auth.length && ME.pay;
+    // Manual sales (owner's choice before a payment provider): buy in the LINE OA chat, get a one-time code, type it here.
+    const code = el("input", { placeholder: "EZPZ-XXXXX-XXXXX", autocapitalize: "characters", maxlength: "20",
+      style: "padding:9px;border:1px solid var(--line);border-radius:10px;font:inherit;min-width:0;flex:1;max-width:240px" });
+    const RERR = { "unknown code": "ไม่พบรหัสนี้ ตรวจอีกครั้ง", "code already used": "รหัสนี้ถูกใช้ไปแล้ว", "code expired": "รหัสนี้หมดอายุแล้ว ติดต่อแอดมิน",
+      "too many tries": "ใส่รหัสผิดหลายครั้ง ลองใหม่ในอีก 1 ชั่วโมง" };
+    const redeem = () => {
+      msg.textContent = "กำลังตรวจรหัส…";
+      api("/api/redeem", { code: code.value })
+        .then((j) => { track("ezpz_redeem", { course: j.course }); msg.textContent = "เปิดคอร์สแล้ว"; return refreshMe().then(route); })
+        .catch((e) => { msg.textContent = e.status === 401 ? "เข้าสู่ระบบก่อน แล้วใส่รหัสอีกครั้ง" : RERR[e.message] || "ใช้รหัสไม่สำเร็จ ลองอีกครั้ง"; });
+    };
     return el("div", { class: "fb lockbox" }, el("h4", null, "🔒 บทนี้สำหรับสมาชิก"),
       el("p", null, "สมาชิกเรียนคอร์สนี้ได้ครบทุกบท พร้อมข้อสอบเสมือนจริงจับเวลา และเฉลยละเอียดทุกข้อ (ทำไมข้อที่ถูกถึงถูก ทำไมตัวเลือกอื่นผิด และทริคทำข้อสอบเร็ว)"),
       el("div", { class: "row" },
-        price == null || !ME.auth.length || !ME.pay ? soon()
-          : !ME.user ? el("button", { class: "btn", type: "button", onclick: renderLogin }, `เข้าสู่ระบบเพื่อสมัคร ฿${price.toLocaleString()}`)
-          : el("button", { class: "btn", type: "button", onclick: () => buy(ME.pay) }, `สมัครสมาชิก ฿${price.toLocaleString()}`),
+        LINE ? el("a", { class: "btn mint", href: LINE, target: "_blank", rel: "noopener", onclick: () => track("ezpz_line_click", { course }) }, "สั่งซื้อทาง LINE")
+          : !canPay ? soon() : null,
+        canPay ? (!ME.user ? el("button", { class: "btn", type: "button", onclick: renderLogin }, `เข้าสู่ระบบเพื่อสมัคร ฿${price.toLocaleString()}`)
+          : el("button", { class: "btn", type: "button", onclick: () => buy(ME.pay) }, `สมัครสมาชิก ฿${price.toLocaleString()}`)) : null,
         !ME.user && ME.auth.length ? el("button", { class: "btn small ghost", type: "button", onclick: renderLogin }, "เข้าสู่ระบบ") : null,
         ME.dev && ME.user ? el("button", { class: "btn small sun", type: "button", onclick: () => buy("dev") }, "[DEV] ทดลองซื้อ (ไม่เสียเงิน)") : null,
-        el("a", { class: "btn small ghost", href: homeHash() }, "ดูบทเรียนฟรี")), msg);
+        el("a", { class: "btn small ghost", href: homeHash() }, "ดูบทเรียนฟรี")),
+      ME.auth.length ? el("div", { class: "row", style: "margin-top:10px" }, el("span", { class: "muted" }, "มีรหัสคอร์สแล้ว?"), code,
+        ME.user ? el("button", { class: "btn small", type: "button", onclick: redeem }, "ใช้รหัส")
+          : el("button", { class: "btn small ghost", type: "button", onclick: renderLogin }, "เข้าสู่ระบบก่อนใช้รหัส")) : null, msg);
   }
   const loading = {};
   function loadMember(D) {

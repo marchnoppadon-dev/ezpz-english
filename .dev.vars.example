@@ -4,3 +4,5 @@ SESSION_SECRET=dev-only-secret-change-me-0123456789abcdef
 # Member files for local tests: serve site-private/ with
 #   python -m http.server 8797 --bind 127.0.0.1 --directory site-private
 DEV_PRIVATE_URL=http://127.0.0.1:8797
+# Phase 3: owner token for /api/admin/org (creates companies after payment). Production: npx wrangler pages secret put ADMIN_TOKEN
+ADMIN_TOKEN=dev-only-admin-token-change-me-0123456789

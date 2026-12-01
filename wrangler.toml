@@ -8,7 +8,7 @@ compatibility_date = "2025-06-01"
 
 [vars]
 PUBLIC_ORIGIN = "https://ezpzenglish.xyz"
-AUTH_PROVIDERS = ""   # e.g. "email,line" once their keys are set
+AUTH_PROVIDERS = ""   # e.g. "google" (owner's choice) or "google,email,line" once their keys are set
 PAY_PROVIDER = ""     # "omise" or "stripe" once its keys are set
 
 [[d1_databases]]

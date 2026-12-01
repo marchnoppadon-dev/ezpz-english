@@ -1,11 +1,13 @@
 {
   "name": "ezpz-english",
   "private": true,
+  "type": "module",
   "description": "Phase 2 tooling only (Cloudflare Pages Functions in functions/). The site itself is built by Python scripts in tools/.",
   "scripts": {
     "db:local": "wrangler d1 execute ezpz --local --file db/schema.sql",
     "dev": "wrangler pages dev site --port 8788",
-    "test:phase2": "node tools/test_phase2.mjs"
+    "test:phase2": "node tools/test_phase2.mjs",
+    "test:phase3": "node tools/test_phase3.mjs"
   },
   "devDependencies": {
     "wrangler": "^3.114.0"

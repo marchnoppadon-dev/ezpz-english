@@ -1,0 +1,395 @@
+<meta charset="utf-8">
+<title>EZPZ สำหรับองค์กร</title>
+<meta name="description" content="EZPZ English สำหรับองค์กร: แบบวัดระดับภาษาอังกฤษของพนักงาน ตั้งเป้าตามแผนก ติดตามความคืบหน้าและพัฒนาการ">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Kanit:wght@500;600;700&display=swap">
+<style>
+/* Phase 3 company page (built into site/org/ by tools/build_site_phase2.py). Same light system as the test pages. */
+:root {
+  --bg: #f6f8fb; --surface: #ffffff; --tint: #eef3fb; --line: #e1e7f0;
+  --ink: #0f1b33; --muted: #55627a; --brand: #1d3a8a; --brand-2: #2f55c4;
+  --pink: #e5487f; --mint: #109a78; --sun: #e8a300; --sky: #3b7bf6; --bad: #d23c5a;
+  --f-head: "Kanit", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", "Kanit", system-ui, sans-serif;
+  --shadow: 0 1px 2px rgb(15 27 51 / .05), 0 8px 24px rgb(15 27 51 / .06);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.7 var(--f-body); overflow-x: hidden; }
+a { color: var(--brand-2); }
+:focus-visible { outline: 3px solid #ffc53d; outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 20; background: rgb(255 255 255 / .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 12px; padding-block: 10px; }
+.top img { display: block; height: 40px; width: auto; }
+.top small { color: var(--muted); font-weight: 600; }
+.top .right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+main { padding-block: 24px 72px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 600; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+h1 { font-size: clamp(1.5rem, 3.6vw, 2.1rem); }
+h2 { font-size: 1.25rem; margin-top: 4px; }
+h3 { font-size: 1.05rem; }
+p { margin: 0 0 10px; }
+.muted { color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid var(--brand); background: var(--brand); color: #fff; font: 600 .95rem var(--f-body);
+  padding: 9px 16px; border-radius: 10px; text-decoration: none; cursor: pointer; }
+.btn.ghost { background: var(--surface); color: var(--brand); border-color: var(--line); }
+.btn.small { padding: 5px 10px; font-size: .85rem; }
+.btn.danger { background: var(--surface); color: var(--bad); border-color: #f1c4ce; }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); min-width: 0; }
+label.f { display: grid; gap: 4px; font-weight: 500; }
+.big { font-family: var(--f-head); font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--brand); }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 99px; font-size: .8rem; font-weight: 600; background: var(--tint); color: var(--brand); }
+.pill.ok { background: #e2f6ef; color: var(--mint); } .pill.no { background: #fde8ec; color: var(--bad); } .pill.warn { background: #fff4d6; color: #8a6100; }
+.bars { display: grid; gap: 8px; }
+.bar { display: grid; grid-template-columns: 90px 1fr 48px; gap: 10px; align-items: center; font-size: .92rem; }
+.bar .t { height: 10px; border-radius: 99px; background: var(--tint); overflow: hidden; }
+.bar .t i { display: block; height: 100%; background: var(--brand-2); border-radius: 99px; }
+.ach { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.ach div { border: 1px dashed var(--line); border-radius: 12px; padding: 10px; font-size: .9rem; color: var(--muted); }
+.ach div.on { border: 1px solid #bfe7d9; background: #f0fbf6; color: var(--ink); }
+.tbl { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.tbl th, .tbl td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tbl th { font-weight: 600; color: var(--muted); white-space: nowrap; }
+.scroll { overflow-x: auto; }
+.msg { min-height: 1.4em; color: var(--muted); }
+.consent { background: var(--tint); border-radius: 12px; padding: 12px 16px; }
+.consent ul { margin: 6px 0; padding-left: 20px; }
+/* assessment */
+.qhead { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; position: sticky; top: 61px; z-index: 5; background: var(--bg); padding-block: 8px; }
+.timer { font-family: var(--f-head); font-size: 1.3rem; font-weight: 600; }
+.timer.low { color: var(--bad); }
+.passage { white-space: pre-wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; max-height: 46vh; overflow: auto; }
+.opts { display: grid; gap: 8px; margin-top: 10px; }
+.opts button { text-align: left; font: inherit; padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); cursor: pointer; color: var(--ink); }
+.opts button.sel { border-color: var(--brand-2); background: #eaf0ff; }
+.nums { display: flex; flex-wrap: wrap; gap: 6px; }
+.nums button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font: 600 .8rem var(--f-body); cursor: pointer; }
+.nums button.done { background: var(--tint); border-color: #c7d4f2; }
+.nums button.cur { outline: 2px solid var(--brand-2); }
+.stem { font-size: 1.08rem; white-space: pre-wrap; }
+@media (max-width: 560px) { .top small, .who { display: none; } .bar { grid-template-columns: 70px 1fr 40px; } }
+</style>
+<body>
+<header class="top"><div class="wrap">
+  <a href="../"><img src="../assets/logo-light.png" alt="EZPZ English" width="76" height="40"></a><small>สำหรับองค์กร</small>
+  <span class="right" id="acct"></span>
+</div></header>
+<main class="wrap" id="app"><p class="muted">กำลังโหลด…</p></main>
+<script>
+(() => {
+  const $app = document.getElementById("app"), $acct = document.getElementById("acct");
+  function el(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else if (k === "class") n.className = v; else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const k of kids.flat(9)) if (k != null && k !== false) n.append(k.nodeType ? k : String(k));
+    return n;
+  }
+  const show = (...kids) => $app.replaceChildren(...kids.flat(9).filter((k) => k != null && k !== false));
+  const api = (path, body) => fetch(path, body === undefined ? { credentials: "same-origin" }
+    : { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+    .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || r.status), { status: r.status, body: j }); return j; });
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage unavailable */ } },
+    del(k) { try { localStorage.removeItem(k); } catch { /* storage unavailable */ } },
+  };
+  const CEFR = ["A1", "A2", "B1", "B2", "C1"];
+  const SKILLS = [["listening", "การฟัง"], ["grammar", "ไวยากรณ์"], ["vocab", "คำศัพท์"], ["reading", "การอ่าน"]];
+  const ACH = { first_test: "ทำแบบวัดระดับครั้งแรก", level_up: "ระดับสูงขึ้นจากครั้งก่อน", target_met: "ถึงเป้าที่บริษัทตั้ง", lessons_5: "เรียนจบ 5 บท",
+    lessons_20: "เรียนจบ 20 บท", lessons_50: "เรียนจบ 50 บท", full_mock: "ทำข้อสอบเสมือนจริงครบ 1 ชุด", week_5: "เรียน 5 วันใน 7 วัน" };
+  const ACH_ICON = { first_test: "🎯", level_up: "📈", target_met: "🏆", lessons_5: "📘", lessons_20: "📚", lessons_50: "🎓", full_mock: "📝", week_5: "🔥" };
+  const date = (t) => t ? new Date(t * 1000).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "2-digit" }) : "–";
+  const SEES = ["ระดับภาษาอังกฤษ (CEFR) และคะแนนแต่ละทักษะ: ฟัง ไวยากรณ์ คำศัพท์ อ่าน", "คะแนน TOEIC โดยประมาณ", "บทเรียนที่เรียนจบ และ Achievement",
+    "วันที่ทำแบบวัดระดับ และจำนวนครั้งที่ออกจากหน้าจอระหว่างสอบ"];
+  const NOT_SEES = ["คำตอบรายข้อ", "คะแนนแบบฝึกหัดระหว่างเรียน", "อีเมลเต็มหรือรหัส LINE ของคุณ (เห็นแบบปิดบางส่วน)"];
+  let ME = null;
+
+  function paintAcct() {
+    $acct.replaceChildren(
+      el("a", { class: "btn small ghost", href: "../course/" }, "คอร์สเรียน"),
+      ...(ME && ME.user ? [el("span", { class: "muted who", style: "font-size:.85rem" }, ME.user.display),
+        el("button", { class: "btn small ghost", type: "button", onclick: () => api("/api/auth/logout", {}).catch(() => null).then(boot) }, "ออกจากระบบ")] : []));
+  }
+
+  function boot() {
+    return api("/api/me").then((j) => { ME = j; }).catch(() => { ME = null; }).then(() => { paintAcct(); route(); });
+  }
+  function route() {
+    window.scrollTo(0, 0);
+    if (!ME) return show(el("div", { class: "card" }, el("h1", null, "EZPZ สำหรับองค์กร"), el("p", null, "ระบบองค์กรเปิดเร็วๆ นี้")));
+    if (!ME.user) return renderLogin();
+    if (!ME.org || (ME.org.role === "member" && !ME.org.consent)) return renderJoin();
+    if (!ME.org.active) return show(el("div", { class: "card" }, el("h1", null, ME.org.name), el("p", null, "สิทธิ์ใช้งานขององค์กรนี้หมดแล้ว ติดต่อฝ่ายบุคคลของบริษัทคุณ")));
+    if (ME.org.role === "admin") return renderDashboard();
+    if (location.hash === "#test") return renderTest();
+    return renderMine();
+  }
+
+  // ---------- login + join ----------
+  function renderLogin() {
+    const msg = el("p", { class: "msg" });
+    const email = el("input", { type: "email", autocomplete: "email", placeholder: "อีเมลของคุณ", style: "flex:1" });
+    const back = location.pathname + location.search;
+    const start = (provider) => {
+      msg.textContent = "กำลังดำเนินการ…";
+      api("/api/auth/start", { provider, email: email.value.trim() || undefined, return_to: back })
+        .then((j) => { if (j.redirect) location.href = j.redirect; else if (j.sent) msg.textContent = "ส่งลิงก์เข้าสู่ระบบไปที่อีเมลแล้ว เปิดลิงก์จากเครื่องนี้ภายใน 15 นาที"; else boot(); })
+        .catch((e) => { msg.textContent = e.status === 503 ? "ระบบเข้าสู่ระบบยังไม่เปิด" : e.status === 400 ? "ตรวจอีเมลอีกครั้ง" : "เข้าสู่ระบบไม่สำเร็จ ลองอีกครั้ง"; });
+    };
+    const mailBased = ME.auth.filter((a) => a === "email" || a === "dev");
+    show(el("div", { class: "card", style: "max-width:560px" },
+      el("h1", null, "เข้าสู่ระบบ"),
+      el("p", null, "สำหรับพนักงานของบริษัทที่ใช้ EZPZ และฝ่ายบุคคล เข้าสู่ระบบก่อน แล้วใส่รหัสองค์กรที่ได้จากบริษัท"),
+      mailBased.length ? el("div", { class: "row" }, email, mailBased.map((a) => el("button", { class: "btn", type: "button", onclick: () => start(a) }, a === "dev" ? "[DEV] เข้าสู่ระบบทันที" : "ส่งลิงก์เข้าสู่ระบบ"))) : null,
+      ME.auth.includes("google") ? el("button", { class: "btn", type: "button", style: "margin-top:10px", onclick: () => start("google") }, "เข้าสู่ระบบด้วย Google (Gmail)") : null,
+      ME.auth.includes("line") ? el("button", { class: "btn", type: "button", style: "margin-top:10px", onclick: () => start("line") }, "เข้าสู่ระบบด้วย LINE") : null,
+      ME.auth.length ? null : el("p", null, "ระบบเข้าสู่ระบบเปิดเร็วๆ นี้"), msg,
+      el("p", { class: "muted", style: "font-size:.85rem" }, el("a", { href: "../privacy.html" }, "นโยบายความเป็นส่วนตัว"))));
+  }
+  function renderJoin() {
+    const code = el("input", { placeholder: "เช่น 7KQ2MZP4AB", value: new URLSearchParams(location.search).get("code") || "", autocapitalize: "characters", maxlength: "16" });
+    const label = el("input", { placeholder: "ชื่อ-นามสกุล หรือรหัสพนักงาน", maxlength: "80" });
+    const dept = el("input", { placeholder: "เช่น ฝ่ายขาย (ไม่บังคับ)", maxlength: "60" });
+    const ok = el("input", { type: "checkbox", id: "cons" });
+    const msg = el("p", { class: "msg" });
+    const ERR = { "bad code": "รหัสองค์กรไม่ถูกต้อง", "unknown code": "ไม่พบรหัสองค์กรนี้", "no seats left": "ที่นั่งขององค์กรเต็มแล้ว ติดต่อฝ่ายบุคคล",
+      "already in another company": "บัญชีนี้อยู่กับองค์กรอื่นแล้ว", "company access ended": "สิทธิ์ใช้งานขององค์กรนี้หมดแล้ว", "consent required": "กรุณาติ๊กยินยอมก่อน",
+      "name required (max 80 characters)": "ใส่ชื่อหรือรหัสพนักงาน" };
+    const go = () => {
+      msg.textContent = "กำลังเข้าร่วม…";
+      api("/api/org/join", { code: code.value, label: label.value, department: dept.value, consent: ok.checked })
+        .then(() => { history.replaceState(null, "", location.pathname); return boot(); })
+        .catch((e) => { msg.textContent = ERR[e.message] || "เข้าร่วมไม่สำเร็จ ลองอีกครั้ง"; });
+    };
+    show(el("div", { class: "card", style: "max-width:640px" },
+      el("h1", null, "เข้าร่วมองค์กร"),
+      el("p", null, "ใส่รหัสองค์กรที่ได้จากฝ่ายบุคคล แล้วคุณจะเรียนคอร์สที่บริษัทซื้อให้ได้ทันที"),
+      el("div", { style: "display:grid;gap:12px" },
+        el("label", { class: "f" }, "รหัสองค์กร", code), el("label", { class: "f" }, "ชื่อที่บริษัทจะเห็น", label), el("label", { class: "f" }, "แผนก", dept),
+        el("div", { class: "consent" }, el("b", null, "บริษัทของคุณจะเห็น"), el("ul", null, SEES.map((s) => el("li", null, s))),
+          el("b", null, "บริษัทจะไม่เห็น"), el("ul", null, NOT_SEES.map((s) => el("li", null, s))),
+          el("label", { class: "row", for: "cons", style: "font-weight:600" }, ok, "ฉันยินยอมให้บริษัทเห็นข้อมูลตามรายการข้างบน")),
+        el("div", { class: "row" }, el("button", { class: "btn", type: "button", onclick: go }, "เข้าร่วม")), msg)));
+  }
+
+  // ---------- member ----------
+  function skillBars(skills) {
+    return el("div", { class: "bars" }, SKILLS.map(([k, th]) => skills[k] ? el("div", { class: "bar" }, el("span", null, th),
+      el("span", { class: "t" }, el("i", { style: `width:${Math.round(skills[k].level / 9 * 100)}%` })), el("b", null, skills[k].cefr)) : null));
+  }
+  function resultCard(r, target, title) {
+    const met = target && CEFR.indexOf(r.cefr) >= CEFR.indexOf(target);
+    return el("div", { class: "card" }, el("h2", null, title),
+      el("div", { class: "row", style: "gap:16px;margin-bottom:12px" }, el("span", { class: "big" }, r.cefr),
+        el("div", null, el("div", null, `ระดับ ${r.level} จาก 9 · TOEIC ประมาณ ${r.toeic}`), el("div", { class: "muted", style: "font-size:.85rem" }, `ทำเมื่อ ${date(r.at)} · ตอบถูก ${r.correct}/${r.total}`)),
+        target ? el("span", { class: "pill " + (met ? "ok" : "no") }, met ? `ถึงเป้า ${target} แล้ว` : `เป้าหมาย ${target}`) : null),
+      skillBars(r.skills),
+      el("p", { class: "muted", style: "font-size:.82rem;margin-top:10px" }, "คะแนน TOEIC เป็นค่าประมาณจากแบบวัดระดับของ EZPZ ไม่ใช่ผลสอบ TOEIC ทางการ"));
+  }
+  function achGrid(earned) {
+    const got = new Set(earned.map((a) => a.code));
+    return el("div", { class: "ach" }, Object.entries(ACH).map(([c, t]) => el("div", { class: got.has(c) ? "on" : "" }, `${got.has(c) ? ACH_ICON[c] : "🔒"} ${t}`)));
+  }
+  function renderMine() {
+    show(el("p", { class: "muted" }, "กำลังโหลด…"));
+    api("/api/org/me").then((m) => {
+      const a = m.assess, latest = a.history[0];
+      const startBox = el("div", { class: "card" }, el("h2", null, "แบบวัดระดับภาษาอังกฤษ"),
+        el("ul", null, el("li", null, "40 ข้อ 40 นาที: ฟัง ไวยากรณ์ คำศัพท์ อ่าน"), el("li", null, "ข้อสอบสุ่มใหม่ทุกครั้ง ข้อฟังเปิดเสียงได้ 2 ครั้ง"),
+          el("li", null, `ทำได้ ${m.org.assess_every_days} วันครั้ง เริ่มแล้วเวลาเดินต่อแม้ปิดหน้า`), el("li", null, "ระบบนับจำนวนครั้งที่ออกจากหน้าจอระหว่างสอบ และบริษัทจะเห็นตัวเลขนี้")),
+        a.open ? el("a", { class: "btn", href: "#test" }, "ทำต่อ (ยังไม่ส่ง)")
+          : a.can_start ? el("a", { class: "btn", href: "#test" }, latest ? "ทำแบบวัดระดับอีกครั้ง" : "เริ่มแบบวัดระดับ")
+          : el("p", null, `ทำครั้งต่อไปได้ตั้งแต่ ${date(a.next_at)}`));
+      show(
+        el("div", { class: "card" }, el("h1", null, `สวัสดี ${m.member.label}`),
+          el("p", { class: "muted" }, `${m.org.name}${m.member.department ? " · " + m.member.department : ""}`),
+          m.org.target ? el("p", null, "เป้าหมายจากบริษัท: ", el("b", null, m.org.target), m.org.target_due ? ` ภายใน ${date(m.org.target_due)}` : "") : null,
+          el("div", { class: "row" }, el("a", { class: "btn ghost", href: "../course/" }, "ไปเรียนคอร์ส →"),
+            el("span", { class: "muted" }, `เรียนจบแล้ว ${m.lessons.complete} บท`))),
+        el("div", { class: "grid" }, latest ? resultCard(latest, m.org.target, "ผลล่าสุด") : null, startBox),
+        el("div", { class: "card" }, el("h2", null, "Achievement"), achGrid(m.achievements)),
+        a.history.length > 1 ? el("div", { class: "card" }, el("h2", null, "พัฒนาการ"), el("div", { class: "scroll" }, el("table", { class: "tbl" },
+          el("tr", null, el("th", null, "วันที่"), el("th", null, "ระดับ"), SKILLS.map(([, th]) => el("th", null, th)), el("th", null, "TOEIC ประมาณ")),
+          a.history.map((r) => el("tr", null, el("td", null, date(r.at)), el("td", null, `${r.cefr} (${r.level})`), SKILLS.map(([k]) => el("td", null, r.skills[k] ? r.skills[k].cefr : "–")), el("td", null, r.toeic)))))) : null,
+        el("div", { class: "card muted", style: "font-size:.9rem" }, el("b", null, "บริษัทเห็นอะไรบ้าง: "), SEES.join(" · "), el("br"), el("b", null, "ไม่เห็น: "), NOT_SEES.join(" · ")));
+    }).catch(() => show(el("p", null, "โหลดข้อมูลไม่สำเร็จ ลองรีเฟรชหน้านี้")));
+  }
+
+  // ---------- assessment ----------
+  let timer = null, leaveHandler = null;
+  function stopTest() {
+    clearInterval(timer); timer = null;
+    if (leaveHandler) { document.removeEventListener("visibilitychange", leaveHandler); window.removeEventListener("blur", leaveHandler); leaveHandler = null; }
+  }
+  window.addEventListener("hashchange", () => { stopTest(); route(); });
+  function renderTest() {
+    show(el("p", { class: "muted" }, "กำลังเตรียมข้อสอบ…"));
+    api("/api/assess/start", {}).then(runTest).catch((e) => {
+      show(el("div", { class: "card" }, el("p", null, e.status === 409 && e.body.next_at ? `ทำครั้งต่อไปได้ตั้งแต่ ${date(e.body.next_at)}` : e.status === 503 ? "แบบวัดระดับยังไม่พร้อม" : "เริ่มแบบวัดระดับไม่สำเร็จ ลองอีกครั้ง"),
+        el("a", { class: "btn ghost", href: "#" }, "← กลับ")));
+    });
+  }
+  function runTest(f) {
+    const KEY = "ezpz-assess-" + f.id;
+    const ans = store.get(KEY, {}), plays = store.get(KEY + "-plays", {});
+    const offset = f.now - Math.floor(Date.now() / 1000); // server clock - this clock
+    let cur = 0, sent = false, lastLeave = 0, audio = null;
+    const left = () => f.deadline_at - (Math.floor(Date.now() / 1000) + offset);
+    const tm = el("span", { class: "timer" }), cnt = el("span", { class: "muted" }), body = el("div"), nums = el("div", { class: "nums" });
+    const SEC = Object.fromEntries(SKILLS);
+    leaveHandler = (ev) => {
+      if (ev.type === "visibilitychange" && document.visibilityState !== "hidden") return;
+      const t = Date.now(); if (t - lastLeave < 2000) return; lastLeave = t;
+      api("/api/assess/event", { id: f.id, type: "leave" }).catch(() => null);
+    };
+    document.addEventListener("visibilitychange", leaveHandler); window.addEventListener("blur", leaveHandler);
+    const submit = (auto) => {
+      if (sent) return;
+      const blank = f.items.filter((_, i) => ans[i] == null).length;
+      if (!auto && blank && !confirm(`ยังไม่ได้ตอบ ${blank} ข้อ ส่งเลยไหม`)) return;
+      sent = true; stopTest(); if (audio) audio.pause();
+      show(el("p", { class: "muted" }, "กำลังส่งคำตอบ…"));
+      api("/api/assess/submit", { id: f.id, answers: f.items.map((_, i) => (ans[i] == null ? null : ans[i])) }).then((r) => {
+        store.del(KEY); store.del(KEY + "-plays");
+        show(resultCard(r.result, r.target, "ผลแบบวัดระดับ"),
+          r.earned.length ? el("div", { class: "card" }, el("h2", null, "ได้ Achievement ใหม่"), el("div", { class: "ach" }, r.earned.map((c) => el("div", { class: "on" }, `${ACH_ICON[c]} ${ACH[c]}`)))) : null,
+          el("a", { class: "btn", href: "#" }, "กลับหน้าของฉัน"));
+      }).catch((e) => show(el("div", { class: "card" }, el("p", null, e.message === "time is up" ? "หมดเวลาแล้ว ระบบไม่รับคำตอบ" : "ส่งไม่สำเร็จ ลองกดส่งอีกครั้ง"),
+        e.message === "time is up" ? el("a", { class: "btn ghost", href: "#" }, "กลับ") : el("button", { class: "btn", type: "button", onclick: () => { sent = false; submit(true); } }, "ส่งอีกครั้ง"))));
+    };
+    const tick = () => {
+      const s = Math.max(0, left());
+      tm.textContent = `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      tm.className = "timer" + (s < 300 ? " low" : "");
+      if (s <= 0) submit(true);
+    };
+    const paint = () => {
+      if (audio) { audio.pause(); audio = null; }
+      const it = f.items[cur];
+      cnt.textContent = `ตอบแล้ว ${Object.keys(ans).length}/${f.items.length}`;
+      nums.replaceChildren(...f.items.map((_, i) => el("button", { type: "button", class: (ans[i] != null ? "done " : "") + (i === cur ? "cur" : ""), onclick: () => { cur = i; paint(); } }, i + 1)));
+      const kids = [el("p", { class: "pill" }, `${SEC[it.skill]} · ข้อ ${it.n}`)];
+      if (it.audio) {
+        const n = plays[cur] || 0;
+        const btn = el("button", { class: "btn", type: "button", disabled: n >= 2 }, n >= 2 ? "ฟังครบ 2 ครั้งแล้ว" : `▶ ฟังคำถาม (เหลือ ${2 - n} ครั้ง)`);
+        btn.addEventListener("click", () => {
+          if ((plays[cur] || 0) >= 2) return;
+          plays[cur] = (plays[cur] || 0) + 1; store.set(KEY + "-plays", plays);
+          btn.disabled = true; btn.textContent = "กำลังเล่น…";
+          audio = new Audio(it.audio);
+          audio.onended = audio.onerror = () => paint();
+          audio.play().catch(() => paint());
+        });
+        kids.push(el("p", null, "ฟังคำถามและคำตอบ 3 ตัวเลือก แล้วเลือกคำตอบที่เหมาะที่สุด"), btn);
+      }
+      if (it.passage) kids.push(el("div", { class: "passage" }, f.passages[it.passage].title ? el("b", null, f.passages[it.passage].title + "\n\n") : null, f.passages[it.passage].body));
+      if (it.q) kids.push(el("p", { class: "stem", style: "margin-top:12px" }, it.q));
+      kids.push(el("div", { class: "opts" }, it.options.map((o, k) => el("button", { type: "button", class: ans[cur] === k ? "sel" : "",
+        onclick: () => { ans[cur] = k; store.set(KEY, ans); if (cur < f.items.length - 1) cur++; paint(); } }, `(${"ABCD"[k]}) ${it.audio ? "" : o}`))));
+      kids.push(el("div", { class: "row", style: "margin-top:16px" },
+        el("button", { class: "btn ghost", type: "button", disabled: cur === 0, onclick: () => { cur--; paint(); } }, "← ก่อนหน้า"),
+        cur < f.items.length - 1 ? el("button", { class: "btn ghost", type: "button", onclick: () => { cur++; paint(); } }, "ถัดไป →") : null,
+        el("button", { class: "btn", type: "button", style: "margin-left:auto", onclick: () => submit(false) }, "ส่งคำตอบ")));
+      body.replaceChildren(el("div", { class: "card" }, kids));
+    };
+    show(el("div", { class: "qhead" }, el("b", null, "แบบวัดระดับ"), cnt, tm), body, el("div", { class: "card" }, el("h3", null, "ไปที่ข้อ"), nums));
+    timer = setInterval(tick, 1000); tick(); if (!sent) paint();
+  }
+
+  // ---------- company admin ----------
+  function csv(rows) { return rows.map((r) => r.map((c) => { const s = String(c ?? ""); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }).join(",")).join("\n"); }
+  function renderDashboard() {
+    show(el("p", { class: "muted" }, "กำลังโหลด…"));
+    api("/api/org/dashboard").then((D) => {
+      const o = D.org, msg = el("p", { class: "msg" });
+      const depts = [...new Set(D.members.map((m) => m.department).filter(Boolean))].sort();
+      let filter = "";
+      const tested = D.members.filter((m) => m.latest), met = D.members.filter((m) => m.met);
+      const avg = tested.length ? (tested.reduce((s, m) => s + m.latest.level, 0) / tested.length).toFixed(1) : "–";
+      const link = `${location.origin}${location.pathname}?code=${o.join_code}`;
+      const save = (body, ok) => { msg.textContent = "กำลังบันทึก…"; return api("/api/org/settings", body).then(() => { msg.textContent = ok || "บันทึกแล้ว"; renderDashboard(); }).catch(() => { msg.textContent = "บันทึกไม่สำเร็จ"; }); };
+      const member = (m, body, confirmText) => { if (confirmText && !confirm(confirmText)) return; api("/api/org/member", { user_id: m.user_id, ...body }).then(renderDashboard).catch(() => alert("บันทึกไม่สำเร็จ")); };
+      // settings
+      const tSel = el("select", null, el("option", { value: "" }, "ไม่ตั้ง"), CEFR.map((c) => el("option", { value: c, selected: o.target === c }, c)));
+      const every = el("input", { type: "number", min: "30", max: "365", value: o.assess_every_days, style: "width:90px" });
+      const due = el("input", { type: "date", value: o.target_due ? new Date(o.target_due * 1000).toISOString().slice(0, 10) : "" });
+      const dtRows = el("div", { style: "display:grid;gap:6px" });
+      const addDt = (name = "", lv = "B1") => dtRows.append(el("div", { class: "row" }, el("input", { placeholder: "ชื่อแผนก", value: name, list: "depts", style: "flex:1" }),
+        el("select", null, CEFR.map((c) => el("option", { value: c, selected: c === lv }, c))), el("button", { class: "btn small ghost", type: "button", onclick: (e) => e.target.parentNode.remove() }, "ลบ")));
+      Object.entries(o.dept_targets).forEach(([k, v]) => addDt(k, v));
+      const saveSettings = () => {
+        const dt = {};
+        for (const r of dtRows.children) { const [n, s] = r.querySelectorAll("input,select"); if (n.value.trim()) dt[n.value.trim()] = s.value; }
+        save({ target: tSel.value || null, dept_targets: dt, assess_every_days: Number(every.value), target_due: due.value ? Math.floor(new Date(due.value + "T23:59:59+07:00") / 1000) : null });
+      };
+      const table = el("tbody");
+      const paintTable = () => table.replaceChildren(...D.members.filter((m) => !filter || m.department === filter).map((m) => {
+        const L = m.latest, diff = L && m.previous_level != null ? Math.round((L.level - m.previous_level) * 10) / 10 : null;
+        return el("tr", null,
+          el("td", null, el("b", null, m.label), el("div", { class: "muted", style: "font-size:.8rem" }, m.login)),
+          el("td", null, m.department || "–"),
+          el("td", null, L ? [el("b", null, L.cefr), ` (${L.level})`, diff ? el("div", { style: `font-size:.8rem;color:${diff > 0 ? "var(--mint)" : "var(--bad)"}` }, `${diff > 0 ? "▲" : "▼"} ${Math.abs(diff)}`) : null] : el("span", { class: "muted" }, "ยังไม่ทำ")),
+          SKILLS.map(([k]) => el("td", null, L && L.skills[k] ? L.skills[k].cefr : "–")),
+          el("td", null, L ? L.toeic : "–"),
+          el("td", null, m.target ? el("span", { class: "pill " + (m.met ? "ok" : "no") }, m.met ? `✓ ${m.target}` : m.target) : "–"),
+          el("td", null, m.lessons.complete),
+          el("td", { title: m.achievements.map((c) => ACH[c]).join(", ") }, m.achievements.map((c) => ACH_ICON[c]).join(" ") || "–"),
+          el("td", null, L ? date(L.at) : "–", L && L.leaves ? el("div", null, el("span", { class: "pill warn", title: "จำนวนครั้งที่ออกจากหน้าจอระหว่างสอบ" }, `ออกจากจอ ${L.leaves}`)) : null),
+          el("td", null, el("div", { class: "row", style: "gap:4px" },
+            el("button", { class: "btn small ghost", type: "button", onclick: () => { const n = prompt("ชื่อ", m.label); if (n == null) return; const d2 = prompt("แผนก", m.department); if (d2 == null) return; member(m, { label: n, department: d2 }); } }, "แก้"),
+            el("button", { class: "btn small ghost", type: "button", disabled: m.retake, onclick: () => member(m, { retake: true }, `อนุญาตให้ ${m.label} ทำแบบวัดระดับใหม่ 1 ครั้งก่อนครบกำหนด?`) }, m.retake ? "อนุญาตแล้ว" : "ให้สอบใหม่"),
+            el("button", { class: "btn small danger", type: "button", onclick: () => member(m, { remove: true }, `นำ ${m.label} ออกจากองค์กร? ที่นั่งจะว่าง และบริษัทจะไม่เห็นข้อมูลของคนนี้อีก`) }, "นำออก"))));
+      }));
+      const exportCsv = () => {
+        const rows = [["ชื่อ", "แผนก", "ระดับ CEFR", "ระดับ (1-9)", ...SKILLS.map(([, th]) => th), "TOEIC ประมาณ", "เป้าหมาย", "ถึงเป้า", "บทเรียนจบ", "Achievement", "วันที่ทำล่าสุด", "ออกจากจอ"]];
+        for (const m of D.members) { const L = m.latest;
+          rows.push([m.label, m.department, L ? L.cefr : "", L ? L.level : "", ...SKILLS.map(([k]) => (L && L.skills[k] ? L.skills[k].cefr : "")), L ? L.toeic : "", m.target || "", m.met ? "ใช่" : "ไม่",
+            m.lessons.complete, m.achievements.map((c) => ACH[c]).join(" / "), L ? new Date(L.at * 1000).toISOString().slice(0, 10) : "", L ? L.leaves : ""]); }
+        const a = el("a", { href: URL.createObjectURL(new Blob(["﻿" + csv(rows)], { type: "text/csv;charset=utf-8" })), download: `ezpz-${new Date().toISOString().slice(0, 10)}.csv` });
+        document.body.append(a); a.click(); a.remove();
+      };
+      show(
+        el("div", { class: "card" }, el("h1", null, o.name),
+          el("p", { class: "muted" }, `ที่นั่ง ${o.used}/${o.seats}${o.expires_at ? ` · ใช้ได้ถึง ${date(o.expires_at)}` : ""}`)),
+        el("div", { class: "grid" },
+          el("div", { class: "card" }, el("h3", null, "ทำแบบวัดระดับแล้ว"), el("div", { class: "big" }, `${tested.length}/${D.members.length}`)),
+          el("div", { class: "card" }, el("h3", null, "ถึงเป้าแล้ว"), el("div", { class: "big" }, `${met.length}`), el("p", { class: "muted" }, o.target ? `เป้าหลัก ${o.target}` : "ยังไม่ได้ตั้งเป้า")),
+          el("div", { class: "card" }, el("h3", null, "ระดับเฉลี่ย"), el("div", { class: "big" }, avg), el("p", { class: "muted" }, "จาก 9 (3 = A2, 4–5 = B1, 6–7 = B2, 8–9 = C1)"))),
+        el("div", { class: "card" }, el("h2", null, "เชิญพนักงาน"),
+          el("p", null, "ส่งลิงก์นี้ให้พนักงาน หรือให้ใส่รหัสเองหลังเข้าสู่ระบบ"),
+          el("div", { class: "row" }, el("code", { style: "font-size:1.2rem;font-weight:700;letter-spacing:.1em" }, o.join_code),
+            el("button", { class: "btn small ghost", type: "button", onclick: () => navigator.clipboard.writeText(link).then(() => { msg.textContent = "คัดลอกลิงก์แล้ว"; }) }, "คัดลอกลิงก์เชิญ"),
+            el("button", { class: "btn small ghost", type: "button", onclick: () => confirm("เปลี่ยนรหัส? รหัสเก่าจะใช้ไม่ได้ (คนที่เข้าร่วมแล้วไม่กระทบ)") && save({ rotate_code: true }, "เปลี่ยนรหัสแล้ว") }, "เปลี่ยนรหัส")), msg),
+        el("div", { class: "card" }, el("h2", null, "เป้าหมายและรอบการวัดผล"),
+          el("datalist", { id: "depts" }, depts.map((d) => el("option", { value: d }))),
+          el("div", { class: "grid" }, el("label", { class: "f" }, "เป้าหมายทั้งบริษัท (CEFR)", tSel), el("label", { class: "f" }, "ภายในวันที่", due),
+            el("label", { class: "f" }, "ให้วัดระดับได้ทุกกี่วัน", every)),
+          el("h3", { style: "margin-top:14px" }, "เป้าหมายรายแผนก (แทนเป้าหลัก)"), dtRows,
+          el("div", { class: "row", style: "margin-top:10px" }, el("button", { class: "btn small ghost", type: "button", onclick: () => addDt() }, "+ เพิ่มแผนก"),
+            el("button", { class: "btn", type: "button", onclick: saveSettings }, "บันทึก"))),
+        el("div", { class: "card" }, el("div", { class: "row", style: "justify-content:space-between" }, el("h2", null, "พนักงาน"),
+            el("div", { class: "row" }, depts.length ? el("select", { onchange: (e) => { filter = e.target.value; paintTable(); } }, el("option", { value: "" }, "ทุกแผนก"), depts.map((d) => el("option", { value: d }, d))) : null,
+              el("button", { class: "btn small ghost", type: "button", onclick: exportCsv }, "ดาวน์โหลด CSV"))),
+          D.members.length ? el("div", { class: "scroll" }, el("table", { class: "tbl" }, el("thead", null, el("tr", null, el("th", null, "ชื่อ"), el("th", null, "แผนก"), el("th", null, "ระดับ"),
+            SKILLS.map(([, th]) => el("th", null, th)), el("th", null, "TOEIC ประมาณ"), el("th", null, "เป้า"), el("th", null, "บทเรียนจบ"), el("th", null, "Achievement"), el("th", null, "ทำล่าสุด"), el("th", null, ""))), table))
+            : el("p", { class: "muted" }, "ยังไม่มีพนักงานเข้าร่วม ส่งลิงก์เชิญด้านบน"),
+          el("p", { class: "muted", style: "font-size:.82rem;margin-top:10px" }, "บริษัทเห็นผลสรุปเท่านั้น ไม่เห็นคำตอบรายข้อหรือคะแนนแบบฝึกหัด · คะแนน TOEIC เป็นค่าประมาณ ไม่ใช่ผลสอบทางการ · \"ออกจากจอ\" คือจำนวนครั้งที่หน้าสอบถูกซ่อนหรือสลับไปหน้าอื่น ใช้เป็นข้อสังเกต ไม่ใช่หลักฐานว่าทุจริต")));
+      paintTable();
+    }).catch(() => show(el("p", null, "โหลดแดชบอร์ดไม่สำเร็จ ลองรีเฟรชหน้านี้")));
+  }
+
+  boot();
+})();
+</script>
