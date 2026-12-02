@@ -7,6 +7,7 @@ site/            public, world-readable (deploy with Cloudflare Pages; functions
   test/          the phase-1 free-test page, identical (built by tools/build_site.py into this folder)
   course/        the lesson page in PHASE 2 mode (window.EZPZ_PHASE2): course hub, every course map,
                  FREE lessons only (free_preview in the syllabus) + the free tests; audio/photos those use
+  admin/         owner / LINE OA admin page (mockup/admin.html): approve orders, grant/remove courses, make codes
   org/           phase 3 company page (mockup/org.html): employees join with a code, take the placement assessment,
                  see their level + achievements; company admins see the dashboard. Data only via /api/org/* and /api/assess/*
   _routes.json   only /api/* runs Functions; _headers = basic security headers
@@ -154,6 +155,9 @@ def main():
     course_page(catalog, info)
     (SITE / "org").mkdir()
     (SITE / "org" / "index.html").write_text(build_site.page((ROOT / "mockup" / "org.html").read_text(encoding="utf-8")), encoding="utf-8")
+    # owner / LINE OA admin page (orders, grants, codes); not linked, noindex; every call needs ADMIN_TOKEN
+    (SITE / "admin").mkdir()
+    (SITE / "admin" / "index.html").write_text(build_site.page((ROOT / "mockup" / "admin.html").read_text(encoding="utf-8")), encoding="utf-8")
 
     # 4) write private files; media only members use move behind /api/content/<bundle>/...
     manifest = {"bundles": {}}

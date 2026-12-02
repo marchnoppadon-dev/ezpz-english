@@ -17,7 +17,9 @@ async function view(env, userId) {
   const { results } = await d.prepare("SELECT course_id, source, granted_at, expires_at, (expires_at IS NULL OR expires_at > ?) AS active FROM entitlements WHERE user_id = ? ORDER BY granted_at")
     .bind(now(), userId).all();
   const m = await membershipOf(env, userId).catch(() => null);
-  return { exists: true, user: u, profile: await getProfile(env, userId), entitlements: results.map((r) => ({ ...r, active: !!r.active })),
+  const orders = await d.prepare("SELECT ref, course_id, status, created_at, decided_at FROM orders WHERE user_id = ? ORDER BY created_at DESC LIMIT 50")
+    .bind(userId).all().then((r) => r.results).catch(() => []);
+  return { exists: true, user: u, profile: await getProfile(env, userId), entitlements: results.map((r) => ({ ...r, active: !!r.active })), orders,
     org: m ? { name: m.org.name, role: m.member.role, courses: JSON.parse(m.org.courses), active: m.active } : null };
 }
 

@@ -201,6 +201,40 @@ check("code list shows use, never the codes", listed.json.codes.some((x) => x.re
 for (let i = 0; i < 9; i++) await buyer2.post("/api/redeem", { code: `EZPZ-BBBBB-BBBB${i}` });
 check("10 wrong tries per hour -> 429", (await buyer2.post("/api/redeem", { code: "EZPZ-CCCCC-CCCCC" })).status === 429);
 
+// ---------- orders through the LINE OA chat: member orders, admin approves on /admin/ ----------
+const adminPage = await anon.req("/admin/");
+check("/admin/ page served, noindex", adminPage.status === 200 && adminPage.text.includes("noindex") && adminPage.text.includes("/api/admin/orders"));
+check("order needs login", (await anon.post("/api/order", { course: "gov-english" })).status === 401);
+const shopper = new Client(), shopperEmail = `shop${stamp}@example.com`;
+await shopper.login(shopperEmail);
+check("unknown course refused", (await shopper.post("/api/order", { course: "nope" })).status === 400);
+const o1 = await shopper.post("/api/order", { course: "gov-english" });
+check("order made with a short number", o1.status === 200 && /^[A-Z2-9]{6}$/.test(o1.json.ref), JSON.stringify(o1.json));
+check("LINE chat opens with the number typed in", o1.json.chat.startsWith("https://line.me/R/oaMessage/%40ezpz-dev/?") && decodeURIComponent(o1.json.chat).includes(o1.json.ref));
+check("ordering again reuses the pending order", (await shopper.post("/api/order", { course: "gov-english" })).json.ref === o1.json.ref);
+check("/api/me lists the pending order", (await shopper.req("/api/me")).json.orders.some((o) => o.ref === o1.json.ref && o.course === "gov-english"));
+check("course still closed while pending", (await shopper.req("/api/content/gov")).status === 403);
+check("admin list needs the token", (await fetch(BASE + "/api/admin/orders")).status === 401);
+const pend = await owner("/api/admin/orders");
+const myOrder = pend.json.orders.find((o) => o.ref === o1.json.ref);
+check("admin sees the order with the login", myOrder && myOrder.user.subject === shopperEmail && myOrder.title && pend.json.courses.length > 0);
+const ap = await owner("/api/admin/orders", { ref: o1.json.ref.toLowerCase(), action: "approve", days: 30, note: "โอน 990" });
+check("admin approves", ap.status === 200 && ap.json.order.status === "approved", JSON.stringify(ap.json));
+check("course opens after approval", (await shopper.req("/api/content/gov")).status === 200);
+const me2 = (await shopper.req("/api/me")).json;
+check("no pending order left, entitlement shown", me2.orders.length === 0 && me2.entitlements.includes("gov-english"));
+check("approving twice refused", (await owner("/api/admin/orders", { ref: o1.json.ref, action: "approve" })).status === 409);
+check("unknown order 404", (await owner("/api/admin/orders", { ref: "ZZZZZZ", action: "approve" })).status === 404);
+const o2 = await shopper.post("/api/order", { course: "kru-english" });
+check("cancel an order", (await owner("/api/admin/orders", { ref: o2.json.ref, action: "cancel" })).json.order.status === "cancelled");
+check("cancelled order opens nothing", (await shopper.req("/api/content/kru-course")).status === 403);
+const o3 = await shopper.post("/api/order", { course: "kru-english" });
+check("new order after a cancel gets a new number", o3.status === 200 && o3.json.ref !== o2.json.ref);
+const hist = await owner("/api/admin/orders?status=all");
+check("history has approved and cancelled", ["approved", "cancelled"].every((st) => hist.json.orders.some((o) => o.status === st && [o1.json.ref, o2.json.ref].includes(o.ref))));
+const lk = await owner(`/api/admin/user?kind=dev&subject=${encodeURIComponent(shopperEmail)}`);
+check("user lookup shows orders and 30-day access", lk.json.orders.length === 3 && lk.json.entitlements.some((e) => e.course_id === "gov-english" && e.expires_at - e.granted_at === 30 * 86400));
+
 // ---------- Google login + sign-up profile ----------
 check("Google login without keys -> 503", (await buyer.post("/api/auth/start", { provider: "google" })).status === 503);
 check("new user: profile null in /api/me", (await buyer.req("/api/me")).json.profile === null);

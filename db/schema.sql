@@ -167,3 +167,20 @@ CREATE TABLE IF NOT EXISTS profiles (
   consent_at         INTEGER,                  -- when marketing_consent was last set to 1
   updated_at         INTEGER NOT NULL
 );
+
+-- ===================== Orders through the LINE OA chat (owner's choice, 2 Dec 2026) =====================
+-- No online payment yet: the member presses "สั่งซื้อทาง LINE" -> an order with a short number is made and LINE opens
+-- with that number prefilled; the buyer pays the admin in the chat; the admin approves the order on /admin/
+-- (POST /api/admin/orders) and the course opens for that login.
+CREATE TABLE IF NOT EXISTS orders (
+  ref          TEXT PRIMARY KEY,          -- short number shown to the buyer and the admin, e.g. "K7Q2M9"
+  user_id      INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  course_id    TEXT NOT NULL,
+  status       TEXT NOT NULL CHECK (status IN ('pending', 'approved', 'cancelled')),
+  created_at   INTEGER NOT NULL,
+  decided_at   INTEGER,
+  days         INTEGER,                   -- access days the admin chose (NULL = catalog access_days)
+  note         TEXT NOT NULL DEFAULT ''   -- admin note, e.g. amount / slip time (no personal data)
+);
+CREATE INDEX IF NOT EXISTS orders_status ON orders(status, created_at);
+CREATE INDEX IF NOT EXISTS orders_user ON orders(user_id, status);
